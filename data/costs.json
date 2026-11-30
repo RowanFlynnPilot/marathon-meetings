@@ -5738,5 +5738,15 @@
     "input_tokens": 34667,
     "output_tokens": 4321,
     "usd": 0.168816
+  },
+  {
+    "ts": "2026-11-30T08:40:11.288112+00:00",
+    "meeting_id": "(roundup)",
+    "jurisdiction": "(all)",
+    "purpose": "roundup",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 1880,
+    "output_tokens": 460,
+    "usd": 0.01254
   }
 ]
