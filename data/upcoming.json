@@ -385,6 +385,13 @@
     },
     {
       "date": "2026-12-07",
+      "time": "4:00 PM",
+      "name": "Wausau Arts Commission",
+      "url": "https://wausauwi.portal.civicclerk.com/event/3699/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2026-12-07",
       "time": "5:00 PM",
       "name": "Parks & Recreation Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/2459/overview",
@@ -454,13 +461,6 @@
       "source": "wausau"
     },
     {
-      "date": "2026-12-15",
-      "time": "5:00 PM",
-      "name": "Plan Commission Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3522/overview",
-      "source": "wausau"
-    },
-    {
       "date": "2026-12-17",
       "time": "4:45 PM",
       "name": "Transit Commission Meeting",
@@ -521,13 +521,6 @@
       "time": "5:15 PM",
       "name": "Economic Development Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/3630/overview",
-      "source": "wausau"
-    },
-    {
-      "date": "2027-01-11",
-      "time": "4:45 PM",
-      "name": "Human Resources Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2037/overview",
       "source": "wausau"
     }
   ],

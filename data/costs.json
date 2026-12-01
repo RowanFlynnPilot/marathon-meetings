@@ -5788,5 +5788,25 @@
     "input_tokens": 1766,
     "output_tokens": 811,
     "usd": 0.005821
+  },
+  {
+    "ts": "2026-12-01T22:46:43.718370+00:00",
+    "meeting_id": "Oohi-TzSdd8",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 3501,
+    "output_tokens": 2231,
+    "usd": 0.043968
+  },
+  {
+    "ts": "2026-12-01T22:47:58.241453+00:00",
+    "meeting_id": "XB9frM9066w",
+    "jurisdiction": "marathon",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 21503,
+    "output_tokens": 1772,
+    "usd": 0.091089
   }
 ]

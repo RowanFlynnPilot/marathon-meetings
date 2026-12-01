@@ -129,6 +129,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:158b12686fb1c1ad040a@marathon-meetings
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/Chicago:20261207T160000
+DTEND;TZID=America/Chicago:20261207T173000
+SUMMARY:City of Wausau: Wausau Arts Commission
+URL:https://wausauwi.portal.civicclerk.com/event/3699/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:cfffc878ec13aac024ff@marathon-meetings
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261207T170000
@@ -331,16 +341,6 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:41ba41c0390d57fce9ca@marathon-meetings
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=America/Chicago:20261215T170000
-DTEND;TZID=America/Chicago:20261215T183000
-SUMMARY:City of Wausau: Plan Commission Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/3522/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:8ace6d8325e2e48f838b@marathon-meetings
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=America/Chicago:20261216T183000
@@ -537,16 +537,6 @@ DTSTART;TZID=America/Chicago:20270107T170000
 DTEND;TZID=America/Chicago:20270107T183000
 SUMMARY:Marathon County: Health & Human Services Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:3f3fb44aaf538ff07e2c@marathon-meetings
-DTSTAMP:20270111T000000Z
-DTSTART;TZID=America/Chicago:20270111T164500
-DTEND;TZID=America/Chicago:20270111T181500
-SUMMARY:City of Wausau: Human Resources Committee Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/2037/overview
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT

@@ -1,5 +1,183 @@
 [
   {
+    "id": "Oohi-TzSdd8",
+    "source": "wausau",
+    "title": "Board of Public Works",
+    "date": "December 1, 2026",
+    "shortDate": "DEC 1",
+    "committee": "Board of Public Works",
+    "duration": "6m",
+    "url": "https://www.youtube.com/watch?v=Oohi-TzSdd8",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Wausau Board of Public Works met on Tuesday, December 1, 2026 and approved several contractor payments and a demolition contract. The board awarded a $150,000 contract to WS Trucking and Construction LLC to tear down the former MBX site at 207 North 1st Avenue. The board also approved a final payment for the 2026 asphalt paving project despite the contractor going $30,000 over the original contract amount, after staff confirmed the city remained within its overall budget. A final payment for the Cherry Street lift station was approved but will be held until lien waivers — documents showing contractors have been paid and can't claim the property — are received.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Call to order"
+      },
+      {
+        "time": "0:15",
+        "item": "Item 1: Approval of minutes from November 17, 2026 meeting"
+      },
+      {
+        "time": "0:35",
+        "item": "Item 2A: Recommendation to award 2026 demolition contract for 207 North 1st Avenue (MBX site)"
+      },
+      {
+        "time": "2:10",
+        "item": "Item 2B: Crocker Street lift station replacement — Henson Suns pay estimate number two, $72,934.83"
+      },
+      {
+        "time": "3:05",
+        "item": "Item 2C: Cherry Street lift station replacement — Integrity Grading and Excavating final payment, $40,719.35"
+      },
+      {
+        "time": "4:00",
+        "item": "Item 2D: 2026 sidewalk improvement project — pay estimate number one, $94,005.56"
+      },
+      {
+        "time": "4:40",
+        "item": "Item 2E: 2026 asphalt paving project A — RC Pavers pay estimate number six and final payment"
+      },
+      {
+        "time": "7:30",
+        "item": "Item 3: Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Approval of November 17, 2026 meeting minutes",
+        "body": "The board approved the minutes from its previous meeting without discussion. A motion was made and seconded. The vote passed."
+      },
+      {
+        "item": "2026 demolition of 207 North 1st Avenue — MBX site",
+        "body": "The board received 15 bids when they were opened on November 17, 2026. Staff said the bids had a wide range. WS Trucking and Construction LLC submitted the lowest bid at $150,000. A staff member identified as Patrick confirmed that the city's 2027 budget and a grant from the Wisconsin Economic Development Corporation had both been approved, clearing the way to proceed. The board voted to award the contract to WS Trucking and Construction LLC for $150,000."
+      },
+      {
+        "item": "Crocker Street lift station replacement — Henson Suns pay estimate number two",
+        "body": "The board considered a progress payment of $72,934.83 to the contractor on the Crocker Street lift station replacement. Staff noted the payment had been reviewed and approved by Diane Thun of Clark Dietz, the city's construction representative. The board approved the payment without debate."
+      },
+      {
+        "item": "Cherry Street lift station replacement — Integrity Grading and Excavating final payment",
+        "body": "The final payment of $40,719.35 was recommended for approval by Clark Dietz. During the motion, it came up that lien waivers — documents confirming contractors have been paid and cannot place a claim on the property — had not yet been received. The board approved the payment but agreed to hold the funds until lien waivers are in hand."
+      },
+      {
+        "item": "2026 sidewalk improvement project — pay estimate number one",
+        "body": "The board approved a payment of $94,005.56 on the 2026 sidewalk improvement project. Project inspector Brian Pettit had recommended approval. No discussion was noted."
+      },
+      {
+        "item": "2026 asphalt paving project A — RC Pavers pay estimate number six and final payment",
+        "body": "Staff initially misstated the payment as estimate number five before correcting it to number six. Pay estimate six was for $1,900 and was approved without debate. The final payment of $47,395.39 prompted discussion after the balance sheet showed a negative $30,000 figure. Staff explained the contractor went over the original contract amount of $824,000 by about $30,000 due to quantities of work exceeding estimates, not a budget overrun. Staff confirmed no budget modification was needed because the city remained within its overall budget. The board approved the final payment."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Award 2026 demolition contract for 207 North 1st Avenue (MBX site) to WS Trucking and Construction LLC for $150,000",
+      "Approve Henson Suns pay estimate number two for $72,934.83 on the Crocker Street lift station replacement",
+      "Approve Integrity Grading and Excavating final payment of $40,719.35 on Cherry Street lift station replacement, but hold payment until lien waivers are received",
+      "Approve pay estimate number one of $94,005.56 on the 2026 sidewalk improvement project",
+      "Approve RC Pavers pay estimate number six of $1,900 on the 2026 asphalt paving project A",
+      "Approve RC Pavers final payment of $47,395.39 on the 2026 asphalt paving project A"
+    ],
+    "topics": [
+      "Demolition",
+      "MBX Site",
+      "Lift Station Replacement",
+      "Asphalt Paving",
+      "Sidewalk Improvements"
+    ],
+    "votes": [
+      {
+        "item": "Approval of November 17, 2026 meeting minutes",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Award demolition contract for 207 North 1st Avenue to WS Trucking and Construction LLC for $150,000",
+        "motion": "Approve WS Trucking and Construction LLC for $150,000 for the 2026 demolition of 207 North 1st Avenue",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Crocker Street lift station — Henson Suns pay estimate number two, $72,934.83",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Cherry Street lift station — Integrity Grading and Excavating final payment, $40,719.35 (held pending lien waivers)",
+        "motion": "Approve final payment in the amount of $40,719.35",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "2026 sidewalk improvement project — pay estimate number one, $94,005.56",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "RC Pavers pay estimate number six, $1,900 — 2026 asphalt paving project A",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "RC Pavers final payment, $47,395.39 — 2026 asphalt paving project A",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjournment",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "water_utilities",
+      "roads_transportation",
+      "buildings_facilities"
+    ]
+  },
+  {
     "id": "dg_500",
     "source": "mosinee_schools",
     "title": "Special School Board Meeting",
@@ -153,6 +331,106 @@
     "votes": [],
     "issues": [
       "schools_learning"
+    ]
+  },
+  {
+    "id": "XB9frM9066w",
+    "source": "marathon",
+    "title": "Board Executive Committee Special Meeting",
+    "date": "November 30, 2026",
+    "shortDate": "NOV 30",
+    "committee": "Executive Committee",
+    "duration": null,
+    "url": "https://www.youtube.com/watch?v=XB9frM9066w",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Marathon County Board Executive Committee held a special meeting on Monday, November 30, 2026 to hear from outside groups about how to respond to Alliant Energy's proposed Hub City Wind project. Farmland First president Tom Wilcox and chapter leader Tren Spindler urged the county to intervene at the Public Service Commission, the state body that approves large energy projects, before a short filing window closes. Debbie Stone of Wisconsinites for Local Control also presented, recommending the county form a local jurisdictions task force and join a broader coalition to fight for stronger protections. County staff reported progress on hiring outside legal counsel and said a fuller budget update would come at the next meeting, scheduled for December 17, 2026. No formal votes were taken; the committee directed staff to continue identifying a lawyer and to research road ordinances and environmental conflicts in the project area.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Pledge of Allegiance"
+      },
+      {
+        "time": "1:10",
+        "item": "Public Comment"
+      },
+      {
+        "time": "14:45",
+        "item": "Item 4A: Farmland First presentation on Hub City Wind response and legal strategy"
+      },
+      {
+        "time": "57:30",
+        "item": "Wisconsinites for Local Control presentation on intervention and coalition strategy"
+      },
+      {
+        "time": "1:43:00",
+        "item": "Staff update on retention of outside legal counsel"
+      },
+      {
+        "time": "1:50:00",
+        "item": "Item 6A: Future discussion items and next meeting date"
+      },
+      {
+        "time": "1:56:00",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Public Comment on Hub City Wind Project",
+        "body": "Five residents spoke during public comment. Four speakers urged the committee to oppose or strictly regulate the Hub City Wind project and to support intervention at the Public Service Commission. One speaker took a different view, asking the board to let farmers choose how to use their own land and noting that turbine leases can provide steady income and let soil recover. Speakers praised the board's earlier unanimous rejection of a proposed joint development agreement with Alliant Energy."
+      },
+      {
+        "item": "Farmland First Presentation: PSC Intervention and Local Protections",
+        "body": "Tom Wilcox, president of Farmland First, and Tren Spindler, chapter leader for Marathon County, explained the Certificate of Public Convenience and Necessity process — the state permit Alliant needs before building turbines. Spindler warned that once Alliant files its application, the window to request intervenor status at the PSC can be as short as 14 days, and that the next board meeting could fall after Alliant files. She said the townships have already hired a lawyer, spent over a year gathering research, and lined up expert witnesses, and offered to share that work with the county. Wilcox urged the county to adopt road use and aviation safety ordinances now, noting the county has full authority over its roads and that a bonding requirement would protect against road damage costs. Supervisors asked about success examples, health impacts from shadow flicker, drone interference with turbines, and Clark County's setback ordinances. Wilcox said Clark County's ordinances cover wind, solar, battery storage, and data centers and are available online."
+      },
+      {
+        "item": "Wisconsinites for Local Control Presentation: Coalition Strategy and Legal Framework",
+        "body": "Debbie Stone, president of Wisconsinites for Local Control, presented a broader advocacy strategy that goes beyond PSC intervention to include regulatory reform, permitting reform, and potential judicial review. She said her organization has spent about $150,000 to date in the Columbia Wind case, with a team of four attorneys, two permitting experts, and nine expert witnesses. Stone argued the county should form a local jurisdictions task force modeled on what her group built in Columbia County, and said the two counties' cases are similar enough to share resources. Supervisor Griner and others questioned her past ties to energy industry groups, which she acknowledged but said she resigned from one board because it was too aligned with utilities. Supervisor Robinson asked the committee to learn who the county's outside counsel will be before committing to a specific coalition structure, and suggested Farmland First's track record deserved serious weight."
+      },
+      {
+        "item": "Staff Update: Outside Legal Counsel Search",
+        "body": "The county administrator reported that staff and corporation counsel have been working to identify outside legal counsel with experience in government regulatory work and PSC energy siting intervention. The administrator said a retention agreement is nearly ready to execute and that a budget forecast will be provided at the next meeting. He noted litigation costs are highly case-specific and hard to predict at this stage."
+      },
+      {
+        "item": "Future Discussion Items",
+        "body": "Supervisor Robinson asked staff to research whether current county ordinances fully protect Marathon County from road damage costs and to map potential environmental conflicts — such as wetlands, protected habitats, and threatened species areas — that could become intervention points. The chair confirmed the next Executive Committee meeting is scheduled for December 17, 2026 at 3 p.m., with outside counsel selection and budget as main topics."
+      }
+    ],
+    "publicComment": "Five residents spoke. The first urged the board to support meaningful citizen involvement, work with Farmland First, and hire independent legal counsel to intervene at the PSC on the Hub City Wind project. The second, speaking as a member of an intergovernmental committee from a township, asked the county to commit to collaboration and warned that the PSC intervention window is short. The third criticized Alliant Energy's conduct and urged the board not to sign any agreement with the company. The fourth thanked the board for rejecting the joint development agreement and encouraged the county to work with Farmland First and townships on road ordinances and other local protections. The fifth offered a contrasting view, saying farmers deserve the right to lease their land for turbines, which can provide income and allow topsoil to recover.",
+    "actionItems": [
+      "Staff to finalize retention agreement with outside legal counsel experienced in PSC energy siting intervention",
+      "Staff to provide outside counsel identity and budget forecast at the December 17, 2026 Executive Committee meeting",
+      "County highway commissioner and corporation counsel to research whether current ordinances fully reimburse Marathon County for road damage and right-of-way costs from energy development",
+      "Staff to begin mapping potential environmental conflicts — wetlands, protected habitats, threatened species — in the Hub City Wind project area for possible use in intervention",
+      "Committee to establish a named county contact to coordinate with Farmland First",
+      "Staff to monitor the PSC docket daily after December 9 for Alliant's application filing, which triggers the intervenor window",
+      "Committee to consider adopting road use and aviation safety ordinances modeled on Clark County's existing ordinances"
+    ],
+    "topics": [
+      "Hub City Wind Project",
+      "PSC Intervention",
+      "Alliant Energy",
+      "Road Use Ordinances",
+      "Farmland First"
+    ],
+    "votes": [
+      {
+        "item": "Adjournment",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "issues": [
+      "environment_energy",
+      "zoning_land_use",
+      "roads_transportation"
     ]
   },
   {
@@ -19567,329 +19845,6 @@
       "zoning_land_use",
       "water_utilities",
       "public_safety"
-    ]
-  },
-  {
-    "id": "NmOIKtAOxEU",
-    "source": "weston",
-    "title": "Public Works Committee",
-    "date": "October 12, 2026",
-    "shortDate": "OCT 12",
-    "committee": "Public Works",
-    "duration": "1h 37m",
-    "url": "https://www.youtube.com/watch?v=NmOIKtAOxEU",
-    "docUrl": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_10122026-1979",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Village of Weston Public Works Committee met on October 12, 2026, covering a range of infrastructure and utility topics including ongoing road construction projects, a proposed pedestrian crossing on Business 51, sewer rate options for 2027, and an infiltration/inflow study. The committee approved several engineering contracts and directed staff to develop additional sewer rate scenarios for a future decision, with a goal of reaching at least a break-even position.",
-    "agenda": [
-      {
-        "time": "0:00",
-        "item": "Call to Order and Pledge of Allegiance"
-      },
-      {
-        "time": "2:10",
-        "item": "Roll Call"
-      },
-      {
-        "time": "3:05",
-        "item": "Sidewalk snow plowing policy discussion (email from resident on Fuller Street)"
-      },
-      {
-        "time": "4:45",
-        "item": "Item 6: Approval of September 14, 2026 Public Works Committee Minutes"
-      },
-      {
-        "time": "5:20",
-        "item": "Acknowledge September 2026 water and sewer permit"
-      },
-      {
-        "time": "5:55",
-        "item": "Staff Report: CIP/DIP Update (Michael) — road and utility projects"
-      },
-      {
-        "time": "18:30",
-        "item": "Street Operations Report (Forest) — sand stockpile, signage, fleet maintenance"
-      },
-      {
-        "time": "35:10",
-        "item": "Item 11: Business 51 sidewalk crossing at Newport — DOT coordination update"
-      },
-      {
-        "time": "52:00",
-        "item": "Item 12: Proclamation 2026-002 recognizing Crash Responder Safety Week, November 2–6, 2026"
-      },
-      {
-        "time": "55:30",
-        "item": "Item 13: 2027 Sanitary Sewer Rate Options"
-      },
-      {
-        "time": "1:20:00",
-        "item": "Item 14: Sanitary Sewer INI Study Results (Inpipe Technologies)"
-      },
-      {
-        "time": "1:38:00",
-        "item": "Item 15: Potential utility easement from Executive Court to Kramer Lane"
-      },
-      {
-        "time": "1:44:00",
-        "item": "Item 16: Engineering design contract for Vulkman Street, Business 51 to McIntyre"
-      },
-      {
-        "time": "1:49:00",
-        "item": "Item 17: Business 51 storm pond construction services contract (Strand Associates)"
-      },
-      {
-        "time": "1:56:00",
-        "item": "Item 18: Draft 2027 Street Maintenance Plan"
-      },
-      {
-        "time": "2:05:00",
-        "item": "Item 19: Next meeting dates and future agenda items"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Sidewalk Snow Plowing Policy",
-        "body": "Staff noted receipt of an email from a resident whose side yard abuts Fuller Street regarding sidewalk snow plowing. Staff explained the village generally does not plow residential sidewalks except where there is no boulevard and snow is plowed directly onto the sidewalk. A committee member requested it be placed on next month's agenda for discussion, and staff agreed."
-      },
-      {
-        "item": "CIP/DIP Project Update",
-        "body": "Staff reported Western Avenue is substantially complete with warranty concrete work ongoing; contractor Treeweiler requested that some larger concrete panel replacements be deferred to spring to avoid fresh concrete being damaged by road salt, which staff said would remain under warranty at no extra cost. Committee members debated the cause of widespread concrete spalling in central Wisconsin, noting it is not isolated to Weston. Bladel Avenue and Concord at Bayberry Street were described as nearing asphalt paving. Well Four is complete, Well Three rehabilitation is ongoing with an April go-live target. The Military Road project is finished. Granite Ridge subdivision has four homes under construction."
-      },
-      {
-        "item": "Fleet and Street Operations Report",
-        "body": "Street operations staff reported stockpiling over 52,000 yards of sand from ongoing projects for future road subgrade improvements in areas like Howland Avenue and Woodland Drive. A committee member raised a question about respiratory PPE for the employee spray-painting crosswalks and requested staff check the SDS for the latex-based paint given it is being spray-applied. Staff agreed to follow up on that safety question."
-      },
-      {
-        "item": "Business 51 Sidewalk Crossing at Newport",
-        "body": "Staff reported following up with the DOT after last month's meeting. The DOT indicated their preliminary safety evaluation found no documented pedestrian impacts (no one hit), which did not meet their threshold for warranted crossing funds. Staff and committee members argued that pedestrians are observed walking in the median to reach signalized intersections, which is unsafe even if no collision has occurred. The DOT indicated they need the village to formally indicate interest in the crossing before refining cost estimates; current figures of $20,000 for road widening and $10,000–$30,000 for behind-sidewalk grading were described as very preliminary. A committee member moved to proceed with pursuing the crossing including flashing beacons and to also refer the matter to the Public Safety Committee; the motion passed unanimously."
-      },
-      {
-        "item": "Proclamation 2026-002: Crash Responder Safety Week",
-        "body": "Staff explained the Wisconsin DOT's Traffic Incident Management Enhancement program requested municipalities issue a proclamation for Crash Responder Safety Week (November 2–6, 2026) to raise awareness about slowing down and moving over for crash responders. The committee moved to recommend approval of the proclamation, which passed unanimously."
-      },
-      {
-        "item": "2027 Sanitary Sewer Rate Options",
-        "body": "Staff presented six rate scenarios to address a 2025 operating loss of approximately $440,000 and a projected $100,000 increase in Rim Mountain Metro costs for 2027. Options ranged from doing nothing to recovering losses over two or three years or matching neighboring community rates. Committee members discussed the trade-offs between rate shock and gradual increases, whether to establish a tiered industrial rate, and whether INI study results reducing inflow could affect future costs. No rate was set; the committee directed staff to bring back additional scenarios (described informally as options G and H between scenarios E and F), historical Weston cost trend data, and Rim Mountain Metro multi-year billing history for further discussion next month, with a goal of implementing a new rate by January."
-      },
-      {
-        "item": "Sanitary Sewer INI Study Results",
-        "body": "Staff presented a preliminary excerpt from Inpipe Technologies' infiltration and inflow study covering the sewer system in the Rothschild boundary area (Alderson/Weston Ave to Vulkman, west to Highway 29). Staff explained the study uses flow trackers to distinguish groundwater infiltration from rain-driven inflow and can prioritize problem pipe reaches. Staff identified basins 3.0 and 2.0 near Highway 29 and Alderson as areas of concern not yet addressed. The committee acknowledged the report and directed staff to invite Inpipe Technologies to present the full study results at the next meeting, with 20 minutes allocated."
-      },
-      {
-        "item": "Potential Utility Easement: Executive Court to Kramer Lane",
-        "body": "Staff described an opportunity to secure a utility easement as a private property owner at 7209 Executive Court purchases a strip of land from a neighbor to the north, which would enable future water main looping out to Kramer Lane. Without the loop, the entire Edgewood Estates subdivision relies on a single connection at North Apache and Edgewood. The committee agreed it was worth pursuing and voted to direct staff to analyze potential easement costs and return with findings at a future meeting."
-      },
-      {
-        "item": "Engineering Design Contract: Vulkman Street, Business 51 to McIntyre",
-        "body": "Staff presented a revised quote from Becker Hoppy for $22,500 to design water main infrastructure on Vulkman Street from Business 51 to McIntyre, matching Rothschild's shared cost for their half of a water main redundancy project. Staff recommended pausing the McIntyre portion pending clarity on the junior high school's future. The committee approved the $22,500 contract."
-      },
-      {
-        "item": "Business 51 Storm Pond Construction Services Contract",
-        "body": "Staff presented Strand Associates' proposal of $92,800 for construction oversight and clean water fund loan administration for the Business 51 storm pond project, with Weston's share at $65,424 and the remainder split with Rothschild and Scoffield. Staff noted the DOT has not yet confirmed participation. A committee member suggested making approval contingent on partner community approval; the motion passed as amended with that contingency."
-      },
-      {
-        "item": "2027 Street Maintenance Plan",
-        "body": "Staff presented a draft plan totaling approximately 2.36 miles of asphalt overlay and just under 4.5 miles of GSB sealant, plus concrete repairs on Scoffield Avenue (westbound lanes), repaving of East Everest Avenue (rated 2 on PASER scale) near the new Mountain Bay Metro Police Department entrance, and a portion of Woodland Drive. Total budget is $850,000 across operating and CIP funds. Staff noted the plan hits the budget limit and the goal is to get bids out over winter to avoid spring scrambles. The committee approved the plan as presented."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Add sidewalk snow plowing policy to next month's agenda for discussion",
-      "Staff to check SDS for spray-applied latex crosswalk paint regarding respiratory PPE requirements",
-      "Staff (Isaac) to follow up with DOT traffic engineer regarding Business 51 pedestrian crossing and refer matter to Public Safety Committee",
-      "Staff to bring back additional sewer rate scenarios (options between E and F), multi-year Weston cost trend data, and Rim Mountain Metro historical billing for next month; goal is rate decision in time for January implementation",
-      "Staff to invite Inpipe Technologies to present full INI study results at next meeting (20 minutes allocated)",
-      "Staff to analyze potential cost of utility easement from Executive Court to Kramer Lane and return with findings",
-      "Staff to coordinate with partner communities (Rothschild, Scoffield) on storm pond project approval contingency",
-      "Staff to get 2027 street maintenance bid packages prepared over winter",
-      "Staff to follow up with MSA on water main replacement surveys for next month update",
-      "Sidewalk snow plowing history/policy to be added to next month's agenda"
-    ],
-    "topics": [
-      "Roads",
-      "Utilities",
-      "Budget",
-      "Business 51 Pedestrian Crossing",
-      "Sanitary Sewer Rates",
-      "Storm Pond",
-      "INI Infiltration Study"
-    ],
-    "votes": [
-      {
-        "item": "Approval of September 14, 2026 Public Works Committee minutes",
-        "motion": "Move to approve",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Acknowledge September 2026 water and sewer permit",
-        "motion": "Move to acknowledge",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Proceed with Business 51 pedestrian crossing including flashing beacons and refer to Public Safety Committee",
-        "motion": "Move that we proceed forward with addressing this, that it's a good idea to potentially add that, and also that it be brought to the safety committee",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Recommend approval of Proclamation 2026-002 recognizing Crash Responder Safety Week, November 2–6, 2026",
-        "motion": "Motion to recommend approval of proclamation 2026-002 recognizing crash responder safety",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Acknowledge INI infiltration/inflow study results from Inpipe Technologies",
-        "motion": "Move to acknowledge this study",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Direct staff to analyze potential cost of utility easement from Executive Court to Kramer Lane and return for future action",
-        "motion": "Move to recommend that staff analyze the potential cost of an easement and bring it back for subsequent action at a future meeting",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Engineering design contract with Becker Hoppy for Vulkman Street infrastructure, Business 51 to McIntyre, $22,500",
-        "motion": "Recommend that we have Becker Hoppy design the infrastructure work on Vulkman Street between Business 51 and McIntyre at a cost of $22,500",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Contract amendment with Strand Associates for storm pond construction oversight and clean water fund loan administration, $92,800, contingent on partner community approval",
-        "motion": "Move to recommend the village board approve the contract amendment with Strand Associates for construction and clean water fund loan oversight for the storm pond project in the amount of $92,800 contingent on approval from our partner communities",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Approve 2027 Street Maintenance Plan as presented",
-        "motion": "Recommend the village board approve the 2027 street maintenance plan as presented",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "roads_transportation",
-      "water_utilities",
-      "budget_taxes"
-    ]
-  },
-  {
-    "id": "5iujFRVxBrA",
-    "source": "wausau",
-    "title": "Human Resources Committee Meeting",
-    "date": "October 12, 2026",
-    "shortDate": "OCT 12",
-    "committee": "City of Wausau Human Resources Committee",
-    "duration": "24m",
-    "url": "https://www.youtube.com/watch?v=5iujFRVxBrA",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Human Resources Committee met on October 12th and took action on two items: approving a request for an additional HR staff member (to be incorporated into the 2027 budget rather than a budget modification), and voting to maintain the existing summer hours schedule and traditional full-week winter hours rather than adopting year-round summer hours. The HR staffing approval is significant as a previous attempt to add the position had failed at common council.",
-    "agenda": [
-      {
-        "time": "0:00",
-        "item": "Call to Order and Public Comment"
-      },
-      {
-        "time": "0:45",
-        "item": "Approval of Minutes from Preceding Meetings"
-      },
-      {
-        "time": "1:30",
-        "item": "Discussion and Possible Action: Reintroduction of Request to Approve Additional Human Resource Department Staff Member"
-      },
-      {
-        "time": "12:00",
-        "item": "Discussion and Possible Action: Recommendation to Establish Summer Hours as Year-Round City Hall Schedule"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of Minutes from Preceding Meetings",
-        "body": "Alder Wowski moved to approve the minutes from preceding meetings and Alder Larson seconded. The motion passed on a voice vote with no opposition."
-      },
-      {
-        "item": "Reintroduction of Request to Approve Additional HR Department Staff Member",
-        "body": "The acting HR director presented a detailed case for an additional HR coordinator, citing 24 active workers' compensation cases, complex FMLA administration, and an overall unsustainable workload. Alder Killian expressed full support, saying the workload 'looks unsustainable.' Alder Martins moved for approval, seconded by Alder Buscowski, and the motion passed. Discussion followed about timing: a prior budget modification had already been approved by finance and sent to common council but did not pass, so the committee agreed the position would instead be built into the 2027 budget, with posting anticipated on or after January 2nd."
-      },
-      {
-        "item": "Recommendation to Establish Summer Hours as Year-Round City Hall Schedule",
-        "body": "HR staff proposed making summer hours (Monday–Thursday 7:15 a.m.–4:30 p.m., half-day Friday) permanent year-round, noting that extended Tuesday evening hours attracted only five visitors all summer, three of whom came between 5:00 and 6:00 p.m. Alder Killian opposed year-round summer hours, arguing the city has a responsibility to be open during standard business hours including Friday afternoons, and moved to keep summer hours in summer while restoring full business hours in winter with one extended evening; that motion received no second. Alder Martins raised concern about closing Friday afternoons in winter and suggested a pilot for evening hours. Alder Larson moved to keep summer hours as summer hours and restore traditional full five-day winter hours, seconded by Alder Martins; that motion passed on a voice vote."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Additional HR staff member position approved; to be incorporated into the 2027 budget with posting anticipated on or after January 2nd rather than via immediate budget modification",
-      "Summer hours schedule maintained for summer months; traditional full five-day business-hours schedule maintained for winter months — year-round summer hours proposal rejected"
-    ],
-    "topics": [
-      "Staffing",
-      "Human Resources",
-      "City Hall Hours",
-      "Budget",
-      "Workers Compensation"
-    ],
-    "votes": [
-      {
-        "item": "Approval of minutes from preceding meetings",
-        "motion": "Motion to approve",
-        "mover": "Alder Wowski",
-        "second": "Alder Larson",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Approval of additional HR department staff member",
-        "motion": "Motion to approve the additional human resources department staff member",
-        "mover": "Alder Martins",
-        "second": "Alder Buscowski",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Motion to keep summer hours in summer and restore full winter business hours with one extended evening",
-        "motion": "Motion to maintain summer hours as they are and remain open normal business hours with one extended evening hour",
-        "mover": "Alder Killian",
-        "second": null,
-        "outcome": "Failed",
-        "tally": null
-      },
-      {
-        "item": "Keep summer hours as summer schedule and restore traditional full five-day winter business hours",
-        "motion": "Motion to keep summer hours as summer hours and keep winter business hours as past practice, full days five days per week",
-        "mover": "Alder Larson",
-        "second": "Alder Martins",
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "staffing_pay",
-      "budget_taxes"
     ]
   }
 ]
