@@ -399,6 +399,13 @@
     },
     {
       "date": "2026-12-08",
+      "time": "10:30 AM",
+      "name": "Board of Public Works Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/3697/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2026-12-08",
       "time": "5:15 PM",
       "name": "Finance Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/2420/overview",
@@ -437,6 +444,13 @@
       "time": "4:45 PM",
       "name": "Human Resources Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/2036/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "4:00 PM",
+      "name": "Board of Public Works Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/3698/overview",
       "source": "wausau"
     },
     {
@@ -514,20 +528,6 @@
       "time": "4:45 PM",
       "name": "Human Resources Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/2037/overview",
-      "source": "wausau"
-    },
-    {
-      "date": "2027-01-12",
-      "time": "5:15 PM",
-      "name": "Finance Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2421/overview",
-      "source": "wausau"
-    },
-    {
-      "date": "2027-01-12",
-      "time": "6:30 PM",
-      "name": "Common Council Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/1973/overview",
       "source": "wausau"
     }
   ],
@@ -682,6 +682,13 @@
       "name": "Utility Committee Meeting",
       "url": "https://kronenwetter-wi.municodemeetings.com/bc-uc/page/utility-committee-meeting-31",
       "source": "kronenwetter"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "name": "Community Life, Infrastructure and Public Property (CLIPP) Committee Meeting",
+      "url": "https://kronenwetter-wi.municodemeetings.com/bc-clipp/page/community-life-infrastructure-and-public-property-clipp-committee-meeting-28",
+      "source": "kronenwetter"
     }
   ],
   "dc_everest": [
@@ -825,67 +832,5 @@
       "source": "rothschild"
     }
   ],
-  "maine": [
-    {
-      "date": "2026-11-30",
-      "name": "Board of Trustees Meeting",
-      "source": "maine",
-      "time": "5:30 PM",
-      "url": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
-      "preview": {
-        "closedSession": true,
-        "generated": "2026-11-25T00:50:10+00:00",
-        "hearings": [],
-        "issues": [
-          "staffing_pay"
-        ],
-        "items": [
-          {
-            "action": "discussion",
-            "item": "Interview and wages for part-time treasurer/deputy clerk",
-            "why": "The board will meet in closed session to interview candidates and set the wage for this part-time position."
-          },
-          {
-            "action": "discussion",
-            "item": "Wage for part-time snowplow driver",
-            "why": "The board will meet in closed session to set the wage for this part-time position."
-          }
-        ],
-        "overview": "The Village of Maine board is scheduled to meet in private to discuss hiring and pay for two village positions: a part-time treasurer/deputy clerk and a part-time snowplow driver.",
-        "publicComment": true
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "name": "Plan Commission",
-      "source": "maine",
-      "time": "6:00 PM",
-      "url": "https://villageofmaine.org/?post_type=twd_repository&p=1936",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-11-25T00:50:10+00:00",
-        "hearings": [
-          "Amendment to Ordinance §17.08-5: Accessory Uses and Structures",
-          "Amendment to Ordinance §17.13: Principal Building Lot Coverage"
-        ],
-        "issues": [
-          "zoning_land_use"
-        ],
-        "items": [
-          {
-            "action": "hearing",
-            "item": "Amendment to Ordinance §17.08-5: Accessory Uses and Structures",
-            "why": "The commission will hear public comments on proposed changes to rules governing accessory structures, then vote on whether to approve the amendment."
-          },
-          {
-            "action": "hearing",
-            "item": "Amendment to Ordinance §17.13: Principal Building Lot Coverage",
-            "why": "The commission will hear public comments on proposed changes to rules about how much of a lot a main building can occupy, then vote on whether to approve the amendment."
-          }
-        ],
-        "overview": "The Plan Commission is scheduled to hold two public hearings on changes to village zoning rules. Residents can comment on proposed changes to rules about accessory structures and building lot coverage.",
-        "publicComment": true
-      }
-    }
-  ]
+  "maine": []
 }

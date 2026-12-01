@@ -1,0 +1,84 @@
+{
+  "overview": "Based on the published agenda, the Village of Maine Board of Trustees scheduled a special meeting to consider personnel matters in closed session. The board was set to interview a candidate for part-time Treasurer/Deputy Clerk and set wages for that position and for a part-time snowplow driver.",
+  "committee": "Board of Trustees",
+  "presiding": "Judith Hase, Village President",
+  "agenda": [
+    {
+      "time": "5:30 pm",
+      "item": "Call to order"
+    },
+    {
+      "time": "N/A",
+      "item": "Roll call"
+    },
+    {
+      "time": "N/A",
+      "item": "Pledge of Allegiance"
+    },
+    {
+      "time": "N/A",
+      "item": "Public comment regarding other business items, limited to three minutes"
+    },
+    {
+      "time": "N/A",
+      "item": "Request motion to convene in closed session for employment, promotion, compensation, or performance evaluation of public employees"
+    },
+    {
+      "time": "N/A",
+      "item": "Interview for part-time Treasurer/Deputy Clerk position"
+    },
+    {
+      "time": "N/A",
+      "item": "Set wage for Treasurer/Deputy Clerk"
+    },
+    {
+      "time": "N/A",
+      "item": "Set wage for part-time snowplow driver"
+    },
+    {
+      "time": "N/A",
+      "item": "Request motion to adjourn closed session and reconvene into open session"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and possible action from closed session"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Closed session for personnel matters",
+      "body": "The board was scheduled to hold a closed session, which is a private meeting allowed by Wisconsin law. The session was set to cover an interview for a part-time Treasurer/Deputy Clerk position. The board was also expected to set wages for the Treasurer/Deputy Clerk role and for a part-time snowplow driver."
+    },
+    {
+      "item": "Discussion and possible action from closed session",
+      "body": "After reconvening in open session, the board was scheduled to discuss and potentially act on matters covered during the closed session. This could include decisions about hiring, compensation, or other personnel matters."
+    }
+  ],
+  "publicComment": "Public comment was on the agenda, limited to three minutes for items listed as 'Other Business'.",
+  "actionItems": [
+    "scheduled to interview candidate for part-time Treasurer/Deputy Clerk position",
+    "scheduled to set wage for part-time Treasurer/Deputy Clerk",
+    "scheduled to set wage for part-time snowplow driver",
+    "scheduled to take action on closed session matters during open session discussion"
+  ],
+  "issues": [
+    "staffing_pay"
+  ],
+  "topics": [
+    "Personnel Hiring",
+    "Staffing Wages",
+    "Treasurer/Deputy Clerk",
+    "Snowplow Driver",
+    "Closed Session"
+  ],
+  "_source": "agenda",
+  "title": "Board of Trustees Meeting - 2026-11-30",
+  "url": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
+  "source": "maine",
+  "doc_url": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
+  "processed_at": "2026-12-01T02:19:37.458224+00:00"
+}

@@ -1,13 +1,9 @@
-# Reporter tip sheet: week of Monday, Nov 30
+# Reporter tip sheet: week of Tuesday, Dec 1
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
 ## Decisions coming up
 
-- [Monday, Nov 30, 5:30 PM: Village of Maine, Board of Trustees Meeting (residents can speak; closed session)](https://villageofmaine.org/?post_type=twd_repository&p=1933)
-- [Monday, Nov 30, 6:00 PM: Village of Maine, Plan Commission (residents can speak)](https://villageofmaine.org/?post_type=twd_repository&p=1936)
-  - HEARING: Amendment to Ordinance §17.08-5: Accessory Uses and Structures. The commission will hear public comments on proposed changes to rules governing accessory structures, then vote on whether to approve the amendment.
-  - HEARING: Amendment to Ordinance §17.13: Principal Building Lot Coverage. The commission will hear public comments on proposed changes to rules about how much of a lot a main building can occupy, then vote on whether to approve the amendment.
 - [Tuesday, Dec 1, 10:30 AM: City of Wausau, Board of Public Works Meeting](https://wausauwi.portal.civicclerk.com/event/3664/overview)
   - VOTE: Recommendation for 2026 demolition of 207 North 1st Avenue. The board will decide whether to recommend demolition of the building at 207 North 1st Avenue (MBX South). Bids were opened on November 17.
   - VOTE: Pay estimates for lift station and street projects. The board will approve four contractor payments: a second payment for Crocker Street Lift Station work, final payment for Cherry Street Lift Station, first payment for downtown sidewalk improvements, and final payment for asphalt paving project.
@@ -75,48 +71,39 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
-- Government Staffing & Pay: 2 ahead, 3 in the past week
-  - AHEAD: Monday, Nov 30: Village of Maine, Board of Trustees Meeting
-  - AHEAD: Tuesday, Dec 1: Mosinee School Board, Special School Board Meeting
-  - PAST WEEK: Wausau School Board, Committee of the Whole Meeting (November 23, 2026)
-  - PAST WEEK: Wausau School Board, Special Meeting (November 23, 2026)
-  - PAST WEEK: City of Mosinee, Common Council - Budget Meeting (November 23, 2026)
-- Budgets & Taxes: 1 ahead, 3 in the past week
-  - AHEAD: Tuesday, Dec 1: Mosinee School Board, Special School Board Meeting
-  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (November 24, 2026)
-  - PAST WEEK: Wausau School Board, Committee of the Whole Meeting (November 23, 2026)
-  - PAST WEEK: City of Mosinee, Common Council - Budget Meeting (November 23, 2026)
-- Schools & Learning: 2 ahead, 2 in the past week
-  - AHEAD: Tuesday, Dec 1: Mosinee School Board, Student Expulsion Hearing
-  - AHEAD: Tuesday, Dec 1: Mosinee School Board, Special School Board Meeting
-  - PAST WEEK: Wausau School Board, Committee of the Whole Meeting (November 23, 2026)
-  - PAST WEEK: Wausau School Board, Special Meeting (November 23, 2026)
 - Water & Utilities: 2 ahead, 2 in the past week
   - AHEAD: Tuesday, Dec 1: City of Wausau, Board of Public Works Meeting
   - AHEAD: Tuesday, Dec 1: City of Wausau, Water Works Commission Meeting
   - PAST WEEK: City of Wausau, City Council Meeting (November 24, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting Pt.2 (November 24, 2026)
-- Housing & Development: 2 ahead, 1 in the past week
+- Budgets & Taxes: 1 ahead, 1 in the past week
+  - AHEAD: Tuesday, Dec 1: Mosinee School Board, Special School Board Meeting
+  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (November 24, 2026)
+- Government Staffing & Pay: 1 ahead, 1 in the past week
+  - AHEAD: Tuesday, Dec 1: Mosinee School Board, Special School Board Meeting
+  - PAST WEEK: Village of Maine, Board of Trustees Meeting (November 30, 2026)
+- Housing & Development: 2 ahead
   - AHEAD: Tuesday, Dec 1: City of Wausau, Economic Development Committee Meeting
   - AHEAD: Wednesday, Dec 2: City of Wausau, Historic Preservation Commission Meeting
-  - PAST WEEK: City of Mosinee, Common Council - Budget Meeting (November 23, 2026)
 - How Government Works: 1 ahead, 1 in the past week
   - AHEAD: Wednesday, Dec 2: City of Wausau, Historic Preservation Commission Meeting
   - PAST WEEK: City of Wausau, City Council Meeting (November 24, 2026)
 - Jobs & Economy: 2 ahead
   - AHEAD: Tuesday, Dec 1: City of Wausau, Economic Development Committee Meeting
   - AHEAD: Wednesday, Dec 2: City of Wausau, Youth Workshop
-- Parks & Recreation: 2 in the past week
-  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (November 24, 2026)
-  - PAST WEEK: Village of Weston, Parks Committee (November 23, 2026)
 - Public Buildings: 1 ahead, 1 in the past week
   - AHEAD: Tuesday, Dec 1: City of Wausau, Board of Public Works Meeting
   - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (November 24, 2026)
-- Zoning & Land Use: 1 ahead, 1 in the past week
-  - AHEAD: Monday, Nov 30: Village of Maine, Plan Commission
+- Schools & Learning: 2 ahead
+  - AHEAD: Tuesday, Dec 1: Mosinee School Board, Student Expulsion Hearing
+  - AHEAD: Tuesday, Dec 1: Mosinee School Board, Special School Board Meeting
+- Zoning & Land Use: 2 in the past week
+  - PAST WEEK: Village of Maine, Plan Commission (November 30, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting (November 24, 2026)
 - Environment & Energy: 1 ahead
   - AHEAD: Thursday, Dec 3: City of Wausau, Sustainability, Energy & Environment Committee Meeting
+- Parks & Recreation: 1 in the past week
+  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (November 24, 2026)
 - Public Safety: 1 ahead
   - AHEAD: Wednesday, Dec 2: City of Wausau, Police & Fire Commission Special Meeting
 - Roads & Transportation: 1 ahead
@@ -128,6 +115,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Recurring specifics, past 30 days
 
+- Closed Session: 2 meetings (Mosinee School Board, Village of Maine)
+  - Mosinee School Board, Student Expulsion Hearing (December 1, 2026)
+  - Village of Maine, Board of Trustees Meeting (November 30, 2026)
 - Consent Agenda: 2 meetings (City of Wausau, Mosinee School Board)
   - Mosinee School Board, Personnel Committee Meeting (November 17, 2026)
   - City of Wausau, Rules Review Committee Meeting (November 9, 2026)
@@ -149,15 +139,16 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Still waiting on a recording or minutes
 
-- [Wausau School Board, Special Meeting (October 26, 2026): agenda only, 35 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_773231/)
-- [DC Everest School Board, Annual Meeting/Budget Hearing (October 28, 2026): agenda only, 33 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_763081/)
-- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 21 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
-- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 20 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
-- [Village of Kronenwetter, Redevelopment Authority Meeting (November 12, 2026): agenda only, 18 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_72cd279271474fd5bb5d5a83fb451c72/)
+- [Wausau School Board, Special Meeting (October 26, 2026): agenda only, 36 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_773231/)
+- [DC Everest School Board, Annual Meeting/Budget Hearing (October 28, 2026): agenda only, 34 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_763081/)
+- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 22 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
+- [Wausau School Board, Regular Meeting (November 9, 2026): agenda only, 22 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_774423/)
+- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 21 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
+- [Village of Kronenwetter, Redevelopment Authority Meeting (November 12, 2026): agenda only, 19 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_72cd279271474fd5bb5d5a83fb451c72/)
 
 ## Next week's meetings without a preview
 
-- City of Wausau: 2 meetings with no agenda read yet
-- Marathon County: 1 meeting with no agenda read yet
-- Village of Kronenwetter: 1 meeting with no agenda read yet
-- Village of Weston: 1 meeting with no agenda read yet
+- City of Wausau: 5 meetings with no agenda read yet
+- Marathon County: 2 meetings with no agenda read yet
+- Village of Kronenwetter: 2 meetings with no agenda read yet
+- Village of Weston: 2 meetings with no agenda read yet

@@ -1,0 +1,22 @@
+# Student Expulsion Hearing - 2026-12-01
+
+**Organization:** Mosinee School Board  
+**Source:** https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501  
+**Documents:** https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501  
+**Summarized:** 2026-12-01 02:19 UTC
+
+---
+
+## Meeting Overview
+Based on the published agenda, the Mosinee School Board was scheduled to hold a student expulsion hearing on December 1, 2026. The board planned to meet in closed session to conduct the hearing under Wisconsin law that allows private discussion of student discipline matters.
+
+## Key Discussions
+### Student Expulsion Hearing
+The board was scheduled to meet in closed session to conduct a student expulsion hearing. Wisconsin law allows school boards to discuss student discipline matters in private. The board was set to return to open session afterward to take any further action deemed necessary.
+
+## Public Comment
+Not indicated on agenda.
+
+## Action Items
+- scheduled to conduct student expulsion hearing in closed session
+- expected to return to open session for any necessary further action

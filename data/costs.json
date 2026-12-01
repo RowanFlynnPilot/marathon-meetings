@@ -5748,5 +5748,45 @@
     "input_tokens": 1880,
     "output_tokens": 460,
     "usd": 0.01254
+  },
+  {
+    "ts": "2026-12-01T02:19:08.465973+00:00",
+    "meeting_id": "dg_501",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1470,
+    "output_tokens": 385,
+    "usd": 0.003395
+  },
+  {
+    "ts": "2026-12-01T02:19:17.788969+00:00",
+    "meeting_id": "dg_500",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1646,
+    "output_tokens": 1009,
+    "usd": 0.006691
+  },
+  {
+    "ts": "2026-12-01T02:19:30.576762+00:00",
+    "meeting_id": "tw_1936",
+    "jurisdiction": "maine",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1763,
+    "output_tokens": 933,
+    "usd": 0.006428
+  },
+  {
+    "ts": "2026-12-01T02:19:37.453639+00:00",
+    "meeting_id": "tw_1933",
+    "jurisdiction": "maine",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1766,
+    "output_tokens": 811,
+    "usd": 0.005821
   }
 ]

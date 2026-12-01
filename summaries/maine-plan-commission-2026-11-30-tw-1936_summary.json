@@ -1,0 +1,77 @@
+{
+  "overview": "Based on the published agenda, the Village of Maine Plan Commission was scheduled to hold two public hearings on November 30, 2026. The hearings concerned proposed changes to village zoning rules about accessory structures and building lot coverage. The commission was set to discuss and vote on both proposed rule amendments.",
+  "committee": "Plan Commission",
+  "presiding": "Judith Hase, Village President",
+  "agenda": [
+    {
+      "time": "6:00 p.m.",
+      "item": "Call the Plan Commission Meeting to Order"
+    },
+    {
+      "time": "N/A",
+      "item": "Roll Call"
+    },
+    {
+      "time": "N/A",
+      "item": "Approve minutes of 09/21/2026"
+    },
+    {
+      "time": "N/A",
+      "item": "Public Hearing: Amendment to Ordinance §17.08-5 titled Accessory Uses and Structures"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and Possible Action – Ordinance §17.08-5 titled Accessory Uses and Structures"
+    },
+    {
+      "time": "N/A",
+      "item": "Public Hearing: Amendment to Ordinance §17.13 for Principal Building lot coverage"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and Possible Action Ordinance §17.13 for Principal Building Lot coverage"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Public Hearing: Amendment to Ordinance §17.08-5 titled Accessory Uses and Structures",
+      "body": "The Plan Commission was scheduled to hold a public hearing on a proposed change to village rules about accessory uses and structures. Accessory structures are smaller buildings on a property separate from the main house, like garages or sheds. Residents were expected to have the opportunity to comment on the proposed rule changes."
+    },
+    {
+      "item": "Discussion and Possible Action – Ordinance §17.08-5 titled Accessory Uses and Structures",
+      "body": "The Plan Commission was set to discuss the proposed amendment to rules about accessory uses and structures. The commission was expected to consider voting on whether to recommend approval of the rule change to the village board."
+    },
+    {
+      "item": "Public Hearing: Amendment to Ordinance §17.13 for Principal Building lot coverage",
+      "body": "The Plan Commission was scheduled to hold a second public hearing on a proposed change to rules about how much of a property lot can be covered by the main building. Residents were expected to have the opportunity to comment on this proposed rule change."
+    },
+    {
+      "item": "Discussion and Possible Action Ordinance §17.13 for Principal Building Lot coverage",
+      "body": "The Plan Commission was set to discuss the proposed amendment to rules about principal building lot coverage. The commission was expected to consider voting on whether to recommend approval of the rule change to the village board."
+    }
+  ],
+  "publicComment": "Public comment was indicated on the agenda through two scheduled public hearings.",
+  "actionItems": [
+    "Expected to vote on recommending approval or rejection of the proposed amendment to Ordinance §17.08-5 for Accessory Uses and Structures",
+    "Expected to vote on recommending approval or rejection of the proposed amendment to Ordinance §17.13 for Principal Building Lot coverage"
+  ],
+  "issues": [
+    "zoning_land_use"
+  ],
+  "topics": [
+    "Zoning Changes",
+    "Accessory Structures",
+    "Building Lot Coverage",
+    "Public Hearings"
+  ],
+  "_source": "agenda",
+  "title": "Plan Commission - 2026-11-30",
+  "url": "https://villageofmaine.org/?post_type=twd_repository&p=1936",
+  "source": "maine",
+  "doc_url": "https://villageofmaine.org/?post_type=twd_repository&p=1936",
+  "processed_at": "2026-12-01T02:19:30.585557+00:00"
+}

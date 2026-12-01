@@ -2999,7 +2999,7 @@
       "video_url": null,
       "processed_at": "2026-11-05T00:56:36.394548+00:00",
       "summary_file": "summaries/wausau-wausau-waterworks-works-meeting-qfkwz4nvajc.md",
-      "portal_votes_checked": "2026-11-30"
+      "portal_votes_checked": "2026-12-01"
     },
     "x5ndfhfruMg": {
       "title": "Marathon County Health & Human Services Committee Meeting",
@@ -3022,7 +3022,7 @@
       "video_url": null,
       "processed_at": "2026-11-05T22:00:17.018326+00:00",
       "summary_file": "summaries/wausau-wausau-economic-development-meeting-smluguewkq4.md",
-      "portal_votes_checked": "2026-11-30"
+      "portal_votes_checked": "2026-12-01"
     },
     "FbHVlv1qUyI": {
       "title": "Marathon County Joint Ext, Edu, Econ. Dev. and HR, Fin, Property Committee Meeting",
@@ -3373,7 +3373,7 @@
       "video_url": null,
       "processed_at": "2026-11-18T17:16:51.942601+00:00",
       "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cw6dquf-9vk.md",
-      "portal_votes_checked": "2026-11-30"
+      "portal_votes_checked": "2026-12-01"
     },
     "kPvpA6dRbYM": {
       "title": "Wausau Transit Commission Meeting",
@@ -3385,7 +3385,7 @@
       "video_url": null,
       "processed_at": "2026-11-21T01:40:08.157220+00:00",
       "summary_file": "summaries/wausau-wausau-transit-commission-meeting-kpvpa6drbym.md",
-      "portal_votes_checked": "2026-11-30"
+      "portal_votes_checked": "2026-12-01"
     },
     "dg_494": {
       "title": "Regular School Board Meeting - 2026-11-17",
@@ -3628,7 +3628,7 @@
       "video_url": null,
       "processed_at": "2026-11-25T14:32:20.456288+00:00",
       "summary_file": "summaries/wausau-wausau-city-council-meeting-pt2-wvgz3j7gbog.md",
-      "portal_votes_checked": "2026-11-30"
+      "portal_votes_checked": "2026-12-01"
     },
     "920E2RFqjPA": {
       "title": "Wausau City Council Finance Committee Meeting",
@@ -3653,6 +3653,50 @@
       "processed_at": "2026-11-26T14:03:10.693128+00:00",
       "summary_file": "summaries/wausau-wausau-city-council-meeting-cieivhakrzi.md",
       "portal_votes_checked": "2026-11-27"
+    },
+    "dg_501": {
+      "title": "Student Expulsion Hearing - 2026-12-01",
+      "source": "mosinee_schools",
+      "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501",
+      "upload_date": "20261201",
+      "meeting_date": "20261201",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-01T02:19:08.471445+00:00",
+      "summary_file": "summaries/mosinee-schools-student-expulsion-hearing-2026-12-01-dg-501.md"
+    },
+    "dg_500": {
+      "title": "Special School Board Meeting - 2026-12-01",
+      "source": "mosinee_schools",
+      "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=500",
+      "upload_date": "20261201",
+      "meeting_date": "20261201",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-01T02:19:17.793902+00:00",
+      "summary_file": "summaries/mosinee-schools-special-school-board-meeting-2026-12-01-dg-500.md"
+    },
+    "tw_1936": {
+      "title": "Plan Commission - 2026-11-30",
+      "source": "maine",
+      "doc_url": "https://villageofmaine.org/?post_type=twd_repository&p=1936",
+      "upload_date": "20261130",
+      "meeting_date": "20261130",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-01T02:19:30.585800+00:00",
+      "summary_file": "summaries/maine-plan-commission-2026-11-30-tw-1936.md"
+    },
+    "tw_1933": {
+      "title": "Board of Trustees Meeting - 2026-11-30",
+      "source": "maine",
+      "doc_url": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
+      "upload_date": "20261130",
+      "meeting_date": "20261130",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-01T02:19:37.458444+00:00",
+      "summary_file": "summaries/maine-board-of-trustees-meeting-2026-11-30-tw-1933.md"
     }
   }
 }

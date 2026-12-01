@@ -1,5 +1,330 @@
 [
   {
+    "id": "dg_500",
+    "source": "mosinee_schools",
+    "title": "Special School Board Meeting",
+    "date": "December 1, 2026",
+    "shortDate": "DEC 1",
+    "committee": "Special Meeting",
+    "duration": null,
+    "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=500",
+    "docUrl": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=500",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Mosinee School Board scheduled a special meeting to discuss board operations, classroom display policies, school district finances, and day care programs. The board was also set to meet in closed session to discuss personnel matters.",
+    "agenda": [
+      {
+        "time": "7:00 PM",
+        "item": "Meeting Called to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call of Directors"
+      },
+      {
+        "time": "N/A",
+        "item": "Pledge of Allegiance"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Forum"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Board Agenda Planning"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Policy 2240.01 - Classroom Displays"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion: Fund 80 Levy and Expenditures"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion: Board Member Communication with Administration"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion: Mosinee School District Day Care"
+      },
+      {
+        "time": "N/A",
+        "item": "Movement into Closed Session - Personnel Matters"
+      },
+      {
+        "time": "N/A",
+        "item": "Return to Open Session, to take Further Action if Necessary and Appropriate"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Board Agenda Planning",
+        "body": "The board was scheduled to discuss and possibly make decisions about how to plan future meeting agendas. This addresses how the board organizes its work and priorities going forward."
+      },
+      {
+        "item": "Policy 2240.01 - Classroom Displays",
+        "body": "The board was set to discuss and possibly decide on rules governing what can be displayed in classrooms. This policy affects what teachers and students see in learning environments."
+      },
+      {
+        "item": "Fund 80 Levy and Expenditures",
+        "body": "The board was scheduled to discuss Fund 80, which is a special school funding account, along with how that money is spent. This affects how the district finances certain programs and operations."
+      },
+      {
+        "item": "Board Member Communication with Administration",
+        "body": "The board was set to discuss how board members should communicate with school administrators. This addresses internal governance and working relationships."
+      },
+      {
+        "item": "Mosinee School District Day Care",
+        "body": "The board was scheduled to discuss the district's day care program. This may address operations, enrollment, or program changes."
+      }
+    ],
+    "publicComment": "Public Forum was on the agenda. The board president was set to determine speaking rules once the number of participants was known.",
+    "actionItems": [
+      "Scheduled to consider decisions on board agenda planning",
+      "Scheduled to consider decisions on Policy 2240.01 regarding classroom displays",
+      "Scheduled to discuss Fund 80 levy and expenditures",
+      "Scheduled to discuss board member communication with administration",
+      "Scheduled to discuss Mosinee School District day care",
+      "Scheduled to meet in closed session to discuss personnel matters"
+    ],
+    "topics": [
+      "School Board Operations",
+      "Classroom Policy",
+      "School Budget and Levy",
+      "Staff Communication",
+      "Day Care Program"
+    ],
+    "votes": [],
+    "issues": [
+      "schools_learning",
+      "budget_taxes",
+      "staffing_pay"
+    ]
+  },
+  {
+    "id": "dg_501",
+    "source": "mosinee_schools",
+    "title": "Student Expulsion Hearing",
+    "date": "December 1, 2026",
+    "shortDate": "DEC 1",
+    "committee": "Student Expulsion Hearing",
+    "duration": null,
+    "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501",
+    "docUrl": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Mosinee School Board was scheduled to hold a student expulsion hearing on December 1, 2026. The board planned to meet in closed session to conduct the hearing under Wisconsin law that allows private discussion of student discipline matters.",
+    "agenda": [
+      {
+        "time": "5:30 p.m.",
+        "item": "Student Expulsion Hearing in Closed Session under Wisconsin Statutes Section 19.85(1)(a) and (f), and Section 120.13(1)(c)"
+      },
+      {
+        "time": "N/A",
+        "item": "Return to Open Session to take Further Action if Necessary and Appropriate"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Student Expulsion Hearing",
+        "body": "The board was scheduled to meet in closed session to conduct a student expulsion hearing. Wisconsin law allows school boards to discuss student discipline matters in private. The board was set to return to open session afterward to take any further action deemed necessary."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "scheduled to conduct student expulsion hearing in closed session",
+      "expected to return to open session for any necessary further action"
+    ],
+    "topics": [
+      "Student Discipline",
+      "Expulsion Hearing",
+      "Closed Session"
+    ],
+    "votes": [],
+    "issues": [
+      "schools_learning"
+    ]
+  },
+  {
+    "id": "tw_1933",
+    "source": "maine",
+    "title": "Board of Trustees Meeting",
+    "date": "November 30, 2026",
+    "shortDate": "NOV 30",
+    "committee": "Board of Trustees",
+    "duration": null,
+    "url": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
+    "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Maine Board of Trustees scheduled a special meeting to consider personnel matters in closed session. The board was set to interview a candidate for part-time Treasurer/Deputy Clerk and set wages for that position and for a part-time snowplow driver.",
+    "agenda": [
+      {
+        "time": "5:30 pm",
+        "item": "Call to order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll call"
+      },
+      {
+        "time": "N/A",
+        "item": "Pledge of Allegiance"
+      },
+      {
+        "time": "N/A",
+        "item": "Public comment regarding other business items, limited to three minutes"
+      },
+      {
+        "time": "N/A",
+        "item": "Request motion to convene in closed session for employment, promotion, compensation, or performance evaluation of public employees"
+      },
+      {
+        "time": "N/A",
+        "item": "Interview for part-time Treasurer/Deputy Clerk position"
+      },
+      {
+        "time": "N/A",
+        "item": "Set wage for Treasurer/Deputy Clerk"
+      },
+      {
+        "time": "N/A",
+        "item": "Set wage for part-time snowplow driver"
+      },
+      {
+        "time": "N/A",
+        "item": "Request motion to adjourn closed session and reconvene into open session"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and possible action from closed session"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Closed session for personnel matters",
+        "body": "The board was scheduled to hold a closed session, which is a private meeting allowed by Wisconsin law. The session was set to cover an interview for a part-time Treasurer/Deputy Clerk position. The board was also expected to set wages for the Treasurer/Deputy Clerk role and for a part-time snowplow driver."
+      },
+      {
+        "item": "Discussion and possible action from closed session",
+        "body": "After reconvening in open session, the board was scheduled to discuss and potentially act on matters covered during the closed session. This could include decisions about hiring, compensation, or other personnel matters."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda, limited to three minutes for items listed as 'Other Business'.",
+    "actionItems": [
+      "scheduled to interview candidate for part-time Treasurer/Deputy Clerk position",
+      "scheduled to set wage for part-time Treasurer/Deputy Clerk",
+      "scheduled to set wage for part-time snowplow driver",
+      "scheduled to take action on closed session matters during open session discussion"
+    ],
+    "topics": [
+      "Personnel Hiring",
+      "Staffing Wages",
+      "Treasurer/Deputy Clerk",
+      "Snowplow Driver",
+      "Closed Session"
+    ],
+    "votes": [],
+    "issues": [
+      "staffing_pay"
+    ]
+  },
+  {
+    "id": "tw_1936",
+    "source": "maine",
+    "title": "Plan Commission",
+    "date": "November 30, 2026",
+    "shortDate": "NOV 30",
+    "committee": "Plan Commission",
+    "duration": null,
+    "url": "https://villageofmaine.org/?post_type=twd_repository&p=1936",
+    "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1936",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Maine Plan Commission was scheduled to hold two public hearings on November 30, 2026. The hearings concerned proposed changes to village zoning rules about accessory structures and building lot coverage. The commission was set to discuss and vote on both proposed rule amendments.",
+    "agenda": [
+      {
+        "time": "6:00 p.m.",
+        "item": "Call the Plan Commission Meeting to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Approve minutes of 09/21/2026"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Hearing: Amendment to Ordinance §17.08-5 titled Accessory Uses and Structures"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action – Ordinance §17.08-5 titled Accessory Uses and Structures"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Hearing: Amendment to Ordinance §17.13 for Principal Building lot coverage"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Ordinance §17.13 for Principal Building Lot coverage"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Public Hearing: Amendment to Ordinance §17.08-5 titled Accessory Uses and Structures",
+        "body": "The Plan Commission was scheduled to hold a public hearing on a proposed change to village rules about accessory uses and structures. Accessory structures are smaller buildings on a property separate from the main house, like garages or sheds. Residents were expected to have the opportunity to comment on the proposed rule changes."
+      },
+      {
+        "item": "Discussion and Possible Action – Ordinance §17.08-5 titled Accessory Uses and Structures",
+        "body": "The Plan Commission was set to discuss the proposed amendment to rules about accessory uses and structures. The commission was expected to consider voting on whether to recommend approval of the rule change to the village board."
+      },
+      {
+        "item": "Public Hearing: Amendment to Ordinance §17.13 for Principal Building lot coverage",
+        "body": "The Plan Commission was scheduled to hold a second public hearing on a proposed change to rules about how much of a property lot can be covered by the main building. Residents were expected to have the opportunity to comment on this proposed rule change."
+      },
+      {
+        "item": "Discussion and Possible Action Ordinance §17.13 for Principal Building Lot coverage",
+        "body": "The Plan Commission was set to discuss the proposed amendment to rules about principal building lot coverage. The commission was expected to consider voting on whether to recommend approval of the rule change to the village board."
+      }
+    ],
+    "publicComment": "Public comment was indicated on the agenda through two scheduled public hearings.",
+    "actionItems": [
+      "Expected to vote on recommending approval or rejection of the proposed amendment to Ordinance §17.08-5 for Accessory Uses and Structures",
+      "Expected to vote on recommending approval or rejection of the proposed amendment to Ordinance §17.13 for Principal Building Lot coverage"
+    ],
+    "topics": [
+      "Zoning Changes",
+      "Accessory Structures",
+      "Building Lot Coverage",
+      "Public Hearings"
+    ],
+    "votes": [],
+    "issues": [
+      "zoning_land_use"
+    ]
+  },
+  {
     "id": "cIEivHaKRZI",
     "source": "wausau",
     "title": "City Council Meeting",

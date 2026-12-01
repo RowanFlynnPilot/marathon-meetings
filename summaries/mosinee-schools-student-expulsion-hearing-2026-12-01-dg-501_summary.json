@@ -1,0 +1,40 @@
+{
+  "overview": "Based on the published agenda, the Mosinee School Board was scheduled to hold a student expulsion hearing on December 1, 2026. The board planned to meet in closed session to conduct the hearing under Wisconsin law that allows private discussion of student discipline matters.",
+  "committee": "Mosinee School Board",
+  "presiding": "",
+  "agenda": [
+    {
+      "time": "5:30 p.m.",
+      "item": "Student Expulsion Hearing in Closed Session under Wisconsin Statutes Section 19.85(1)(a) and (f), and Section 120.13(1)(c)"
+    },
+    {
+      "time": "N/A",
+      "item": "Return to Open Session to take Further Action if Necessary and Appropriate"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Student Expulsion Hearing",
+      "body": "The board was scheduled to meet in closed session to conduct a student expulsion hearing. Wisconsin law allows school boards to discuss student discipline matters in private. The board was set to return to open session afterward to take any further action deemed necessary."
+    }
+  ],
+  "publicComment": "Not indicated on agenda.",
+  "actionItems": [
+    "scheduled to conduct student expulsion hearing in closed session",
+    "expected to return to open session for any necessary further action"
+  ],
+  "issues": [
+    "schools_learning"
+  ],
+  "topics": [
+    "Student Discipline",
+    "Expulsion Hearing",
+    "Closed Session"
+  ],
+  "_source": "agenda",
+  "title": "Student Expulsion Hearing - 2026-12-01",
+  "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501",
+  "source": "mosinee_schools",
+  "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501",
+  "processed_at": "2026-12-01T02:19:08.471308+00:00"
+}

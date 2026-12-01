@@ -1,0 +1,108 @@
+{
+  "overview": "Based on the published agenda, the Mosinee School Board scheduled a special meeting to discuss board operations, classroom display policies, school district finances, and day care programs. The board was also set to meet in closed session to discuss personnel matters.",
+  "committee": "Mosinee School Board",
+  "presiding": "",
+  "agenda": [
+    {
+      "time": "7:00 PM",
+      "item": "Meeting Called to Order"
+    },
+    {
+      "time": "N/A",
+      "item": "Roll Call of Directors"
+    },
+    {
+      "time": "N/A",
+      "item": "Pledge of Allegiance"
+    },
+    {
+      "time": "N/A",
+      "item": "Approval of Agenda"
+    },
+    {
+      "time": "N/A",
+      "item": "Public Forum"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and Possible Decision: Board Agenda Planning"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and Possible Decision: Policy 2240.01 - Classroom Displays"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion: Fund 80 Levy and Expenditures"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion: Board Member Communication with Administration"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion: Mosinee School District Day Care"
+    },
+    {
+      "time": "N/A",
+      "item": "Movement into Closed Session - Personnel Matters"
+    },
+    {
+      "time": "N/A",
+      "item": "Return to Open Session, to take Further Action if Necessary and Appropriate"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Board Agenda Planning",
+      "body": "The board was scheduled to discuss and possibly make decisions about how to plan future meeting agendas. This addresses how the board organizes its work and priorities going forward."
+    },
+    {
+      "item": "Policy 2240.01 - Classroom Displays",
+      "body": "The board was set to discuss and possibly decide on rules governing what can be displayed in classrooms. This policy affects what teachers and students see in learning environments."
+    },
+    {
+      "item": "Fund 80 Levy and Expenditures",
+      "body": "The board was scheduled to discuss Fund 80, which is a special school funding account, along with how that money is spent. This affects how the district finances certain programs and operations."
+    },
+    {
+      "item": "Board Member Communication with Administration",
+      "body": "The board was set to discuss how board members should communicate with school administrators. This addresses internal governance and working relationships."
+    },
+    {
+      "item": "Mosinee School District Day Care",
+      "body": "The board was scheduled to discuss the district's day care program. This may address operations, enrollment, or program changes."
+    }
+  ],
+  "publicComment": "Public Forum was on the agenda. The board president was set to determine speaking rules once the number of participants was known.",
+  "actionItems": [
+    "Scheduled to consider decisions on board agenda planning",
+    "Scheduled to consider decisions on Policy 2240.01 regarding classroom displays",
+    "Scheduled to discuss Fund 80 levy and expenditures",
+    "Scheduled to discuss board member communication with administration",
+    "Scheduled to discuss Mosinee School District day care",
+    "Scheduled to meet in closed session to discuss personnel matters"
+  ],
+  "issues": [
+    "schools_learning",
+    "budget_taxes",
+    "staffing_pay"
+  ],
+  "topics": [
+    "School Board Operations",
+    "Classroom Policy",
+    "School Budget and Levy",
+    "Staff Communication",
+    "Day Care Program"
+  ],
+  "_source": "agenda",
+  "title": "Special School Board Meeting - 2026-12-01",
+  "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=500",
+  "source": "mosinee_schools",
+  "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=500",
+  "processed_at": "2026-12-01T02:19:17.793721+00:00"
+}
