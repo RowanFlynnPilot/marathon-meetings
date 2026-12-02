@@ -8,7 +8,7 @@
     "committee": "Board of Public Works",
     "duration": "6m",
     "url": "https://www.youtube.com/watch?v=Oohi-TzSdd8",
-    "docUrl": null,
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3664/files",
     "isAgendaOnly": false,
     "badge": "new",
     "overview": "The Wausau Board of Public Works met on Tuesday, December 1, 2026 and approved several contractor payments and a demolition contract. The board awarded a $150,000 contract to WS Trucking and Construction LLC to tear down the former MBX site at 207 North 1st Avenue. The board also approved a final payment for the 2026 asphalt paving project despite the contractor going $30,000 over the original contract amount, after staff confirmed the city remained within its overall budget. A final payment for the Cherry Street lift station was approved but will be held until lien waivers — documents showing contractors have been paid and can't claim the property — are received.",
@@ -175,6 +175,233 @@
       "water_utilities",
       "roads_transportation",
       "buildings_facilities"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "November 17, 2026 Regular Board of Public Works Minutes.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": true,
+                "initiator": "Anne Jacobson",
+                "seconder": "Allen Wesolowski",
+                "yes": [
+                  "Anne Jacobson",
+                  "Allen Wesolowski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "BoardofPublicWorks_Regular_DRAFTMinutes_11172026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11589)",
+                "type": "application/pdf",
+                "size": 860296
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Make recommendation for 2026 Demolition of 207 North 1st Avenue (MBX South). (Bids were opened November 17, 2026.)",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "award the contract to Ws Trucking & Construction in the amount of $150,000",
+                "passed": true,
+                "initiator": "Allen Wesolowski",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Anne Jacobson",
+                  "Allen Wesolowski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "BidWorksheet_2026Demo207N1stAve",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11630)",
+                "type": "application/pdf",
+                "size": 38705
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Crocker Street Lift Station Replacement: Haas Sons, Inc., Pay Estimate #2.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve Pay Estimate #2 in the amount of $72,934.83",
+                "passed": true,
+                "initiator": "Allen Wesolowski",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Anne Jacobson",
+                  "Allen Wesolowski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Haas Crocker St LS Pay Est 2",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11600)",
+                "type": "application/pdf",
+                "size": 2824077
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Cherry Street Lift Station Replacement: Integrity Grading & Excavating, Inc., Final Payment.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve the final payment in the amount of $40,719.35.",
+                "passed": true,
+                "initiator": "Allen Wesolowski",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Anne Jacobson",
+                  "Allen Wesolowski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Integrity Cherry St LS Pay Est Final",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11601)",
+                "type": "application/pdf",
+                "size": 1564651
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "d",
+            "name": "2026 Downtown Sidewalk Improvement Project: Pember Companies, Inc., Pay Estimate #1.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve Pay Estimate #1 in the amount of $94,053.56",
+                "passed": true,
+                "initiator": "Allen Wesolowski",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Anne Jacobson",
+                  "Allen Wesolowski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Pember Downtown Sidewalk Improvement Pay Est 1",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11602)",
+                "type": "application/pdf",
+                "size": 1792764
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "e",
+            "name": "2026 Asphalt Paving Project \"A\": RC Pavers, LLC, Pay Estimate #6 and Final Payment.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve Pay Estimate #6 in the amount of $1,900.00",
+                "passed": true,
+                "initiator": "Allen Wesolowski",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Anne Jacobson",
+                  "Allen Wesolowski"
+                ],
+                "no": [],
+                "abstain": []
+              },
+              {
+                "motion": "approve the final payment in the amount of $47,395.39",
+                "passed": true,
+                "initiator": "Allen Wesolowski",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Anne Jacobson",
+                  "Allen Wesolowski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "RC Pavers 2026 Asphalt Paving A Pay Est 6",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11619)",
+                "type": "application/pdf",
+                "size": 1647276
+              },
+              {
+                "name": "RC Pavers 2026 Asphalt Paving A Pay Est Final",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11620)",
+                "type": "application/pdf",
+                "size": 1676417
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [
+          {
+            "motion": "approve [AGENDA_ITEM_NAME]",
+            "passed": true,
+            "initiator": "Allen Wesolowski",
+            "seconder": "Anne Jacobson",
+            "yes": [
+              "Anne Jacobson",
+              "Allen Wesolowski"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
+        "docs": [],
+        "children": []
+      }
     ]
   },
   {
@@ -188,7 +415,7 @@
     "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=500",
     "docUrl": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=500",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Mosinee School Board scheduled a special meeting to discuss board operations, classroom display policies, school district finances, and day care programs. The board was also set to meet in closed session to discuss personnel matters.",
     "agenda": [
       {
@@ -300,7 +527,7 @@
     "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501",
     "docUrl": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Mosinee School Board was scheduled to hold a student expulsion hearing on December 1, 2026. The board planned to meet in closed session to conduct the hearing under Wisconsin law that allows private discussion of student discipline matters.",
     "agenda": [
       {
@@ -340,7 +567,7 @@
     "date": "November 30, 2026",
     "shortDate": "NOV 30",
     "committee": "Executive Committee",
-    "duration": null,
+    "duration": "1h 51m",
     "url": "https://www.youtube.com/watch?v=XB9frM9066w",
     "docUrl": null,
     "isAgendaOnly": false,
@@ -444,7 +671,7 @@
     "url": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
     "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Village of Maine Board of Trustees scheduled a special meeting to consider personnel matters in closed session. The board was set to interview a candidate for part-time Treasurer/Deputy Clerk and set wages for that position and for a part-time snowplow driver.",
     "agenda": [
       {
@@ -532,7 +759,7 @@
     "url": "https://villageofmaine.org/?post_type=twd_repository&p=1936",
     "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1936",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Village of Maine Plan Commission was scheduled to hold two public hearings on November 30, 2026. The hearings concerned proposed changes to village zoning rules about accessory structures and building lot coverage. The commission was set to discuss and vote on both proposed rule amendments.",
     "agenda": [
       {

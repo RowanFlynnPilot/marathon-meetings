@@ -115,116 +115,6 @@
   ],
   "wausau": [
     {
-      "date": "2026-12-01",
-      "time": "10:30 AM",
-      "name": "Board of Public Works Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3664/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-11-23T03:15:29+00:00",
-        "hearings": [],
-        "issues": [
-          "water_utilities",
-          "roads_transportation",
-          "buildings_facilities"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Recommendation for 2026 demolition of 207 North 1st Avenue",
-            "why": "The board will decide whether to recommend demolition of the building at 207 North 1st Avenue (MBX South). Bids were opened on November 17."
-          },
-          {
-            "action": "vote",
-            "item": "Pay estimates for lift station and street projects",
-            "why": "The board will approve four contractor payments: a second payment for Crocker Street Lift Station work, final payment for Cherry Street Lift Station, first payment for downtown sidewalk improvements, and final payment for asphalt paving project."
-          }
-        ],
-        "overview": "The Board of Public Works is scheduled to decide whether to recommend demolition of a building at 207 North 1st Avenue. The board will also approve payments for several street and utility projects around the city.",
-        "publicComment": false
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "time": "11:30 AM",
-      "name": "Water Works Commission Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2198/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-11-24T14:56:55+00:00",
-        "hearings": [],
-        "issues": [
-          "water_utilities"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "PFAS settlement funds for capital projects",
-            "why": "The commission is scheduled to vote on approving how to use settlement money for water system improvements."
-          },
-          {
-            "action": "vote",
-            "item": "Lead service line replacement fund borrowing",
-            "why": "The commission is scheduled to vote on borrowing money from the regular drinking water funding program to replace lead service lines on the public side of connections."
-          },
-          {
-            "action": "report",
-            "item": "Lead and Copper Rule revisions and improvements",
-            "why": "The director will report on new federal rules for lead and copper in drinking water and what they mean for Wausau."
-          },
-          {
-            "action": "report",
-            "item": "Water service line replacement plan",
-            "why": "The director will report on Wausau's plan to replace water service lines, developed with engineering firm Jacobs Engineering."
-          },
-          {
-            "action": "report",
-            "item": "2026 sanitary survey",
-            "why": "The director will report on the annual drinking water safety inspection and testing results."
-          },
-          {
-            "action": "vote",
-            "item": "Carbon regeneration of water treatment vessels",
-            "why": "The commission is scheduled to vote on approving Carbon Activated Corporation to regenerate six more activated carbon vessels used to treat drinking water."
-          }
-        ],
-        "overview": "The Water Works Commission is scheduled to review drinking water safety reports and decide how to spend settlement funds for water infrastructure projects. The commission will also discuss plans to replace lead service lines in Wausau.",
-        "publicComment": false
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "time": "5:15 PM",
-      "name": "Economic Development Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3617/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-11-26T13:58:22+00:00",
-        "hearings": [],
-        "issues": [
-          "jobs_economy",
-          "housing_development"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "EPA technical assistance for 1300 Cleveland Avenue redevelopment",
-            "why": "The committee is asked to approve a scope of work for EPA OBLR (Brownfields) Land Revitalization Technical Assistance providing site visioning and financing support for 1300 Cleveland Avenue."
-          },
-          {
-            "action": "report",
-            "item": "Update on 1019 West Bridge Street infill housing project",
-            "why": "The committee will receive an update on infill housing development at 1019 West Bridge Street."
-          }
-        ],
-        "overview": "The Economic Development Committee is scheduled to approve federal technical assistance for a brownfield redevelopment project at 1300 Cleveland Avenue. The committee will also hear an update on infill housing development at 1019 West Bridge Street.",
-        "publicComment": true
-      }
-    },
-    {
       "date": "2026-12-02",
       "time": "7:30 AM",
       "name": "Police & Fire Commission Special Meeting",
@@ -522,6 +412,27 @@
       "name": "Economic Development Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/3630/overview",
       "source": "wausau"
+    },
+    {
+      "date": "2027-01-11",
+      "time": "4:45 PM",
+      "name": "Human Resources Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2037/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "5:15 PM",
+      "name": "Finance Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2421/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "6:30 PM",
+      "name": "Common Council Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/1973/overview",
+      "source": "wausau"
     }
   ],
   "weston": [
@@ -529,7 +440,7 @@
       "date": "2026-12-07",
       "time": "6:00 PM",
       "name": "Community Life & Public Safety Committee",
-      "url": "https://www.westonwi.gov/agendacenter",
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12072026-1995",
       "source": "weston"
     },
     {
@@ -670,13 +581,6 @@
   ],
   "kronenwetter": [
     {
-      "date": "2026-12-01",
-      "time": "5:45 PM",
-      "name": "Utility Committee Meeting",
-      "url": "https://kronenwetter-wi.municodemeetings.com/bc-uc/page/utility-committee-meeting-31",
-      "source": "kronenwetter"
-    },
-    {
       "date": "2026-12-07",
       "time": "6:00 PM",
       "name": "Community Life, Infrastructure and Public Property (CLIPP) Committee Meeting",
@@ -701,76 +605,6 @@
     }
   ],
   "mosinee_schools": [
-    {
-      "date": "2026-12-01",
-      "time": "5:30 PM",
-      "name": "Student Expulsion Hearing",
-      "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501",
-      "source": "mosinee_schools",
-      "preview": {
-        "closedSession": true,
-        "generated": "2026-11-23T23:34:40+00:00",
-        "hearings": [],
-        "issues": [
-          "schools_learning"
-        ],
-        "items": [
-          {
-            "action": "hearing",
-            "item": "Student expulsion hearing",
-            "why": "The board will hold a closed hearing to consider expulsion of a student under Wisconsin law."
-          }
-        ],
-        "overview": "The Mosinee School Board is scheduled to hold a closed student expulsion hearing. The board will meet in private session under state law to conduct the hearing.",
-        "publicComment": false
-      }
-    },
-    {
-      "date": "2026-12-01",
-      "time": "7:00 PM",
-      "name": "Special School Board Meeting",
-      "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=500",
-      "source": "mosinee_schools",
-      "preview": {
-        "closedSession": true,
-        "generated": "2026-11-25T14:29:42+00:00",
-        "hearings": [],
-        "issues": [
-          "schools_learning",
-          "budget_taxes",
-          "staffing_pay"
-        ],
-        "items": [
-          {
-            "action": "discussion",
-            "item": "Policy 2240.01 - Classroom Displays",
-            "why": "The board will discuss and may vote on a new policy governing what can be displayed in school classrooms."
-          },
-          {
-            "action": "discussion",
-            "item": "Fund 80 Levy and Expenditures",
-            "why": "The board will discuss Fund 80, which is a special school funding account, and how those dollars are spent."
-          },
-          {
-            "action": "discussion",
-            "item": "Mosinee School District Day Care",
-            "why": "The board will discuss the district's day care services and operations."
-          },
-          {
-            "action": "discussion",
-            "item": "Board Member Communication with Administration",
-            "why": "The board will discuss how members should communicate with school administrators."
-          },
-          {
-            "action": "discussion",
-            "item": "Board Agenda Planning",
-            "why": "The board will discuss and may vote on how to plan future meeting agendas."
-          }
-        ],
-        "overview": "The Mosinee School Board is scheduled to discuss classroom display policies and school day care services. The board will also hold a closed session to discuss personnel matters.",
-        "publicComment": true
-      }
-    },
     {
       "date": "2026-12-15",
       "time": "6:00 PM",
