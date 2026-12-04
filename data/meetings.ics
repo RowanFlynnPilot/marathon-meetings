@@ -27,67 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5cef5fc6072fa237b04f@marathon-meetings
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Chicago:20261202T073000
-DTEND;TZID=America/Chicago:20261202T090000
-SUMMARY:City of Wausau: Police & Fire Commission Special Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/3667/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:ecfc3480ee8066504ea3@marathon-meetings
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Chicago:20261202T080000
-DTEND;TZID=America/Chicago:20261202T093000
-SUMMARY:City of Wausau: Business Improvement District Board Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/3696/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:71d8c2e923b3642681bb@marathon-meetings
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Chicago:20261202T163000
-DTEND;TZID=America/Chicago:20261202T180000
-SUMMARY:City of Wausau: Historic Preservation Commission Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/2505/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:0c89150ef3ccc6c635df@marathon-meetings
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Chicago:20261202T180000
-DTEND;TZID=America/Chicago:20261202T193000
-SUMMARY:City of Wausau: Youth Workshop
-URL:https://wausauwi.portal.civicclerk.com/event/3660/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:0af3eaa4714af56a16f9@marathon-meetings
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=America/Chicago:20261203T170000
-DTEND;TZID=America/Chicago:20261203T183000
-SUMMARY:Marathon County: Health & Human Services Committee
-URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:6de66db983eb14bf5ba3@marathon-meetings
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=America/Chicago:20261203T170000
-DTEND;TZID=America/Chicago:20261203T183000
-SUMMARY:City of Wausau: Sustainability\, Energy & Environment Committee Mee
- ting
-URL:https://wausauwi.portal.civicclerk.com/event/2175/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:158b12686fb1c1ad040a@marathon-meetings
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=America/Chicago:20261207T160000
@@ -206,16 +145,6 @@ DTSTART;TZID=America/Chicago:20261209T170000
 DTEND;TZID=America/Chicago:20261209T183000
 SUMMARY:Marathon County: Extension\, Education & Econ Dev Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:da3276347d5215fe89d4@marathon-meetings
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=America/Chicago:20261209T180000
-DTEND;TZID=America/Chicago:20261209T193000
-SUMMARY:City of Wausau: Airport Committee Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/1959/overview
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -380,16 +309,6 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:28dfd63014a71fcd4ce2@marathon-meetings
-DTSTAMP:20261222T000000Z
-DTSTART;TZID=America/Chicago:20261222T183000
-DTEND;TZID=America/Chicago:20261222T200000
-SUMMARY:City of Wausau: Common Council Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/1985/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:9e3a729988a7bbb5c3ad@marathon-meetings
 DTSTAMP:20261222T000000Z
 DTSTART;TZID=America/Chicago:20261222T190000
@@ -500,6 +419,17 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:8531523f7d4a2e0f4990@marathon-meetings
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=America/Chicago:20270107T170000
+DTEND;TZID=America/Chicago:20270107T183000
+SUMMARY:City of Wausau: Sustainability\, Energy & Environment Committee Mee
+ ting
+URL:https://wausauwi.portal.civicclerk.com/event/3700/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:3f3fb44aaf538ff07e2c@marathon-meetings
 DTSTAMP:20270111T000000Z
 DTSTART;TZID=America/Chicago:20270111T164500
@@ -590,6 +520,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:fadf11e7a623df5ce1d1@marathon-meetings
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=America/Chicago:20270113T180000
+DTEND;TZID=America/Chicago:20270113T193000
+SUMMARY:City of Wausau: Airport Committee Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/1960/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:fb4b62a7394aa5d712fe@marathon-meetings
 DTSTAMP:20270114T000000Z
 DTSTART;TZID=America/Chicago:20270114T150000
@@ -606,6 +546,26 @@ DTSTART;TZID=America/Chicago:20270114T170000
 DTEND;TZID=America/Chicago:20270114T183000
 SUMMARY:Marathon County: Infrastructure Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:69d22edc9d872ac40734@marathon-meetings
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/Chicago:20270114T170000
+DTEND;TZID=America/Chicago:20270114T183000
+SUMMARY:City of Wausau: Infrastructure & Facilities Committee Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/2447/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:d2af3ccb86a3f393db97@marathon-meetings
+DTSTAMP:20270118T000000Z
+DTSTART;TZID=America/Chicago:20270118T171500
+DTEND;TZID=America/Chicago:20270118T184500
+SUMMARY:City of Wausau: Public Health & Safety Committee Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/2473/overview
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -696,6 +656,16 @@ DTSTART;TZID=America/Chicago:20270126T190000
 DTEND;TZID=America/Chicago:20270126T203000
 SUMMARY:Marathon County: County Board Meeting
 URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:91656e616997e48305de@marathon-meetings
+DTSTAMP:20270201T000000Z
+DTSTART;TZID=America/Chicago:20270201T180000
+DTEND;TZID=America/Chicago:20270201T193000
+SUMMARY:Village of Weston: Community Life & Public Safety Committee
+URL:https://www.westonwi.gov/agendacenter
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT

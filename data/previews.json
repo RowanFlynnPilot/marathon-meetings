@@ -30,113 +30,9 @@
     "prompt": "4",
     "source": "wausau"
   },
-  "3a44246273eee2e25e4c": {
-    "checked": "2026-12-01T22:44:11+00:00",
-    "date": "2026-12-01",
-    "generations": 1,
-    "hash": "bd7483bda5970d9c9cbc8d83b165ee15b4ab7d55",
-    "name": "Economic Development Committee Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-11-26T13:58:22+00:00",
-      "hearings": [],
-      "issues": [
-        "jobs_economy",
-        "housing_development"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "EPA technical assistance for 1300 Cleveland Avenue redevelopment",
-          "why": "The committee is asked to approve a scope of work for EPA OBLR (Brownfields) Land Revitalization Technical Assistance providing site visioning and financing support for 1300 Cleveland Avenue."
-        },
-        {
-          "action": "report",
-          "item": "Update on 1019 West Bridge Street infill housing project",
-          "why": "The committee will receive an update on infill housing development at 1019 West Bridge Street."
-        }
-      ],
-      "overview": "The Economic Development Committee is scheduled to approve federal technical assistance for a brownfield redevelopment project at 1300 Cleveland Avenue. The committee will also hear an update on infill housing development at 1019 West Bridge Street.",
-      "publicComment": true
-    },
-    "prompt": "4",
-    "source": "wausau"
-  },
-  "4454438dbef6c9f3fd33": {
-    "checked": "2026-12-01T22:44:11+00:00",
-    "date": "2026-12-01",
-    "generations": 1,
-    "hash": "a9cfc8264f7580da428929676f6dd8032865614b",
-    "name": "Student Expulsion Hearing",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-11-23T23:34:40+00:00",
-      "hearings": [],
-      "issues": [
-        "schools_learning"
-      ],
-      "items": [
-        {
-          "action": "hearing",
-          "item": "Student expulsion hearing",
-          "why": "The board will hold a closed hearing to consider expulsion of a student under Wisconsin law."
-        }
-      ],
-      "overview": "The Mosinee School Board is scheduled to hold a closed student expulsion hearing. The board will meet in private session under state law to conduct the hearing.",
-      "publicComment": false
-    },
-    "prompt": "4",
-    "source": "mosinee_schools"
-  },
-  "475a2e1dc00cf556c98b": {
-    "checked": "2026-12-01T22:44:11+00:00",
-    "date": "2026-12-01",
-    "generations": 1,
-    "hash": "a49c1dee4bd84dbba86acadec19a7f5c86264810",
-    "name": "Water Works Commission Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-11-24T14:56:55+00:00",
-      "hearings": [],
-      "issues": [
-        "water_utilities"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "PFAS settlement funds for capital projects",
-          "why": "The commission is scheduled to vote on approving how to use settlement money for water system improvements."
-        },
-        {
-          "action": "vote",
-          "item": "Lead service line replacement fund borrowing",
-          "why": "The commission is scheduled to vote on borrowing money from the regular drinking water funding program to replace lead service lines on the public side of connections."
-        },
-        {
-          "action": "report",
-          "item": "Lead and Copper Rule revisions and improvements",
-          "why": "The director will report on new federal rules for lead and copper in drinking water and what they mean for Wausau."
-        },
-        {
-          "action": "report",
-          "item": "Water service line replacement plan",
-          "why": "The director will report on Wausau's plan to replace water service lines, developed with engineering firm Jacobs Engineering."
-        },
-        {
-          "action": "report",
-          "item": "2026 sanitary survey",
-          "why": "The director will report on the annual drinking water safety inspection and testing results."
-        },
-        {
-          "action": "vote",
-          "item": "Carbon regeneration of water treatment vessels",
-          "why": "The commission is scheduled to vote on approving Carbon Activated Corporation to regenerate six more activated carbon vessels used to treat drinking water."
-        }
-      ],
-      "overview": "The Water Works Commission is scheduled to review drinking water safety reports and decide how to spend settlement funds for water infrastructure projects. The commission will also discuss plans to replace lead service lines in Wausau.",
-      "publicComment": false
-    },
-    "prompt": "4",
+  "158b12686fb1c1ad040a": {
+    "date": "2026-12-07",
+    "name": "Wausau Arts Commission",
     "source": "wausau"
   },
   "5cef5fc6072fa237b04f": {
@@ -164,54 +60,6 @@
     },
     "prompt": "4",
     "source": "wausau"
-  },
-  "6b0a2c8367f23b11b443": {
-    "checked": "2026-12-01T22:44:11+00:00",
-    "date": "2026-12-01",
-    "generations": 2,
-    "hash": "26402f5370e7aaea6b5c5edf277a52e14726ed0a",
-    "name": "Special School Board Meeting",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-11-25T14:29:42+00:00",
-      "hearings": [],
-      "issues": [
-        "schools_learning",
-        "budget_taxes",
-        "staffing_pay"
-      ],
-      "items": [
-        {
-          "action": "discussion",
-          "item": "Policy 2240.01 - Classroom Displays",
-          "why": "The board will discuss and may vote on a new policy governing what can be displayed in school classrooms."
-        },
-        {
-          "action": "discussion",
-          "item": "Fund 80 Levy and Expenditures",
-          "why": "The board will discuss Fund 80, which is a special school funding account, and how those dollars are spent."
-        },
-        {
-          "action": "discussion",
-          "item": "Mosinee School District Day Care",
-          "why": "The board will discuss the district's day care services and operations."
-        },
-        {
-          "action": "discussion",
-          "item": "Board Member Communication with Administration",
-          "why": "The board will discuss how members should communicate with school administrators."
-        },
-        {
-          "action": "discussion",
-          "item": "Board Agenda Planning",
-          "why": "The board will discuss and may vote on how to plan future meeting agendas."
-        }
-      ],
-      "overview": "The Mosinee School Board is scheduled to discuss classroom display policies and school day care services. The board will also hold a closed session to discuss personnel matters.",
-      "publicComment": true
-    },
-    "prompt": "4",
-    "source": "mosinee_schools"
   },
   "6de66db983eb14bf5ba3": {
     "checked": "2026-12-02T21:43:29+00:00",
@@ -301,73 +149,6 @@
     "prompt": "4",
     "source": "wausau"
   },
-  "80136b5bc1300db5c8be": {
-    "checked": "2026-12-01T22:44:11+00:00",
-    "date": "2026-12-01",
-    "generations": 3,
-    "hash": "d30af325d8ddf12e3fb76f21a4e92a3bef5ab7d6",
-    "name": "Board of Public Works Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-11-23T03:15:29+00:00",
-      "hearings": [],
-      "issues": [
-        "water_utilities",
-        "roads_transportation",
-        "buildings_facilities"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Recommendation for 2026 demolition of 207 North 1st Avenue",
-          "why": "The board will decide whether to recommend demolition of the building at 207 North 1st Avenue (MBX South). Bids were opened on November 17."
-        },
-        {
-          "action": "vote",
-          "item": "Pay estimates for lift station and street projects",
-          "why": "The board will approve four contractor payments: a second payment for Crocker Street Lift Station work, final payment for Cherry Street Lift Station, first payment for downtown sidewalk improvements, and final payment for asphalt paving project."
-        }
-      ],
-      "overview": "The Board of Public Works is scheduled to decide whether to recommend demolition of a building at 207 North 1st Avenue. The board will also approve payments for several street and utility projects around the city.",
-      "publicComment": false
-    },
-    "prompt": "4",
-    "source": "wausau"
-  },
-  "aaeaa5b29ac16f864fcb": {
-    "checked": "2026-11-30T08:33:17+00:00",
-    "date": "2026-11-30",
-    "generations": 1,
-    "hash": "e03643e06faa473a806d9fd9310bfa1bf23137f5",
-    "name": "Plan Commission",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-11-25T00:50:10+00:00",
-      "hearings": [
-        "Amendment to Ordinance §17.08-5: Accessory Uses and Structures",
-        "Amendment to Ordinance §17.13: Principal Building Lot Coverage"
-      ],
-      "issues": [
-        "zoning_land_use"
-      ],
-      "items": [
-        {
-          "action": "hearing",
-          "item": "Amendment to Ordinance §17.08-5: Accessory Uses and Structures",
-          "why": "The commission will hear public comments on proposed changes to rules governing accessory structures, then vote on whether to approve the amendment."
-        },
-        {
-          "action": "hearing",
-          "item": "Amendment to Ordinance §17.13: Principal Building Lot Coverage",
-          "why": "The commission will hear public comments on proposed changes to rules about how much of a lot a main building can occupy, then vote on whether to approve the amendment."
-        }
-      ],
-      "overview": "The Plan Commission is scheduled to hold two public hearings on changes to village zoning rules. Residents can comment on proposed changes to rules about accessory structures and building lot coverage.",
-      "publicComment": true
-    },
-    "prompt": "4",
-    "source": "maine"
-  },
   "d817efe7bb4f36cfd03c": {
     "date": "2026-12-09",
     "name": "Building Advisory Board",
@@ -396,36 +177,5 @@
     },
     "prompt": "4",
     "source": "wausau"
-  },
-  "f90497a4925aec24c410": {
-    "checked": "2026-11-30T08:33:17+00:00",
-    "date": "2026-11-30",
-    "generations": 1,
-    "hash": "307557d964b569a71264ddc5e6021da02790b8f4",
-    "name": "Board of Trustees Meeting",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-11-25T00:50:10+00:00",
-      "hearings": [],
-      "issues": [
-        "staffing_pay"
-      ],
-      "items": [
-        {
-          "action": "discussion",
-          "item": "Interview and wages for part-time treasurer/deputy clerk",
-          "why": "The board will meet in closed session to interview candidates and set the wage for this part-time position."
-        },
-        {
-          "action": "discussion",
-          "item": "Wage for part-time snowplow driver",
-          "why": "The board will meet in closed session to set the wage for this part-time position."
-        }
-      ],
-      "overview": "The Village of Maine board is scheduled to meet in private to discuss hiring and pay for two village positions: a part-time treasurer/deputy clerk and a part-time snowplow driver.",
-      "publicComment": true
-    },
-    "prompt": "4",
-    "source": "maine"
   }
 }

@@ -1,13 +1,6 @@
 {
   "marathon": [
     {
-      "date": "2026-12-03",
-      "time": "5:00 PM",
-      "name": "Health & Human Services Committee",
-      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
-      "source": "marathon"
-    },
-    {
       "date": "2026-12-08",
       "time": "5:00 PM",
       "name": "Public Safety Committee",
@@ -115,165 +108,6 @@
   ],
   "wausau": [
     {
-      "date": "2026-12-02",
-      "time": "7:30 AM",
-      "name": "Police & Fire Commission Special Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3667/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": true,
-        "generated": "2026-11-24T14:56:55+00:00",
-        "hearings": [],
-        "issues": [
-          "public_safety"
-        ],
-        "items": [
-          {
-            "action": "discussion",
-            "item": "Interview candidates for Wausau Police Department Deputy Chief",
-            "why": "The commission will meet in closed session to interview two candidates for the Deputy Chief position and may vote on a hiring decision in open session afterward."
-          }
-        ],
-        "overview": "The Police & Fire Commission is scheduled to interview two candidates for Deputy Chief with the Wausau Police Department in a closed session on December 2.",
-        "publicComment": false
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "time": "8:00 AM",
-      "name": "Business Improvement District Board Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3696/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-11-26T13:58:22+00:00",
-        "hearings": [],
-        "issues": [],
-        "items": [
-          {
-            "action": "discussion",
-            "item": "Executive Director's Report",
-            "why": "The board will discuss and possibly act on matters in the executive director's report, though specific topics are not detailed on the agenda."
-          }
-        ],
-        "overview": "The Business Improvement District Board will meet to review past meeting minutes and hear an executive director's report. The agenda does not list specific decisions or hearings for residents.",
-        "publicComment": false
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "time": "4:30 PM",
-      "name": "Historic Preservation Commission Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2505/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-11-26T13:58:22+00:00",
-        "hearings": [],
-        "issues": [
-          "housing_development",
-          "government_elections"
-        ],
-        "items": [
-          {
-            "action": "discussion",
-            "item": "Enforcement of historic property maintenance requirements",
-            "why": "The commission will discuss how to enforce rules that require owners of historic properties to maintain them properly."
-          },
-          {
-            "action": "discussion",
-            "item": "Historic district signs: quantity, cost, and funding",
-            "why": "The commission will discuss and decide on the number, cost, and funding for signs marking historic districts in Wausau."
-          },
-          {
-            "action": "vote",
-            "item": "Historic Preservation Commission webpage",
-            "why": "The commission will discuss and vote on creating a webpage to inform residents and historic property owners about preservation rules and information."
-          },
-          {
-            "action": "discussion",
-            "item": "Future landmarks for consideration",
-            "why": "The commission will discuss which Wausau buildings or sites might become historic landmarks in the future."
-          }
-        ],
-        "overview": "The Historic Preservation Commission will discuss how to enforce maintenance rules for historic properties and consider new signs for historic districts. The commission will also vote on creating a website to inform residents about historic preservation.",
-        "publicComment": false
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "time": "6:00 PM",
-      "name": "Youth Workshop",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3660/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-11-26T13:58:22+00:00",
-        "hearings": [],
-        "issues": [
-          "jobs_economy"
-        ],
-        "items": [
-          {
-            "action": "discussion",
-            "item": "Workshop on young people staying in or leaving Wausau",
-            "why": "Council members will meet with student representatives to discuss issues affecting young people and their decisions about living in Wausau."
-          },
-          {
-            "action": "discussion",
-            "item": "Student and group priorities from the workshop",
-            "why": "The council will discuss and possibly act on priorities identified by students and groups during the workshop."
-          }
-        ],
-        "overview": "The Wausau Common Council is scheduled to hold a workshop with student representatives to discuss why young people leave, return to, or stay in Wausau. The council will discuss and may act on student and group priorities that come out of the workshop.",
-        "publicComment": true
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "time": "5:00 PM",
-      "name": "Sustainability, Energy & Environment Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2175/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-11-25T14:29:42+00:00",
-        "hearings": [],
-        "issues": [
-          "environment_energy"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Approving title for Five-Year Sustainability Plan",
-            "why": "The committee will vote on a name for the city's comprehensive five-year sustainability plan."
-          },
-          {
-            "action": "discussion",
-            "item": "Five-Year Sustainability Plan and Work Plan Strategy",
-            "why": "The committee will discuss the draft Five-Year Sustainability Plan and Five-Year Work Plan Strategy."
-          },
-          {
-            "action": "discussion",
-            "item": "Community and Business Sustainability Survey results",
-            "why": "The committee will discuss results from surveys about sustainability sent to the community and local businesses."
-          },
-          {
-            "action": "report",
-            "item": "Earth Week Community Pollinator Garden Public Art Proposal",
-            "why": "The committee will receive an update on a public art proposal for a pollinator garden tied to Earth Week."
-          },
-          {
-            "action": "report",
-            "item": "Wausau Sustainability Award",
-            "why": "The committee will receive an update on the Wausau Sustainability Award."
-          }
-        ],
-        "overview": "The Sustainability, Energy & Environment Committee will vote on a title for the city's Five-Year Sustainability Plan. The committee will also discuss survey results and review draft plans for the city's sustainability work over the next five years.",
-        "publicComment": true
-      }
-    },
-    {
       "date": "2026-12-07",
       "time": "4:00 PM",
       "name": "Wausau Arts Commission",
@@ -323,13 +157,6 @@
       "source": "wausau"
     },
     {
-      "date": "2026-12-09",
-      "time": "6:00 PM",
-      "name": "Airport Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/1959/overview",
-      "source": "wausau"
-    },
-    {
       "date": "2026-12-10",
       "time": "5:00 PM",
       "name": "Infrastructure & Facilities Committee Meeting",
@@ -362,13 +189,6 @@
       "time": "5:15 PM",
       "name": "Public Health & Safety Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/2472/overview",
-      "source": "wausau"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "6:30 PM",
-      "name": "Common Council Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/1985/overview",
       "source": "wausau"
     },
     {
@@ -414,6 +234,13 @@
       "source": "wausau"
     },
     {
+      "date": "2027-01-07",
+      "time": "5:00 PM",
+      "name": "Sustainability, Energy & Environment Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/3700/overview",
+      "source": "wausau"
+    },
+    {
       "date": "2027-01-11",
       "time": "4:45 PM",
       "name": "Human Resources Committee Meeting",
@@ -432,6 +259,27 @@
       "time": "6:30 PM",
       "name": "Common Council Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/1973/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "6:00 PM",
+      "name": "Airport Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/1960/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "5:00 PM",
+      "name": "Infrastructure & Facilities Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2447/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-18",
+      "time": "5:15 PM",
+      "name": "Public Health & Safety Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2473/overview",
       "source": "wausau"
     }
   ],
@@ -545,6 +393,13 @@
       "date": "2027-01-25",
       "time": "6:00 PM",
       "name": "Parks & Recreation Committee",
+      "url": "https://www.westonwi.gov/agendacenter",
+      "source": "weston"
+    },
+    {
+      "date": "2027-02-01",
+      "time": "6:00 PM",
+      "name": "Community Life & Public Safety Committee",
       "url": "https://www.westonwi.gov/agendacenter",
       "source": "weston"
     }
