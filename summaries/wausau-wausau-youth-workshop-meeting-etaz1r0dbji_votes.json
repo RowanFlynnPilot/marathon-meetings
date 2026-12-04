@@ -1,0 +1,125 @@
+{
+  "event_id": 3660,
+  "agenda_id": 2767,
+  "items": [
+    {
+      "number": "1",
+      "name": "Call to Order by the Presiding Officer.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Public comment regarding agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "3",
+      "name": "Consideration of the minutes of the preceding meeting.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "Approve",
+          "passed": true,
+          "initiator": "Bruce Trueblood",
+          "seconder": "Sarah Watson",
+          "yes": [
+            "Michael  Martens",
+            "Tom Neal",
+            "Sarah Watson",
+            "Lou Larson",
+            "Andrew Wiskowski",
+            "Kristin Slonski",
+            "Matt Hoenecke",
+            "Bruce Trueblood"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": [
+        {
+          "number": "a.",
+          "name": "Regular Committee of the Whole Minutes",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "CommitteeoftheWhole_Regular_09022026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12681)",
+              "type": "application/pdf",
+              "size": 217660
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Welcome by Mayor Doug Diny.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "5",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "b.",
+          "name": "Workshop between members of the Wausau Common Council and student representatives addressing issues of young people leaving Wausau, returning to Wausau, and staying in Wausau.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c.",
+          "name": "Advancing student and group priorities identified and outlined.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "Approve",
+          "passed": true,
+          "initiator": "Tom Neal",
+          "seconder": "Lou Larson",
+          "yes": [
+            "Michael  Martens",
+            "Tom Neal",
+            "Sarah Watson",
+            "Lou Larson",
+            "Andrew Wiskowski",
+            "Kristin Slonski",
+            "Matt Hoenecke",
+            "Bruce Trueblood"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

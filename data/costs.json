@@ -5998,5 +5998,15 @@
     "input_tokens": 20519,
     "output_tokens": 2454,
     "usd": 0.098367
+  },
+  {
+    "ts": "2026-12-04T23:19:17.350160+00:00",
+    "meeting_id": "3f17973f8a3c3ed07eca",
+    "jurisdiction": "weston",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 12965,
+    "output_tokens": 275,
+    "usd": 0.01434
   }
 ]

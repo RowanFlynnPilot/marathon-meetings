@@ -1,0 +1,206 @@
+{
+  "event_id": 2198,
+  "agenda_id": 2763,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Regular Wausau Water Works Commission Minutes.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "Approve Minutes.",
+              "passed": true,
+              "initiator": "Peter Gelhar",
+              "seconder": "Deb Hadley",
+              "yes": [
+                "Doug Diny",
+                "Deb Hadley",
+                "Peter Gelhar",
+                "Michael  Martens",
+                "Aaron Van Krey"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "WausauWaterWorks_Regular_11042026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12677)",
+              "type": "application/pdf",
+              "size": 218208
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Director's Reports.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Drinking Water Division: 2026 Sanitary Survey.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Drinking Water Division: Lead and Copper Rule Revisions (LCRR) and Lead and Copper Rule Improvements (LCRI).",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2026 PbCu Sanitary Survey Items for Wausau",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12672)",
+              "type": "application/pdf",
+              "size": 648723
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Drinking Water Division: Wausau Water Works Service Line Replacement Plan/ Jacobs Engineering.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "WAUSAU WATERWORKS_73701023_SLRP Consultation Call PPT Template_11.17.2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12673)",
+              "type": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+              "size": 17115531
+            },
+            {
+              "name": "SL Replacement Plan Template_10232026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12674)",
+              "type": "application/pdf",
+              "size": 370012
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "d",
+          "name": "Wastewater Division- Project Updates: Headworks Screening, Crocker Street Lift Station and 2026 Sewer Rehab.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion and Possible Action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Discussion and Possible Action Approving PFAS Settlement Funds for Proposed Capital Projects.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "Approve PFAS Settlement Funds for Proposed Capital Projects.",
+              "passed": true,
+              "initiator": "Michael  Martens",
+              "seconder": "Aaron Van Krey",
+              "yes": [
+                "Doug Diny",
+                "Deb Hadley",
+                "Peter Gelhar",
+                "Michael  Martens",
+                "Aaron Van Krey"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Graph_Water Capital Borrowing_withPFASFunds",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12678)",
+              "type": "application/pdf",
+              "size": 36189
+            },
+            {
+              "name": "Table_Water Capital Borrowing_withPFASFunds",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12679)",
+              "type": "application/pdf",
+              "size": 88909
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Discussion and Possible Action Supporting Public Side LSL Replacement Fund Borrowing from the Regular SDWL Program Funding Allocation.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Memo - DNR 2027 SDWL Funding Allocation_Nov2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12675)",
+              "type": "application/pdf",
+              "size": 147950
+            },
+            {
+              "name": "LSL_SFY2027_Funding_List",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12676)",
+              "type": "application/pdf",
+              "size": 186744
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Discussion and Possible Action Approving Carbon Regeneration of Another 6 Vessels by Carbon Activated Corporation.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "Adjourn.",
+          "passed": true,
+          "initiator": "Peter Gelhar",
+          "seconder": "Michael  Martens",
+          "yes": [
+            "Doug Diny",
+            "Deb Hadley",
+            "Peter Gelhar",
+            "Michael  Martens",
+            "Aaron Van Krey"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

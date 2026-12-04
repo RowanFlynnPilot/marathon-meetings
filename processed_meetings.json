@@ -3724,13 +3724,14 @@
     "WTIaWkoSthw": {
       "title": "Wausau Water Works",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/2198/files",
       "upload_date": "20261201",
       "meeting_date": "20261201",
       "duration": 2554,
       "video_url": null,
       "processed_at": "2026-12-04T14:04:01.999137+00:00",
-      "summary_file": "summaries/wausau-wausau-water-works-wtiawkosthw.md"
+      "summary_file": "summaries/wausau-wausau-water-works-wtiawkosthw.md",
+      "portal_votes_checked": "2026-12-04"
     },
     "__NyxW1Sepo": {
       "title": "Marathon County Environmental Resource Committee Meeting",
@@ -3738,7 +3739,7 @@
       "doc_url": null,
       "upload_date": "20261201",
       "meeting_date": "20261201",
-      "duration": null,
+      "duration": 5421,
       "video_url": null,
       "processed_at": "2026-12-04T14:05:46.917730+00:00",
       "summary_file": "summaries/marathon-marathon-county-environmental-resource-committee-meeting-nyxw1sepo.md"
@@ -3752,18 +3753,20 @@
       "duration": 1668,
       "video_url": null,
       "processed_at": "2026-12-04T14:07:08.416492+00:00",
-      "summary_file": "summaries/wausau-wausau-economic-development-meeting-dqoyjdfhwai.md"
+      "summary_file": "summaries/wausau-wausau-economic-development-meeting-dqoyjdfhwai.md",
+      "portal_votes_checked": "2026-12-04"
     },
     "eTAz1r0DbJI": {
       "title": "Wausau Youth Workshop Meeting",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/3660/files",
       "upload_date": "20261202",
       "meeting_date": "20261202",
       "duration": 7359,
       "video_url": null,
       "processed_at": "2026-12-04T14:07:57.271859+00:00",
-      "summary_file": "summaries/wausau-wausau-youth-workshop-meeting-etaz1r0dbji.md"
+      "summary_file": "summaries/wausau-wausau-youth-workshop-meeting-etaz1r0dbji.md",
+      "portal_votes_checked": "2026-12-04"
     },
     "pz6Pskhse8g": {
       "title": "Marathon County Extension, Education & Economic Development Committee Meeting",

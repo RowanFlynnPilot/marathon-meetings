@@ -1,6 +1,37 @@
 {
   "entries": [
     {
+      "id": "a_3f17973f8a3c3ed07eca",
+      "kind": "agenda",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "S.A.F.E.R. Board of Directors",
+      "date": "2026-12-08",
+      "time": "6:00 PM",
+      "issues": [
+        "public_safety"
+      ],
+      "text": "The SAFER fire board will review its five-year strategic plan and decide whether to buy new radios. The board also will discuss the monthly budget.",
+      "items": [
+        {
+          "item": "5 Year Strategic Plan presentation",
+          "action": "report"
+        },
+        {
+          "item": "Bid opening and vote on radio purchase",
+          "action": "vote"
+        },
+        {
+          "item": "End of month budget review",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12082026-1996",
+      "first_seen": "2026-12-04T23:26:04+00:00"
+    },
+    {
       "id": "a_d817efe7bb4f36cfd03c",
       "kind": "agenda",
       "source": "wausau",
@@ -2360,6 +2391,7 @@
     "a_1840f1f9e200f1ed5335": "2026-11-24T01:39:19+00:00",
     "a_3a44246273eee2e25e4c": "2026-11-26T14:05:40+00:00",
     "a_3aead98e105c3d8b0c7a": "2026-12-04T14:13:10+00:00",
+    "a_3f17973f8a3c3ed07eca": "2026-12-04T23:26:04+00:00",
     "a_475a2e1dc00cf556c98b": "2026-11-24T15:02:39+00:00",
     "a_5cef5fc6072fa237b04f": "2026-11-24T15:02:39+00:00",
     "a_662de08195fcb475353f": "2026-11-24T01:39:19+00:00",

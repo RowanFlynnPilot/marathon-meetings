@@ -21,6 +21,8 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Approve agreement with Wausau Cemetery Association. The committee is being asked to approve a contract between the city and the Cemetery Association.
   - VOTE: Approve budget modification for Athletic Park lift. The committee is being asked to approve a budget change and sole source request to buy an outdoor vertical platform lift for Athletic Park.
   - VOTE: Approve contract for property assessment services. The committee is being asked to approve a contract with the Village of Maine for assessing real property in Wausau.
+- [Tuesday, Dec 8, 6:00 PM: Village of Weston, S.A.F.E.R. Board of Directors (residents can speak)](https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12082026-1996)
+  - VOTE: Bid opening and vote on radio purchase. The board will open sealed bids for new radios and vote on which vendor to select for the purchase.
 - [Tuesday, Dec 8, 6:30 PM: City of Wausau, Common Council Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/1972/overview)
   - VOTE: Rezoning 317 East Kent Street to Heavy Industrial. The Plan Commission is asking the council to vote to rezone this property from Urban Mixed-Use to Heavy Industrial zoning.
   - VOTE: Reconsideration of 2026 Wausau Water Works tax rate. The Finance Committee is asking the council to reconsider its decision on the property tax equivalent for Wausau Water Works.
@@ -111,6 +113,10 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - AHEAD: Monday, Dec 7: City of Wausau, Parks & Recreation Committee Meeting
   - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
   - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
+- Public Safety: 2 ahead, 1 in the past week
+  - AHEAD: Monday, Dec 7: Village of Weston, Community Life & Public Safety Committee
+  - AHEAD: Tuesday, Dec 8: Village of Weston, S.A.F.E.R. Board of Directors
+  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
 - Environment & Energy: 2 in the past week
   - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
   - PAST WEEK: Marathon County, Board Executive Committee Special Meeting (November 30, 2026)
@@ -120,9 +126,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Health & Human Services: 2 in the past week
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
   - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
-- Public Safety: 1 ahead, 1 in the past week
-  - AHEAD: Monday, Dec 7: Village of Weston, Community Life & Public Safety Committee
-  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
 - Schools & Learning: 2 in the past week
   - PAST WEEK: Mosinee School Board, Special School Board Meeting (December 1, 2026)
   - PAST WEEK: Mosinee School Board, Student Expulsion Hearing (December 1, 2026)
@@ -178,4 +181,3 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - City of Wausau: 1 meeting with no agenda read yet
 - Marathon County: 4 meetings with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet
-- Village of Weston: 1 meeting with no agenda read yet

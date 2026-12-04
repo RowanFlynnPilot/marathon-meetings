@@ -113,6 +113,42 @@
     "prompt": "4",
     "source": "wausau"
   },
+  "3f17973f8a3c3ed07eca": {
+    "checked": "2026-12-04T23:19:07+00:00",
+    "date": "2026-12-08",
+    "generations": 1,
+    "hash": "ffe9da7407c8426a8eeb94b32b8a8366d91668da",
+    "name": "S.A.F.E.R. Board of Directors",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-04T23:19:07+00:00",
+      "hearings": [],
+      "issues": [
+        "public_safety"
+      ],
+      "items": [
+        {
+          "action": "report",
+          "item": "5 Year Strategic Plan presentation",
+          "why": "Deputy Chief Lang will present SAFER's strategic plan for 2027-2031, which guides the district's priorities, goals, and resource allocation for fire, EMS, rescue, and fire prevention services."
+        },
+        {
+          "action": "vote",
+          "item": "Bid opening and vote on radio purchase",
+          "why": "The board will open sealed bids for new radios and vote on which vendor to select for the purchase."
+        },
+        {
+          "action": "report",
+          "item": "End of month budget review",
+          "why": "Fire Chief Finke will present November 2026 spending and budget status for board review."
+        }
+      ],
+      "overview": "The SAFER fire board will review its five-year strategic plan and decide whether to buy new radios. The board also will discuss the monthly budget.",
+      "publicComment": true
+    },
+    "prompt": "4",
+    "source": "weston"
+  },
   "58d276d97fe05b2dfa4c": {
     "checked": "2026-12-04T13:59:19+00:00",
     "date": "2026-12-07",
