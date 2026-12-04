@@ -35,6 +35,12 @@
     "seen": "2026-11-26T13:58:22+00:00",
     "source": "wausau"
   },
+  "3aead98e105c3d8b0c7a": {
+    "date": "2026-12-08",
+    "name": "Board of Public Works Meeting",
+    "seen": "2026-12-04T13:59:19+00:00",
+    "source": "wausau"
+  },
   "40f8a47f78dac7d1f4e7": {
     "date": "2026-11-23",
     "name": "Special Meeting",
@@ -53,6 +59,12 @@
     "seen": "2026-11-24T14:56:55+00:00",
     "source": "wausau"
   },
+  "58d276d97fe05b2dfa4c": {
+    "date": "2026-12-07",
+    "name": "School Board Director's Attendance",
+    "seen": "2026-12-04T13:59:19+00:00",
+    "source": "mosinee_schools"
+  },
   "5cef5fc6072fa237b04f": {
     "date": "2026-12-02",
     "name": "Police & Fire Commission Special Meeting",
@@ -63,6 +75,12 @@
     "date": "2026-11-24",
     "name": "Common Council Meeting",
     "seen": "2026-11-23T02:04:33+00:00",
+    "source": "wausau"
+  },
+  "691af92809fe1c89d5c3": {
+    "date": "2026-12-08",
+    "name": "Finance Committee Meeting",
+    "seen": "2026-12-04T13:59:19+00:00",
     "source": "wausau"
   },
   "6b0a2c8367f23b11b443": {
@@ -113,10 +131,28 @@
     "seen": "2026-11-23T00:58:31+00:00",
     "source": "wausau"
   },
+  "c2d7d5f70a51023c78b9": {
+    "date": "2026-12-07",
+    "name": "Community Life & Public Safety Committee",
+    "seen": "2026-12-04T13:59:19+00:00",
+    "source": "weston"
+  },
   "cd396637cc1ec0e66e04": {
     "date": "2026-11-23",
     "name": "Bicycle & Pedestrian Advisory Committee Meeting",
     "seen": "2026-11-23T00:58:31+00:00",
+    "source": "wausau"
+  },
+  "cfffc878ec13aac024ff": {
+    "date": "2026-12-07",
+    "name": "Parks & Recreation Committee Meeting",
+    "seen": "2026-12-04T13:59:19+00:00",
+    "source": "wausau"
+  },
+  "d78892cece5e0fb3dad8": {
+    "date": "2026-12-07",
+    "name": "Executive Committee Meeting",
+    "seen": "2026-12-04T13:59:19+00:00",
     "source": "wausau"
   },
   "d817efe7bb4f36cfd03c": {
@@ -136,5 +172,11 @@
     "name": "Board of Trustees Meeting",
     "seen": "2026-11-25T00:50:10+00:00",
     "source": "maine"
+  },
+  "fcf581f151d40f6d7e78": {
+    "date": "2026-12-08",
+    "name": "Common Council Meeting",
+    "seen": "2026-12-04T13:59:19+00:00",
+    "source": "wausau"
   }
 }

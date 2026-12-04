@@ -1,7 +1,7 @@
 {
-  "overview": "Based on the published agenda, the City of Mosinee Common Council scheduled a special budget meeting to hold a public hearing on the proposed 2027 budget and consider adoption of the budget through Resolution No. 2026-08. The meeting was also set to address building permit applications, employee holiday gift certificates, and modifications to the city's labor agreement with the police association.",
+  "overview": "The Mosinee Common Council approved the city's 2027 budget and authorized a tax levy on Monday, November 23, 2026. The budget passed 5-0, with Alderperson Robert Stephens excused. The council also approved a new labor agreement with the Mosinee Professional Police Association, covering officers through 2026. Both votes carried unanimously among members present.",
   "committee": "City of Mosinee Common Council",
-  "presiding": "",
+  "presiding": "Tom Helbach, Mayor",
   "agenda": [
     {
       "time": "6:00 PM",
@@ -9,83 +9,163 @@
     },
     {
       "time": "N/A",
-      "item": "Roll Call"
-    },
-    {
-      "time": "N/A",
-      "item": "Public Meeting Participation Notice and Video/Teleconference Participation Notice"
+      "item": "Video/Teleconference Participation Notice"
     },
     {
       "time": "N/A",
       "item": "Approval of Meeting Agenda"
     },
     {
-      "time": "N/A",
-      "item": "PUBLIC HEARING: City of Mosinee 2027 Budget"
+      "time": "6:01 PM",
+      "item": "Public Hearing: Proposed City of Mosinee 2027 Budget"
     },
     {
       "time": "N/A",
-      "item": "Discussion and possible action: Resolution No. 2026-08 - Adoption of 2027 Budget and authorization of tax levy"
+      "item": "Resolution No. 2026-08: Adopt the 2027 Budget and Authorize Tax Levy"
     },
     {
       "time": "N/A",
-      "item": "Discussion and possible action: Building Permit Applications"
+      "item": "Building Permit Applications"
     },
     {
       "time": "N/A",
-      "item": "Discussion and possible action: City Employee Holiday Gift Certificates"
+      "item": "City Employee Holiday Gift Certificates"
     },
     {
       "time": "N/A",
-      "item": "Discussion and possible action: Modification of Labor Agreement with Mosinee Professional Police Association"
+      "item": "Modification of Labor Agreement with the Mosinee Professional Police Association"
     }
   ],
   "discussions": [
     {
-      "item": "City of Mosinee 2027 Budget Public Hearing",
-      "body": "The Common Council was scheduled to hold a public hearing on the proposed 2027 budget for the City of Mosinee. This hearing was set to allow community members to provide input before the council considers formal adoption of the budget."
+      "item": "Public Hearing: Proposed City of Mosinee 2027 Budget",
+      "body": "Mayor Helbach opened the public hearing at 6:01 p.m. City Administrator Jeff Gates presented the 2027 budget. Police Chief Grams thanked the council for supporting the Police Department budget. No other speakers were recorded. Mayor Helbach closed the hearing at 6:21 p.m."
     },
     {
-      "item": "Resolution No. 2026-08: Adoption of 2027 Budget",
-      "body": "The council was scheduled to discuss and consider action on Resolution No. 2026-08, which would adopt the 2027 budget for the City of Mosinee and authorize the levy of taxes for the upcoming fiscal year."
+      "item": "Resolution No. 2026-08: Adopt the 2027 Budget and Authorize Tax Levy",
+      "body": "The council voted on Resolution No. 2026-08 to adopt the 2027 budget and authorize the tax levy — the amount the city is allowed to collect from property taxes. Nelson Pasha moved and Mark Viau seconded. The motion carried 5-0, with Robert Stephens excused."
     },
     {
       "item": "Building Permit Applications",
-      "body": "The council was set to discuss and take possible action on building permit applications. Specific details regarding the applications were not provided in the agenda."
+      "body": "The council approved building permit applications as presented. Nelson Pasha moved and Mark Gewiss seconded. The motion carried 5-0, with Robert Stephens excused."
     },
     {
       "item": "City Employee Holiday Gift Certificates",
-      "body": "The council was scheduled to discuss and consider action regarding city employee holiday gift certificates, though specific details about the proposal were not included in the agenda."
+      "body": "The council approved $100 holiday gift certificates for city employees, to be purchased from the Mosinee Chamber of Commerce. Todd Priest moved and Mark Gewiss seconded. The motion carried 5-0, with Robert Stephens excused."
     },
     {
-      "item": "Mosinee Professional Police Association Labor Agreement Modification",
-      "body": "The council was set to discuss and potentially take action on modifications to the labor agreement with the Mosinee Professional Police Association, which covers the period from January 1, 2023 to December 31, 2026. The council may have convened into closed session pursuant to Wisconsin Statutes 19.85(1)(e) to discuss this matter."
+      "item": "Labor Agreement with the Mosinee Professional Police Association",
+      "body": "The council first voted to enter closed session — a private meeting allowed under state law to discuss labor negotiations. Mark Viau moved and Nelson Pasha seconded that motion. After returning to open session, Pasha moved and Mark Gewiss seconded approval of the modified labor agreement with the Mosinee Professional Police Association, covering January 1, 2023 through December 31, 2026. The motion carried 5-0, with Robert Stephens excused."
     }
   ],
-  "publicComment": "Public hearing on the 2027 budget was scheduled, though general public comment procedures were not explicitly detailed in the agenda.",
+  "publicComment": "No public comment was recorded outside of the public hearing. During the public hearing on the 2027 budget, City Administrator Jeff Gates and Police Chief Grams presented information, but no members of the public were recorded as speaking.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "scheduled to adopt Resolution No. 2026-08 authorizing the 2027 budget and tax levy",
-    "expected to consider building permit applications",
-    "expected to take action on city employee holiday gift certificates",
-    "scheduled to discuss and potentially modify the labor agreement with the Mosinee Professional Police Association"
+    "2027 city budget adopted and tax levy authorized via Resolution No. 2026-08",
+    "Building permit applications approved as presented",
+    "$100 holiday gift certificates approved for city employees from the Mosinee Chamber of Commerce",
+    "Modified labor agreement with the Mosinee Professional Police Association approved through December 31, 2026"
+  ],
+  "issues": [
+    "budget_taxes",
+    "staffing_pay"
   ],
   "topics": [
     "Budget",
-    "2027 Budget Adoption",
     "Tax Levy",
+    "Police Labor Agreement",
     "Building Permits",
-    "Labor Agreement",
-    "Police Association"
+    "Employee Compensation"
   ],
-  "_source": "agenda",
+  "attendance": {
+    "present": [
+      "Mark Viau",
+      "Todd Priest",
+      "Mark Gewiss",
+      "Nelson Pasha Jr.",
+      "Doug Mielke",
+      "Tom Helbach"
+    ],
+    "absent": [
+      "Robert Stephens"
+    ]
+  },
+  "votes": [
+    {
+      "item": "Approve meeting agenda",
+      "motion": "Motion to approve the City Common Council - Special Budget Meeting Agenda as presented",
+      "mover": "Mark Gewiss",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Resolution No. 2026-08: Adopt the 2027 Budget and authorize tax levy",
+      "motion": "Motion to approve Resolution No. 2026-08: A Resolution to adopt the 2027 Budget",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Building permit applications",
+      "motion": "Motion to approve the Building Permit applications as presented",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Gewiss",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "$100 Employee Holiday Gift Certificates from the Mosinee Chamber of Commerce",
+      "motion": "Motion to approve $100 Employee Holiday Gift Certificates from the Mosinee Chamber of Commerce",
+      "mover": "Todd Priest",
+      "second": "Mark Gewiss",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Enter closed session to discuss police labor agreement",
+      "motion": "Motion to go into closed session",
+      "mover": "Mark Viau",
+      "second": "Nelson Pasha Jr.",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Return to open session",
+      "motion": "Motion to go into open session",
+      "mover": "Mark Viau",
+      "second": "Nelson Pasha Jr.",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Labor Agreement with the Mosinee Professional Police Association (Jan. 1, 2023 – Dec. 31, 2026)",
+      "motion": "Motion to approve the Labor Agreement with the Mosinee Professional Police Association",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Gewiss",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "minutes",
   "title": "Common Council - Budget Meeting - 2026-11-23",
   "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3526",
   "source": "mosinee",
   "doc_url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3526",
-  "processed_at": "2026-11-23T00:58:14.445060+00:00",
-  "issues": [
-    "budget_taxes",
-    "staffing_pay",
-    "housing_development"
-  ]
+  "processed_at": "2026-12-04T13:59:07.519416+00:00"
 }

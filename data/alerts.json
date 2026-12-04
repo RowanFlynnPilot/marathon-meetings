@@ -1,6 +1,415 @@
 {
   "entries": [
     {
+      "id": "a_d817efe7bb4f36cfd03c",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Building Advisory Board",
+      "date": "2026-12-09",
+      "time": "4:00 PM",
+      "issues": [
+        "zoning_land_use"
+      ],
+      "text": "The Building Advisory Board will hold a public hearing on a request to build a 960-square-foot detached garage at 3727 N 14th St, which would bring total garage space to more than 1,800 square feet. The board may vote to approve or deny the appeal.",
+      "items": [
+        {
+          "item": "Appeal for detached garage at 3727 N 14th St",
+          "action": "hearing"
+        }
+      ],
+      "hearings": [
+        "Appeal for 960-square-foot detached garage at 3727 N 14th St"
+      ],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/3670/overview",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "a_fcf581f151d40f6d7e78",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Common Council Meeting",
+      "date": "2026-12-08",
+      "time": "6:30 PM",
+      "issues": [
+        "zoning_land_use",
+        "budget_taxes"
+      ],
+      "text": "The Common Council is scheduled to vote on rezoning a property on East Kent Street from urban mixed-use to heavy industrial. The council will also reconsider the water utility tax rate for 2026.",
+      "items": [
+        {
+          "item": "Rezoning 317 East Kent Street to Heavy Industrial",
+          "action": "vote"
+        },
+        {
+          "item": "Reconsideration of 2026 Wausau Water Works tax rate",
+          "action": "vote"
+        },
+        {
+          "item": "Purchase of outdoor vertical platform lift for Athletic Park",
+          "action": "vote"
+        },
+        {
+          "item": "Agreement with Wausau Cemetery Association",
+          "action": "vote"
+        },
+        {
+          "item": "Assessment services contract with Village of Maine",
+          "action": "vote"
+        },
+        {
+          "item": "Multiple routine approvals on consent agenda",
+          "action": "vote"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/1972/overview",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "a_691af92809fe1c89d5c3",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Finance Committee Meeting",
+      "date": "2026-12-08",
+      "time": "5:15 PM",
+      "issues": [
+        "budget_taxes"
+      ],
+      "text": "The Finance Committee is scheduled to decide on insurance proposals, a cemetery agreement, and equipment purchases for Athletic Park. The committee will also discuss federal pandemic relief spending and hold a closed session about a property assessment contract.",
+      "items": [
+        {
+          "item": "Authorize January 1, 2027 Insurance Proposals",
+          "action": "vote"
+        },
+        {
+          "item": "Approve agreement with Wausau Cemetery Association",
+          "action": "vote"
+        },
+        {
+          "item": "Approve budget modification for Athletic Park lift",
+          "action": "vote"
+        },
+        {
+          "item": "Approve contract for property assessment services",
+          "action": "vote"
+        },
+        {
+          "item": "ARPA Spending Update",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/2420/overview",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "a_3aead98e105c3d8b0c7a",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Board of Public Works Meeting",
+      "date": "2026-12-08",
+      "time": "10:30 AM",
+      "issues": [
+        "water_utilities",
+        "roads_transportation"
+      ],
+      "text": "The Board of Public Works is scheduled to approve final payments and progress payments for several infrastructure projects. These include stormwater and lift station work, lead service line replacement, and parking ramp repairs.",
+      "items": [
+        {
+          "item": "Able Stormwater Lift Station Rehabilitation: Final payment to Earth, Inc.",
+          "action": "vote"
+        },
+        {
+          "item": "Lead service line replacement: Pay Estimate #36 to Community Infrastructure Partners",
+          "action": "vote"
+        },
+        {
+          "item": "Lead service line outreach: Pay Estimate to Community Infrastructure Partners",
+          "action": "vote"
+        },
+        {
+          "item": "Crocker Street Lift Station Replacement: Change Order #1 by Haas Sons, Inc.",
+          "action": "vote"
+        },
+        {
+          "item": "2025 Jefferson Parking Ramp Repairs: Pay Estimate #4 and final payment",
+          "action": "vote"
+        }
+      ],
+      "hearings": [],
+      "publicComment": false,
+      "url": "https://wausauwi.portal.civicclerk.com/event/3697/overview",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "a_d78892cece5e0fb3dad8",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Executive Committee Meeting",
+      "date": "2026-12-07",
+      "time": "5:30 PM",
+      "issues": [
+        "budget_taxes"
+      ],
+      "text": "The Executive Committee is scheduled to discuss and vote on the scope, structure, and timeline for a city audit. Residents can comment on agenda items at the start of the meeting.",
+      "items": [
+        {
+          "item": "Reintroduction of proposal passed October 13, 2026",
+          "action": "report"
+        },
+        {
+          "item": "Development and structure of city audit",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/3669/overview",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "a_cfffc878ec13aac024ff",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Parks & Recreation Committee Meeting",
+      "date": "2026-12-07",
+      "time": "5:00 PM",
+      "issues": [
+        "parks_recreation"
+      ],
+      "text": "The Parks & Recreation Committee will decide whether to accept a donated accessible kayak launch for Gilbert Park. The committee will also vote on rule changes for city parks covering animals, weapons, vehicles, conduct, and athletics.",
+      "items": [
+        {
+          "item": "Accept donation of accessible kayak launch at Gilbert Park",
+          "action": "vote"
+        },
+        {
+          "item": "Park rules changes: animals, weapons, vehicles, conduct, athletics",
+          "action": "vote"
+        },
+        {
+          "item": "Park updates and gravel cycling assessment",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/2459/overview",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "a_c2d7d5f70a51023c78b9",
+      "kind": "agenda",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Community Life & Public Safety Committee",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
+      "issues": [
+        "public_safety",
+        "jobs_economy"
+      ],
+      "text": "The committee will decide whether to approve two new beer and liquor licenses for businesses in Weston. It will also discuss parking rules for Richflex Street.",
+      "items": [
+        {
+          "item": "Beer and liquor license for SEH III WI – 14 LLC at 4005 Westview Boulevard",
+          "action": "vote"
+        },
+        {
+          "item": "Beer and liquor license for SEH III WI – 24 LLC at 6606 County Road J",
+          "action": "vote"
+        },
+        {
+          "item": "No parking regulations for south end of Richflex Street",
+          "action": "discussion"
+        },
+        {
+          "item": "Code Enforcement monthly update",
+          "action": "report"
+        },
+        {
+          "item": "Fire and EMS department report",
+          "action": "report"
+        },
+        {
+          "item": "Police department monthly report",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12072026-1995",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "a_158b12686fb1c1ad040a",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Wausau Arts Commission",
+      "date": "2026-12-07",
+      "time": "4:00 PM",
+      "issues": [
+        "jobs_economy"
+      ],
+      "text": "The Wausau Arts Commission is scheduled to review its purpose and consider possible changes to city rules governing the commission. The commission will also discuss funding opportunities and establish a regular meeting time.",
+      "items": [
+        {
+          "item": "Review commission purpose and possible ordinance changes",
+          "action": "discussion"
+        },
+        {
+          "item": "Outside funding and collaboration opportunities",
+          "action": "discussion"
+        },
+        {
+          "item": "Establish regular meeting time",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": false,
+      "url": "https://wausauwi.portal.civicclerk.com/event/3699/overview",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "r_y9ActBkcTx0",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Infrastructure Committee Meeting",
+      "date": "2026-12-03",
+      "time": "",
+      "issues": [
+        "government_elections",
+        "public_safety",
+        "roads_transportation"
+      ],
+      "text": "The Marathon County Infrastructure Committee met on December 3, 2026 and took action on several items. The committee voted to send proposed changes to Chapter 23 of county ordinances — the rules covering Central Wisconsin Airport — to the full county board for approval. A draft road-use ordinance related to the Hub City wind farm project was forwarded to the executive committee for further review.",
+      "contested": [
+        {
+          "item": "Direct staff to begin process of seeking outside legal counsel on Flock cameras and sheriff's authority to use county infrastructure",
+          "why": "split 3-2"
+        }
+      ],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/y9ActBkcTx0/",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "r_pz6Pskhse8g",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Extension, Education & Economic Development Committee Meeting",
+      "date": "2026-12-03",
+      "time": "",
+      "issues": [
+        "health_human_services",
+        "jobs_economy"
+      ],
+      "text": "The Marathon County Extension, Education and Economic Development Committee met on Thursday, December 3, 2026, and heard two presentations. The main discussion centered on the THEE (Transportation, Housing, and Employment) Program run by Open Door and the Hmong American Center, which has helped 98 people access employment since launching September 1.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/pz6Pskhse8g/",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "r_r5YzEfUbJg8",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Health & Human Services Committee Meeting",
+      "date": "2026-12-02",
+      "time": "",
+      "issues": [
+        "health_human_services",
+        "water_utilities",
+        "budget_taxes"
+      ],
+      "text": "The Marathon County Health and Human Services Committee met on Wednesday, December 2, 2026 and approved two grant applications. The committee backed a state innovation grant application for North Central Healthcare and the Sheriff's Office to formalize pharmacy services at the Marathon County Jail at a lower cost than before.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/r5YzEfUbJg8/",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "r_eTAz1r0DbJI",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Youth Workshop Meeting",
+      "date": "2026-12-02",
+      "time": "",
+      "issues": [
+        "parks_recreation",
+        "roads_transportation",
+        "jobs_economy"
+      ],
+      "text": "The Wausau City Council held a Youth Workshop as a committee of the whole on Wednesday, December 2, 2026, bringing together eight alders and roughly a dozen high school students from Wausau East and Wausau West for structured small-group conversations and open discussion.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/eTAz1r0DbJI/",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "r_dqoYjDFHwAI",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Economic Development Meeting",
+      "date": "2026-12-01",
+      "time": "",
+      "issues": [
+        "housing_development",
+        "jobs_economy"
+      ],
+      "text": "The Wausau Economic Development Committee met December 1, 2026 and approved two items. Members voted to accept free EPA technical assistance to study redevelopment options for the former industrial site at 1300 Cleveland Avenue, adding roughly six months to the planning timeline.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/dqoYjDFHwAI/",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "r___NyxW1Sepo",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Environmental Resource Committee Meeting",
+      "date": "2026-12-01",
+      "time": "",
+      "issues": [
+        "zoning_land_use",
+        "environment_energy",
+        "parks_recreation"
+      ],
+      "text": "The Marathon County Environmental Resources Committee met on Tuesday, December 1, 2026 and approved four rezoning petitions, all of which now go to the full County Board. The committee also approved updates to county forest and park ordinances, including new rules against target shooting with firearms in county forests and new language on encroachments onto county land.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/__NyxW1Sepo/",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
+      "id": "r_WTIaWkoSthw",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Water Works",
+      "date": "2026-12-01",
+      "time": "",
+      "issues": [
+        "water_utilities",
+        "budget_taxes"
+      ],
+      "text": "The Wausau Water Works commission met on Tuesday, December 1, 2026 and tackled several pressing water utility issues. The commission voted to recommend that the city council use PFAS lawsuit settlement funds — about $5 million received so far — to pay for capital water projects, frontloading spending into the coming year.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/WTIaWkoSthw/",
+      "first_seen": "2026-12-04T14:13:10+00:00"
+    },
+    {
       "id": "r_Oohi-TzSdd8",
       "kind": "result",
       "source": "wausau",
@@ -1947,16 +2356,24 @@
   ],
   "seen": {
     "a_0c89150ef3ccc6c635df": "2026-11-26T14:05:40+00:00",
+    "a_158b12686fb1c1ad040a": "2026-12-04T14:13:10+00:00",
     "a_1840f1f9e200f1ed5335": "2026-11-24T01:39:19+00:00",
     "a_3a44246273eee2e25e4c": "2026-11-26T14:05:40+00:00",
+    "a_3aead98e105c3d8b0c7a": "2026-12-04T14:13:10+00:00",
     "a_475a2e1dc00cf556c98b": "2026-11-24T15:02:39+00:00",
     "a_5cef5fc6072fa237b04f": "2026-11-24T15:02:39+00:00",
     "a_662de08195fcb475353f": "2026-11-24T01:39:19+00:00",
+    "a_691af92809fe1c89d5c3": "2026-12-04T14:13:10+00:00",
     "a_6de66db983eb14bf5ba3": "2026-11-25T14:35:42+00:00",
     "a_71d8c2e923b3642681bb": "2026-11-26T14:05:40+00:00",
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
     "a_c0025436f0c30c706fd8": "2026-11-24T01:39:19+00:00",
+    "a_c2d7d5f70a51023c78b9": "2026-12-04T14:13:10+00:00",
+    "a_cfffc878ec13aac024ff": "2026-12-04T14:13:10+00:00",
+    "a_d78892cece5e0fb3dad8": "2026-12-04T14:13:10+00:00",
+    "a_d817efe7bb4f36cfd03c": "2026-12-04T14:13:10+00:00",
     "a_ecfc3480ee8066504ea3": "2026-11-26T14:05:40+00:00",
+    "a_fcf581f151d40f6d7e78": "2026-12-04T14:13:10+00:00",
     "r_-lWYezOdlqQ": "2026-11-24T01:39:19+00:00",
     "r_0bScOP-rhOE": "2026-11-24T01:39:19+00:00",
     "r_1MuGCAijiwY": "2026-11-24T01:39:19+00:00",
@@ -1994,12 +2411,14 @@
     "r_UpcAT4xAvZc": "2026-11-24T01:39:19+00:00",
     "r_VQysP2OBjfI": "2026-11-24T01:39:19+00:00",
     "r_VwT65b86_JM": "2026-11-24T01:39:19+00:00",
+    "r_WTIaWkoSthw": "2026-12-04T14:13:10+00:00",
     "r_WvGZ3J7Gbog": "2026-11-25T14:35:42+00:00",
     "r_XB9frM9066w": "2026-12-01T22:51:01+00:00",
     "r_Y4xzT50_kRY": "2026-11-24T01:39:19+00:00",
     "r_ZyVaKfiiYyE": "2026-11-24T01:39:19+00:00",
     "r__Fnn432j7r0": "2026-11-24T01:39:19+00:00",
     "r__TTqHhdr3jQ": "2026-11-24T01:39:19+00:00",
+    "r___NyxW1Sepo": "2026-12-04T14:13:10+00:00",
     "r_aCUSzDZG3ZE": "2026-11-24T01:39:19+00:00",
     "r_auNi3i3H8YE": "2026-11-24T01:39:19+00:00",
     "r_bb_769562": "2026-11-24T01:39:19+00:00",
@@ -2008,6 +2427,8 @@
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
     "r_cw6DqUF_9vk": "2026-11-24T01:39:19+00:00",
     "r_d4d1DWUqlLs": "2026-11-24T01:39:19+00:00",
+    "r_dqoYjDFHwAI": "2026-12-04T14:13:10+00:00",
+    "r_eTAz1r0DbJI": "2026-12-04T14:13:10+00:00",
     "r_jJSODjKNYEM": "2026-11-24T01:39:19+00:00",
     "r_kPvpA6dRbYM": "2026-11-24T01:39:19+00:00",
     "r_kw_0649d76bc4ba4c3da152038af6e9845c": "2026-11-24T01:39:19+00:00",
@@ -2023,6 +2444,8 @@
     "r_nOAYeu-mA2g": "2026-11-24T01:39:19+00:00",
     "r_o1ODqgKozo8": "2026-11-24T01:39:19+00:00",
     "r_oLNO7g9EenE": "2026-11-24T01:39:19+00:00",
+    "r_pz6Pskhse8g": "2026-12-04T14:13:10+00:00",
+    "r_r5YzEfUbJg8": "2026-12-04T14:13:10+00:00",
     "r_raxHejkF0U0": "2026-11-24T01:39:19+00:00",
     "r_rr4xY0W5ETo": "2026-11-24T01:39:19+00:00",
     "r_sMlUgUewkq4": "2026-11-24T01:39:19+00:00",
@@ -2031,6 +2454,7 @@
     "r_vqL23xM50t8": "2026-11-24T01:39:19+00:00",
     "r_vsipbXHhWLg": "2026-11-24T01:39:19+00:00",
     "r_wJzPxkwVCJA": "2026-11-25T00:57:43+00:00",
-    "r_x5ndfhfruMg": "2026-11-24T01:39:19+00:00"
+    "r_x5ndfhfruMg": "2026-11-24T01:39:19+00:00",
+    "r_y9ActBkcTx0": "2026-12-04T14:13:10+00:00"
   }
 }

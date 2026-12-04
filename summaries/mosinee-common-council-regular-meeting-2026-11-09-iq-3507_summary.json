@@ -1,15 +1,39 @@
 {
-  "overview": "Based on the published agenda, the City of Mosinee Common Council was scheduled to hold a regular meeting to address planning and zoning matters, public works updates, building permits, personnel and finance items, and public safety licensing. The meeting was set to consider an ordinance amendment regarding commercial taxi and medical transport services in residential districts and a conditional use permit for a specific transportation service operation.",
-  "committee": "Common Council",
-  "presiding": "",
+  "overview": "The Mosinee Common Council on Monday, November 9, 2026 approved a new zoning rule and a permit allowing a commercial taxi and non-emergency medical transport service to operate at 425 Super Street. The council also renewed the city's 2027 employee health insurance plan with Security Health Insurance, approved unanimously. All votes on action items passed 6-0. A resident asked about the future of the BMO Building, and staff said consultants have been contacted about development options.",
+  "committee": "City of Mosinee Common Council",
+  "presiding": "Tom Helbach, Mayor",
   "agenda": [
     {
       "time": "N/A",
-      "item": "Ordinance No. 2026-02 - Amendment to Chapter 42-217 of Land Use Regulations to allow Commercial Taxi/Non-Emergency Medical Transport Service as Conditional Use in R-3 Single-Family Residence District"
+      "item": "Public Meeting Participation Notice"
     },
     {
       "time": "N/A",
-      "item": "Conditional Use Permit for commercial taxi/non-emergency medical transportation service at 425 Super Street"
+      "item": "Approval of the Agenda"
+    },
+    {
+      "time": "N/A",
+      "item": "Public Comment on Non-Agenda Items"
+    },
+    {
+      "time": "N/A",
+      "item": "Public Comment on Specific Agenda Items"
+    },
+    {
+      "time": "N/A",
+      "item": "Minutes Acceptance"
+    },
+    {
+      "time": "N/A",
+      "item": "Mayor's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Ordinance No. 2026-02 — Amending Land Use Rules to Allow Commercial Taxi/Non-Emergency Medical Transport in R-3 District"
+    },
+    {
+      "time": "N/A",
+      "item": "Conditional Use Permit — Commercial Taxi/Non-Emergency Medical Transport at 425 Super Street"
     },
     {
       "time": "N/A",
@@ -17,7 +41,7 @@
     },
     {
       "time": "N/A",
-      "item": "City of Mosinee Proposed 2027 Utility Budget"
+      "item": "City of Mosinee Proposed 2027 Utility Budget (Discussion Only)"
     },
     {
       "time": "N/A",
@@ -25,7 +49,7 @@
     },
     {
       "time": "N/A",
-      "item": "City Municipal Drinking Water - East System - PFAS Update"
+      "item": "City Municipal Drinking Water — East System — PFAS Update"
     },
     {
       "time": "N/A",
@@ -33,7 +57,7 @@
     },
     {
       "time": "N/A",
-      "item": "Building Permit Applications"
+      "item": "Building Permit Applications 2026-174 through 2026-176"
     },
     {
       "time": "N/A",
@@ -49,7 +73,7 @@
     },
     {
       "time": "N/A",
-      "item": "Approval of City General Fund & Utility Fund Bills"
+      "item": "Approval of City General Fund and Utility Fund Bills"
     },
     {
       "time": "N/A",
@@ -66,84 +90,221 @@
   ],
   "discussions": [
     {
-      "item": "Ordinance No. 2026-02 - Land Use Regulation Amendment",
-      "body": "The Common Council was scheduled to discuss and take possible action on an ordinance amendment to allow commercial taxi and non-emergency medical transport services as a conditional use within the R-3 Single-Family Residence District. The agenda indicated that the Council may waive the first reading of the ordinance as part of this action."
+      "item": "Ordinance No. 2026-02 — Commercial Taxi/Non-Emergency Medical Transport in R-3 District",
+      "body": "The council changed the city's land use rules to allow a commercial taxi and non-emergency medical transport service as a conditional use permit in the R-3 Single-Family Residence District. A conditional use permit lets a business operate in a zone where it would not normally be allowed, subject to conditions. The first reading passed, then the full ordinance passed. Robert Stephens moved and Mark Gewiss seconded. All six alderpersons voted yes."
     },
     {
-      "item": "Conditional Use Permit - 425 Super Street",
-      "body": "The Council was set to discuss and consider possible action on a conditional use permit application to allow the operation of a commercial taxi and non-emergency medical transportation service at 425 Super Street in Mosinee."
+      "item": "Conditional Use Permit — 425 Super Street",
+      "body": "The council approved a conditional use permit for a commercial taxi and non-emergency medical transport service at 425 Super Street. Todd Priest moved and Mark Gewiss seconded. All six alderpersons voted yes. No dissenting votes were recorded."
     },
     {
       "item": "U.S. Flag Lowering Protocol for Memorial Observances",
-      "body": "The Public Works Committee was scheduled to present discussion and possible action items regarding the protocol for lowering the U.S. flag during memorial observances."
+      "body": "The council approved a formal protocol for lowering U.S. flags at city facilities for memorial observances. Staff was directed to lower flags when ordered by federal or state authorities. Robert Stephens moved and Todd Priest seconded. The vote carried unanimously."
     },
     {
       "item": "City of Mosinee Proposed 2027 Utility Budget",
-      "body": "The Council was set to review the proposed 2027 utility budget for the City of Mosinee, with discussion scheduled to inform budget decisions for the upcoming fiscal year."
+      "body": "The Public Works Committee reviewed the proposed 2027 Utility budget. No action was taken. The budget will come back to the full council at the December 2026 meeting for a vote."
     },
     {
-      "item": "Building Permit Applications",
-      "body": "The Building Committee was scheduled to discuss and take possible action on pending building permit applications submitted to the City."
+      "item": "City Municipal Drinking Water — East System — PFAS Update",
+      "body": "Staff reported no changes from last month on PFAS — a group of man-made chemicals — in the East System drinking water. The next round of water sampling was set for the week of November 9. The city continues to blend water from all three Maple Ridge wells. Manganese levels in the blended water remain below the health advisory level."
     },
     {
-      "item": "Building Inspector's Report",
-      "body": "The Building Committee was set to review and possibly act on the Building Inspector's report detailing inspection activities and compliance matters."
-    },
-    {
-      "item": "Code Enforcement Report",
-      "body": "The Building Committee was scheduled to discuss and consider possible action items from the Code Enforcement Report."
-    },
-    {
-      "item": "Staff Training Requests",
-      "body": "The Personnel and Finance Committee was set to discuss and take possible action on staff training requests submitted by City departments."
-    },
-    {
-      "item": "Approval of City General Fund & Utility Fund Bills",
-      "body": "The Personnel and Finance Committee was scheduled to review and approve bills for payment from both the City's General Fund and Utility Fund."
+      "item": "Building Permit Applications 2026-174 through 2026-176",
+      "body": "The council approved building permit applications numbered 2026-174 through 2026-176. Nelson Pasha moved and Robert Stephens seconded. All six alderpersons voted yes."
     },
     {
       "item": "2027 Employee Health Insurance Plan Renewal",
-      "body": "The Personnel and Finance Committee was set to discuss and take possible action on the renewal of the employee health insurance plan for 2027."
+      "body": "The council approved renewing the city's employee health insurance plan for 2027 with Security Health Insurance. Mark Viau moved and Nelson Pasha seconded. All six alderpersons voted yes and no dissenting votes were recorded."
     },
     {
       "item": "Operators License Applications",
-      "body": "The Public Safety Committee was scheduled to discuss and consider possible action on applications for operator licenses."
+      "body": "The council approved operators license applications as presented. An operators license allows individuals to serve alcohol at licensed establishments. Mark Gewiss moved and Mark Viau seconded. The vote carried unanimously."
+    },
+    {
+      "item": "Police Department Monthly Report",
+      "body": "Police Chief Kenneth Grams presented the monthly Police Department activity report for October 2026. The item was informational and no action was taken."
+    },
+    {
+      "item": "BMO Building Update (Public Comment)",
+      "body": "A resident named Tom Brod asked for an update on the BMO Building during public comment. City staff said they have reached out to consultants about possible development opportunities. TID #3 — a tax increment district that sets aside tax revenue to pay for development costs — is currently covering expenses related to the building."
     }
   ],
-  "publicComment": "Public comment was indicated on the agenda for persons wishing to address the Mayor and Council on non-agenda items and for those wishing to address the Council on specific agenda items outside of public hearings.",
+  "publicComment": "One resident, Tom Brod, spoke during the non-agenda public comment period. He asked for an update on the BMO Building. City staff responded that consultants had been contacted about possible development options and that TID #3 funds are currently covering expenses.",
+  "publicCommentSpeakers": 1,
   "actionItems": [
-    "Scheduled to vote on Ordinance No. 2026-02 amending Land Use Regulations for commercial taxi/non-emergency medical transport services",
-    "Expected to consider conditional use permit for 425 Super Street transportation service operation",
-    "Scheduled to discuss and take possible action on U.S. Flag Lowering Protocol",
-    "Expected to review proposed 2027 Utility Budget",
-    "Scheduled to consider building permit applications",
-    "Expected to review Building Inspector's Report and Code Enforcement Report",
-    "Scheduled to consider staff training requests",
-    "Expected to approve General Fund and Utility Fund bills",
-    "Scheduled to discuss 2027 Employee Health Insurance Plan Renewal",
-    "Expected to consider operators license applications"
+    "Ordinance No. 2026-02 approved — land use rules now allow commercial taxi/non-emergency medical transport as a conditional use in the R-3 Single-Family Residence District",
+    "Conditional use permit approved for commercial taxi/non-emergency medical transport service at 425 Super Street",
+    "U.S. Flag Lowering Protocol approved — staff directed to lower flags per federal and state orders",
+    "2027 Utility Budget referred to December 2026 council meeting for review and approval",
+    "Building permit applications 2026-174 through 2026-176 approved",
+    "Building Inspector's Report approved",
+    "Code Enforcement Report approved",
+    "Staff training requests approved",
+    "City General Fund and Utility Fund bills approved; check 38991 voided",
+    "2027 Employee Health Insurance Plan renewal with Security Health Insurance approved",
+    "Operators license applications approved"
+  ],
+  "issues": [
+    "zoning_land_use",
+    "staffing_pay",
+    "water_utilities"
   ],
   "topics": [
     "Zoning",
-    "Planning",
-    "Commercial Services",
-    "Public Works",
-    "Utilities",
-    "Building Permits",
-    "Code Enforcement",
-    "Budget",
-    "Staffing",
-    "Public Safety"
+    "Conditional Use Permit",
+    "Non-Emergency Medical Transport",
+    "Employee Health Insurance",
+    "PFAS Water Quality"
   ],
-  "_source": "agenda",
+  "attendance": {
+    "present": [
+      "Mark Viau",
+      "Todd Priest",
+      "Mark Gewiss",
+      "Nelson Pasha Jr.",
+      "Robert Stephens",
+      "Tom Helbach",
+      "Doug Mielke"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approval of the agenda",
+      "motion": "Motion to approve the agenda as presented",
+      "mover": "Robert Stephens",
+      "second": "Nelson Pasha Jr.",
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "First reading of Ordinance No. 2026-02",
+      "motion": "Motion to approve the first reading of Ordinance No. 2026-02",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Ordinance No. 2026-02 — allow commercial taxi/non-emergency medical transport in R-3 district",
+      "motion": "Motion to approve Ordinance No. 2026-02 amending Chapter 42-217 of the Land Use Regulations to allow a commercial taxi/non-emergency medical transport service as a conditional use in the R-3 Single-Family Residence District",
+      "mover": "Robert Stephens",
+      "second": "Mark Gewiss",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Conditional use permit — 425 Super Street",
+      "motion": "Motion to approve the Conditional Use Permit to allow the operation of a commercial taxi/non-emergency medical transportation service at 425 Super Street",
+      "mover": "Todd Priest",
+      "second": "Mark Gewiss",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "U.S. Flag Lowering Protocol for Memorial Observances",
+      "motion": "Motion to approve the U.S. Flag Lowering protocol for memorial observances, directing staff to implement lowering flags for Federal and State orders",
+      "mover": "Robert Stephens",
+      "second": "Todd Priest",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Building Permit Applications 2026-174 through 2026-176",
+      "motion": "Motion to approve the Building Permit applications 2026-174 thru 2026-176 as presented",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Robert Stephens",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Building Inspector's Report",
+      "motion": "Motion to approve the Building Inspector's report as presented",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Robert Stephens",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Code Enforcement Report",
+      "motion": "Motion to approve the Code Enforcement Report as presented",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Robert Stephens",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Staff Training Requests",
+      "motion": "Motion to approve the staff training requests as presented",
+      "mover": "Mark Viau",
+      "second": "Nelson Pasha Jr.",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "City General Fund and Utility Fund Bills",
+      "motion": "Motion to approve the City General Fund and Utility Fund bills, voiding check 38991",
+      "mover": "Mark Viau",
+      "second": "Nelson Pasha Jr.",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "2027 Employee Health Insurance Plan Renewal",
+      "motion": "Motion to approve the 2027 Employee Health Insurance Plan Renewal with Security Health Insurance as presented",
+      "mover": "Mark Viau",
+      "second": "Nelson Pasha Jr.",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Operators License Applications",
+      "motion": "Motion to approve Operators License applications as presented",
+      "mover": "Mark Gewiss",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjournment",
+      "motion": "Motion to adjourn",
+      "mover": "Robert Stephens",
+      "second": "Todd Priest",
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "minutes",
   "title": "Common Council - Regular Meeting - 2026-11-09",
   "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3507",
   "source": "mosinee",
   "doc_url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3507",
-  "processed_at": "2026-11-21T07:30:11.736631+00:00",
-  "issues": [
-    "zoning_land_use",
-    "budget_taxes",
-    "staffing_pay"
-  ]
+  "processed_at": "2026-12-04T13:57:25.745034+00:00"
 }
