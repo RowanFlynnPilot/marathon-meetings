@@ -118,21 +118,21 @@
     "source": "weston"
   },
   "58d276d97fe05b2dfa4c": {
-    "checked": "2026-12-05T07:55:59+00:00",
+    "checked": "2026-12-05T16:14:22+00:00",
     "date": "2026-12-07",
-    "generations": 1,
-    "hash": "412f0901226132e298d32f2535d88781cf5aa102",
+    "generations": 2,
+    "hash": "b61ddd2176e8ab73a2a1394e98cb7b0282abcbe7",
     "name": "School Board Director's Attendance",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-04T13:59:19+00:00",
+      "generated": "2026-12-05T16:14:22+00:00",
       "hearings": [],
       "issues": [],
       "items": [],
-      "overview": "The Mosinee School Board is giving notice that five or more board members may attend an agenda planning meeting. No school business will be conducted at this meeting.",
+      "overview": "The Mosinee School Board is holding an agenda planning meeting with no votes or decisions scheduled.",
       "publicComment": false
     },
-    "prompt": "4",
+    "prompt": "5",
     "source": "mosinee_schools"
   },
   "691af92809fe1c89d5c3": {

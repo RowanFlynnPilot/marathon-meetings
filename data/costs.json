@@ -9498,5 +9498,25 @@
     "input_tokens": 1473,
     "output_tokens": 27,
     "usd": 0.001608
+  },
+  {
+    "ts": "2026-12-05T16:14:24.368910+00:00",
+    "meeting_id": "58d276d97fe05b2dfa4c",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1853,
+    "output_tokens": 72,
+    "usd": 0.002213
+  },
+  {
+    "ts": "2026-12-05T16:19:11.161591+00:00",
+    "meeting_id": "bb_763081",
+    "jurisdiction": "dc_everest",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 25751,
+    "output_tokens": 3302,
+    "usd": 0.126783
   }
 ]

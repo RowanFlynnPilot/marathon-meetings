@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "id": "r_bb_763081",
+      "kind": "result",
+      "source": "dc_everest",
+      "board": "DC Everest School Board",
+      "meeting": "Annual Meeting/Budget Hearing",
+      "date": "2026-10-28",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "taxes_fees",
+        "schools_learning"
+      ],
+      "text": "The DC Everest School Board met on Wednesday, October 28, 2026, for its annual meeting and budget hearing. The board approved a total district tax levy of $27,467,348 and a school budget of $109,811,123 for the 2026-27 school year.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_763081/",
+      "first_seen": "2026-12-05T16:22:31+00:00"
+    },
+    {
       "id": "a_fa742bb390d4608a3685",
       "kind": "agenda",
       "source": "wausau",
@@ -2465,6 +2483,7 @@
     "r___NyxW1Sepo": "2026-12-04T14:13:10+00:00",
     "r_aCUSzDZG3ZE": "2026-11-24T01:39:19+00:00",
     "r_auNi3i3H8YE": "2026-11-24T01:39:19+00:00",
+    "r_bb_763081": "2026-12-05T16:22:31+00:00",
     "r_bb_769562": "2026-11-24T01:39:19+00:00",
     "r_bb_773225": "2026-11-24T01:39:19+00:00",
     "r_bb_773904": "2026-11-25T00:57:43+00:00",
