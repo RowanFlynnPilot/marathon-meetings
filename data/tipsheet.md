@@ -5,34 +5,39 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 ## Decisions coming up
 
 - [Monday, Dec 7, 5:00 PM: City of Wausau, Parks & Recreation Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/2459/overview)
-  - VOTE: Accept donation of accessible kayak launch at Gilbert Park. The committee will vote on whether to accept a donated kayak launch that will be installed at Gilbert Park to improve accessibility.
-  - VOTE: Park rules changes: animals, weapons, vehicles, conduct, athletics. The committee will vote on an ordinance that updates city park rules covering loose animals, arrows and stones, vehicle use, pickup and drop areas, personal conduct, property damage, and athletic activities.
+  - VOTE: Accept donation of accessible kayak launch for Gilbert Park. The committee will vote on whether to accept a donated kayak launch that will be installed at Gilbert Park.
+  - VOTE: Amend city park rules on animals, weapons, vehicles and conduct. The committee will vote on an ordinance that changes park rules in eight sections covering animals at large, throwing objects, vehicle use, pickup areas, personal conduct, property damage, animals and athletics.
+- [Monday, Dec 7, 5:30 PM: City of Wausau, Executive Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3669/overview)
+  - VOTE: Election of a Vice Chair. The committee will vote to elect one of its members as vice chair.
 - [Monday, Dec 7, 6:00 PM: Village of Weston, Community Life & Public Safety Committee (residents can speak)](https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12072026-1995)
-  - VOTE: Beer and liquor license for SEH III WI – 14 LLC at 4005 Westview Boulevard. The committee will vote on whether to recommend approval of a Class A beer and Class A liquor license for this applicant.
-  - VOTE: Beer and liquor license for SEH III WI – 24 LLC at 6606 County Road J. The committee will vote on whether to recommend approval of a Class A beer and Class A liquor license for this applicant.
+  - VOTE: Beer and liquor license for SEH III WI – 14 LLC at 4005 Westview Boulevard. The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business.
+  - VOTE: Beer and liquor license for SEH III WI – 24 LLC at 6606 County Road J. The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business.
 - [Tuesday, Dec 8, 10:30 AM: City of Wausau, Board of Public Works Meeting](https://wausauwi.portal.civicclerk.com/event/3697/overview)
-  - VOTE: Able Stormwater Lift Station Rehabilitation: Final payment to Earth, Inc.. The board is being asked to approve the final payment for completed stormwater lift station rehabilitation work.
-  - VOTE: Lead service line replacement: Pay Estimate #36 to Community Infrastructure Partners. The board is being asked to approve a progress payment for work replacing lead pipes that connect homes to the water main.
-  - VOTE: Lead service line outreach: Pay Estimate to Community Infrastructure Partners. The board is being asked to approve payment for outreach grant work completed in October to inform residents about lead pipe replacement.
-  - VOTE: Crocker Street Lift Station Replacement: Change Order #1 by Haas Sons, Inc.. The board is being asked to approve a change order for the lift station replacement project, which typically adjusts the original contract.
-  - VOTE: 2025 Jefferson Parking Ramp Repairs: Pay Estimate #4 and final payment. The board is being asked to approve a progress payment and final payment to Masonry Restoration, Inc. for parking ramp repairs.
+  - VOTE: Able Stormwater Lift Station Rehabilitation final payment. The board is being asked to approve the final payment to Earth, Inc. for completed stormwater lift station rehabilitation work.
+  - VOTE: Lead service line replacement Pay Estimate #36. The board is being asked to approve Pay Estimate #36 to Community Infrastructure Partners for ongoing replacement of lead service lines.
+  - VOTE: Lead service line outreach grant program payment. The board is being asked to approve a pay estimate to Community Infrastructure Partners for outreach grant program work completed in October.
+  - VOTE: Crocker Street Lift Station Replacement Change Order #1. The board is being asked to approve Change Order #1 to Haas Sons, Inc. for the Crocker Street Lift Station Replacement project.
+  - VOTE: 2025 Jefferson Parking Ramp Repairs final payment. The board is being asked to approve Pay Estimate #4 and final payment to Masonry Restoration, Inc. for parking ramp repairs.
 - [Tuesday, Dec 8, 5:15 PM: City of Wausau, Finance Committee Meeting (residents can speak; closed session)](https://wausauwi.portal.civicclerk.com/event/2420/overview)
-  - VOTE: Authorize January 1, 2027 Insurance Proposals. The committee is being asked to approve the city's insurance coverage for the coming year.
-  - VOTE: Approve agreement with Wausau Cemetery Association. The committee is being asked to approve a contract between the city and the Cemetery Association.
-  - VOTE: Approve budget modification for Athletic Park lift. The committee is being asked to approve a budget change and sole source request to buy an outdoor vertical platform lift for Athletic Park.
-  - VOTE: Approve contract for property assessment services. The committee is being asked to approve a contract with the Village of Maine for assessing real property in Wausau.
+  - VOTE: Authorize January 1, 2027 insurance proposals. The committee will vote to approve the city's insurance coverage for the new year.
+  - VOTE: Approve budget change for Athletic Park lift purchase. The committee will vote to approve spending and a sole source request for an outdoor vertical platform lift at Athletic Park.
+  - VOTE: Approve property assessment contract with Village of Maine. The committee will vote to approve a contract for assessment services with the Village of Maine.
+  - VOTE: Approve agreement with Wausau Cemetery Association. The committee will vote to approve an agreement between the city and the Wausau Cemetery Association.
 - [Tuesday, Dec 8, 6:00 PM: Village of Weston, S.A.F.E.R. Board of Directors (residents can speak)](https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12082026-1996)
-  - VOTE: Bid opening and vote on radio purchase. The board will open sealed bids for new radios and vote on which vendor to select for the purchase.
-- [Tuesday, Dec 8, 6:30 PM: City of Wausau, Common Council Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/1972/overview)
-  - VOTE: Rezoning 317 East Kent Street to Heavy Industrial. The Plan Commission is asking the council to vote to rezone this property from Urban Mixed-Use to Heavy Industrial zoning.
-  - VOTE: Reconsideration of 2026 Wausau Water Works tax rate. The Finance Committee is asking the council to reconsider its decision on the property tax equivalent for Wausau Water Works.
-  - VOTE: Purchase of outdoor vertical platform lift for Athletic Park. The Finance Committee is asking the council to vote to approve a 2026 budget change to buy an outdoor vertical platform lift for Athletic Park.
-  - VOTE: Agreement with Wausau Cemetery Association. The Finance Committee is asking the council to vote to approve an agreement between the city and the Wausau Cemetery Association.
-  - VOTE: Assessment services contract with Village of Maine. The Finance Committee is asking the council to vote to approve a contract to provide real property assessment services to the Village of Maine for 2027-2031.
-  - VOTE: Multiple routine approvals on consent agenda. The council will vote as a group on seven items including summer hours, emergency management services, animal impoundment services, licenses, and equipment purchases.
+  - VOTE: Bid opening for radio purchase. The board will open sealed bids for a radio system purchase and may vote to award a contract to one of the bidders.
+- [Tuesday, Dec 8, 6:30 PM: City of Wausau, Common Council Meeting (residents can speak; closed session)](https://wausauwi.portal.civicclerk.com/event/1972/overview)
+  - VOTE: Reconsideration of 2026 water tax rate for Wausau Water Works. The council will reconsider its previous decision on the property tax equivalent rate for the city's water utility.
+  - VOTE: Rezoning 317 East Kent Street to heavy industrial. The council will vote on changing the zoning at this address from Urban Mixed-Use to Heavy Industrial.
+  - VOTE: Agreement with Wausau Cemetery Association. The council will vote to approve a new agreement between the city and the Wausau Cemetery Association.
+  - VOTE: Purchase of outdoor vertical platform lift for Athletic Park. The council will vote to approve a 2026 budget change to buy an outdoor vertical platform lift.
+  - VOTE: January 1, 2027 insurance proposals. The council will vote to authorize insurance proposals effective January 1, 2027.
+  - VOTE: Assessment services contract with Village of Maine. The council will vote to approve a contract with the Village of Maine for assessment services through 2031.
 - [Wednesday, Dec 9, 4:00 PM: City of Wausau, Building Advisory Board (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3670/overview)
-  - HEARING: Appeal for detached garage at 3727 N 14th St. Gary and Tonia Dziak are seeking approval to build a 960-square-foot detached garage. This would bring their total garage space to more than 1,800 square feet. The board will hear the appeal and decide whether to approve it.
-  - HEARING: Appeal for 960-square-foot detached garage at 3727 N 14th St
+  - VOTE: Appeal for detached garage at 3727 N 14th Street. Owners Gary and Tonia Dziak are seeking board approval to build a 960-square-foot detached garage, increasing total garage space on the property to more than 1,800 square feet.
+- [Thursday, Dec 10, 5:00 PM: City of Wausau, Infrastructure & Facilities Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/2446/overview)
+  - VOTE: Vacate portion of right of way near 15 Fulton Street. The committee will hear public comment and vote on whether to vacate a portion of public right of way near this address.
+  - VOTE: State Municipal Agreement Project ID 6999-18-15/85, South 17th Avenue. The committee will discuss and vote on a state municipal agreement project covering South 17th Avenue from Pardee Street to Stewart Avenue.
+  - VOTE: Easement and Access Agreement with Wausau Cemetery Association. The committee will vote on approving a First Amendment and Restatement of Easement and Access Agreement with Wausau Cemetery Association.
 
 ## Contested votes, past week
 
@@ -79,62 +84,65 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
-- Budgets & Taxes: 3 ahead, 3 in the past week
+- Budgets & Spending: 4 ahead, 2 in the past week
   - AHEAD: Monday, Dec 7: City of Wausau, Executive Committee Meeting
   - AHEAD: Tuesday, Dec 8: City of Wausau, Finance Committee Meeting
+  - AHEAD: Tuesday, Dec 8: Village of Weston, S.A.F.E.R. Board of Directors
   - AHEAD: Tuesday, Dec 8: City of Wausau, Common Council Meeting
-  - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
   - PAST WEEK: City of Wausau, Water Works (December 1, 2026)
   - PAST WEEK: Mosinee School Board, Special School Board Meeting (December 1, 2026)
-- Jobs & Economy: 2 ahead, 3 in the past week
-  - AHEAD: Monday, Dec 7: City of Wausau, Wausau Arts Commission
-  - AHEAD: Monday, Dec 7: Village of Weston, Community Life & Public Safety Committee
+- Roads & Transportation: 1 ahead, 5 in the past week
+  - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
+  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
   - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
-  - PAST WEEK: City of Wausau, Economic Development Meeting (December 1, 2026)
-- Roads & Transportation: 1 ahead, 4 in the past week
-  - AHEAD: Tuesday, Dec 8: City of Wausau, Board of Public Works Meeting
-  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
-  - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works (December 1, 2026)
-  - PAST WEEK: Marathon County, Board Executive Committee Special Meeting (November 30, 2026)
-- Zoning & Land Use: 2 ahead, 3 in the past week
+- Zoning & Land Use: 3 ahead, 3 in the past week
   - AHEAD: Tuesday, Dec 8: City of Wausau, Common Council Meeting
   - AHEAD: Wednesday, Dec 9: City of Wausau, Building Advisory Board
+  - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
+  - PAST WEEK: City of Wausau, Economic Development Meeting (December 1, 2026)
   - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
-  - PAST WEEK: Marathon County, Board Executive Committee Special Meeting (November 30, 2026)
   - PAST WEEK: Village of Maine, Plan Commission (November 30, 2026)
+- Public Safety: 2 ahead, 2 in the past week
+  - AHEAD: Monday, Dec 7: Village of Weston, Community Life & Public Safety Committee
+  - AHEAD: Tuesday, Dec 8: Village of Weston, S.A.F.E.R. Board of Directors
+  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
+  - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
 - Water & Utilities: 1 ahead, 3 in the past week
   - AHEAD: Tuesday, Dec 8: City of Wausau, Board of Public Works Meeting
   - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
   - PAST WEEK: City of Wausau, Water Works (December 1, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works (December 1, 2026)
+- Environment & Energy: 3 in the past week
+  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
+  - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
+  - PAST WEEK: Marathon County, Board Executive Committee Special Meeting (November 30, 2026)
+- Growth & Development: 3 in the past week
+  - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
+  - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
+  - PAST WEEK: City of Wausau, Economic Development Meeting (December 1, 2026)
 - Parks & Recreation: 1 ahead, 2 in the past week
   - AHEAD: Monday, Dec 7: City of Wausau, Parks & Recreation Committee Meeting
   - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
   - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
-- Public Safety: 2 ahead, 1 in the past week
-  - AHEAD: Monday, Dec 7: Village of Weston, Community Life & Public Safety Committee
-  - AHEAD: Tuesday, Dec 8: Village of Weston, S.A.F.E.R. Board of Directors
-  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
-- Environment & Energy: 2 in the past week
-  - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
-  - PAST WEEK: Marathon County, Board Executive Committee Special Meeting (November 30, 2026)
-- Government Staffing & Pay: 2 in the past week
-  - PAST WEEK: Mosinee School Board, Special School Board Meeting (December 1, 2026)
-  - PAST WEEK: Village of Maine, Board of Trustees Meeting (November 30, 2026)
 - Health & Human Services: 2 in the past week
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
   - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
+- Public Building Projects: 1 ahead, 1 in the past week
+  - AHEAD: Tuesday, Dec 8: City of Wausau, Board of Public Works Meeting
+  - PAST WEEK: City of Wausau, Board of Public Works (December 1, 2026)
 - Schools & Learning: 2 in the past week
   - PAST WEEK: Mosinee School Board, Special School Board Meeting (December 1, 2026)
   - PAST WEEK: Mosinee School Board, Student Expulsion Hearing (December 1, 2026)
-- Housing & Development: 1 in the past week
-  - PAST WEEK: City of Wausau, Economic Development Meeting (December 1, 2026)
-- How Government Works: 1 in the past week
-  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
-- Public Buildings: 1 in the past week
-  - PAST WEEK: City of Wausau, Board of Public Works (December 1, 2026)
+- Borrowing & Debt: 1 in the past week
+  - PAST WEEK: City of Wausau, Water Works (December 1, 2026)
+- Elections & Open Government: 1 in the past week
+  - PAST WEEK: Mosinee School Board, Special School Board Meeting (December 1, 2026)
+- Government Staffing & Pay: 1 in the past week
+  - PAST WEEK: Village of Maine, Board of Trustees Meeting (November 30, 2026)
+- Taxes & Fees: 1 ahead
+  - AHEAD: Tuesday, Dec 8: City of Wausau, Common Council Meeting
 
 ## Crowded public comment, past week
 
@@ -178,6 +186,5 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Next week's meetings without a preview
 
-- City of Wausau: 1 meeting with no agenda read yet
 - Marathon County: 4 meetings with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet

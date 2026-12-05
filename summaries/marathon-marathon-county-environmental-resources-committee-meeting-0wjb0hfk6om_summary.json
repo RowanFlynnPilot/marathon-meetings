@@ -213,7 +213,7 @@
   "processed_at": "2026-08-30T04:02:38.297391+00:00",
   "issues": [
     "zoning_land_use",
-    "water_utilities",
-    "environment_energy"
+    "environment_energy",
+    "water_utilities"
   ]
 }

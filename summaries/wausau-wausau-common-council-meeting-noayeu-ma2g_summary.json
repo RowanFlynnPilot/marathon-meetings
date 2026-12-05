@@ -184,8 +184,8 @@
   "doc_url": null,
   "processed_at": "2026-11-21T03:54:10.472303+00:00",
   "issues": [
+    "public_safety",
     "water_utilities",
-    "zoning_land_use",
-    "public_safety"
+    "zoning_land_use"
   ]
 }

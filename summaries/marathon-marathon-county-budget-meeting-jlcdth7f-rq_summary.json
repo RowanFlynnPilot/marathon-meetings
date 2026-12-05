@@ -218,8 +218,8 @@
   "doc_url": null,
   "processed_at": "2026-11-21T03:38:42.114968+00:00",
   "issues": [
-    "budget_taxes",
-    "public_safety",
-    "government_elections"
+    "budgets_spending",
+    "taxes_fees",
+    "public_safety"
   ]
 }

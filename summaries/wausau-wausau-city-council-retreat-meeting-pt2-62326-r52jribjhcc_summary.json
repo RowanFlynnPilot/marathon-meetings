@@ -125,8 +125,8 @@
     }
   ],
   "issues": [
-    "housing_development",
-    "jobs_economy",
-    "roads_transportation"
+    "growth_development",
+    "roads_transportation",
+    "buildings_facilities"
   ]
 }

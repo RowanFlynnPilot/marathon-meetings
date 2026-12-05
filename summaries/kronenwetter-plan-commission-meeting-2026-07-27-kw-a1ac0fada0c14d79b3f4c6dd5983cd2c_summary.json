@@ -78,7 +78,6 @@
   "processed_at": "2026-07-27T02:35:49.925136+00:00",
   "issues": [
     "zoning_land_use",
-    "housing_development",
-    "water_utilities"
+    "growth_development"
   ]
 }

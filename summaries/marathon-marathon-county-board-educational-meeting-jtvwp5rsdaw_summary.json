@@ -106,8 +106,8 @@
   "doc_url": null,
   "processed_at": "2026-08-30T04:36:32.536498+00:00",
   "issues": [
-    "budget_taxes",
-    "housing_development",
-    "zoning_land_use"
+    "budgets_spending",
+    "zoning_land_use",
+    "growth_development"
   ]
 }

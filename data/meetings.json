@@ -10,7 +10,7 @@
     "url": "https://www.youtube.com/watch?v=y9ActBkcTx0",
     "docUrl": null,
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Marathon County Infrastructure Committee met on December 3, 2026 and took action on several items. The committee voted to send proposed changes to Chapter 23 of county ordinances — the rules covering Central Wisconsin Airport — to the full county board for approval. A draft road-use ordinance related to the Hub City wind farm project was forwarded to the executive committee for further review. The committee held an extended debate over automated license plate reader cameras run by a company called Flock Safety, which collect and store vehicle data through a third-party vendor, and voted 3-2 to direct county staff to begin the process of seeking outside legal counsel on the issue. The next meeting is set for Thursday, January 7th, 2027.",
     "agenda": [
       {
@@ -143,9 +143,9 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "government_elections",
+      "roads_transportation",
       "public_safety",
-      "roads_transportation"
+      "environment_energy"
     ]
   },
   {
@@ -159,7 +159,7 @@
     "url": "https://www.youtube.com/watch?v=pz6Pskhse8g",
     "docUrl": null,
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Marathon County Extension, Education and Economic Development Committee met on Thursday, December 3, 2026, and heard two presentations. The main discussion centered on the THEE (Transportation, Housing, and Employment) Program run by Open Door and the Hmong American Center, which has helped 98 people access employment since launching September 1. The committee also received a wrap-up report from the University of Wisconsin-Stevens Point about vacating its former Marathon County campus and agreed to receive updates twice a year going forward. No formal action items or funding commitments were made, though a supervisor asked staff to look into whether county vehicles could be made available to the program.",
     "agenda": [
       {
@@ -251,8 +251,9 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
+      "roads_transportation",
       "health_human_services",
-      "jobs_economy"
+      "growth_development"
     ]
   },
   {
@@ -266,7 +267,7 @@
     "url": "https://www.youtube.com/watch?v=eTAz1r0DbJI",
     "docUrl": "https://wausauwi.portal.civicclerk.com/event/3660/files",
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Wausau City Council held a Youth Workshop as a committee of the whole on Wednesday, December 2, 2026, bringing together eight alders and roughly a dozen high school students from Wausau East and Wausau West for structured small-group conversations and open discussion. Students and alders identified recurring themes: the need for affordable social gathering spaces, better public transit for non-drivers, more retail and dining options, and stronger communication about what the city already offers youth. One student presented survey results from about 30 peers showing over 75% plan to leave Wausau after high school and only 20% plan to return. Alders noted many student priorities — transit to Rib Mountain, a four-year university, regional cooperation — fall outside direct city authority, but committed to using student input to guide policy. The meeting ended with a brainstorming session listing near-term action ideas tied to specific city committees, including youth events at parks buildings, a clubs fair on the 400 block, and exploring youth seats on existing commissions.",
     "agenda": [
       {
@@ -373,9 +374,9 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "parks_recreation",
       "roads_transportation",
-      "jobs_economy"
+      "parks_recreation",
+      "growth_development"
     ],
     "attendance": {
       "present": [
@@ -524,7 +525,7 @@
     "url": "https://www.youtube.com/watch?v=r5YzEfUbJg8",
     "docUrl": null,
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Marathon County Health and Human Services Committee met on Wednesday, December 2, 2026 and approved two grant applications. The committee backed a state innovation grant application for North Central Healthcare and the Sheriff's Office to formalize pharmacy services at the Marathon County Jail at a lower cost than before. The committee also voted to send a PFAS well-testing grant application to the full county board, which could pay to test 100 private wells and provide six months of clean water to positive-testing households. Staff updated the committee that Wisconsin's Medicaid work requirements have been placed on hold for six months, pushing the earliest possible coverage loss to September 30, 2027.",
     "agenda": [
       {
@@ -637,8 +638,8 @@
     "publicCommentSpeakers": 1,
     "issues": [
       "health_human_services",
-      "water_utilities",
-      "budget_taxes"
+      "public_safety",
+      "water_utilities"
     ]
   },
   {
@@ -652,7 +653,7 @@
     "url": "https://www.youtube.com/watch?v=WTIaWkoSthw",
     "docUrl": "https://wausauwi.portal.civicclerk.com/event/2198/files",
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Wausau Water Works commission met on Tuesday, December 1, 2026 and tackled several pressing water utility issues. The commission voted to recommend that the city council use PFAS lawsuit settlement funds — about $5 million received so far — to pay for capital water projects, frontloading spending into the coming year. A proposal to recommend borrowing more money to cover a shortfall in the lead pipe replacement program died without a motion, as one commissioner refused to support it. Commissioners also discussed carbon filter vessel regeneration needed to keep PFAS levels in drinking water below four parts per trillion, and agreed to bring a written proposal back next month for a vote. The commission asked staff to add a discussion about the city's payment-in-lieu-of-taxes arrangement with the utility to the January agenda, as that annual payment directly affects utility finances.",
     "agenda": [
       {
@@ -786,7 +787,8 @@
     "publicCommentSpeakers": 0,
     "issues": [
       "water_utilities",
-      "budget_taxes"
+      "budgets_spending",
+      "borrowing_debt"
     ],
     "civicItems": [
       {
@@ -1002,7 +1004,7 @@
     "url": "https://www.youtube.com/watch?v=dqoYjDFHwAI",
     "docUrl": null,
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Wausau Economic Development Committee met December 1, 2026 and approved two items. Members voted to accept free EPA technical assistance to study redevelopment options for the former industrial site at 1300 Cleveland Avenue, adding roughly six months to the planning timeline. Members also received an update that the city's infill house at 1019 West Bridge Street is nearly complete and will be listed for $200,000 to an income-qualified buyer with city down payment help available. Alderperson Tierney raised concerns that some uses residents requested — a senior complex and a park — had already been ruled out before this new study begins. The meeting was likely Alderperson Tierney's last on the committee before leaving office.",
     "agenda": [
       {
@@ -1095,8 +1097,8 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "housing_development",
-      "jobs_economy"
+      "growth_development",
+      "zoning_land_use"
     ]
   },
   {
@@ -1110,7 +1112,7 @@
     "url": "https://www.youtube.com/watch?v=__NyxW1Sepo",
     "docUrl": null,
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Marathon County Environmental Resources Committee met on Tuesday, December 1, 2026 and approved four rezoning petitions, all of which now go to the full County Board. The committee also approved updates to county forest and park ordinances, including new rules against target shooting with firearms in county forests and new language on encroachments onto county land. The committee adopted the 2027–2031 Comprehensive Outdoor Recreation Plan, which flags a looming decision about where to house park staff after uncertainty about their space in the UW-Stevens Point building. Staff updated the committee on the ongoing effort to add required vegetation strips along streams to the county's animal waste ordinance, with staff planning to send a letter to the DNR outlining a new legal approach. The committee also celebrated a Wisconsin Policy Forum Intergovernmental Cooperation Award for a project that used prairie plantings to lower nitrate levels in Athens's drinking water.",
     "agenda": [
       {
@@ -1344,8 +1346,8 @@
     ],
     "issues": [
       "zoning_land_use",
-      "environment_energy",
-      "parks_recreation"
+      "parks_recreation",
+      "environment_energy"
     ],
     "attendance": {
       "present": [
@@ -1528,8 +1530,8 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "water_utilities",
       "roads_transportation",
+      "water_utilities",
       "buildings_facilities"
     ],
     "civicItems": [
@@ -1868,8 +1870,8 @@
     "votes": [],
     "issues": [
       "schools_learning",
-      "budget_taxes",
-      "staffing_pay"
+      "budgets_spending",
+      "government_elections"
     ]
   },
   {
@@ -2012,7 +2014,6 @@
     ],
     "issues": [
       "environment_energy",
-      "zoning_land_use",
       "roads_transportation"
     ]
   },
@@ -2421,9 +2422,9 @@
     ],
     "publicCommentSpeakers": 4,
     "issues": [
+      "taxes_fees",
       "water_utilities",
-      "zoning_land_use",
-      "government_elections"
+      "zoning_land_use"
     ],
     "attendance": {
       "present": [
@@ -3319,9 +3320,9 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "budget_taxes",
+      "budgets_spending",
       "parks_recreation",
-      "buildings_facilities"
+      "public_safety"
     ],
     "civicItems": [
       {
@@ -3753,7 +3754,8 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "water_utilities"
+      "water_utilities",
+      "environment_energy"
     ]
   },
   {
@@ -3846,7 +3848,8 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "parks_recreation"
+      "parks_recreation",
+      "budgets_spending"
     ]
   },
   {
@@ -3961,8 +3964,7 @@
     "votes": [],
     "issues": [
       "schools_learning",
-      "staffing_pay",
-      "budget_taxes"
+      "staffing_pay"
     ]
   },
   {
@@ -4036,8 +4038,7 @@
     ],
     "votes": [],
     "issues": [
-      "staffing_pay",
-      "schools_learning"
+      "staffing_pay"
     ]
   },
   {
@@ -4197,7 +4198,8 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "budget_taxes",
+      "budgets_spending",
+      "taxes_fees",
       "staffing_pay"
     ],
     "attendance": {
@@ -4378,8 +4380,8 @@
     "publicCommentSpeakers": 0,
     "issues": [
       "roads_transportation",
-      "buildings_facilities",
-      "budget_taxes"
+      "budgets_spending",
+      "buildings_facilities"
     ]
   },
   {
@@ -4585,7 +4587,7 @@
     "publicCommentSpeakers": 0,
     "issues": [
       "schools_learning",
-      "budget_taxes",
+      "budgets_spending",
       "buildings_facilities"
     ],
     "attendance": {
@@ -4663,7 +4665,7 @@
     "votes": [],
     "issues": [
       "roads_transportation",
-      "buildings_facilities"
+      "budgets_spending"
     ]
   },
   {
@@ -5055,9 +5057,6 @@
         "docs": [],
         "children": []
       }
-    ],
-    "issues": [
-      "budget_taxes"
     ]
   },
   {
@@ -5334,7 +5333,7 @@
       }
     ],
     "issues": [
-      "housing_development",
+      "growth_development",
       "roads_transportation",
       "buildings_facilities"
     ]
@@ -5510,8 +5509,8 @@
       }
     ],
     "issues": [
-      "budget_taxes",
-      "housing_development",
+      "budgets_spending",
+      "growth_development",
       "staffing_pay"
     ]
   },
@@ -5611,7 +5610,7 @@
     ],
     "issues": [
       "zoning_land_use",
-      "housing_development"
+      "growth_development"
     ]
   },
   {
@@ -5718,8 +5717,7 @@
     ],
     "issues": [
       "environment_energy",
-      "budget_taxes",
-      "government_elections"
+      "borrowing_debt"
     ]
   },
   {
@@ -5931,8 +5929,8 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "budget_taxes",
-      "buildings_facilities"
+      "buildings_facilities",
+      "parks_recreation"
     ]
   },
   {
@@ -7161,8 +7159,8 @@
       }
     ],
     "issues": [
-      "budget_taxes",
-      "public_safety",
+      "budgets_spending",
+      "borrowing_debt",
       "parks_recreation"
     ]
   },
@@ -7310,8 +7308,9 @@
       }
     ],
     "issues": [
-      "budget_taxes",
-      "water_utilities"
+      "budgets_spending",
+      "water_utilities",
+      "taxes_fees"
     ]
   },
   {
@@ -7480,7 +7479,7 @@
       }
     ],
     "issues": [
-      "housing_development",
+      "growth_development",
       "zoning_land_use",
       "water_utilities"
     ]
@@ -7558,9 +7557,9 @@
     ],
     "votes": [],
     "issues": [
-      "budget_taxes",
-      "public_safety",
-      "staffing_pay"
+      "budgets_spending",
+      "taxes_fees",
+      "public_safety"
     ]
   },
   {
@@ -8166,7 +8165,7 @@
     "issues": [
       "roads_transportation",
       "zoning_land_use",
-      "buildings_facilities"
+      "water_utilities"
     ]
   },
   {
@@ -8290,8 +8289,9 @@
     ],
     "votes": [],
     "issues": [
-      "budget_taxes",
-      "housing_development"
+      "growth_development",
+      "borrowing_debt",
+      "budgets_spending"
     ]
   },
   {
@@ -8514,7 +8514,7 @@
       }
     ],
     "issues": [
-      "budget_taxes",
+      "borrowing_debt",
       "environment_energy",
       "roads_transportation"
     ]
@@ -9338,9 +9338,9 @@
       }
     ],
     "issues": [
-      "budget_taxes",
+      "budgets_spending",
       "public_safety",
-      "water_utilities"
+      "staffing_pay"
     ]
   },
   {
@@ -10570,9 +10570,9 @@
       }
     ],
     "issues": [
-      "budget_taxes",
-      "public_safety",
-      "government_elections"
+      "budgets_spending",
+      "borrowing_debt",
+      "public_safety"
     ]
   },
   {
@@ -11109,7 +11109,7 @@
     "issues": [
       "roads_transportation",
       "public_safety",
-      "buildings_facilities"
+      "parks_recreation"
     ]
   },
   {
@@ -11740,9 +11740,9 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "budget_taxes",
-      "public_safety",
-      "government_elections"
+      "budgets_spending",
+      "taxes_fees",
+      "public_safety"
     ]
   },
   {
@@ -11848,7 +11848,7 @@
     ],
     "issues": [
       "public_safety",
-      "budget_taxes",
+      "budgets_spending",
       "government_elections"
     ]
   },
@@ -12290,8 +12290,8 @@
       }
     ],
     "issues": [
-      "budget_taxes",
-      "roads_transportation",
+      "budgets_spending",
+      "public_safety",
       "environment_energy"
     ]
   },
@@ -12471,9 +12471,9 @@
       }
     ],
     "issues": [
-      "budget_taxes",
-      "staffing_pay",
-      "water_utilities"
+      "budgets_spending",
+      "taxes_fees",
+      "staffing_pay"
     ]
   },
   {
@@ -12679,7 +12679,7 @@
     "issues": [
       "water_utilities",
       "roads_transportation",
-      "budget_taxes"
+      "taxes_fees"
     ]
   },
   {
@@ -12911,7 +12911,7 @@
     "votes": [],
     "issues": [
       "schools_learning",
-      "budget_taxes",
+      "taxes_fees",
       "buildings_facilities"
     ]
   },
@@ -13212,7 +13212,7 @@
     "publicCommentSpeakers": 1,
     "issues": [
       "zoning_land_use",
-      "staffing_pay",
+      "growth_development",
       "water_utilities"
     ],
     "attendance": {
@@ -13456,9 +13456,9 @@
     ],
     "votes": [],
     "issues": [
-      "budget_taxes",
+      "borrowing_debt",
       "zoning_land_use",
-      "housing_development"
+      "growth_development"
     ]
   },
   {
@@ -13581,9 +13581,9 @@
     ],
     "votes": [],
     "issues": [
+      "growth_development",
       "parks_recreation",
-      "staffing_pay",
-      "government_elections"
+      "staffing_pay"
     ]
   },
   {
@@ -13650,8 +13650,7 @@
     ],
     "votes": [],
     "issues": [
-      "jobs_economy",
-      "parks_recreation"
+      "growth_development"
     ]
   },
   {
@@ -13803,7 +13802,7 @@
     ],
     "issues": [
       "roads_transportation",
-      "budget_taxes"
+      "budgets_spending"
     ]
   },
   {
@@ -13943,9 +13942,9 @@
       }
     ],
     "issues": [
-      "housing_development",
-      "jobs_economy",
-      "health_human_services"
+      "growth_development",
+      "zoning_land_use",
+      "buildings_facilities"
     ]
   },
   {
@@ -14071,9 +14070,9 @@
       }
     ],
     "issues": [
-      "budget_taxes",
       "zoning_land_use",
-      "jobs_economy"
+      "budgets_spending",
+      "growth_development"
     ]
   },
   {
@@ -14137,7 +14136,7 @@
     "votes": [],
     "issues": [
       "parks_recreation",
-      "budget_taxes"
+      "budgets_spending"
     ]
   },
   {
@@ -14482,9 +14481,6 @@
         "docs": [],
         "children": []
       }
-    ],
-    "issues": [
-      "budget_taxes"
     ]
   },
   {
@@ -15011,9 +15007,9 @@
       }
     ],
     "issues": [
-      "budget_taxes",
-      "roads_transportation",
-      "health_human_services"
+      "budgets_spending",
+      "health_human_services",
+      "roads_transportation"
     ]
   },
   {
@@ -15141,7 +15137,7 @@
     ],
     "issues": [
       "water_utilities",
-      "budget_taxes",
+      "borrowing_debt",
       "roads_transportation"
     ]
   },
@@ -15244,7 +15240,7 @@
     ],
     "issues": [
       "zoning_land_use",
-      "housing_development",
+      "growth_development",
       "water_utilities"
     ]
   },
@@ -15371,9 +15367,9 @@
       }
     ],
     "issues": [
-      "housing_development",
+      "growth_development",
       "zoning_land_use",
-      "jobs_economy"
+      "water_utilities"
     ]
   },
   {
@@ -15496,7 +15492,8 @@
     ],
     "votes": [],
     "issues": [
-      "zoning_land_use"
+      "zoning_land_use",
+      "growth_development"
     ]
   },
   {
@@ -15796,9 +15793,9 @@
     ],
     "votes": [],
     "issues": [
-      "budget_taxes",
+      "budgets_spending",
       "public_safety",
-      "roads_transportation"
+      "health_human_services"
     ]
   },
   {
@@ -15948,7 +15945,8 @@
     ],
     "publicCommentSpeakers": 0,
     "issues": [
-      "budget_taxes"
+      "budgets_spending",
+      "growth_development"
     ],
     "attendance": {
       "present": [
@@ -16090,9 +16088,9 @@
     ],
     "votes": [],
     "issues": [
-      "budget_taxes",
-      "staffing_pay",
-      "government_elections"
+      "budgets_spending",
+      "taxes_fees",
+      "staffing_pay"
     ]
   },
   {
@@ -16951,9 +16949,9 @@
       }
     ],
     "issues": [
+      "public_safety",
       "water_utilities",
-      "zoning_land_use",
-      "public_safety"
+      "zoning_land_use"
     ]
   },
   {
@@ -17534,9 +17532,9 @@
       }
     ],
     "issues": [
-      "budget_taxes",
-      "housing_development",
-      "roads_transportation"
+      "budgets_spending",
+      "growth_development",
+      "public_safety"
     ]
   },
   {
@@ -17682,7 +17680,7 @@
     "issues": [
       "public_safety",
       "roads_transportation",
-      "jobs_economy"
+      "growth_development"
     ]
   },
   {
@@ -17815,7 +17813,7 @@
     ],
     "issues": [
       "parks_recreation",
-      "budget_taxes"
+      "budgets_spending"
     ]
   },
   {
@@ -17966,8 +17964,8 @@
       }
     ],
     "issues": [
-      "budget_taxes",
       "zoning_land_use",
+      "growth_development",
       "government_elections"
     ]
   },
@@ -18182,9 +18180,9 @@
       }
     ],
     "issues": [
-      "budget_taxes",
       "schools_learning",
-      "buildings_facilities"
+      "budgets_spending",
+      "taxes_fees"
     ]
   },
   {
@@ -18250,8 +18248,8 @@
     ],
     "votes": [],
     "issues": [
-      "budget_taxes",
-      "staffing_pay"
+      "budgets_spending",
+      "taxes_fees"
     ]
   },
   {
@@ -18585,9 +18583,9 @@
     ],
     "publicCommentSpeakers": 5,
     "issues": [
-      "budget_taxes",
-      "roads_transportation",
-      "public_safety"
+      "budgets_spending",
+      "public_safety",
+      "roads_transportation"
     ]
   },
   {
@@ -18774,8 +18772,8 @@
     "publicCommentSpeakers": 0,
     "issues": [
       "roads_transportation",
-      "budget_taxes",
-      "government_elections"
+      "budgets_spending",
+      "staffing_pay"
     ]
   },
   {
@@ -18978,8 +18976,8 @@
     ],
     "issues": [
       "zoning_land_use",
-      "budget_taxes",
-      "buildings_facilities"
+      "budgets_spending",
+      "roads_transportation"
     ]
   },
   {
@@ -19144,7 +19142,7 @@
     ],
     "issues": [
       "zoning_land_use",
-      "housing_development",
+      "growth_development",
       "parks_recreation"
     ]
   },
@@ -19308,9 +19306,9 @@
       }
     ],
     "issues": [
-      "budget_taxes",
+      "budgets_spending",
       "public_safety",
-      "housing_development"
+      "growth_development"
     ]
   },
   {
@@ -19490,9 +19488,9 @@
     ],
     "publicCommentSpeakers": 1,
     "issues": [
-      "budget_taxes",
-      "water_utilities",
-      "public_safety"
+      "budgets_spending",
+      "taxes_fees",
+      "water_utilities"
     ]
   },
   {
@@ -19592,7 +19590,7 @@
     ],
     "issues": [
       "public_safety",
-      "government_elections"
+      "health_human_services"
     ]
   },
   {
@@ -19754,8 +19752,8 @@
       }
     ],
     "issues": [
-      "jobs_economy",
-      "budget_taxes"
+      "growth_development",
+      "budgets_spending"
     ]
   },
   {
@@ -19997,7 +19995,7 @@
       }
     ],
     "issues": [
-      "budget_taxes",
+      "borrowing_debt",
       "public_safety",
       "water_utilities"
     ]
@@ -20110,8 +20108,8 @@
     ],
     "issues": [
       "public_safety",
-      "budget_taxes",
-      "staffing_pay"
+      "staffing_pay",
+      "budgets_spending"
     ]
   },
   {
@@ -20265,7 +20263,6 @@
     ],
     "issues": [
       "public_safety",
-      "government_elections",
       "staffing_pay"
     ]
   },
@@ -20390,9 +20387,9 @@
     ],
     "votes": [],
     "issues": [
-      "budget_taxes",
-      "public_safety",
-      "water_utilities"
+      "budgets_spending",
+      "taxes_fees",
+      "public_safety"
     ]
   },
   {
@@ -20533,8 +20530,7 @@
     ],
     "issues": [
       "zoning_land_use",
-      "housing_development",
-      "environment_energy"
+      "growth_development"
     ]
   }
 ]

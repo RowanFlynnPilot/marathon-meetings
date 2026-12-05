@@ -157,8 +157,8 @@
   "doc_url": null,
   "processed_at": "2026-11-21T17:02:48.915029+00:00",
   "issues": [
-    "budget_taxes",
-    "water_utilities",
-    "staffing_pay"
+    "borrowing_debt",
+    "budgets_spending",
+    "water_utilities"
   ]
 }

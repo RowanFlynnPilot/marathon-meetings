@@ -1,121 +1,120 @@
 {
   "158b12686fb1c1ad040a": {
-    "checked": "2026-12-05T07:55:59+00:00",
+    "checked": "2026-12-05T15:15:35+00:00",
     "date": "2026-12-07",
-    "generations": 1,
-    "hash": "4b2f3d642c14c88c847cfc73798877584e2e6c0f",
+    "generations": 2,
+    "hash": "67e961adb291a08596e3b20703bb7d2791863fcf",
     "name": "Wausau Arts Commission",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-04T13:59:19+00:00",
+      "generated": "2026-12-05T15:15:35+00:00",
       "hearings": [],
-      "issues": [
-        "jobs_economy"
-      ],
+      "issues": [],
       "items": [
         {
           "action": "discussion",
-          "item": "Review commission purpose and possible ordinance changes",
-          "why": "The commission is scheduled to review its purpose under city rules and discuss potential changes to the ordinance that governs it."
+          "item": "Review commission purpose and possible rule changes",
+          "why": "The commission will discuss its role under city code and consider whether to propose changes to the ordinance governing the Arts Commission."
         },
         {
           "action": "discussion",
           "item": "Outside funding and collaboration opportunities",
-          "why": "The commission is scheduled to discuss potential sources of outside funding and ways to collaborate with other organizations."
+          "why": "The commission will discuss potential sources of funding and ways to work with other organizations."
         },
         {
           "action": "discussion",
           "item": "Establish regular meeting time",
-          "why": "The commission is scheduled to decide on a regular meeting schedule going forward."
+          "why": "The commission will decide on a regular schedule for its meetings."
         }
       ],
-      "overview": "The Wausau Arts Commission is scheduled to review its purpose and consider possible changes to city rules governing the commission. The commission will also discuss funding opportunities and establish a regular meeting time.",
+      "overview": "The Wausau Arts Commission will review its purpose and consider changes to the city rules that govern it. The commission will also discuss funding opportunities and decide on a regular meeting time.",
       "publicComment": false
     },
-    "prompt": "4",
+    "prompt": "5",
     "source": "wausau"
   },
   "3aead98e105c3d8b0c7a": {
-    "checked": "2026-12-05T07:55:59+00:00",
+    "checked": "2026-12-05T15:15:35+00:00",
     "date": "2026-12-08",
-    "generations": 1,
-    "hash": "74679dfd6339088ce33107ac29e55fb5760cb4de",
+    "generations": 2,
+    "hash": "79f4a5d1654ee1b580f800015981f41158e6f92a",
     "name": "Board of Public Works Meeting",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-04T13:59:19+00:00",
+      "generated": "2026-12-05T15:15:35+00:00",
       "hearings": [],
       "issues": [
         "water_utilities",
-        "roads_transportation"
+        "buildings_facilities"
       ],
       "items": [
         {
           "action": "vote",
-          "item": "Able Stormwater Lift Station Rehabilitation: Final payment to Earth, Inc.",
-          "why": "The board is being asked to approve the final payment for completed stormwater lift station rehabilitation work."
+          "item": "Able Stormwater Lift Station Rehabilitation final payment",
+          "why": "The board is being asked to approve the final payment to Earth, Inc. for completed stormwater lift station rehabilitation work."
         },
         {
           "action": "vote",
-          "item": "Lead service line replacement: Pay Estimate #36 to Community Infrastructure Partners",
-          "why": "The board is being asked to approve a progress payment for work replacing lead pipes that connect homes to the water main."
+          "item": "Lead service line replacement Pay Estimate #36",
+          "why": "The board is being asked to approve Pay Estimate #36 to Community Infrastructure Partners for ongoing replacement of lead service lines."
         },
         {
           "action": "vote",
-          "item": "Lead service line outreach: Pay Estimate to Community Infrastructure Partners",
-          "why": "The board is being asked to approve payment for outreach grant work completed in October to inform residents about lead pipe replacement."
+          "item": "Lead service line outreach grant program payment",
+          "why": "The board is being asked to approve a pay estimate to Community Infrastructure Partners for outreach grant program work completed in October."
         },
         {
           "action": "vote",
-          "item": "Crocker Street Lift Station Replacement: Change Order #1 by Haas Sons, Inc.",
-          "why": "The board is being asked to approve a change order for the lift station replacement project, which typically adjusts the original contract."
+          "item": "Crocker Street Lift Station Replacement Change Order #1",
+          "why": "The board is being asked to approve Change Order #1 to Haas Sons, Inc. for the Crocker Street Lift Station Replacement project."
         },
         {
           "action": "vote",
-          "item": "2025 Jefferson Parking Ramp Repairs: Pay Estimate #4 and final payment",
-          "why": "The board is being asked to approve a progress payment and final payment to Masonry Restoration, Inc. for parking ramp repairs."
+          "item": "2025 Jefferson Parking Ramp Repairs final payment",
+          "why": "The board is being asked to approve Pay Estimate #4 and final payment to Masonry Restoration, Inc. for parking ramp repairs."
         }
       ],
       "overview": "The Board of Public Works is scheduled to approve final payments and progress payments for several infrastructure projects. These include stormwater and lift station work, lead service line replacement, and parking ramp repairs.",
       "publicComment": false
     },
-    "prompt": "4",
+    "prompt": "5",
     "source": "wausau"
   },
   "3f17973f8a3c3ed07eca": {
-    "checked": "2026-12-04T23:19:07+00:00",
+    "checked": "2026-12-05T15:15:35+00:00",
     "date": "2026-12-08",
-    "generations": 1,
-    "hash": "ffe9da7407c8426a8eeb94b32b8a8366d91668da",
+    "generations": 2,
+    "hash": "761831acfa1a8dac40bf06d88ddae9be9388441e",
     "name": "S.A.F.E.R. Board of Directors",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-04T23:19:07+00:00",
+      "generated": "2026-12-05T15:15:35+00:00",
       "hearings": [],
       "issues": [
-        "public_safety"
+        "public_safety",
+        "budgets_spending"
       ],
       "items": [
         {
           "action": "report",
-          "item": "5 Year Strategic Plan presentation",
-          "why": "Deputy Chief Lang will present SAFER's strategic plan for 2027-2031, which guides the district's priorities, goals, and resource allocation for fire, EMS, rescue, and fire prevention services."
+          "item": "Five-year strategic plan for 2027-2031",
+          "why": "The board will hear a presentation on SAFER's strategic priorities and goals for the next five years, covering staffing, equipment, training, and service delivery."
         },
         {
           "action": "vote",
-          "item": "Bid opening and vote on radio purchase",
-          "why": "The board will open sealed bids for new radios and vote on which vendor to select for the purchase."
+          "item": "Bid opening for radio purchase",
+          "why": "The board will open sealed bids for a radio system purchase and may vote to award a contract to one of the bidders."
         },
         {
           "action": "report",
-          "item": "End of month budget review",
-          "why": "Fire Chief Finke will present November 2026 spending and budget status for board review."
+          "item": "End-of-month budget review",
+          "why": "The board will review November spending and financial reports."
         }
       ],
-      "overview": "The SAFER fire board will review its five-year strategic plan and decide whether to buy new radios. The board also will discuss the monthly budget.",
+      "overview": "The S.A.F.E.R. Board will review a five-year strategic plan and open sealed bids for a radio purchase. Residents interested in emergency services planning or the district's equipment spending can attend.",
       "publicComment": true
     },
-    "prompt": "4",
+    "prompt": "5",
     "source": "weston"
   },
   "58d276d97fe05b2dfa4c": {
@@ -137,49 +136,49 @@
     "source": "mosinee_schools"
   },
   "691af92809fe1c89d5c3": {
-    "checked": "2026-12-04T13:59:19+00:00",
+    "checked": "2026-12-05T15:15:35+00:00",
     "date": "2026-12-08",
-    "generations": 1,
-    "hash": "dd9337a9c9f2b9d1cd15cfa6556ac48557abc30d",
+    "generations": 2,
+    "hash": "3ed7c9596584a133e83a3cf355b8f1d6a8a12ad0",
     "name": "Finance Committee Meeting",
     "preview": {
       "closedSession": true,
-      "generated": "2026-12-04T13:59:19+00:00",
+      "generated": "2026-12-05T15:15:35+00:00",
       "hearings": [],
       "issues": [
-        "budget_taxes"
+        "budgets_spending"
       ],
       "items": [
         {
           "action": "vote",
-          "item": "Authorize January 1, 2027 Insurance Proposals",
-          "why": "The committee is being asked to approve the city's insurance coverage for the coming year."
+          "item": "Authorize January 1, 2027 insurance proposals",
+          "why": "The committee will vote to approve the city's insurance coverage for the new year."
+        },
+        {
+          "action": "vote",
+          "item": "Approve budget change for Athletic Park lift purchase",
+          "why": "The committee will vote to approve spending and a sole source request for an outdoor vertical platform lift at Athletic Park."
+        },
+        {
+          "action": "vote",
+          "item": "Approve property assessment contract with Village of Maine",
+          "why": "The committee will vote to approve a contract for assessment services with the Village of Maine."
         },
         {
           "action": "vote",
           "item": "Approve agreement with Wausau Cemetery Association",
-          "why": "The committee is being asked to approve a contract between the city and the Cemetery Association."
-        },
-        {
-          "action": "vote",
-          "item": "Approve budget modification for Athletic Park lift",
-          "why": "The committee is being asked to approve a budget change and sole source request to buy an outdoor vertical platform lift for Athletic Park."
-        },
-        {
-          "action": "vote",
-          "item": "Approve contract for property assessment services",
-          "why": "The committee is being asked to approve a contract with the Village of Maine for assessing real property in Wausau."
+          "why": "The committee will vote to approve an agreement between the city and the Wausau Cemetery Association."
         },
         {
           "action": "report",
-          "item": "ARPA Spending Update",
-          "why": "City staff will update the committee on how the city is spending federal pandemic relief funds."
+          "item": "ARPA spending update",
+          "why": "The committee will receive a discussion update on how the city is spending federal pandemic relief funds."
         }
       ],
-      "overview": "The Finance Committee is scheduled to decide on insurance proposals, a cemetery agreement, and equipment purchases for Athletic Park. The committee will also discuss federal pandemic relief spending and hold a closed session about a property assessment contract.",
+      "overview": "The Finance Committee is scheduled to approve insurance proposals for 2027, a budget change for an athletic facility lift, and a contract with the Village of Maine for property assessment services.",
       "publicComment": true
     },
-    "prompt": "4",
+    "prompt": "5",
     "source": "wausau"
   },
   "6de66db983eb14bf5ba3": {
@@ -229,66 +228,60 @@
     "source": "wausau"
   },
   "c2d7d5f70a51023c78b9": {
-    "checked": "2026-12-05T07:55:59+00:00",
+    "checked": "2026-12-05T15:15:35+00:00",
     "date": "2026-12-07",
-    "generations": 1,
-    "hash": "e175b768c730a6fd3f86ecffeeeba49baca95d63",
+    "generations": 2,
+    "hash": "bc46943c358c21befca863999c50202d744b9226",
     "name": "Community Life & Public Safety Committee",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-04T13:59:19+00:00",
+      "generated": "2026-12-05T15:15:35+00:00",
       "hearings": [],
       "issues": [
-        "public_safety",
-        "jobs_economy"
+        "public_safety"
       ],
       "items": [
         {
           "action": "vote",
           "item": "Beer and liquor license for SEH III WI – 14 LLC at 4005 Westview Boulevard",
-          "why": "The committee will vote on whether to recommend approval of a Class A beer and Class A liquor license for this applicant."
+          "why": "The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business."
         },
         {
           "action": "vote",
           "item": "Beer and liquor license for SEH III WI – 24 LLC at 6606 County Road J",
-          "why": "The committee will vote on whether to recommend approval of a Class A beer and Class A liquor license for this applicant."
+          "why": "The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business."
         },
         {
           "action": "discussion",
-          "item": "No parking regulations for south end of Richflex Street",
-          "why": "The committee will discuss and vote on parking rules for this location."
+          "item": "No Parking regulations for south end of Richflex Street",
+          "why": "The committee will discuss and vote on new parking rules for this street location."
         },
         {
           "action": "report",
-          "item": "Code Enforcement monthly update",
-          "why": "Staff will report on 51 open code enforcement cases and progress made in November."
+          "item": "Code Enforcement Update",
+          "why": "Staff will report on 51 open code enforcement cases, including progress on violations and compliance efforts."
         },
         {
           "action": "report",
-          "item": "Fire and EMS department report",
-          "why": "The Fire Chief will update the committee on department operations and staffing."
-        },
-        {
-          "action": "report",
-          "item": "Police department monthly report",
-          "why": "Mountain Bay Metro Police will report on crimes, calls for service, and enforcement actions in October."
+          "item": "Fire/EMS and Police Department reports",
+          "why": "Department heads will provide monthly updates on calls, activities, and operations."
         }
       ],
-      "overview": "The committee will decide whether to approve two new beer and liquor licenses for businesses in Weston. It will also discuss parking rules for Richflex Street.",
+      "overview": "The committee will decide whether to approve two new beer and liquor licenses for businesses in Weston. It will also discuss new parking rules for Richflex Street.",
       "publicComment": true
     },
-    "prompt": "4",
+    "prompt": "5",
     "source": "weston"
   },
   "cfffc878ec13aac024ff": {
-    "checked": "2026-12-05T07:55:59+00:00",
+    "checked": "2026-12-05T15:15:35+00:00",
     "date": "2026-12-07",
-    "generations": 1,
-    "hash": "54500ad8c8d710dce84fde6127a186a84bb14850",
+    "generations": 2,
+    "hash": "65c1e32544ef2eadce644202e8ccd3b3051d6a20",
     "name": "Parks & Recreation Committee Meeting",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-04T13:59:19+00:00",
+      "generated": "2026-12-05T15:15:35+00:00",
       "hearings": [],
       "issues": [
         "parks_recreation"
@@ -296,135 +289,195 @@
       "items": [
         {
           "action": "vote",
-          "item": "Accept donation of accessible kayak launch at Gilbert Park",
-          "why": "The committee will vote on whether to accept a donated kayak launch that will be installed at Gilbert Park to improve accessibility."
+          "item": "Accept donation of accessible kayak launch for Gilbert Park",
+          "why": "The committee will vote on whether to accept a donated kayak launch that will be installed at Gilbert Park."
         },
         {
           "action": "vote",
-          "item": "Park rules changes: animals, weapons, vehicles, conduct, athletics",
-          "why": "The committee will vote on an ordinance that updates city park rules covering loose animals, arrows and stones, vehicle use, pickup and drop areas, personal conduct, property damage, and athletic activities."
+          "item": "Amend city park rules on animals, weapons, vehicles and conduct",
+          "why": "The committee will vote on an ordinance that changes park rules in eight sections covering animals at large, throwing objects, vehicle use, pickup areas, personal conduct, property damage, animals and athletics."
         },
         {
           "action": "report",
-          "item": "Park updates and gravel cycling assessment",
-          "why": "Staff will provide updates on the 400 Block, Pleasant View, Sylvan Hill, playgrounds, Sawmill Timbers, Silver Star Award, and seasonal maintenance. The committee will also discuss a gravel cycling assessment article from Visit Wausau."
-        }
-      ],
-      "overview": "The Parks & Recreation Committee will decide whether to accept a donated accessible kayak launch for Gilbert Park. The committee will also vote on rule changes for city parks covering animals, weapons, vehicles, conduct, and athletics.",
-      "publicComment": true
-    },
-    "prompt": "4",
-    "source": "wausau"
-  },
-  "d78892cece5e0fb3dad8": {
-    "checked": "2026-12-04T13:59:19+00:00",
-    "date": "2026-12-07",
-    "generations": 1,
-    "hash": "083a80624716e3f575bedfeb9a726d476c4597c4",
-    "name": "Executive Committee Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-04T13:59:19+00:00",
-      "hearings": [],
-      "issues": [
-        "budget_taxes"
-      ],
-      "items": [
-        {
-          "action": "report",
-          "item": "Reintroduction of proposal passed October 13, 2026",
-          "why": "The committee will hear a presentation on a proposal that was previously approved by resolution."
+          "item": "Park updates on multiple city parks and projects",
+          "why": "The committee will hear updates on work at the 400 Block, Pleasant View, Sylvan Hill and playground areas, plus Sawmill Timbers, Silver Star Award and seasonal maintenance."
         },
         {
           "action": "discussion",
-          "item": "Development and structure of city audit",
-          "why": "The committee will discuss and vote on the scope of an audit, how it will be structured, the request for proposals process, and the timeline for implementation."
+          "item": "Visit Wausau gravel cycling assessment article",
+          "why": "The committee will hear about a gravel cycling assessment article from Visit Wausau."
         }
       ],
-      "overview": "The Executive Committee is scheduled to discuss and vote on the scope, structure, and timeline for a city audit. Residents can comment on agenda items at the start of the meeting.",
+      "overview": "The Parks & Recreation Committee will decide whether to accept a donated accessible kayak launch for Gilbert Park. The committee will also vote on rule changes for city parks covering animals, weapons, vehicles, conduct and athletics.",
       "publicComment": true
     },
-    "prompt": "4",
+    "prompt": "5",
+    "source": "wausau"
+  },
+  "d78892cece5e0fb3dad8": {
+    "checked": "2026-12-05T15:15:35+00:00",
+    "date": "2026-12-07",
+    "generations": 2,
+    "hash": "35ce061d4a4972864959c15b38d75ce3b55e4781",
+    "name": "Executive Committee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-05T15:15:35+00:00",
+      "hearings": [],
+      "issues": [
+        "budgets_spending"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Election of a Vice Chair",
+          "why": "The committee will vote to elect one of its members as vice chair."
+        },
+        {
+          "action": "discussion",
+          "item": "City audit scope, structure, and request for proposals",
+          "why": "The committee will discuss and decide on how to design the audit, what it will cover, how to request proposals from audit firms, and when to complete it."
+        },
+        {
+          "action": "report",
+          "item": "Reintroduction of proposal passed October 13, 2026",
+          "why": "The committee will hear a presentation on a proposal it previously passed by resolution."
+        }
+      ],
+      "overview": "The Executive Committee will elect a new vice chair and discuss plans for an upcoming city audit, including its scope, structure, and timeline.",
+      "publicComment": true
+    },
+    "prompt": "5",
     "source": "wausau"
   },
   "d817efe7bb4f36cfd03c": {
-    "checked": "2026-12-05T07:55:59+00:00",
+    "checked": "2026-12-05T15:15:35+00:00",
     "date": "2026-12-09",
-    "generations": 1,
-    "hash": "89f9974cdccd9e832b8cf13a4205b4f624f01701",
+    "generations": 2,
+    "hash": "da4cf3da97aa4a5b71b103ef417584c95f87b598",
     "name": "Building Advisory Board",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-04T13:59:19+00:00",
+      "generated": "2026-12-05T15:15:35+00:00",
       "hearings": [
-        "Appeal for 960-square-foot detached garage at 3727 N 14th St"
+        "Appeal for detached garage at 3727 N 14th Street"
       ],
       "issues": [
         "zoning_land_use"
       ],
       "items": [
         {
-          "action": "hearing",
-          "item": "Appeal for detached garage at 3727 N 14th St",
-          "why": "Gary and Tonia Dziak are seeking approval to build a 960-square-foot detached garage. This would bring their total garage space to more than 1,800 square feet. The board will hear the appeal and decide whether to approve it."
+          "action": "vote",
+          "item": "Appeal for detached garage at 3727 N 14th Street",
+          "why": "Owners Gary and Tonia Dziak are seeking board approval to build a 960-square-foot detached garage, increasing total garage space on the property to more than 1,800 square feet."
         }
       ],
-      "overview": "The Building Advisory Board will hold a public hearing on a request to build a 960-square-foot detached garage at 3727 N 14th St, which would bring total garage space to more than 1,800 square feet. The board may vote to approve or deny the appeal.",
+      "overview": "The Building Advisory Board will hold a public hearing on a request to build a 960-square-foot detached garage at 3727 N 14th Street. The board is scheduled to decide whether to approve this addition, which would bring the total garage space on the property to more than 1,800 square feet.",
       "publicComment": true
     },
-    "prompt": "4",
+    "prompt": "5",
     "source": "wausau"
   },
-  "fcf581f151d40f6d7e78": {
-    "checked": "2026-12-04T13:59:19+00:00",
-    "date": "2026-12-08",
+  "fa742bb390d4608a3685": {
+    "checked": "2026-12-05T15:15:35+00:00",
+    "date": "2026-12-10",
     "generations": 1,
-    "hash": "238a5a871066c041adc5ce0ed2a75668830b7765",
-    "name": "Common Council Meeting",
+    "hash": "ab1b8ddef6ba0e3cb6377f5855091e21906191c8",
+    "name": "Infrastructure & Facilities Committee Meeting",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-04T13:59:19+00:00",
-      "hearings": [],
+      "generated": "2026-12-05T15:15:35+00:00",
+      "hearings": [
+        "Vacate portion of right of way near 15 Fulton Street"
+      ],
       "issues": [
-        "zoning_land_use",
-        "budget_taxes"
+        "roads_transportation",
+        "zoning_land_use"
       ],
       "items": [
         {
           "action": "vote",
-          "item": "Rezoning 317 East Kent Street to Heavy Industrial",
-          "why": "The Plan Commission is asking the council to vote to rezone this property from Urban Mixed-Use to Heavy Industrial zoning."
+          "item": "Vacate portion of right of way near 15 Fulton Street",
+          "why": "The committee will hear public comment and vote on whether to vacate a portion of public right of way near this address."
         },
         {
           "action": "vote",
-          "item": "Reconsideration of 2026 Wausau Water Works tax rate",
-          "why": "The Finance Committee is asking the council to reconsider its decision on the property tax equivalent for Wausau Water Works."
+          "item": "State Municipal Agreement Project ID 6999-18-15/85, South 17th Avenue",
+          "why": "The committee will discuss and vote on a state municipal agreement project covering South 17th Avenue from Pardee Street to Stewart Avenue."
         },
         {
           "action": "vote",
-          "item": "Purchase of outdoor vertical platform lift for Athletic Park",
-          "why": "The Finance Committee is asking the council to vote to approve a 2026 budget change to buy an outdoor vertical platform lift for Athletic Park."
+          "item": "Easement and Access Agreement with Wausau Cemetery Association",
+          "why": "The committee will vote on approving a First Amendment and Restatement of Easement and Access Agreement with Wausau Cemetery Association."
+        },
+        {
+          "action": "discussion",
+          "item": "Vacant city properties disposition and policy",
+          "why": "The committee will discuss how the city should handle vacant properties it owns and what policies should guide those decisions."
+        },
+        {
+          "action": "discussion",
+          "item": "E-bike issue",
+          "why": "The committee will discuss e-bike issues, though the agenda does not specify what aspect will be covered."
+        }
+      ],
+      "overview": "The Infrastructure & Facilities Committee will hold a public hearing and vote on vacating a portion of right of way near 15 Fulton Street. The committee will also discuss city policy on vacant properties and e-bike issues.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
+  },
+  "fcf581f151d40f6d7e78": {
+    "checked": "2026-12-05T15:15:35+00:00",
+    "date": "2026-12-08",
+    "generations": 2,
+    "hash": "7b258e6cee7d0bb76bd552a2f006424384c56906",
+    "name": "Common Council Meeting",
+    "preview": {
+      "closedSession": true,
+      "generated": "2026-12-05T15:15:35+00:00",
+      "hearings": [],
+      "issues": [
+        "taxes_fees",
+        "zoning_land_use",
+        "budgets_spending"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Reconsideration of 2026 water tax rate for Wausau Water Works",
+          "why": "The council will reconsider its previous decision on the property tax equivalent rate for the city's water utility."
+        },
+        {
+          "action": "vote",
+          "item": "Rezoning 317 East Kent Street to heavy industrial",
+          "why": "The council will vote on changing the zoning at this address from Urban Mixed-Use to Heavy Industrial."
         },
         {
           "action": "vote",
           "item": "Agreement with Wausau Cemetery Association",
-          "why": "The Finance Committee is asking the council to vote to approve an agreement between the city and the Wausau Cemetery Association."
+          "why": "The council will vote to approve a new agreement between the city and the Wausau Cemetery Association."
+        },
+        {
+          "action": "vote",
+          "item": "Purchase of outdoor vertical platform lift for Athletic Park",
+          "why": "The council will vote to approve a 2026 budget change to buy an outdoor vertical platform lift."
+        },
+        {
+          "action": "vote",
+          "item": "January 1, 2027 insurance proposals",
+          "why": "The council will vote to authorize insurance proposals effective January 1, 2027."
         },
         {
           "action": "vote",
           "item": "Assessment services contract with Village of Maine",
-          "why": "The Finance Committee is asking the council to vote to approve a contract to provide real property assessment services to the Village of Maine for 2027-2031."
-        },
-        {
-          "action": "vote",
-          "item": "Multiple routine approvals on consent agenda",
-          "why": "The council will vote as a group on seven items including summer hours, emergency management services, animal impoundment services, licenses, and equipment purchases."
+          "why": "The council will vote to approve a contract with the Village of Maine for assessment services through 2031."
         }
       ],
-      "overview": "The Common Council is scheduled to vote on rezoning a property on East Kent Street from urban mixed-use to heavy industrial. The council will also reconsider the water utility tax rate for 2026.",
+      "overview": "The Wausau Common Council will reconsider the 2026 water utility tax rate and vote on rezoning a property on East Kent Street from mixed-use to heavy industrial.",
       "publicComment": true
     },
-    "prompt": "4",
+    "prompt": "5",
     "source": "wausau"
   }
 }

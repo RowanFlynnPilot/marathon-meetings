@@ -154,8 +154,8 @@
     }
   ],
   "issues": [
-    "buildings_facilities",
+    "budgets_spending",
     "parks_recreation",
-    "water_utilities"
+    "roads_transportation"
   ]
 }

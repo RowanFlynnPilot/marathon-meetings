@@ -131,8 +131,7 @@
   "doc_url": null,
   "processed_at": "2026-10-08T06:02:45.243858+00:00",
   "issues": [
-    "housing_development",
-    "zoning_land_use",
-    "jobs_economy"
+    "growth_development",
+    "zoning_land_use"
   ]
 }

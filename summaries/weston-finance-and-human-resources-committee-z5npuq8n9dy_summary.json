@@ -207,8 +207,8 @@
   "doc_url": null,
   "processed_at": "2026-07-24T02:27:09.444742+00:00",
   "issues": [
-    "budget_taxes",
     "staffing_pay",
+    "budgets_spending",
     "government_elections"
   ]
 }

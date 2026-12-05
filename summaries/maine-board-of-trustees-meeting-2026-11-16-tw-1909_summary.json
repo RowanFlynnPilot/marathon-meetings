@@ -67,8 +67,8 @@
   "doc_url": "https://villageofmaine.org/?post_type=twd_repository&p=1909",
   "processed_at": "2026-11-21T08:33:10.110864+00:00",
   "issues": [
-    "budget_taxes",
-    "public_safety",
-    "staffing_pay"
+    "budgets_spending",
+    "taxes_fees",
+    "public_safety"
   ]
 }

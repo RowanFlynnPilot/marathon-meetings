@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "id": "a_fa742bb390d4608a3685",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Infrastructure & Facilities Committee Meeting",
+      "date": "2026-12-10",
+      "time": "5:00 PM",
+      "issues": [
+        "roads_transportation",
+        "zoning_land_use"
+      ],
+      "text": "The Infrastructure & Facilities Committee will hold a public hearing and vote on vacating a portion of right of way near 15 Fulton Street. The committee will also discuss city policy on vacant properties and e-bike issues.",
+      "items": [
+        {
+          "item": "Vacate portion of right of way near 15 Fulton Street",
+          "action": "vote"
+        },
+        {
+          "item": "State Municipal Agreement Project ID 6999-18-15/85, South 17th Avenue",
+          "action": "vote"
+        },
+        {
+          "item": "Easement and Access Agreement with Wausau Cemetery Association",
+          "action": "vote"
+        },
+        {
+          "item": "Vacant city properties disposition and policy",
+          "action": "discussion"
+        },
+        {
+          "item": "E-bike issue",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [
+        "Vacate portion of right of way near 15 Fulton Street"
+      ],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/2446/overview",
+      "first_seen": "2026-12-05T15:24:39+00:00"
+    },
+    {
       "id": "a_3f17973f8a3c3ed07eca",
       "kind": "agenda",
       "source": "weston",
@@ -65,8 +107,7 @@
       "date": "2026-12-08",
       "time": "6:30 PM",
       "issues": [
-        "zoning_land_use",
-        "budget_taxes"
+        "zoning_land_use"
       ],
       "text": "The Common Council is scheduled to vote on rezoning a property on East Kent Street from urban mixed-use to heavy industrial. The council will also reconsider the water utility tax rate for 2026.",
       "items": [
@@ -108,9 +149,7 @@
       "meeting": "Finance Committee Meeting",
       "date": "2026-12-08",
       "time": "5:15 PM",
-      "issues": [
-        "budget_taxes"
-      ],
+      "issues": [],
       "text": "The Finance Committee is scheduled to decide on insurance proposals, a cemetery agreement, and equipment purchases for Athletic Park. The committee will also discuss federal pandemic relief spending and hold a closed session about a property assessment contract.",
       "items": [
         {
@@ -187,9 +226,7 @@
       "meeting": "Executive Committee Meeting",
       "date": "2026-12-07",
       "time": "5:30 PM",
-      "issues": [
-        "budget_taxes"
-      ],
+      "issues": [],
       "text": "The Executive Committee is scheduled to discuss and vote on the scope, structure, and timeline for a city audit. Residents can comment on agenda items at the start of the meeting.",
       "items": [
         {
@@ -246,8 +283,7 @@
       "date": "2026-12-07",
       "time": "6:00 PM",
       "issues": [
-        "public_safety",
-        "jobs_economy"
+        "public_safety"
       ],
       "text": "The committee will decide whether to approve two new beer and liquor licenses for businesses in Weston. It will also discuss parking rules for Richflex Street.",
       "items": [
@@ -289,9 +325,7 @@
       "meeting": "Wausau Arts Commission",
       "date": "2026-12-07",
       "time": "4:00 PM",
-      "issues": [
-        "jobs_economy"
-      ],
+      "issues": [],
       "text": "The Wausau Arts Commission is scheduled to review its purpose and consider possible changes to city rules governing the commission. The commission will also discuss funding opportunities and establish a regular meeting time.",
       "items": [
         {
@@ -321,9 +355,9 @@
       "date": "2026-12-03",
       "time": "",
       "issues": [
-        "government_elections",
+        "roads_transportation",
         "public_safety",
-        "roads_transportation"
+        "environment_energy"
       ],
       "text": "The Marathon County Infrastructure Committee met on December 3, 2026 and took action on several items. The committee voted to send proposed changes to Chapter 23 of county ordinances — the rules covering Central Wisconsin Airport — to the full county board for approval. A draft road-use ordinance related to the Hub City wind farm project was forwarded to the executive committee for further review.",
       "contested": [
@@ -344,8 +378,9 @@
       "date": "2026-12-03",
       "time": "",
       "issues": [
+        "roads_transportation",
         "health_human_services",
-        "jobs_economy"
+        "growth_development"
       ],
       "text": "The Marathon County Extension, Education and Economic Development Committee met on Thursday, December 3, 2026, and heard two presentations. The main discussion centered on the THEE (Transportation, Housing, and Employment) Program run by Open Door and the Hmong American Center, which has helped 98 people access employment since launching September 1.",
       "contested": [],
@@ -362,8 +397,8 @@
       "time": "",
       "issues": [
         "health_human_services",
-        "water_utilities",
-        "budget_taxes"
+        "public_safety",
+        "water_utilities"
       ],
       "text": "The Marathon County Health and Human Services Committee met on Wednesday, December 2, 2026 and approved two grant applications. The committee backed a state innovation grant application for North Central Healthcare and the Sheriff's Office to formalize pharmacy services at the Marathon County Jail at a lower cost than before.",
       "contested": [],
@@ -379,9 +414,9 @@
       "date": "2026-12-02",
       "time": "",
       "issues": [
-        "parks_recreation",
         "roads_transportation",
-        "jobs_economy"
+        "parks_recreation",
+        "growth_development"
       ],
       "text": "The Wausau City Council held a Youth Workshop as a committee of the whole on Wednesday, December 2, 2026, bringing together eight alders and roughly a dozen high school students from Wausau East and Wausau West for structured small-group conversations and open discussion.",
       "contested": [],
@@ -397,8 +432,8 @@
       "date": "2026-12-01",
       "time": "",
       "issues": [
-        "housing_development",
-        "jobs_economy"
+        "growth_development",
+        "zoning_land_use"
       ],
       "text": "The Wausau Economic Development Committee met December 1, 2026 and approved two items. Members voted to accept free EPA technical assistance to study redevelopment options for the former industrial site at 1300 Cleveland Avenue, adding roughly six months to the planning timeline.",
       "contested": [],
@@ -415,8 +450,8 @@
       "time": "",
       "issues": [
         "zoning_land_use",
-        "environment_energy",
-        "parks_recreation"
+        "parks_recreation",
+        "environment_energy"
       ],
       "text": "The Marathon County Environmental Resources Committee met on Tuesday, December 1, 2026 and approved four rezoning petitions, all of which now go to the full County Board. The committee also approved updates to county forest and park ordinances, including new rules against target shooting with firearms in county forests and new language on encroachments onto county land.",
       "contested": [],
@@ -433,7 +468,8 @@
       "time": "",
       "issues": [
         "water_utilities",
-        "budget_taxes"
+        "budgets_spending",
+        "borrowing_debt"
       ],
       "text": "The Wausau Water Works commission met on Tuesday, December 1, 2026 and tackled several pressing water utility issues. The commission voted to recommend that the city council use PFAS lawsuit settlement funds — about $5 million received so far — to pay for capital water projects, frontloading spending into the coming year.",
       "contested": [],
@@ -449,8 +485,8 @@
       "date": "2026-12-01",
       "time": "",
       "issues": [
-        "water_utilities",
         "roads_transportation",
+        "water_utilities",
         "buildings_facilities"
       ],
       "text": "The Wausau Board of Public Works met on Tuesday, December 1, 2026 and approved several contractor payments and a demolition contract. The board awarded a $150,000 contract to WS Trucking and Construction LLC to tear down the former MBX site at 207 North 1st Avenue.",
@@ -468,7 +504,6 @@
       "time": "",
       "issues": [
         "environment_energy",
-        "zoning_land_use",
         "roads_transportation"
       ],
       "text": "The Marathon County Board Executive Committee held a special meeting on Monday, November 30, 2026 to hear from outside groups about how to respond to Alliant Energy's proposed Hub City Wind project. Farmland First president Tom Wilcox and chapter leader Tren Spindler urged the county to intervene at the Public Service Commission, the state body that approves large energy projects, before a short filing window…",
@@ -506,7 +541,6 @@
       "date": "2026-12-02",
       "time": "4:30 PM",
       "issues": [
-        "housing_development",
         "government_elections"
       ],
       "text": "The Historic Preservation Commission will discuss how to enforce maintenance rules for historic properties and consider new signs for historic districts. The commission will also vote on creating a website to inform residents about historic preservation.",
@@ -541,9 +575,7 @@
       "meeting": "Youth Workshop",
       "date": "2026-12-02",
       "time": "6:00 PM",
-      "issues": [
-        "jobs_economy"
-      ],
+      "issues": [],
       "text": "The Wausau Common Council is scheduled to hold a workshop with student representatives to discuss why young people leave, return to, or stay in Wausau. The council will discuss and may act on student and group priorities that come out of the workshop.",
       "items": [
         {
@@ -568,10 +600,7 @@
       "meeting": "Economic Development Committee Meeting",
       "date": "2026-12-01",
       "time": "5:15 PM",
-      "issues": [
-        "jobs_economy",
-        "housing_development"
-      ],
+      "issues": [],
       "text": "The Economic Development Committee is scheduled to approve federal technical assistance for a brownfield redevelopment project at 1300 Cleveland Avenue. The committee will also hear an update on infill housing development at 1019 West Bridge Street.",
       "items": [
         {
@@ -597,9 +626,9 @@
       "date": "2026-11-24",
       "time": "",
       "issues": [
+        "taxes_fees",
         "water_utilities",
-        "zoning_land_use",
-        "government_elections"
+        "zoning_land_use"
       ],
       "text": "The Wausau City Council met on Tuesday, November 24, 2026, and took action on a range of items. The council defeated a resolution to set the 2026 payment-in-lieu-of-taxes (a tax charged to the city water utility in place of property taxes) at a reduced rate of $1.59 million, meaning the full calculated amount of nearly $2 million will now apply to the utility.",
       "contested": [
@@ -636,9 +665,9 @@
       "date": "2026-11-24",
       "time": "",
       "issues": [
-        "budget_taxes",
+        "budgets_spending",
         "parks_recreation",
-        "buildings_facilities"
+        "public_safety"
       ],
       "text": "The Wausau City Council Finance Committee met on Tuesday, November 24, 2026 and approved several contracts and service agreements. A new outdoor lift for Athletic Park was sent back for more quotes before a final vote. A cemetery maintenance agreement was also sent back to staff for corrections before a December vote.",
       "contested": [],
@@ -693,7 +722,8 @@
       "date": "2026-11-24",
       "time": "",
       "issues": [
-        "water_utilities"
+        "water_utilities",
+        "environment_energy"
       ],
       "text": "The Wausau City Council returned from closed session on Tuesday, November 24, 2026, to vote on settling contamination claims tied to city water wells. The council approved the settlements 10-0 and authorized Mayor Doug Diny to sign the necessary documents. An alderperson reminded the public about a December 2 Committee of the Whole meeting on retaining young people in Wausau. The meeting then adjourned.",
       "contested": [],
@@ -709,7 +739,8 @@
       "date": "2026-11-23",
       "time": "",
       "issues": [
-        "parks_recreation"
+        "parks_recreation",
+        "budgets_spending"
       ],
       "text": "The Weston Parks Committee met on Monday, November 23, 2026 and voted to set the concession stand as the next fundraising goal for Kennedy Park's Friends group. The committee reviewed end-of-season survey results from the Kennedy Park farmers market, finding mostly positive feedback with parking and traffic flow as the top complaints.",
       "contested": [],
@@ -726,7 +757,7 @@
       "time": "",
       "issues": [
         "schools_learning",
-        "budget_taxes",
+        "budgets_spending",
         "buildings_facilities"
       ],
       "text": "The DC Everest School Board met on Wednesday, November 18, 2026, and approved several policy readings, a budget calendar, and new course proposals. Board member Larry Schaefer raised concerns about a student grade eligibility rule in Policy 2430, arguing students with an F grade should not be allowed to compete in extracurriculars. The board then approved the policy anyway on a voice vote.",
@@ -838,7 +869,6 @@
       "date": "2026-11-24",
       "time": "5:15 PM",
       "issues": [
-        "budget_taxes",
         "public_safety",
         "parks_recreation"
       ],
@@ -875,7 +905,6 @@
       "date": "2026-11-24",
       "time": "6:30 PM",
       "issues": [
-        "budget_taxes",
         "staffing_pay",
         "roads_transportation"
       ],
@@ -919,10 +948,7 @@
       "meeting": "Community Development Authority Board Meeting",
       "date": "2026-11-24",
       "time": "12:00 PM",
-      "issues": [
-        "housing_development",
-        "budget_taxes"
-      ],
+      "issues": [],
       "text": "The Community Development Authority is scheduled to vote on seven budgets for housing programs and facilities. The board will also consider reshaping its public housing scattered sites program and approve repair bids for Riverview Towers.",
       "items": [
         {
@@ -965,8 +991,8 @@
       "time": "",
       "issues": [
         "roads_transportation",
-        "buildings_facilities",
-        "budget_taxes"
+        "budgets_spending",
+        "buildings_facilities"
       ],
       "text": "The Wausau Transit Commission met on November 19, 2026, and unanimously approved four action items: issuing an RFP for new cash-only fare boxes, authorizing bids for replacement of exterior doors at the Metro Ride facility, authorizing bids for ceiling replacement at the facility, and aligning Metro Ride's procurement policy with the City of Wausau's.",
       "contested": [],
@@ -999,8 +1025,8 @@
       "date": "2026-11-17",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "housing_development",
+        "budgets_spending",
+        "growth_development",
         "staffing_pay"
       ],
       "text": "The Village of Kronenwetter's Administrative Policy Committee held its November 17, 2026 meeting, approving several budget-related recommendations including a $5,000 park grant match, a multi-item 2026 budget amendment, and health insurance renewals for two employee groups.",
@@ -1016,9 +1042,7 @@
       "meeting": "Board of Public Works Meeting",
       "date": "2026-11-17",
       "time": "",
-      "issues": [
-        "budget_taxes"
-      ],
+      "issues": [],
       "text": "The Wausau Board of Public Works held a brief meeting in which two claims were acted upon: one approved and one denied. The meeting concluded quickly with no extended discussion or public comment.",
       "contested": [],
       "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/d4d1DWUqlLs/",
@@ -1034,7 +1058,7 @@
       "time": "",
       "issues": [
         "zoning_land_use",
-        "housing_development"
+        "growth_development"
       ],
       "text": "The Wausau Plan Commission held its November 17, 2026 meeting, addressing a contested rezoning request for 317 East Kent Street and reviewing the housing chapter of the city's updated comprehensive plan. The rezoning request from urban mixed-use to heavy industrial failed on a 2-2 tie vote and will advance to the full City Council for a decision at its December 8 meeting.",
       "contested": [
@@ -1055,7 +1079,7 @@
       "date": "2026-11-17",
       "time": "",
       "issues": [
-        "housing_development",
+        "growth_development",
         "roads_transportation",
         "buildings_facilities"
       ],
@@ -1074,8 +1098,7 @@
       "time": "",
       "issues": [
         "environment_energy",
-        "budget_taxes",
-        "government_elections"
+        "borrowing_debt"
       ],
       "text": "The Marathon County Board held a special meeting focused on the Hub City Wind Project's proposed Joint Development Agreement (JDA) from Alliant Energy and a separate issue involving Bug Tussle's failure to make required bond payments.",
       "contested": [],
@@ -1091,8 +1114,9 @@
       "date": "2026-11-16",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "water_utilities"
+        "budgets_spending",
+        "water_utilities",
+        "taxes_fees"
       ],
       "text": "The Village of Weston Finance and HR Committee met on November 16 and took action on accounts receivable write-offs and 2026 budget amendments, both of which were approved unanimously for forwarding to the village board. The committee deadlocked 3-3 on a motion to recommend Option G for sanitary sewer rate increases, with the item deferred to the December 21 meeting for updated financial figures.",
       "contested": [
@@ -1113,7 +1137,7 @@
       "date": "2026-11-16",
       "time": "",
       "issues": [
-        "housing_development",
+        "growth_development",
         "zoning_land_use",
         "water_utilities"
       ],
@@ -1131,8 +1155,8 @@
       "date": "2026-11-16",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "public_safety",
+        "budgets_spending",
+        "borrowing_debt",
         "parks_recreation"
       ],
       "text": "The Village of Weston Board of Trustees held its regular meeting on Monday, November 16, 2026, highlighted by a contentious 4-3 vote to adopt the 2027 operating budget and an equally divided 4-3 vote on the debt service and capital funds budgets, with the three newer trustees (Beck, Clark, and Olson) voting against both over concerns about excessive borrowing and spending of TIF district closure funds.",
@@ -1186,7 +1210,7 @@
       "issues": [
         "roads_transportation",
         "zoning_land_use",
-        "buildings_facilities"
+        "water_utilities"
       ],
       "text": "The Wausau City Council Infrastructure and Facilities Committee met and approved several items related to the South 11th Avenue reconstruction project affecting Kolbe and Kolbe Millwork, including handicap parking additions and multiple driveway variances.",
       "contested": [],
@@ -1218,7 +1242,7 @@
       "date": "2026-11-11",
       "time": "",
       "issues": [
-        "budget_taxes",
+        "borrowing_debt",
         "environment_energy",
         "roads_transportation"
       ],
@@ -1236,9 +1260,9 @@
       "date": "2026-11-10",
       "time": "",
       "issues": [
-        "budget_taxes",
+        "budgets_spending",
         "public_safety",
-        "water_utilities"
+        "staffing_pay"
       ],
       "text": "The Wausau Joint Finance and Human Resources Committee met on November 10, 2026, addressing a range of items including a 3% salary scale increase for general employees, a contentious sole-source purchase of Zoll cardiac monitors and ventilators for the fire department, lead service line funding amendments, and year-end budget modifications.",
       "contested": [
@@ -1269,7 +1293,7 @@
       "issues": [
         "roads_transportation",
         "public_safety",
-        "buildings_facilities"
+        "parks_recreation"
       ],
       "text": "The Wausau Board of Public Works met on November 10th, 2026, approving a series of project awards and pay estimates totaling over $1.6 million across active city construction and infrastructure projects. Key actions included awarding a trail connector project to PGA, Inc. for approximately $967,000 and approving a public safety roof replacement contract.",
       "contested": [],
@@ -1285,9 +1309,9 @@
       "date": "2026-11-10",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "public_safety",
-        "government_elections"
+        "budgets_spending",
+        "borrowing_debt",
+        "public_safety"
       ],
       "text": "The Wausau City Council held its regular meeting on Tuesday, November 10, 2026, taking up proclamations for Homelessness Awareness Month, Hmong New Year, and Veterans Day, then approving the 2027 City of Wausau budget on a 7-4 vote after rejecting an amendment to use reserves to achieve net-zero new borrowing.",
       "contested": [
@@ -1316,9 +1340,9 @@
       "date": "2026-11-10",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "public_safety",
-        "government_elections"
+        "budgets_spending",
+        "taxes_fees",
+        "public_safety"
       ],
       "text": "The Marathon County Board of Supervisors held its annual budget meeting on November 10, 2026, to adopt the 2027 budget and property tax levy. After debating four amendments — including a failed $1.75 million levy reduction, a passed Flock camera funding reallocation, a passed $250,000 legal fund for wind farm and broadband litigation, and a passed pathologist fee schedule update — the board approved the amended 2027…",
       "contested": [
@@ -1344,7 +1368,7 @@
       "time": "",
       "issues": [
         "public_safety",
-        "budget_taxes",
+        "budgets_spending",
         "government_elections"
       ],
       "text": "The Marathon County Public Safety Committee held its November 2026 meeting focused heavily on the Sheriff's Office's Flock automatic license plate reader (ALPR) program, with significant public input and committee debate over data privacy, oversight, and whether to defund the cameras. The committee also received presentations on the Sheriff's Office drone program and a 2027 budget overview.",
@@ -1377,9 +1401,9 @@
       "date": "2026-11-09",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "staffing_pay",
-        "water_utilities"
+        "budgets_spending",
+        "taxes_fees",
+        "staffing_pay"
       ],
       "text": "The Village of Kronenwetter Board held its November 9, 2026 meeting primarily to adopt the 2027 operating budget, including all three budget resolutions covering the general fund, all other funds, and the capital improvements program. The board also formally appointed Connie Nowak as village clerk and renewed its legal services agreement with Wolfram, Gamoke and Hutchinson.",
       "contested": [],
@@ -1397,7 +1421,7 @@
       "issues": [
         "water_utilities",
         "roads_transportation",
-        "budget_taxes"
+        "taxes_fees"
       ],
       "text": "The Village of Weston Public Works Committee held its regular meeting on November 10, 2026, covering a detailed infiltration and inflow (I&I) study presentation for the Rothschild sewer basin, a sewer rate increase recommendation, and approvals of several intergovernmental agreements and design contracts.",
       "contested": [],
@@ -1413,8 +1437,8 @@
       "date": "2026-11-09",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "roads_transportation",
+        "budgets_spending",
+        "public_safety",
         "environment_energy"
       ],
       "text": "The Marathon County Human Resources, Finance & Property Committee met on Monday, November 9, 2026, to consider amendments to the 2027 budget and property tax levy resolution ahead of the full county board meeting.",
@@ -1448,7 +1472,7 @@
       "time": "",
       "issues": [
         "roads_transportation",
-        "budget_taxes"
+        "budgets_spending"
       ],
       "text": "The Marathon County Infrastructure Committee met on November 5th, 2026 and took several significant actions, most notably approving an ordinance to allow ATV/UTV access on State Highway 34 and separately voting to request the state DOT approve flashing warning signs for that segment.",
       "contested": [
@@ -1469,9 +1493,9 @@
       "date": "2026-11-05",
       "time": "",
       "issues": [
-        "housing_development",
-        "jobs_economy",
-        "health_human_services"
+        "growth_development",
+        "zoning_land_use",
+        "buildings_facilities"
       ],
       "text": "The Marathon County Joint Extension, Education, Economic Development and Human Resources, Finance, and Property Committees met to consider a one-year operating lease for the former UWSP campus theater building with the Marathon Center for Arts and Culture (MCAC), and to review two new proposals for the River Drive properties.",
       "contested": [],
@@ -1487,9 +1511,9 @@
       "date": "2026-11-05",
       "time": "",
       "issues": [
-        "budget_taxes",
         "zoning_land_use",
-        "jobs_economy"
+        "budgets_spending",
+        "growth_development"
       ],
       "text": "This joint Marathon County committee meeting covered the sale of a building (likely the former UWSP-Wausau campus), UW Extension and UWSP-Wausau updates, and a 2027 budget overview. The most significant action was a motion directing staff to seek a real estate broker for sale of a county building, rejecting all current proposals on the table, with any future sale requiring committee approval.",
       "contested": [],
@@ -1505,9 +1529,9 @@
       "date": "2026-11-04",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "roads_transportation",
-        "health_human_services"
+        "budgets_spending",
+        "health_human_services",
+        "roads_transportation"
       ],
       "text": "The Marathon County Health & Human Services Committee held a brief meeting covering the upcoming 2027 county budget and an elderly and disabled transportation grant application. The committee approved forwarding the 8521 elderly and disabled transportation grant application to the full county board, and received updates on CART/mobile crisis service expansion discussions.",
       "contested": [],
@@ -1523,9 +1547,9 @@
       "date": "2026-11-04",
       "time": "",
       "issues": [
-        "housing_development",
+        "growth_development",
         "zoning_land_use",
-        "jobs_economy"
+        "water_utilities"
       ],
       "text": "The Wausau Economic Development Committee met on November 4th and took action on three substantive items: authorizing staff to prepare a TID 8 project plan amendment for infrastructure projects, approving the $1 purchase of a tax-delinquent property at 108 Myron Street for future affordable housing, and debating a deed restriction and resolution for city-owned property at 1300 Cleveland Avenue.",
       "contested": [
@@ -1559,7 +1583,7 @@
       "time": "",
       "issues": [
         "zoning_land_use",
-        "housing_development",
+        "growth_development",
         "water_utilities"
       ],
       "text": "The Kronenwetter Plan Commission held its November 4, 2026 meeting primarily to deliberate and act on a conditional use permit for Eau Claire River LLC to operate an aggregate mine and pond expansion at 1320 Kowalski Road. After extensive discussion of operating conditions, noise, flood storage, and future development potential, the commission unanimously approved the CUP 7-0 with conditions.",
@@ -1577,7 +1601,7 @@
       "time": "",
       "issues": [
         "water_utilities",
-        "budget_taxes",
+        "borrowing_debt",
         "roads_transportation"
       ],
       "text": "The Wausau Waterworks Commission met on November 4, 2026 and addressed a disappointing DNR lead service line funding award that came in below expectations, leaving an estimated $2 million gap that will require additional borrowing.",
@@ -1593,9 +1617,7 @@
       "meeting": "Board of Public Works Meeting",
       "date": "2026-11-04",
       "time": "",
-      "issues": [
-        "budget_taxes"
-      ],
+      "issues": [],
       "text": "The Wausau Board of Public Works held a brief meeting in which two claims were acted upon: a claim from Wayne Becker for $262.50 was denied, and a claim from Vicky Swanson for $1,290.83 was approved. The meeting was very short, with no extended discussion or public comment recorded in the transcript.",
       "contested": [
         {
@@ -1660,9 +1682,9 @@
       "date": "2026-11-02",
       "time": "",
       "issues": [
-        "budget_taxes",
+        "budgets_spending",
         "public_safety",
-        "roads_transportation"
+        "health_human_services"
       ],
       "text": "The Marathon County Board held its annual budget hearing on November 2, 2026, receiving a presentation of the proposed 2027 budget from County Administrator Leonard and HR Finance Committee Chair Robinson. The budget features a property tax rate drop of 1 cent to $3.48, maintains current service levels, and is anchored by a no-new-debt funding strategy for the approximately $55 million highway facility relocation…",
       "contested": [],
@@ -1678,9 +1700,9 @@
       "date": "2026-10-27",
       "time": "",
       "issues": [
+        "public_safety",
         "water_utilities",
-        "zoning_land_use",
-        "public_safety"
+        "zoning_land_use"
       ],
       "text": "The Wausau Common Council met on Tuesday, October 27, 2026, taking several significant actions including approving a new full-time human resources coordinator position, passing a data center zoning ordinance, and directing the city to cease use of Flock license plate reader cameras and physically cover them within two business weeks.",
       "contested": [
@@ -1721,9 +1743,9 @@
       "date": "2026-10-27",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "housing_development",
-        "roads_transportation"
+        "budgets_spending",
+        "growth_development",
+        "public_safety"
       ],
       "text": "The Wausau Finance Committee met on October 27, 2026, receiving a clean audit opinion from new auditing firm Maldin Jenkins CPAs for fiscal year 2025, with one minor single audit finding related to suspension and debarment recordkeeping.",
       "contested": [],
@@ -1741,7 +1763,7 @@
       "issues": [
         "public_safety",
         "roads_transportation",
-        "jobs_economy"
+        "growth_development"
       ],
       "text": "The Village of Weston Community Life & Public Safety Committee met and addressed code enforcement updates, fire/EMS/police department reports, a new liquor license recommendation, and a key vote on a proposed pedestrian crosswalk at Newport Avenue and Business 51.",
       "contested": [],
@@ -1757,8 +1779,8 @@
       "date": "2026-10-26",
       "time": "",
       "issues": [
-        "budget_taxes",
         "zoning_land_use",
+        "growth_development",
         "government_elections"
       ],
       "text": "The Kronenwetter Village Board held its October 26, 2026 meeting with six of seven trustees present, taking action on several items including a zoning change request, new municipal center hours, and retaining Ordinance 14-16 as written.",
@@ -1775,9 +1797,9 @@
       "date": "2026-10-26",
       "time": "",
       "issues": [
-        "budget_taxes",
         "schools_learning",
-        "buildings_facilities"
+        "budgets_spending",
+        "taxes_fees"
       ],
       "text": "The Wausau School Board held a Committee of the Whole meeting on October 26, 2026, covering a range of topics including a charter school update, facilities fee changes, secondary education programming, and a special meeting to adopt the 2026-27 budget and set the tax levy.",
       "contested": [],
@@ -1794,7 +1816,7 @@
       "time": "",
       "issues": [
         "parks_recreation",
-        "budget_taxes"
+        "budgets_spending"
       ],
       "text": "The Weston Parks and Recreation Committee met to discuss aquatic center repairs and financials, approve the Machm Miller Park master plan, and review the Kennedy Park master plan and quarterly update. The committee voted unanimously to recommend the Machm Miller Park master plan to the Village Board, and held substantive discussion about the future of Kennedy Park development, including the farmers market location,…",
       "contested": [],
@@ -1810,9 +1832,9 @@
       "date": "2026-10-20",
       "time": "",
       "issues": [
-        "budget_taxes",
+        "budgets_spending",
         "public_safety",
-        "housing_development"
+        "growth_development"
       ],
       "text": "The Village of Kronenwetter held its second 2027 Budget Workshop covering public safety budgets (police and fire/EMS), TIF district updates, community development staffing, and a future debt service preview. The board's most significant action was recommending and approving keeping the contingency fund at $60,000 rather than the proposed $70,000, saving approximately $12 on a $200,000 home's village tax share.",
       "contested": [
@@ -1834,8 +1856,8 @@
       "time": "",
       "issues": [
         "roads_transportation",
-        "budget_taxes",
-        "government_elections"
+        "budgets_spending",
+        "staffing_pay"
       ],
       "text": "The Marathon County Board of Supervisors met on Tuesday, October 20, 2026 and took several significant votes, most notably approving Resolution 68-26 as amended to authorize Phase 4 construction of the new highway facility in Kronenwetter at a guaranteed maximum price of approximately $55 million.",
       "contested": [
@@ -1856,9 +1878,9 @@
       "date": "2026-10-20",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "roads_transportation",
-        "public_safety"
+        "budgets_spending",
+        "public_safety",
+        "roads_transportation"
       ],
       "text": "The Wausau Finance Committee held its fourth budget session on Tuesday, October 20, 2026, working through the 2027 budget with numerous amendments. The committee approved the 2027 budget as amended by a 4-1 vote, with key changes including removal of $50,000 in Flock ALPR camera funding (redirected to general fund street maintenance or public safety motorpool), removal of $150,000 for a city administrator position…",
       "contested": [
@@ -1888,7 +1910,7 @@
       "time": "",
       "issues": [
         "zoning_land_use",
-        "housing_development",
+        "growth_development",
         "parks_recreation"
       ],
       "text": "The Wausau Plan Commission met on October 20, 2026 and approved five action items, including the landmark designation of Yawkey Park, a rezoning at 909 South 60th Avenue from medium to heavy industrial, a preliminary plat for the West Hill First Addition subdivision, and two alley/road vacations.",
@@ -1906,8 +1928,8 @@
       "time": "",
       "issues": [
         "zoning_land_use",
-        "budget_taxes",
-        "buildings_facilities"
+        "budgets_spending",
+        "roads_transportation"
       ],
       "text": "The Marathon County Board Human Resources, Finance & Property Committee met and acted on several property and budget matters, including directing two tax-deeded Edgar parcels to be re-listed on Wisconsin Surplus with a $500 minimum opening bid, approving a $1 sale of a condemned Wausau property to the city, and advancing a resolution on 2030 census residency rules.",
       "contested": [
@@ -1929,8 +1951,8 @@
       "time": "",
       "issues": [
         "public_safety",
-        "budget_taxes",
-        "staffing_pay"
+        "staffing_pay",
+        "budgets_spending"
       ],
       "text": "The Wausau Police & Fire Commission held a brief meeting that included dismissal of a citizen complaint reconsideration, followed by presentations from police and fire department leadership on budget proposals, recruitment, and technology updates.",
       "contested": [],
@@ -1946,8 +1968,8 @@
       "date": "2026-10-19",
       "time": "",
       "issues": [
-        "jobs_economy",
-        "budget_taxes"
+        "growth_development",
+        "budgets_spending"
       ],
       "text": "The Village of Weston Tourism Commission met on October 19, 2026, acknowledging a strong summer tourism season highlighted by the World Horseshoe Tournament, which generated $3.2 million in direct visitor spending and $5.1 million in economic impact.",
       "contested": [
@@ -1989,9 +2011,9 @@
       "date": "2026-10-19",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "public_safety",
-        "water_utilities"
+        "budgets_spending",
+        "taxes_fees",
+        "public_safety"
       ],
       "text": "The Village of Kronenwetter held its first budget workshop for the 2027 fiscal year on October 19, 2026, with joint participation from the Administrative Policy Committee and Village Board. Village Administrator John and Finance Director Jim presented a comprehensive budget overview proposing a 5.7% tax rate increase (from $4.03 to $4.26 per $1,000 assessed value), a 6.99% levy increase to $2.9 million, and a $30…",
       "contested": [],
@@ -2008,8 +2030,7 @@
       "time": "",
       "issues": [
         "zoning_land_use",
-        "housing_development",
-        "environment_energy"
+        "growth_development"
       ],
       "text": "The Kronenwetter Plan Commission held its October 19, 2026 meeting with only four of seven members present — a bare quorum. The commission approved a zoning change and certified survey map for a residential parcel split on Aspen Road, but voted to postpone action on a controversial conditional use permit for a non-metallic mine at 1320 Kowalski Road, citing the reduced commission membership and the significance of…",
       "contested": [],
@@ -2026,7 +2047,6 @@
       "time": "",
       "issues": [
         "public_safety",
-        "government_elections",
         "staffing_pay"
       ],
       "text": "The Wausau Police & Fire Commission held a brief public meeting that drew significant public comment focused on the city's Flock license plate reader camera system, with three residents raising privacy and oversight concerns.",
@@ -2043,9 +2063,9 @@
       "date": "2026-10-19",
       "time": "",
       "issues": [
-        "budget_taxes",
-        "water_utilities",
-        "public_safety"
+        "budgets_spending",
+        "taxes_fees",
+        "water_utilities"
       ],
       "text": "The Village of Weston held a Joint Budget Workshop Meeting on Monday, October 19, 2026, reviewing the proposed 2027 budget across all funds and taking action on the refuse/recycling fee and the public hearing notice.",
       "contested": [
@@ -2071,7 +2091,7 @@
       "time": "",
       "issues": [
         "public_safety",
-        "government_elections"
+        "health_human_services"
       ],
       "text": "The Wausau Public Health & Safety Committee voted unanimously to recommend striking the 2027-2028 Flock camera contract appropriations and directing the police to immediately cease using the surveillance cameras — a significant civil liberties decision driven by strong community opposition.",
       "contested": [],
@@ -2087,7 +2107,7 @@
       "date": "2026-10-19",
       "time": "",
       "issues": [
-        "budget_taxes",
+        "borrowing_debt",
         "public_safety",
         "water_utilities"
       ],
@@ -2123,8 +2143,7 @@
       "time": "",
       "issues": [
         "roads_transportation",
-        "zoning_land_use",
-        "budget_taxes"
+        "zoning_land_use"
       ],
       "text": "The Marathon County Board of Supervisors held an educational meeting on October 15, 2026, primarily focused on a detailed presentation of Phase 4 construction plans for the proposed county highway facility, including a guaranteed maximum price of approximately $54.98 million.",
       "contested": [],
@@ -2140,7 +2159,6 @@
       "date": "2026-10-13",
       "time": "",
       "issues": [
-        "budget_taxes",
         "water_utilities",
         "roads_transportation"
       ],
@@ -2247,7 +2265,6 @@
       "date": "2026-10-13",
       "time": "",
       "issues": [
-        "budget_taxes",
         "public_safety",
         "water_utilities"
       ],
@@ -2302,8 +2319,7 @@
       "time": "",
       "issues": [
         "roads_transportation",
-        "water_utilities",
-        "budget_taxes"
+        "water_utilities"
       ],
       "text": "The Village of Weston Public Works Committee met on October 12, 2026, covering a range of infrastructure and utility topics including ongoing road construction projects, a proposed pedestrian crossing on Business 51, sewer rate options for 2027, and an infiltration/inflow study.",
       "contested": [],
@@ -2336,9 +2352,7 @@
       "meeting": "Human Resources, Finance & Property Committee Meeting",
       "date": "2026-10-12",
       "time": "",
-      "issues": [
-        "budget_taxes"
-      ],
+      "issues": [],
       "text": "The Marathon County Human Resources, Finance & Property Committee held a brief meeting focused on authorizing publication of the proposed 2027 county budget. The committee unanimously approved publication of the budget notice, which includes a proposed tax levy of $66,248,545 and a mill rate of 3.4773, advancing the budget process toward a public hearing on November 2nd and final county board action on November 10th.",
       "contested": [],
       "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/7uG0YZACZUY/",
@@ -2353,8 +2367,7 @@
       "date": "2026-10-12",
       "time": "",
       "issues": [
-        "staffing_pay",
-        "budget_taxes"
+        "staffing_pay"
       ],
       "text": "The Wausau Human Resources Committee met on October 12th and took action on two items: approving a request for an additional HR staff member (to be incorporated into the 2027 budget rather than a budget modification), and voting to maintain the existing summer hours schedule and traditional full-week winter hours rather than adopting year-round summer hours.",
       "contested": [
@@ -2375,9 +2388,7 @@
       "date": "2026-10-08",
       "time": "",
       "issues": [
-        "roads_transportation",
-        "budget_taxes",
-        "housing_development"
+        "roads_transportation"
       ],
       "text": "The Wausau Infrastructure and Facilities Committee met on Thursday, October 8, 2026, and took action on several significant items, most notably voting to amend the city's Department of Public Works winter maintenance policy to permit snowplow counterflow to traffic on center median boulevard streets, a change sought by residents of Highland Park and the southeast side for three years.",
       "contested": [],
@@ -2405,6 +2416,7 @@
     "a_d78892cece5e0fb3dad8": "2026-12-04T14:13:10+00:00",
     "a_d817efe7bb4f36cfd03c": "2026-12-04T14:13:10+00:00",
     "a_ecfc3480ee8066504ea3": "2026-11-26T14:05:40+00:00",
+    "a_fa742bb390d4608a3685": "2026-12-05T15:24:39+00:00",
     "a_fcf581f151d40f6d7e78": "2026-12-04T14:13:10+00:00",
     "r_-lWYezOdlqQ": "2026-11-24T01:39:19+00:00",
     "r_0bScOP-rhOE": "2026-11-24T01:39:19+00:00",

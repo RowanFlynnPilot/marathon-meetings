@@ -206,8 +206,8 @@
   "doc_url": null,
   "processed_at": "2026-11-21T17:24:21.118331+00:00",
   "issues": [
-    "budget_taxes",
+    "budgets_spending",
     "staffing_pay",
-    "buildings_facilities"
+    "roads_transportation"
   ]
 }

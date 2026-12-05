@@ -198,8 +198,8 @@
     }
   ],
   "issues": [
-    "budget_taxes",
     "schools_learning",
-    "staffing_pay"
+    "staffing_pay",
+    "borrowing_debt"
   ]
 }

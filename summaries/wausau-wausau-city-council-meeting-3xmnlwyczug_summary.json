@@ -223,8 +223,8 @@
   "doc_url": null,
   "processed_at": "2026-11-21T03:34:51.790663+00:00",
   "issues": [
-    "housing_development",
     "zoning_land_use",
+    "growth_development",
     "environment_energy"
   ]
 }

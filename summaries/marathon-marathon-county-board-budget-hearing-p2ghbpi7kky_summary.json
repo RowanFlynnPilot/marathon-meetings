@@ -106,8 +106,8 @@
   "doc_url": null,
   "processed_at": "2026-11-21T03:41:22.003032+00:00",
   "issues": [
-    "budget_taxes",
+    "budgets_spending",
     "public_safety",
-    "roads_transportation"
+    "health_human_services"
   ]
 }

@@ -285,8 +285,8 @@
   "doc_url": null,
   "processed_at": "2026-11-21T04:00:50.020320+00:00",
   "issues": [
-    "budget_taxes",
-    "buildings_facilities",
+    "budgets_spending",
+    "zoning_land_use",
     "parks_recreation"
   ]
 }

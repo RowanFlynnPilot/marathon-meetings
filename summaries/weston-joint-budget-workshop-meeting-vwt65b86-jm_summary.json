@@ -174,8 +174,8 @@
   "doc_url": null,
   "processed_at": "2026-11-21T03:44:20.317642+00:00",
   "issues": [
-    "budget_taxes",
-    "water_utilities",
-    "public_safety"
+    "budgets_spending",
+    "taxes_fees",
+    "water_utilities"
   ]
 }

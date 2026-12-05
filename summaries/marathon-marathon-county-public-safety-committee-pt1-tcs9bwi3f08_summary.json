@@ -150,8 +150,8 @@
   "doc_url": null,
   "processed_at": "2026-11-21T17:25:38.497036+00:00",
   "issues": [
+    "budgets_spending",
     "public_safety",
-    "budget_taxes",
     "staffing_pay"
   ]
 }

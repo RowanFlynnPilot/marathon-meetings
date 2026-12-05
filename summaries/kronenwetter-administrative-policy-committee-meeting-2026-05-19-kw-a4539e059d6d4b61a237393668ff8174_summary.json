@@ -153,8 +153,8 @@
     }
   ],
   "issues": [
-    "budget_taxes",
-    "staffing_pay",
-    "public_safety"
+    "budgets_spending",
+    "public_safety",
+    "staffing_pay"
   ]
 }

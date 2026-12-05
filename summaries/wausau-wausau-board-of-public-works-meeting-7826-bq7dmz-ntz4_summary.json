@@ -127,7 +127,6 @@
   "processed_at": "2026-07-17T02:22:51.702743+00:00",
   "issues": [
     "roads_transportation",
-    "water_utilities",
-    "buildings_facilities"
+    "water_utilities"
   ]
 }

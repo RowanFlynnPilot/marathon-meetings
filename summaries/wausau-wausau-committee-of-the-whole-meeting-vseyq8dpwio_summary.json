@@ -124,7 +124,7 @@
   "doc_url": null,
   "processed_at": "2026-09-06T02:44:18.819645+00:00",
   "issues": [
-    "budget_taxes",
-    "staffing_pay"
+    "budgets_spending",
+    "borrowing_debt"
   ]
 }

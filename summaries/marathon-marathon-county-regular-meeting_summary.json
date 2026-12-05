@@ -141,8 +141,8 @@
     }
   ],
   "issues": [
-    "budget_taxes",
-    "water_utilities",
-    "staffing_pay"
+    "taxes_fees",
+    "health_human_services",
+    "water_utilities"
   ]
 }

@@ -139,7 +139,7 @@
   "processed_at": "2026-10-02T05:36:06.668566+00:00",
   "issues": [
     "roads_transportation",
-    "budget_taxes",
-    "buildings_facilities"
+    "budgets_spending",
+    "zoning_land_use"
   ]
 }
