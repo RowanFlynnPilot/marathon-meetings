@@ -590,6 +590,26 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:75dae00a9c6085e7ba29@marathon-meetings
+DTSTAMP:20270119T000000Z
+DTSTART;TZID=America/Chicago:20270119T103000
+DTEND;TZID=America/Chicago:20270119T120000
+SUMMARY:City of Wausau: Board of Public Works Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/3663/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:61af59bcb088c210236d@marathon-meetings
+DTSTAMP:20270119T000000Z
+DTSTART;TZID=America/Chicago:20270119T170000
+DTEND;TZID=America/Chicago:20270119T183000
+SUMMARY:City of Wausau: Plan Commission Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/3713/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:e0790202460c7e757aa8@marathon-meetings
 DTSTAMP:20270120T000000Z
 DTSTART;TZID=America/Chicago:20270120T183000

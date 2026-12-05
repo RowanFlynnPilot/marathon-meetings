@@ -1,37 +1,6 @@
 {
-  "0c89150ef3ccc6c635df": {
-    "checked": "2026-12-02T21:43:29+00:00",
-    "date": "2026-12-02",
-    "generations": 1,
-    "hash": "0effb37b4794d4f5f5dcc7c0f0763b621b7c8a4e",
-    "name": "Youth Workshop",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-11-26T13:58:22+00:00",
-      "hearings": [],
-      "issues": [
-        "jobs_economy"
-      ],
-      "items": [
-        {
-          "action": "discussion",
-          "item": "Workshop on young people staying in or leaving Wausau",
-          "why": "Council members will meet with student representatives to discuss issues affecting young people and their decisions about living in Wausau."
-        },
-        {
-          "action": "discussion",
-          "item": "Student and group priorities from the workshop",
-          "why": "The council will discuss and possibly act on priorities identified by students and groups during the workshop."
-        }
-      ],
-      "overview": "The Wausau Common Council is scheduled to hold a workshop with student representatives to discuss why young people leave, return to, or stay in Wausau. The council will discuss and may act on student and group priorities that come out of the workshop.",
-      "publicComment": true
-    },
-    "prompt": "4",
-    "source": "wausau"
-  },
   "158b12686fb1c1ad040a": {
-    "checked": "2026-12-04T13:59:19+00:00",
+    "checked": "2026-12-05T07:55:59+00:00",
     "date": "2026-12-07",
     "generations": 1,
     "hash": "4b2f3d642c14c88c847cfc73798877584e2e6c0f",
@@ -67,7 +36,7 @@
     "source": "wausau"
   },
   "3aead98e105c3d8b0c7a": {
-    "checked": "2026-12-04T13:59:19+00:00",
+    "checked": "2026-12-05T07:55:59+00:00",
     "date": "2026-12-08",
     "generations": 1,
     "hash": "74679dfd6339088ce33107ac29e55fb5760cb4de",
@@ -150,7 +119,7 @@
     "source": "weston"
   },
   "58d276d97fe05b2dfa4c": {
-    "checked": "2026-12-04T13:59:19+00:00",
+    "checked": "2026-12-05T07:55:59+00:00",
     "date": "2026-12-07",
     "generations": 1,
     "hash": "412f0901226132e298d32f2535d88781cf5aa102",
@@ -166,32 +135,6 @@
     },
     "prompt": "4",
     "source": "mosinee_schools"
-  },
-  "5cef5fc6072fa237b04f": {
-    "checked": "2026-12-02T21:43:29+00:00",
-    "date": "2026-12-02",
-    "generations": 1,
-    "hash": "b3965d4950ed7a0b8e4e1892ee145eeb92017df1",
-    "name": "Police & Fire Commission Special Meeting",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-11-24T14:56:55+00:00",
-      "hearings": [],
-      "issues": [
-        "public_safety"
-      ],
-      "items": [
-        {
-          "action": "discussion",
-          "item": "Interview candidates for Wausau Police Department Deputy Chief",
-          "why": "The commission will meet in closed session to interview two candidates for the Deputy Chief position and may vote on a hiring decision in open session afterward."
-        }
-      ],
-      "overview": "The Police & Fire Commission is scheduled to interview two candidates for Deputy Chief with the Wausau Police Department in a closed session on December 2.",
-      "publicComment": false
-    },
-    "prompt": "4",
-    "source": "wausau"
   },
   "691af92809fe1c89d5c3": {
     "checked": "2026-12-04T13:59:19+00:00",
@@ -285,50 +228,8 @@
     "prompt": "4",
     "source": "wausau"
   },
-  "71d8c2e923b3642681bb": {
-    "checked": "2026-12-02T21:43:29+00:00",
-    "date": "2026-12-02",
-    "generations": 1,
-    "hash": "ffbbfcaa2735cb4d1420b6e1836b5c0c811a4944",
-    "name": "Historic Preservation Commission Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-11-26T13:58:22+00:00",
-      "hearings": [],
-      "issues": [
-        "housing_development",
-        "government_elections"
-      ],
-      "items": [
-        {
-          "action": "discussion",
-          "item": "Enforcement of historic property maintenance requirements",
-          "why": "The commission will discuss how to enforce rules that require owners of historic properties to maintain them properly."
-        },
-        {
-          "action": "discussion",
-          "item": "Historic district signs: quantity, cost, and funding",
-          "why": "The commission will discuss and decide on the number, cost, and funding for signs marking historic districts in Wausau."
-        },
-        {
-          "action": "vote",
-          "item": "Historic Preservation Commission webpage",
-          "why": "The commission will discuss and vote on creating a webpage to inform residents and historic property owners about preservation rules and information."
-        },
-        {
-          "action": "discussion",
-          "item": "Future landmarks for consideration",
-          "why": "The commission will discuss which Wausau buildings or sites might become historic landmarks in the future."
-        }
-      ],
-      "overview": "The Historic Preservation Commission will discuss how to enforce maintenance rules for historic properties and consider new signs for historic districts. The commission will also vote on creating a website to inform residents about historic preservation.",
-      "publicComment": false
-    },
-    "prompt": "4",
-    "source": "wausau"
-  },
   "c2d7d5f70a51023c78b9": {
-    "checked": "2026-12-04T13:59:19+00:00",
+    "checked": "2026-12-05T07:55:59+00:00",
     "date": "2026-12-07",
     "generations": 1,
     "hash": "e175b768c730a6fd3f86ecffeeeba49baca95d63",
@@ -380,7 +281,7 @@
     "source": "weston"
   },
   "cfffc878ec13aac024ff": {
-    "checked": "2026-12-04T13:59:19+00:00",
+    "checked": "2026-12-05T07:55:59+00:00",
     "date": "2026-12-07",
     "generations": 1,
     "hash": "54500ad8c8d710dce84fde6127a186a84bb14850",
@@ -447,7 +348,7 @@
     "source": "wausau"
   },
   "d817efe7bb4f36cfd03c": {
-    "checked": "2026-12-04T13:59:19+00:00",
+    "checked": "2026-12-05T07:55:59+00:00",
     "date": "2026-12-09",
     "generations": 1,
     "hash": "89f9974cdccd9e832b8cf13a4205b4f624f01701",
@@ -470,30 +371,6 @@
       ],
       "overview": "The Building Advisory Board will hold a public hearing on a request to build a 960-square-foot detached garage at 3727 N 14th St, which would bring total garage space to more than 1,800 square feet. The board may vote to approve or deny the appeal.",
       "publicComment": true
-    },
-    "prompt": "4",
-    "source": "wausau"
-  },
-  "ecfc3480ee8066504ea3": {
-    "checked": "2026-12-02T21:43:29+00:00",
-    "date": "2026-12-02",
-    "generations": 1,
-    "hash": "f2d9ed0fbeeed975e88ee550022946a26ed45c52",
-    "name": "Business Improvement District Board Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-11-26T13:58:22+00:00",
-      "hearings": [],
-      "issues": [],
-      "items": [
-        {
-          "action": "discussion",
-          "item": "Executive Director's Report",
-          "why": "The board will discuss and possibly act on matters in the executive director's report, though specific topics are not detailed on the agenda."
-        }
-      ],
-      "overview": "The Business Improvement District Board will meet to review past meeting minutes and hear an executive director's report. The agenda does not list specific decisions or hearings for residents.",
-      "publicComment": false
     },
     "prompt": "4",
     "source": "wausau"

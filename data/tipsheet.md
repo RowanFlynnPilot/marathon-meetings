@@ -1,4 +1,4 @@
-# Reporter tip sheet: week of Friday, Dec 4
+# Reporter tip sheet: week of Saturday, Dec 5
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
@@ -151,30 +151,30 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Flock Safety Cameras: 2 meetings (City of Wausau, Marathon County)
   - Marathon County, Infrastructure Committee Meeting (December 3, 2026)
   - City of Wausau, Joint Finance and Human Resources Meeting (November 10, 2026)
-- 1300 Cleveland Avenue: 2 meetings (City of Wausau)
-  - City of Wausau, Economic Development Meeting (December 1, 2026)
-  - City of Wausau, Economic Development Meeting (November 4, 2026)
-- Cedar Creek Recreation Area: 2 meetings (Village of Rothschild)
-  - Village of Rothschild, Aquatic Center Commission (November 5, 2026)
-  - Village of Rothschild, Outdoor Recreation Committee (November 4, 2026)
-- Conditional Use Permit: 2 meetings (City of Mosinee)
-  - City of Mosinee, Common Council - Regular Meeting (November 9, 2026)
-  - City of Mosinee, Plan Commission - Regular Meeting (November 4, 2026)
 - Data Privacy: 2 meetings (Marathon County)
   - Marathon County, Infrastructure Committee Meeting (December 3, 2026)
   - Marathon County, Public Safety Committee Meeting (November 10, 2026)
 - Demolition: 2 meetings (City of Wausau)
   - City of Wausau, Board of Public Works (December 1, 2026)
   - City of Wausau, Board of Public Works Meeting (November 17, 2026)
+- Hub City Wind Farm: 2 meetings (Marathon County)
+  - Marathon County, Infrastructure Committee Meeting (December 3, 2026)
+  - Marathon County, (Budget) Meeting (November 10, 2026)
+- Hub City Wind Project: 2 meetings (Marathon County)
+  - Marathon County, Board Executive Committee Special Meeting (November 30, 2026)
+  - Marathon County, Board Special Meeting (November 17, 2026)
+- Tax Increment Districts: 2 meetings (Village of Kronenwetter)
+  - Village of Kronenwetter, Revised Administrative Policy Committee Meeting (November 17, 2026)
+  - Village of Kronenwetter, Redevelopment Authority Meeting (November 12, 2026)
 
 ## Still waiting on a recording or minutes
 
-- [Wausau School Board, Special Meeting (October 26, 2026): agenda only, 39 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_773231/)
-- [DC Everest School Board, Annual Meeting/Budget Hearing (October 28, 2026): agenda only, 37 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_763081/)
-- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 25 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
-- [Wausau School Board, Regular Meeting (November 9, 2026): agenda only, 25 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_774423/)
-- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 24 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
-- [Village of Kronenwetter, Redevelopment Authority Meeting (November 12, 2026): agenda only, 22 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_72cd279271474fd5bb5d5a83fb451c72/)
+- [Wausau School Board, Special Meeting (October 26, 2026): agenda only, 40 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_773231/)
+- [DC Everest School Board, Annual Meeting/Budget Hearing (October 28, 2026): agenda only, 38 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_763081/)
+- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 26 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
+- [Wausau School Board, Regular Meeting (November 9, 2026): agenda only, 26 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_774423/)
+- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 25 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
+- [Village of Kronenwetter, Redevelopment Authority Meeting (November 12, 2026): agenda only, 23 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_72cd279271474fd5bb5d5a83fb451c72/)
 
 ## Next week's meetings without a preview
 
