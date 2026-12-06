@@ -181,52 +181,6 @@
     "prompt": "5",
     "source": "wausau"
   },
-  "6de66db983eb14bf5ba3": {
-    "checked": "2026-12-02T21:43:29+00:00",
-    "date": "2026-12-03",
-    "generations": 1,
-    "hash": "8ab552749b1418c65e60e9ab9787c1ea958b4811",
-    "name": "Sustainability, Energy & Environment Committee Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-11-25T14:29:42+00:00",
-      "hearings": [],
-      "issues": [
-        "environment_energy"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Approving title for Five-Year Sustainability Plan",
-          "why": "The committee will vote on a name for the city's comprehensive five-year sustainability plan."
-        },
-        {
-          "action": "discussion",
-          "item": "Five-Year Sustainability Plan and Work Plan Strategy",
-          "why": "The committee will discuss the draft Five-Year Sustainability Plan and Five-Year Work Plan Strategy."
-        },
-        {
-          "action": "discussion",
-          "item": "Community and Business Sustainability Survey results",
-          "why": "The committee will discuss results from surveys about sustainability sent to the community and local businesses."
-        },
-        {
-          "action": "report",
-          "item": "Earth Week Community Pollinator Garden Public Art Proposal",
-          "why": "The committee will receive an update on a public art proposal for a pollinator garden tied to Earth Week."
-        },
-        {
-          "action": "report",
-          "item": "Wausau Sustainability Award",
-          "why": "The committee will receive an update on the Wausau Sustainability Award."
-        }
-      ],
-      "overview": "The Sustainability, Energy & Environment Committee will vote on a title for the city's Five-Year Sustainability Plan. The committee will also discuss survey results and review draft plans for the city's sustainability work over the next five years.",
-      "publicComment": true
-    },
-    "prompt": "4",
-    "source": "wausau"
-  },
   "c2d7d5f70a51023c78b9": {
     "checked": "2026-12-05T15:15:35+00:00",
     "date": "2026-12-07",
