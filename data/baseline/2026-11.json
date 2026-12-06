@@ -1,0 +1,1146 @@
+{
+  "instance": "Central Wisconsin Meeting Tracker",
+  "frozen": "2026-12-06",
+  "start": "2026-06-01",
+  "end": "2026-11-30",
+  "report": {
+    "instance": "Central Wisconsin Meeting Tracker",
+    "newsroom": "Wausau Pilot & Review",
+    "start": "2026-06-01",
+    "end": "2026-11-30",
+    "prior_start": "2025-11-30",
+    "prior_end": "2026-05-31",
+    "generated": "2026-12-06",
+    "boards": [
+      {
+        "key": "marathon",
+        "name": "Marathon County",
+        "first_meeting": "2026-04-28",
+        "added_this_period": false,
+        "meetings": 66,
+        "from_record": 66,
+        "with_votes_only": 0,
+        "agenda_only": 0,
+        "speakers": {
+          "meetings_with_record": 66,
+          "meetings_counted": 64,
+          "speakers": 94,
+          "per_meeting": 1.47,
+          "meetings_with_a_speaker": 22
+        },
+        "speakers_prior": {
+          "meetings_with_record": 3,
+          "meetings_counted": 2,
+          "speakers": 0,
+          "per_meeting": 0.0,
+          "meetings_with_a_speaker": 0
+        }
+      },
+      {
+        "key": "wausau",
+        "name": "City of Wausau",
+        "first_meeting": "2026-04-28",
+        "added_this_period": false,
+        "meetings": 96,
+        "from_record": 96,
+        "with_votes_only": 0,
+        "agenda_only": 0,
+        "speakers": {
+          "meetings_with_record": 96,
+          "meetings_counted": 95,
+          "speakers": 102,
+          "per_meeting": 1.07,
+          "meetings_with_a_speaker": 27
+        },
+        "speakers_prior": {
+          "meetings_with_record": 0,
+          "meetings_counted": 0,
+          "speakers": 0,
+          "per_meeting": null,
+          "meetings_with_a_speaker": 0
+        }
+      },
+      {
+        "key": "weston",
+        "name": "Village of Weston",
+        "first_meeting": "2026-05-04",
+        "added_this_period": false,
+        "meetings": 34,
+        "from_record": 34,
+        "with_votes_only": 0,
+        "agenda_only": 0,
+        "speakers": {
+          "meetings_with_record": 34,
+          "meetings_counted": 34,
+          "speakers": 47,
+          "per_meeting": 1.38,
+          "meetings_with_a_speaker": 25
+        },
+        "speakers_prior": {
+          "meetings_with_record": 7,
+          "meetings_counted": 4,
+          "speakers": 2,
+          "per_meeting": 0.5,
+          "meetings_with_a_speaker": 1
+        }
+      },
+      {
+        "key": "school_board",
+        "name": "Wausau School Board",
+        "first_meeting": "2026-03-23",
+        "added_this_period": false,
+        "meetings": 25,
+        "from_record": 9,
+        "with_votes_only": 0,
+        "agenda_only": 16,
+        "speakers": {
+          "meetings_with_record": 9,
+          "meetings_counted": 9,
+          "speakers": 3,
+          "per_meeting": 0.33,
+          "meetings_with_a_speaker": 2
+        },
+        "speakers_prior": {
+          "meetings_with_record": 2,
+          "meetings_counted": 2,
+          "speakers": 1,
+          "per_meeting": 0.5,
+          "meetings_with_a_speaker": 1
+        }
+      },
+      {
+        "key": "kronenwetter",
+        "name": "Village of Kronenwetter",
+        "first_meeting": "2026-04-30",
+        "added_this_period": false,
+        "meetings": 56,
+        "from_record": 47,
+        "with_votes_only": 0,
+        "agenda_only": 9,
+        "speakers": {
+          "meetings_with_record": 47,
+          "meetings_counted": 43,
+          "speakers": 34,
+          "per_meeting": 0.79,
+          "meetings_with_a_speaker": 16
+        },
+        "speakers_prior": {
+          "meetings_with_record": 6,
+          "meetings_counted": 4,
+          "speakers": 1,
+          "per_meeting": 0.25,
+          "meetings_with_a_speaker": 1
+        }
+      },
+      {
+        "key": "dc_everest",
+        "name": "DC Everest School Board",
+        "first_meeting": "2026-05-18",
+        "added_this_period": false,
+        "meetings": 7,
+        "from_record": 6,
+        "with_votes_only": 0,
+        "agenda_only": 1,
+        "speakers": {
+          "meetings_with_record": 6,
+          "meetings_counted": 6,
+          "speakers": 2,
+          "per_meeting": 0.33,
+          "meetings_with_a_speaker": 2
+        },
+        "speakers_prior": {
+          "meetings_with_record": 1,
+          "meetings_counted": 1,
+          "speakers": 0,
+          "per_meeting": 0.0,
+          "meetings_with_a_speaker": 0
+        }
+      }
+    ],
+    "not_published": [
+      "Mosinee School Board",
+      "City of Mosinee",
+      "Village of Rothschild",
+      "Village of Maine"
+    ],
+    "totals": {
+      "boards": 6,
+      "boards_added": 0,
+      "meetings": 284,
+      "from_record": 258,
+      "with_votes_only": 0,
+      "agenda_only": 26,
+      "speakers": {
+        "meetings_with_record": 258,
+        "meetings_counted": 251,
+        "speakers": 282,
+        "per_meeting": 1.12,
+        "meetings_with_a_speaker": 94
+      },
+      "speakers_prior": {
+        "meetings_with_record": 19,
+        "meetings_counted": 13,
+        "speakers": 4,
+        "per_meeting": 0.31,
+        "meetings_with_a_speaker": 3
+      },
+      "undated": 0
+    },
+    "corrections": {
+      "total": 17,
+      "by_kind": {
+        "privacy": 12,
+        "correction": 5
+      },
+      "meetings": 8,
+      "all_time": 17
+    },
+    "previews": {
+      "written": 35,
+      "meetings": 17,
+      "by_board": {
+        "wausau": 26,
+        "weston": 3,
+        "school_board": 6
+      },
+      "usd": 0.16
+    },
+    "spend": {
+      "usd": 13.63,
+      "calls": 575,
+      "by_purpose": {
+        "inject_transcript": [
+          96,
+          6.72
+        ],
+        "transcript_summary": [
+          45,
+          5.65
+        ],
+        "issues_backfill": [
+          322,
+          0.42
+        ],
+        "marathon_meeting_summarizer": [
+          36,
+          0.27
+        ],
+        "agenda_preview": [
+          43,
+          0.19
+        ],
+        "generate_roundup": [
+          8,
+          0.15
+        ],
+        "minutes_summary": [
+          3,
+          0.1
+        ],
+        "agenda_summary": [
+          15,
+          0.08
+        ],
+        "roundup": [
+          2,
+          0.03
+        ],
+        "boardbook_agenda_summary": [
+          2,
+          0.01
+        ],
+        "backfill_topics": [
+          3,
+          0.0
+        ]
+      },
+      "ledger_from": "2026-09-25"
+    },
+    "overdue_now": 5
+  },
+  "coverage": {
+    "instance": "Central Wisconsin Meeting Tracker",
+    "start": "2026-11-01",
+    "end": "2026-11-30",
+    "generated": "2026-12-06",
+    "agenda_record_since": "2026-11-23",
+    "not_published": [
+      "Mosinee School Board",
+      "City of Mosinee",
+      "Village of Rothschild",
+      "Village of Maine"
+    ],
+    "boards": [
+      {
+        "key": "marathon",
+        "name": "Marathon County",
+        "lag_days": 3,
+        "has_schedule": true,
+        "agenda_source": false,
+        "regular": {
+          "scheduled": 8,
+          "on_tracker": 1,
+          "waiting": 0,
+          "no_card": 7
+        },
+        "meetings": 14,
+        "before": {
+          "no_source": 14
+        },
+        "after": {
+          "summary": 14
+        },
+        "rows": [
+          {
+            "date": "2026-11-02",
+            "name": "Marathon County Board (Budget Hearing)",
+            "id": "P2GhbpI7KkY",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-03",
+            "name": "Marathon County Board Environmental Resources Committee",
+            "id": "-lWYezOdlqQ",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-04",
+            "name": "Marathon County Health & Human Services Committee Meeting",
+            "id": "x5ndfhfruMg",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-05",
+            "name": "Health & Human Services Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "no_source",
+            "after": "no_card",
+            "same_day": [
+              "Marathon County Infrastructure Committee Meeting",
+              "Marathon County Joint Ext, Edu, Econ. Dev. and HR, Fin, Property Committee Meeting",
+              "Marathon County Joint Ext, Edu, Econ. Dev. and HR, Fin, Property Committee Meeting"
+            ]
+          },
+          {
+            "date": "2026-11-05",
+            "name": "Marathon County Infrastructure Committee Meeting",
+            "id": "Y4xzT50_kRY",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-05",
+            "name": "Marathon County Joint Ext, Edu, Econ. Dev. and HR, Fin, Property Committee Meeting",
+            "id": "FbHVlv1qUyI",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-05",
+            "name": "Marathon County Joint Ext, Edu, Econ. Dev. and HR, Fin, Property Committee Meeting",
+            "id": "IF_YvRGk-64",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "Marathon County Human Resources, Finance & Property Committee Meeting",
+            "id": "PZjmUPDVbTE",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-10",
+            "name": "Marathon County (Budget) Meeting",
+            "id": "JlCDth7F-RQ",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-10",
+            "name": "Marathon County Public Safety Committee Meeting",
+            "id": "EwyT8MJXctI",
+            "regular": true,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-11",
+            "name": "Extension, Education & Econ Dev Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "no_source",
+            "after": "no_card",
+            "same_day": [
+              "Marathon County Board Executive Committee Meeting Pt.1",
+              "Marathon County Board Executive Committee Meeting Pt.2"
+            ]
+          },
+          {
+            "date": "2026-11-11",
+            "name": "Marathon County Board Executive Committee Meeting Pt.1",
+            "id": "NK80DZtCkNg",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-11",
+            "name": "Marathon County Board Executive Committee Meeting Pt.2",
+            "id": "QiphgzDv_zE",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-12",
+            "name": "Executive Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "no_source",
+            "after": "no_card",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-12",
+            "name": "Infrastructure Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "no_source",
+            "after": "no_card",
+            "same_day": [
+              "Executive Committee"
+            ]
+          },
+          {
+            "date": "2026-11-17",
+            "name": "Marathon County Board Special Meeting",
+            "id": "raxHejkF0U0",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-17",
+            "name": "Marathon County Board Special Meeting",
+            "id": "EyftyU37JDQ",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-19",
+            "name": "HR, Finance & Property Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "no_source",
+            "after": "no_card",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-24",
+            "name": "County Board Meeting",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "no_source",
+            "after": "no_card",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-24",
+            "name": "Environmental Resources Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "no_source",
+            "after": "no_card",
+            "same_day": [
+              "County Board Meeting"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "name": "Marathon County Board Executive Committee Special Meeting",
+            "id": "XB9frM9066w",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no_source",
+            "after": "summary"
+          }
+        ],
+        "look": [
+          {
+            "date": "2026-11-05",
+            "name": "Health & Human Services Committee",
+            "why": "regular meeting with no card under that name",
+            "same_day": [
+              "Marathon County Infrastructure Committee Meeting",
+              "Marathon County Joint Ext, Edu, Econ. Dev. and HR, Fin, Property Committee Meeting",
+              "Marathon County Joint Ext, Edu, Econ. Dev. and HR, Fin, Property Committee Meeting"
+            ]
+          },
+          {
+            "date": "2026-11-11",
+            "name": "Extension, Education & Econ Dev Committee",
+            "why": "regular meeting with no card under that name",
+            "same_day": [
+              "Marathon County Board Executive Committee Meeting Pt.1",
+              "Marathon County Board Executive Committee Meeting Pt.2"
+            ]
+          },
+          {
+            "date": "2026-11-12",
+            "name": "Executive Committee",
+            "why": "regular meeting with no card under that name",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-12",
+            "name": "Infrastructure Committee",
+            "why": "regular meeting with no card under that name",
+            "same_day": [
+              "Executive Committee"
+            ]
+          },
+          {
+            "date": "2026-11-19",
+            "name": "HR, Finance & Property Committee",
+            "why": "regular meeting with no card under that name",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-24",
+            "name": "County Board Meeting",
+            "why": "regular meeting with no card under that name",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-24",
+            "name": "Environmental Resources Committee",
+            "why": "regular meeting with no card under that name",
+            "same_day": [
+              "County Board Meeting"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "wausau",
+        "name": "City of Wausau",
+        "lag_days": 3,
+        "has_schedule": false,
+        "agenda_source": true,
+        "regular": {
+          "scheduled": 0,
+          "on_tracker": 0,
+          "waiting": 0,
+          "no_card": 0
+        },
+        "meetings": 18,
+        "before": {
+          "unknown": 15,
+          "yes": 1,
+          "no": 2
+        },
+        "after": {
+          "summary": 18
+        },
+        "rows": [
+          {
+            "date": "2026-11-04",
+            "name": "Wausau Board of Public Works Meeting",
+            "id": "1MuGCAijiwY",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-04",
+            "name": "Wausau Board of Public Works Meeting",
+            "id": "1XBXalxLhkw",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-04",
+            "name": "Wausau Economic Development Meeting",
+            "id": "sMlUgUewkq4",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-04",
+            "name": "Wausau Waterworks Works Meeting",
+            "id": "QfKwZ4nvAjc",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "Wausau Rules Review Committee Meeting",
+            "id": "68FOdDdxyIg",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-10",
+            "name": "Wausau Board of Public Works Meeting",
+            "id": "8cbyiMGaNPQ",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-10",
+            "name": "Wausau Board of Public Works Meeting",
+            "id": "UclNYQZAFAo",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-10",
+            "name": "Wausau City Council Meeting",
+            "id": "LJW8KBfFsaY",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-10",
+            "name": "Wausau Joint Finance and Human Resources Meeting",
+            "id": "VQysP2OBjfI",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-12",
+            "name": "Wausau City Council Infrastructure and Facilities Meeting",
+            "id": "oLNO7g9EenE",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-16",
+            "name": "Wausau City Council Public Health & Safety Committee Meeting",
+            "id": "Mi_lKQH22Zo",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-17",
+            "name": "Wausau Board of Public Works Meeting",
+            "id": "JMnn_Xfhsm0",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-17",
+            "name": "Wausau Board of Public Works Meeting",
+            "id": "d4d1DWUqlLs",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-17",
+            "name": "Wausau Plan Commission Meeting",
+            "id": "cw6DqUF_9vk",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-19",
+            "name": "Wausau Transit Commission Meeting",
+            "id": "kPvpA6dRbYM",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-24",
+            "name": "Wausau City Council Finance Committee Meeting",
+            "id": "920E2RFqjPA",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-24",
+            "name": "Wausau City Council Meeting",
+            "id": "cIEivHaKRZI",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-24",
+            "name": "Wausau City Council Meeting Pt.2",
+            "id": "WvGZ3J7Gbog",
+            "regular": false,
+            "on_tracker": true,
+            "before": "no",
+            "after": "summary"
+          }
+        ],
+        "look": [
+          {
+            "date": "2026-11-24",
+            "name": "Wausau City Council Meeting",
+            "why": "no agenda was read before the meeting"
+          },
+          {
+            "date": "2026-11-24",
+            "name": "Wausau City Council Meeting Pt.2",
+            "why": "no agenda was read before the meeting"
+          }
+        ]
+      },
+      {
+        "key": "weston",
+        "name": "Village of Weston",
+        "lag_days": 3,
+        "has_schedule": true,
+        "agenda_source": true,
+        "regular": {
+          "scheduled": 8,
+          "on_tracker": 2,
+          "waiting": 0,
+          "no_card": 6
+        },
+        "meetings": 4,
+        "before": {
+          "unknown": 3,
+          "yes": 1
+        },
+        "after": {
+          "summary": 4
+        },
+        "rows": [
+          {
+            "date": "2026-11-02",
+            "name": "Community Life & Public Safety Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "unknown",
+            "after": "no_card",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-09",
+            "name": "Plan Commission",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "unknown",
+            "after": "no_card",
+            "same_day": [
+              "Public Works Committee"
+            ]
+          },
+          {
+            "date": "2026-11-09",
+            "name": "Public Works Committee",
+            "id": "S_UGYvK2peI",
+            "regular": true,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-10",
+            "name": "S.A.F.E.R. Board of Directors",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "unknown",
+            "after": "no_card",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-16",
+            "name": "Board of Trustees",
+            "id": "ZyVaKfiiYyE",
+            "regular": true,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-16",
+            "name": "Finance & Human Resources Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "unknown",
+            "after": "no_card",
+            "same_day": [
+              "Board of Trustees",
+              "Finance and HR Committee"
+            ]
+          },
+          {
+            "date": "2026-11-16",
+            "name": "Finance and HR Committee",
+            "id": "rr4xY0W5ETo",
+            "regular": false,
+            "on_tracker": true,
+            "before": "unknown",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-19",
+            "name": "Mountain Bay Metro Police Oversight",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "unknown",
+            "after": "no_card",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-23",
+            "name": "Parks & Recreation Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "no",
+            "after": "no_card",
+            "same_day": [
+              "Parks Committee"
+            ]
+          },
+          {
+            "date": "2026-11-23",
+            "name": "Parks Committee",
+            "id": "wJzPxkwVCJA",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "summary"
+          }
+        ],
+        "look": [
+          {
+            "date": "2026-11-02",
+            "name": "Community Life & Public Safety Committee",
+            "why": "regular meeting with no card under that name",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-09",
+            "name": "Plan Commission",
+            "why": "regular meeting with no card under that name",
+            "same_day": [
+              "Public Works Committee"
+            ]
+          },
+          {
+            "date": "2026-11-10",
+            "name": "S.A.F.E.R. Board of Directors",
+            "why": "regular meeting with no card under that name",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-16",
+            "name": "Finance & Human Resources Committee",
+            "why": "regular meeting with no card under that name",
+            "same_day": [
+              "Board of Trustees",
+              "Finance and HR Committee"
+            ]
+          },
+          {
+            "date": "2026-11-19",
+            "name": "Mountain Bay Metro Police Oversight",
+            "why": "regular meeting with no card under that name",
+            "same_day": []
+          },
+          {
+            "date": "2026-11-23",
+            "name": "Parks & Recreation Committee",
+            "why": "regular meeting with no card under that name",
+            "same_day": [
+              "Parks Committee"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "school_board",
+        "name": "Wausau School Board",
+        "lag_days": 21,
+        "has_schedule": true,
+        "agenda_source": true,
+        "regular": {
+          "scheduled": 2,
+          "on_tracker": 1,
+          "waiting": 1,
+          "no_card": 0
+        },
+        "meetings": 4,
+        "before": {
+          "yes": 4
+        },
+        "after": {
+          "closed": 1,
+          "overdue": 1,
+          "waiting": 2
+        },
+        "rows": [
+          {
+            "date": "2026-11-02",
+            "name": "Closed Meeting - 2026-11-02",
+            "id": "bb_772792",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "closed"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "Regular Meeting - 2026-11-09",
+            "id": "bb_774423",
+            "regular": true,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "overdue"
+          },
+          {
+            "date": "2026-11-23",
+            "name": "Committee of the Whole Meeting - 2026-11-23",
+            "id": "bb_778459",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "waiting"
+          },
+          {
+            "date": "2026-11-23",
+            "name": "Education & Operations Committee",
+            "id": null,
+            "regular": true,
+            "on_tracker": false,
+            "before": "no",
+            "after": "waiting",
+            "same_day": [
+              "Committee of the Whole Meeting - 2026-11-23",
+              "Special Meeting - 2026-11-23"
+            ]
+          },
+          {
+            "date": "2026-11-23",
+            "name": "Special Meeting - 2026-11-23",
+            "id": "bb_778498",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "waiting"
+          }
+        ],
+        "look": [
+          {
+            "date": "2026-11-09",
+            "name": "Regular Meeting - 2026-11-09",
+            "why": "still agenda-only past 21 days"
+          }
+        ]
+      },
+      {
+        "key": "kronenwetter",
+        "name": "Village of Kronenwetter",
+        "lag_days": 5,
+        "has_schedule": false,
+        "agenda_source": true,
+        "regular": {
+          "scheduled": 0,
+          "on_tracker": 0,
+          "waiting": 0,
+          "no_card": 0
+        },
+        "meetings": 6,
+        "before": {
+          "yes": 6
+        },
+        "after": {
+          "summary": 4,
+          "overdue": 2
+        },
+        "rows": [
+          {
+            "date": "2026-11-04",
+            "name": "Plan Commission Meeting - 2026-11-04",
+            "id": "kw_590ae932796b451bb27e6e444f98e22a",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "Village Board Meeting - 2026-11-09",
+            "id": "kw_0649d76bc4ba4c3da152038af6e9845c",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-10",
+            "name": "Police and Fire Commission Meeting - 2026-11-10",
+            "id": "kw_321dc8f6baf04e6bbb0b624a422ad98b",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "overdue"
+          },
+          {
+            "date": "2026-11-12",
+            "name": "Redevelopment Authority Meeting - 2026-11-12",
+            "id": "kw_72cd279271474fd5bb5d5a83fb451c72",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "overdue"
+          },
+          {
+            "date": "2026-11-16",
+            "name": "Plan Commission Meeting - 2026-11-16",
+            "id": "kw_d474242dcfbd49508eb066a59cb8f3da",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "summary"
+          },
+          {
+            "date": "2026-11-17",
+            "name": "Revised Administrative Policy Committee Meeting - 2026-11-17",
+            "id": "kw_ff35b6b75e12487c9fcbce664abe1fbf",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "summary"
+          }
+        ],
+        "look": [
+          {
+            "date": "2026-11-10",
+            "name": "Police and Fire Commission Meeting - 2026-11-10",
+            "why": "still agenda-only past 5 days"
+          },
+          {
+            "date": "2026-11-12",
+            "name": "Redevelopment Authority Meeting - 2026-11-12",
+            "why": "still agenda-only past 5 days"
+          }
+        ]
+      },
+      {
+        "key": "dc_everest",
+        "name": "DC Everest School Board",
+        "lag_days": 7,
+        "has_schedule": true,
+        "agenda_source": true,
+        "regular": {
+          "scheduled": 1,
+          "on_tracker": 1,
+          "waiting": 0,
+          "no_card": 0
+        },
+        "meetings": 2,
+        "before": {
+          "yes": 2
+        },
+        "after": {
+          "overdue": 1,
+          "summary": 1
+        },
+        "rows": [
+          {
+            "date": "2026-11-09",
+            "name": "Special School Board Meeting - 2026-11-09",
+            "id": "bb_771386",
+            "regular": false,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "overdue"
+          },
+          {
+            "date": "2026-11-18",
+            "name": "Regular School Board Meeting - 2026-11-18",
+            "id": "bb_773904",
+            "regular": true,
+            "on_tracker": true,
+            "before": "yes",
+            "after": "summary"
+          }
+        ],
+        "look": [
+          {
+            "date": "2026-11-09",
+            "name": "Special School Board Meeting - 2026-11-09",
+            "why": "still agenda-only past 7 days"
+          }
+        ]
+      }
+    ]
+  }
+}
