@@ -1,4 +1,4 @@
-# Reporter tip sheet: week of Sunday, Dec 6
+# Reporter tip sheet: week of Monday, Dec 7
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
@@ -181,13 +181,17 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [Wausau School Board, Special Meeting (October 26, 2026): agenda only, 41 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_773231/)
-- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 27 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
-- [Wausau School Board, Regular Meeting (November 9, 2026): agenda only, 27 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_774423/)
-- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 26 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
-- [Village of Kronenwetter, Redevelopment Authority Meeting (November 12, 2026): agenda only, 24 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_72cd279271474fd5bb5d5a83fb451c72/)
+- [Wausau School Board, Special Meeting (October 26, 2026): agenda only, 42 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_773231/)
+- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 28 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
+- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 27 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
+- [Village of Kronenwetter, Redevelopment Authority Meeting (November 12, 2026): agenda only, 25 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_72cd279271474fd5bb5d5a83fb451c72/)
 
 ## Next week's meetings without a preview
 
+- City of Mosinee: 1 meeting with no agenda read yet
+- City of Wausau: 1 meeting with no agenda read yet
 - Marathon County: 4 meetings with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet
+- Village of Rothschild: 1 meeting with no agenda read yet
+- Village of Weston: 2 meetings with no agenda read yet
+- Wausau School Board: 1 meeting with no agenda read yet

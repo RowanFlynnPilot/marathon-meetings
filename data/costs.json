@@ -9518,5 +9518,35 @@
     "input_tokens": 25751,
     "output_tokens": 3302,
     "usd": 0.126783
+  },
+  {
+    "ts": "2026-12-07T08:22:48.338693+00:00",
+    "meeting_id": "dg_502",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1564,
+    "output_tokens": 198,
+    "usd": 0.002554
+  },
+  {
+    "ts": "2026-12-07T08:28:40.287146+00:00",
+    "meeting_id": "bb_774423",
+    "jurisdiction": "school_board",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 8162,
+    "output_tokens": 2210,
+    "usd": 0.057636
+  },
+  {
+    "ts": "2026-12-07T08:32:13.613945+00:00",
+    "meeting_id": "(roundup)",
+    "jurisdiction": "(all)",
+    "purpose": "roundup",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2806,
+    "output_tokens": 502,
+    "usd": 0.015948
   }
 ]

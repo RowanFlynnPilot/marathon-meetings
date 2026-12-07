@@ -1,5 +1,33 @@
 [
   {
+    "id": "dg_502",
+    "source": "mosinee_schools",
+    "title": "School Board Director's Attendance",
+    "date": "December 7, 2026",
+    "shortDate": "DEC 7",
+    "committee": "School Board Director's Attendance",
+    "duration": null,
+    "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=502",
+    "docUrl": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=502",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Mosinee School Board was scheduled to hold a regular meeting on December 7, 2026. The agenda indicates that five or more board members might attend an agenda planning meeting but would not conduct official business to comply with Wisconsin's Open Meetings Law.",
+    "agenda": [
+      {
+        "time": "8:00 a.m.",
+        "item": "Agenda Planning Meeting (no board business to be conducted)"
+      }
+    ],
+    "discussions": [],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [],
+    "topics": [
+      "Open Meetings Law",
+      "Board Operations"
+    ],
+    "votes": []
+  },
+  {
     "id": "y9ActBkcTx0",
     "source": "marathon",
     "title": "Infrastructure Committee Meeting",
@@ -11916,6 +11944,212 @@
     ]
   },
   {
+    "id": "bb_774423",
+    "source": "school_board",
+    "title": "Regular Meeting",
+    "date": "November 9, 2026",
+    "shortDate": "NOV 9",
+    "committee": "Regular Meeting",
+    "duration": "30m",
+    "url": "https://www.youtube.com/watch?v=LkklPPnWNys",
+    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=774423",
+    "isAgendaOnly": false,
+    "badge": null,
+    "overview": "The Wausau School Board held its regular meeting on Monday, November 9, 2026. The board voted to hire legal counsel to explore options for letting East High School boys play varsity hockey, after a conference deadlock blocked a co-op with West High School. The board also approved updates to facility usage fees, tech education programming changes, the district's academic career plan, and annual student fees for the upcoming school year. A Maine Elementary principal presented on her school's student support team, and the board received an update on exploring a Hmong language course offering.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Call to Order and Roll Call"
+      },
+      {
+        "time": "1:10",
+        "item": "Pledge of Allegiance"
+      },
+      {
+        "time": "1:40",
+        "item": "Maine Elementary School Presentation"
+      },
+      {
+        "time": "14:30",
+        "item": "Public and Student Comment"
+      },
+      {
+        "time": "18:50",
+        "item": "Consent Agenda"
+      },
+      {
+        "time": "20:00",
+        "item": "Legal Expense Summary - First Quarter (Old Business)"
+      },
+      {
+        "time": "20:40",
+        "item": "Boys Hockey Co-op Discussion and Motion"
+      },
+      {
+        "time": "38:10",
+        "item": "Facility Usage Fee Schedule - First Phase Approval"
+      },
+      {
+        "time": "39:30",
+        "item": "Tech Ed Programming Course Approvals"
+      },
+      {
+        "time": "40:10",
+        "item": "District ACP Plan Approval"
+      },
+      {
+        "time": "40:50",
+        "item": "Annual Student Fees Approval"
+      },
+      {
+        "time": "41:30",
+        "item": "Hmong Language Course Update"
+      },
+      {
+        "time": "43:00",
+        "item": "Superintendent Commentary and Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Maine Elementary School Presentation",
+        "body": "Maine Elementary principal Laura Padetti introduced her school's student support team to the board. The team includes a school counselor, a school social worker, and a school psychologist. Each staff member described their role supporting students with social, emotional, and behavioral needs. Students appeared on video praising the staff members by name. Board members did not ask questions, noting the students' presence made that less likely."
+      },
+      {
+        "item": "Boys Hockey Co-op Discussion and Motion",
+        "body": "Pat McKee brought this item forward and explained the history at length. East High School boys lost their hockey co-op with Merrill when Merrill grew its own program. East then sought a co-op with West High School, but the Wisconsin Valley Conference — made up of six schools — voted 3-3, blocking it. Stevens Point, Marshfield, and Wisconsin Rapids opposed the co-op, with the stated reason being that West 'doesn't need any help.' A proposal to create a tiebreaker process also failed 3-3. McKee argued that East girls already play varsity hockey through a co-op, but East boys have no varsity option, raising a potential Title IX concern. Title IX is a federal law requiring equal athletic opportunities for male and female students. McKee said he was not asking the board to decide a Title IX violation but to get legal advice. Board members praised McKee for bringing the item forward and criticized the conference schools that blocked the co-op. A conference vote is scheduled for December 9. The board voted unanimously to authorize administration to hire legal counsel to evaluate and pursue options for East boys varsity hockey participation."
+      },
+      {
+        "item": "Facility Usage Fee Schedule - First Phase Approval",
+        "body": "The board voted to approve the first phase of updates to the district's facility usage fee schedule. This item had been discussed at the October committee of the whole meeting. Staff noted the updated fee schedule document had been uploaded for board review. The board acknowledged this is a first step and more updates will follow."
+      },
+      {
+        "item": "Tech Ed Programming Course Approvals",
+        "body": "The board approved adjustments to tech education programming as presented at the October committee of the whole. No additional discussion was recorded before the unanimous vote."
+      },
+      {
+        "item": "District ACP Plan Approval",
+        "body": "The board approved the district's Education for Employment and Academic Career Plan, known as the ACP. An ACP guides students in planning their education and career paths. This item was also previewed at the October committee of the whole meeting. The vote was unanimous with no additional debate."
+      },
+      {
+        "item": "Annual Student Fees Approval",
+        "body": "The board approved annual student fees for the upcoming school year. This is a routine annual vote. No board members raised questions or concerns before the unanimous vote."
+      },
+      {
+        "item": "Hmong Language Course Update",
+        "body": "Director of Secondary Education Dr. John Tomsky gave a brief update on the potential Hmong language course. The board had previously directed staff to gather student interest data. Staff said they will add a question to course registration paperwork so all students can indicate interest or no interest. Results are expected after registration closes. No action was taken; the board will continue the discussion later."
+      }
+    ],
+    "publicComment": "Two speakers addressed the board. The president of the Wausau Education Association — a teachers union — spoke about the union's annual turkey and ham drive, which distributes food to schools and community agencies on November 19. She also noted the union is in the middle of its recertification process, ending November 24. A second speaker identified himself as the scout executive and CEO of Scouting America Samoset Council. He thanked Superintendent Bushman and district staff for working quickly on facility use agreements, saying the results exceeded his expectations.",
+    "actionItems": [
+      "Administration authorized to retain legal counsel to evaluate and pursue options for East High School boys varsity hockey participation",
+      "First phase of facility usage fee schedule updates approved",
+      "Tech Ed programming adjustments approved",
+      "District ACP (Academic Career Plan) approved",
+      "Annual student fees for the upcoming school year approved",
+      "Staff to add Hmong language interest question to course registration paperwork and report results to the board"
+    ],
+    "topics": [
+      "Boys Hockey Co-op",
+      "Title IX Equity",
+      "Facility Usage Fees",
+      "Tech Education",
+      "Student Support Services"
+    ],
+    "votes": [
+      {
+        "item": "Consent agenda",
+        "motion": "Approve the consent agenda",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Authorize administration to retain legal counsel for East boys varsity hockey options",
+        "motion": "Move that the board authorize district administration to retain legal counsel to evaluate and pursue the district's options regarding varsity boys hockey participation for East students",
+        "mover": "Pat McKee",
+        "second": "Lance Trollop",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "First phase of facility usage fee schedule modifications",
+        "motion": "Approve the first phase of modifications to the facility usage fee schedule for the Wausau School District",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Tech Ed programming adjustments",
+        "motion": "Approve the adjustment to the tech ed programming as presented",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "District ACP (Academic Career Plan) approval",
+        "motion": "Approve the district's 2026 Education for Employment and Academic Career Plan",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Annual student fees for upcoming school year",
+        "motion": "Approve the annual student fees as presented",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjournment",
+        "motion": "Move to adjourn",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "issues": [
+      "schools_learning",
+      "taxes_fees",
+      "staffing_pay"
+    ],
+    "attendance": {
+      "present": [
+        "Sarah Brock",
+        "Charles Burger",
+        "Jon Creisher",
+        "Nick Crochiere",
+        "Pat McKee",
+        "Cory Sillars",
+        "Lance Trollop",
+        "Jennifer Paoli"
+      ],
+      "absent": [
+        "James Bouché"
+      ]
+    }
+  },
+  {
     "id": "68FOdDdxyIg",
     "source": "wausau",
     "title": "Rules Review Committee Meeting",
@@ -12732,187 +12966,6 @@
     "votes": [],
     "issues": [
       "schools_learning"
-    ]
-  },
-  {
-    "id": "bb_774423",
-    "source": "school_board",
-    "title": "Regular Meeting",
-    "date": "November 9, 2026",
-    "shortDate": "NOV 9",
-    "committee": "Regular Meeting",
-    "duration": null,
-    "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=774423",
-    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=774423",
-    "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Wausau School District Board of Education was scheduled to hold a regular meeting on November 9, 2026, to address multiple action items including facility usage fees, course approvals in technology education, student fees for the upcoming school year, and a boys hockey co-op discussion. The agenda also included routine consent items covering staffing changes, meeting minutes, budget reports, and donations.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Roll Call"
-      },
-      {
-        "time": "N/A",
-        "item": "Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Reading of the Mission Statement"
-      },
-      {
-        "time": "N/A",
-        "item": "Excellence in Action: Maine Elementary"
-      },
-      {
-        "time": "N/A",
-        "item": "Public and Student Comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Approve Consent Agenda"
-      },
-      {
-        "time": "N/A",
-        "item": "Appointments (Additional Staff, Replacement Staff, Contract Increases)"
-      },
-      {
-        "time": "N/A",
-        "item": "Separations (Resignations, Contract Decreases, Terminations)"
-      },
-      {
-        "time": "N/A",
-        "item": "Leaves of Absence"
-      },
-      {
-        "time": "N/A",
-        "item": "Retirements"
-      },
-      {
-        "time": "N/A",
-        "item": "Minutes: Regular Session of October 12, 2026; Closed Session of October 21, 2026; Closed II Session of October 21, 2026; and Special Session of October 26, 2026"
-      },
-      {
-        "time": "N/A",
-        "item": "Payment of Bills/Budget Status and Investment Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Donations to the District"
-      },
-      {
-        "time": "N/A",
-        "item": "Legal Expense Summary for 1st Quarter"
-      },
-      {
-        "time": "N/A",
-        "item": "Boys Hockey Co-Op Discussion"
-      },
-      {
-        "time": "N/A",
-        "item": "Facilities Usage"
-      },
-      {
-        "time": "N/A",
-        "item": "Course Approvals"
-      },
-      {
-        "time": "N/A",
-        "item": "District ACP Plan"
-      },
-      {
-        "time": "N/A",
-        "item": "Annual Student Fees"
-      },
-      {
-        "time": "N/A",
-        "item": "Hmong Language Offering Update"
-      },
-      {
-        "time": "N/A",
-        "item": "Board Member Professional Growth & Development Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Legislative Liaison"
-      },
-      {
-        "time": "N/A",
-        "item": "Superintendent Commentary"
-      },
-      {
-        "time": "N/A",
-        "item": "Presiding Officer Commentary"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjourn"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Excellence in Action: Maine Elementary",
-        "body": "The board was scheduled to recognize Maine Elementary for excellence in action as part of the meeting's opening business."
-      },
-      {
-        "item": "Legal Expense Summary for 1st Quarter",
-        "body": "Assistant Superintendent Dr. Elizabeth Channel was scheduled to present a written summary report of all legal counsel expenses incurred during the first quarter of 2026-2027, broken down by law firm and by type of legal advice sought. This presentation was estimated to take 2 minutes and required no action."
-      },
-      {
-        "item": "Boys Hockey Co-Op Discussion",
-        "body": "The board was scheduled to discuss a boys hockey co-op arrangement at a board member's request. This discussion was expected to take approximately 10 minutes and possible action was anticipated."
-      },
-      {
-        "item": "Facilities Usage",
-        "body": "Dr. Elizabeth Channel, Assistant Superintendent of Operations, was scheduled to present the first phase of updates to the Facility Usage Fee Schedule for board consideration. Action was requested on this item, with an estimated presentation time of 2 minutes."
-      },
-      {
-        "item": "Course Approvals",
-        "body": "Director of Secondary Education Dr. Jon Tomski was scheduled to present adjustments to the Technology Education programming for course approval. The board was expected to request action on these adjustments, with an estimated presentation time of 2 minutes."
-      },
-      {
-        "item": "District ACP Plan",
-        "body": "CTE Coordinator Jon Winter was scheduled to give a brief update on the District ACP plan, including a student success story. Action was requested on this item, with an estimated presentation time of 2 minutes."
-      },
-      {
-        "item": "Annual Student Fees",
-        "body": "The board was scheduled to consider the annual student fees for the 2027-2028 school year, following a presentation at the October Committee of the Whole meeting. Action was requested for approval, with an estimated presentation time of 2 minutes."
-      },
-      {
-        "item": "Hmong Language Offering Update",
-        "body": "Director of Secondary Education Dr. Jon Tomski was scheduled to share an update on the progress of exploring the potential Hmong Language offering as a new course option. The presentation was estimated to take 2 minutes."
-      }
-    ],
-    "publicComment": "A public and student comment period was scheduled as part of the agenda.",
-    "actionItems": [
-      "Board was expected to approve the consent agenda including appointments, separations, leaves of absence, retirements, meeting minutes, budget status reports, and donations",
-      "Action was requested for approval of updates to the Facility Usage Fee Schedule",
-      "Action was requested for approval of course adjustments in Technology Education programming",
-      "Action was requested regarding the District ACP Plan",
-      "Action was requested for approval of annual student fees for the 2027-2028 school year",
-      "Board was expected to consider possible action on the boys hockey co-op discussion"
-    ],
-    "topics": [
-      "Budget",
-      "Curriculum",
-      "Facilities",
-      "Staffing",
-      "Technology Education",
-      "CTE",
-      "Student Fees",
-      "Athletics",
-      "Maine Elementary",
-      "Hmong Language Program"
-    ],
-    "votes": [],
-    "issues": [
-      "schools_learning",
-      "taxes_fees",
-      "buildings_facilities"
     ]
   },
   {
