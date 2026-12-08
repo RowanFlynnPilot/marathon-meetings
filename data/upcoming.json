@@ -211,7 +211,7 @@
       "source": "wausau",
       "preview": {
         "closedSession": true,
-        "generated": "2026-12-05T15:15:35+00:00",
+        "generated": "2026-12-08T15:34:57+00:00",
         "hearings": [],
         "issues": [
           "taxes_fees",
@@ -221,36 +221,36 @@
         "items": [
           {
             "action": "vote",
-            "item": "Reconsideration of 2026 water tax rate for Wausau Water Works",
-            "why": "The council will reconsider its previous decision on the property tax equivalent rate for the city's water utility."
+            "item": "Reconsider 2026 property tax equivalent for Wausau Water Works",
+            "why": "The Finance Committee is asking the council to reconsider its earlier decision on the water utility tax rate for 2026."
           },
           {
             "action": "vote",
-            "item": "Rezoning 317 East Kent Street to heavy industrial",
-            "why": "The council will vote on changing the zoning at this address from Urban Mixed-Use to Heavy Industrial."
+            "item": "Rezone 317 East Kent Street to heavy industrial district",
+            "why": "The Plan Commission is asking the council to rezone the property from Urban Mixed-Use to Heavy Industrial."
           },
           {
             "action": "vote",
-            "item": "Agreement with Wausau Cemetery Association",
-            "why": "The council will vote to approve a new agreement between the city and the Wausau Cemetery Association."
+            "item": "Approve agreement with Wausau Cemetery Association",
+            "why": "The Finance Committee is asking the council to approve a contract between the city and the cemetery association."
           },
           {
             "action": "vote",
-            "item": "Purchase of outdoor vertical platform lift for Athletic Park",
-            "why": "The council will vote to approve a 2026 budget change to buy an outdoor vertical platform lift."
+            "item": "Approve budget modification for Athletic Park lift purchase",
+            "why": "The Finance Committee is asking the council to approve spending for an outdoor vertical platform lift at Athletic Park."
           },
           {
             "action": "vote",
-            "item": "January 1, 2027 insurance proposals",
-            "why": "The council will vote to authorize insurance proposals effective January 1, 2027."
+            "item": "Approve Albertsons opioid settlement participation",
+            "why": "The Common Council is asking to approve the city's participation in a direct opioid settlement with Albertsons."
           },
           {
             "action": "vote",
-            "item": "Assessment services contract with Village of Maine",
-            "why": "The council will vote to approve a contract with the Village of Maine for assessment services through 2031."
+            "item": "Elect Common Council President",
+            "why": "The council will hold elections to choose its president."
           }
         ],
-        "overview": "The Wausau Common Council will reconsider the 2026 water utility tax rate and vote on rezoning a property on East Kent Street from mixed-use to heavy industrial.",
+        "overview": "The Common Council will reconsider the water utility tax rate for 2026 and vote on rezoning a property on East Kent Street from mixed-use to heavy industrial.",
         "publicComment": true
       }
     },
@@ -640,7 +640,15 @@
       "source": "school_board"
     }
   ],
-  "kronenwetter": [],
+  "kronenwetter": [
+    {
+      "date": "2026-12-14",
+      "time": "6:00 PM",
+      "name": "Village Board Meeting",
+      "url": "https://kronenwetter-wi.municodemeetings.com/bc-vb/page/village-board-meeting-70",
+      "source": "kronenwetter"
+    }
+  ],
   "dc_everest": [
     {
       "date": "2026-12-16",

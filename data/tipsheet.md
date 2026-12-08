@@ -18,12 +18,12 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - [Tuesday, Dec 8, 6:00 PM: Village of Weston, S.A.F.E.R. Board of Directors (residents can speak)](https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12082026-1996)
   - VOTE: Bid opening for radio purchase. The board will open sealed bids for a radio system purchase and may vote to award a contract to one of the bidders.
 - [Tuesday, Dec 8, 6:30 PM: City of Wausau, Common Council Meeting (residents can speak; closed session)](https://wausauwi.portal.civicclerk.com/event/1972/overview)
-  - VOTE: Reconsideration of 2026 water tax rate for Wausau Water Works. The council will reconsider its previous decision on the property tax equivalent rate for the city's water utility.
-  - VOTE: Rezoning 317 East Kent Street to heavy industrial. The council will vote on changing the zoning at this address from Urban Mixed-Use to Heavy Industrial.
-  - VOTE: Agreement with Wausau Cemetery Association. The council will vote to approve a new agreement between the city and the Wausau Cemetery Association.
-  - VOTE: Purchase of outdoor vertical platform lift for Athletic Park. The council will vote to approve a 2026 budget change to buy an outdoor vertical platform lift.
-  - VOTE: January 1, 2027 insurance proposals. The council will vote to authorize insurance proposals effective January 1, 2027.
-  - VOTE: Assessment services contract with Village of Maine. The council will vote to approve a contract with the Village of Maine for assessment services through 2031.
+  - VOTE: Reconsider 2026 property tax equivalent for Wausau Water Works. The Finance Committee is asking the council to reconsider its earlier decision on the water utility tax rate for 2026.
+  - VOTE: Rezone 317 East Kent Street to heavy industrial district. The Plan Commission is asking the council to rezone the property from Urban Mixed-Use to Heavy Industrial.
+  - VOTE: Approve agreement with Wausau Cemetery Association. The Finance Committee is asking the council to approve a contract between the city and the cemetery association.
+  - VOTE: Approve budget modification for Athletic Park lift purchase. The Finance Committee is asking the council to approve spending for an outdoor vertical platform lift at Athletic Park.
+  - VOTE: Approve Albertsons opioid settlement participation. The Common Council is asking to approve the city's participation in a direct opioid settlement with Albertsons.
+  - VOTE: Elect Common Council President. The council will hold elections to choose its president.
 - [Wednesday, Dec 9, 4:00 PM: City of Wausau, Building Advisory Board (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3670/overview)
   - VOTE: Appeal for detached garage at 3727 N 14th Street. Owners Gary and Tonia Dziak are seeking board approval to build a 960-square-foot detached garage, increasing total garage space on the property to more than 1,800 square feet.
 - [Thursday, Dec 10, 5:00 PM: City of Wausau, Infrastructure & Facilities Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/2446/overview)
@@ -177,6 +177,7 @@ Every decision the past week's summaries state has a vote listed for it.
 - City of Wausau: 2 meetings with no agenda read yet
 - Marathon County: 4 meetings with no agenda read yet
 - Mosinee School Board: 1 meeting with no agenda read yet
+- Village of Kronenwetter: 1 meeting with no agenda read yet
 - Village of Rothschild: 1 meeting with no agenda read yet
 - Village of Weston: 2 meetings with no agenda read yet
 - Wausau School Board: 1 meeting with no agenda read yet

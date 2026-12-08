@@ -34,7 +34,7 @@
     "source": "wausau"
   },
   "3aead98e105c3d8b0c7a": {
-    "checked": "2026-12-08T02:09:42+00:00",
+    "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-08",
     "generations": 2,
     "hash": "79f4a5d1654ee1b580f800015981f41158e6f92a",
@@ -81,7 +81,7 @@
     "source": "wausau"
   },
   "3f17973f8a3c3ed07eca": {
-    "checked": "2026-12-08T02:09:42+00:00",
+    "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-08",
     "generations": 2,
     "hash": "761831acfa1a8dac40bf06d88ddae9be9388441e",
@@ -136,7 +136,7 @@
     "source": "mosinee_schools"
   },
   "691af92809fe1c89d5c3": {
-    "checked": "2026-12-08T02:09:42+00:00",
+    "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-08",
     "generations": 2,
     "hash": "3ed7c9596584a133e83a3cf355b8f1d6a8a12ad0",
@@ -305,7 +305,7 @@
     "source": "wausau"
   },
   "d817efe7bb4f36cfd03c": {
-    "checked": "2026-12-08T02:09:42+00:00",
+    "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-09",
     "generations": 2,
     "hash": "da4cf3da97aa4a5b71b103ef417584c95f87b598",
@@ -333,7 +333,7 @@
     "source": "wausau"
   },
   "fa742bb390d4608a3685": {
-    "checked": "2026-12-08T02:09:42+00:00",
+    "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-10",
     "generations": 1,
     "hash": "ab1b8ddef6ba0e3cb6377f5855091e21906191c8",
@@ -382,14 +382,14 @@
     "source": "wausau"
   },
   "fcf581f151d40f6d7e78": {
-    "checked": "2026-12-07T08:23:22+00:00",
+    "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-08",
-    "generations": 2,
-    "hash": "7b258e6cee7d0bb76bd552a2f006424384c56906",
+    "generations": 3,
+    "hash": "9775dbad67839e3b47d0e0e3ab85589a00fd21be",
     "name": "Common Council Meeting",
     "preview": {
       "closedSession": true,
-      "generated": "2026-12-05T15:15:35+00:00",
+      "generated": "2026-12-08T15:34:57+00:00",
       "hearings": [],
       "issues": [
         "taxes_fees",
@@ -399,36 +399,36 @@
       "items": [
         {
           "action": "vote",
-          "item": "Reconsideration of 2026 water tax rate for Wausau Water Works",
-          "why": "The council will reconsider its previous decision on the property tax equivalent rate for the city's water utility."
+          "item": "Reconsider 2026 property tax equivalent for Wausau Water Works",
+          "why": "The Finance Committee is asking the council to reconsider its earlier decision on the water utility tax rate for 2026."
         },
         {
           "action": "vote",
-          "item": "Rezoning 317 East Kent Street to heavy industrial",
-          "why": "The council will vote on changing the zoning at this address from Urban Mixed-Use to Heavy Industrial."
+          "item": "Rezone 317 East Kent Street to heavy industrial district",
+          "why": "The Plan Commission is asking the council to rezone the property from Urban Mixed-Use to Heavy Industrial."
         },
         {
           "action": "vote",
-          "item": "Agreement with Wausau Cemetery Association",
-          "why": "The council will vote to approve a new agreement between the city and the Wausau Cemetery Association."
+          "item": "Approve agreement with Wausau Cemetery Association",
+          "why": "The Finance Committee is asking the council to approve a contract between the city and the cemetery association."
         },
         {
           "action": "vote",
-          "item": "Purchase of outdoor vertical platform lift for Athletic Park",
-          "why": "The council will vote to approve a 2026 budget change to buy an outdoor vertical platform lift."
+          "item": "Approve budget modification for Athletic Park lift purchase",
+          "why": "The Finance Committee is asking the council to approve spending for an outdoor vertical platform lift at Athletic Park."
         },
         {
           "action": "vote",
-          "item": "January 1, 2027 insurance proposals",
-          "why": "The council will vote to authorize insurance proposals effective January 1, 2027."
+          "item": "Approve Albertsons opioid settlement participation",
+          "why": "The Common Council is asking to approve the city's participation in a direct opioid settlement with Albertsons."
         },
         {
           "action": "vote",
-          "item": "Assessment services contract with Village of Maine",
-          "why": "The council will vote to approve a contract with the Village of Maine for assessment services through 2031."
+          "item": "Elect Common Council President",
+          "why": "The council will hold elections to choose its president."
         }
       ],
-      "overview": "The Wausau Common Council will reconsider the 2026 water utility tax rate and vote on rezoning a property on East Kent Street from mixed-use to heavy industrial.",
+      "overview": "The Common Council will reconsider the water utility tax rate for 2026 and vote on rezoning a property on East Kent Street from mixed-use to heavy industrial.",
       "publicComment": true
     },
     "prompt": "5",
