@@ -115,111 +115,6 @@
   ],
   "wausau": [
     {
-      "date": "2026-12-07",
-      "time": "4:00 PM",
-      "name": "Wausau Arts Commission",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3699/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-05T15:15:35+00:00",
-        "hearings": [],
-        "issues": [],
-        "items": [
-          {
-            "action": "discussion",
-            "item": "Review commission purpose and possible rule changes",
-            "why": "The commission will discuss its role under city code and consider whether to propose changes to the ordinance governing the Arts Commission."
-          },
-          {
-            "action": "discussion",
-            "item": "Outside funding and collaboration opportunities",
-            "why": "The commission will discuss potential sources of funding and ways to work with other organizations."
-          },
-          {
-            "action": "discussion",
-            "item": "Establish regular meeting time",
-            "why": "The commission will decide on a regular schedule for its meetings."
-          }
-        ],
-        "overview": "The Wausau Arts Commission will review its purpose and consider changes to the city rules that govern it. The commission will also discuss funding opportunities and decide on a regular meeting time.",
-        "publicComment": false
-      }
-    },
-    {
-      "date": "2026-12-07",
-      "time": "5:00 PM",
-      "name": "Parks & Recreation Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2459/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-05T15:15:35+00:00",
-        "hearings": [],
-        "issues": [
-          "parks_recreation"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Accept donation of accessible kayak launch for Gilbert Park",
-            "why": "The committee will vote on whether to accept a donated kayak launch that will be installed at Gilbert Park."
-          },
-          {
-            "action": "vote",
-            "item": "Amend city park rules on animals, weapons, vehicles and conduct",
-            "why": "The committee will vote on an ordinance that changes park rules in eight sections covering animals at large, throwing objects, vehicle use, pickup areas, personal conduct, property damage, animals and athletics."
-          },
-          {
-            "action": "report",
-            "item": "Park updates on multiple city parks and projects",
-            "why": "The committee will hear updates on work at the 400 Block, Pleasant View, Sylvan Hill and playground areas, plus Sawmill Timbers, Silver Star Award and seasonal maintenance."
-          },
-          {
-            "action": "discussion",
-            "item": "Visit Wausau gravel cycling assessment article",
-            "why": "The committee will hear about a gravel cycling assessment article from Visit Wausau."
-          }
-        ],
-        "overview": "The Parks & Recreation Committee will decide whether to accept a donated accessible kayak launch for Gilbert Park. The committee will also vote on rule changes for city parks covering animals, weapons, vehicles, conduct and athletics.",
-        "publicComment": true
-      }
-    },
-    {
-      "date": "2026-12-07",
-      "time": "5:30 PM",
-      "name": "Executive Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3669/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-05T15:15:35+00:00",
-        "hearings": [],
-        "issues": [
-          "budgets_spending"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Election of a Vice Chair",
-            "why": "The committee will vote to elect one of its members as vice chair."
-          },
-          {
-            "action": "discussion",
-            "item": "City audit scope, structure, and request for proposals",
-            "why": "The committee will discuss and decide on how to design the audit, what it will cover, how to request proposals from audit firms, and when to complete it."
-          },
-          {
-            "action": "report",
-            "item": "Reintroduction of proposal passed October 13, 2026",
-            "why": "The committee will hear a presentation on a proposal it previously passed by resolution."
-          }
-        ],
-        "overview": "The Executive Committee will elect a new vice chair and discuss plans for an upcoming city audit, including its scope, structure, and timeline.",
-        "publicComment": true
-      }
-    },
-    {
       "date": "2026-12-08",
       "time": "10:30 AM",
       "name": "Board of Public Works Meeting",
@@ -575,50 +470,6 @@
   ],
   "weston": [
     {
-      "date": "2026-12-07",
-      "time": "6:00 PM",
-      "name": "Community Life & Public Safety Committee",
-      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12072026-1995",
-      "source": "weston",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-05T15:15:35+00:00",
-        "hearings": [],
-        "issues": [
-          "public_safety"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Beer and liquor license for SEH III WI – 14 LLC at 4005 Westview Boulevard",
-            "why": "The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business."
-          },
-          {
-            "action": "vote",
-            "item": "Beer and liquor license for SEH III WI – 24 LLC at 6606 County Road J",
-            "why": "The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business."
-          },
-          {
-            "action": "discussion",
-            "item": "No Parking regulations for south end of Richflex Street",
-            "why": "The committee will discuss and vote on new parking rules for this street location."
-          },
-          {
-            "action": "report",
-            "item": "Code Enforcement Update",
-            "why": "Staff will report on 51 open code enforcement cases, including progress on violations and compliance efforts."
-          },
-          {
-            "action": "report",
-            "item": "Fire/EMS and Police Department reports",
-            "why": "Department heads will provide monthly updates on calls, activities, and operations."
-          }
-        ],
-        "overview": "The committee will decide whether to approve two new beer and liquor licenses for businesses in Weston. It will also discuss new parking rules for Richflex Street.",
-        "publicComment": true
-      }
-    },
-    {
       "date": "2026-12-08",
       "time": "6:00 PM",
       "name": "S.A.F.E.R. Board of Directors",
@@ -789,15 +640,7 @@
       "source": "school_board"
     }
   ],
-  "kronenwetter": [
-    {
-      "date": "2026-12-07",
-      "time": "6:00 PM",
-      "name": "Community Life, Infrastructure and Public Property (CLIPP) Committee Meeting",
-      "url": "https://kronenwetter-wi.municodemeetings.com/bc-clipp/page/community-life-infrastructure-and-public-property-clipp-committee-meeting-28",
-      "source": "kronenwetter"
-    }
-  ],
+  "kronenwetter": [],
   "dc_everest": [
     {
       "date": "2026-12-16",
@@ -815,22 +658,6 @@
     }
   ],
   "mosinee_schools": [
-    {
-      "date": "2026-12-07",
-      "time": "8:00 AM",
-      "name": "School Board Director's Attendance",
-      "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=502",
-      "source": "mosinee_schools",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-05T16:14:22+00:00",
-        "hearings": [],
-        "issues": [],
-        "items": [],
-        "overview": "The Mosinee School Board is holding an agenda planning meeting with no votes or decisions scheduled.",
-        "publicComment": false
-      }
-    },
     {
       "date": "2026-12-15",
       "time": "6:00 PM",

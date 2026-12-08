@@ -27,58 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:158b12686fb1c1ad040a@marathon-meetings
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=America/Chicago:20261207T160000
-DTEND;TZID=America/Chicago:20261207T173000
-SUMMARY:City of Wausau: Wausau Arts Commission
-URL:https://wausauwi.portal.civicclerk.com/event/3699/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:cfffc878ec13aac024ff@marathon-meetings
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=America/Chicago:20261207T170000
-DTEND;TZID=America/Chicago:20261207T183000
-SUMMARY:City of Wausau: Parks & Recreation Committee Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/2459/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:d78892cece5e0fb3dad8@marathon-meetings
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=America/Chicago:20261207T173000
-DTEND;TZID=America/Chicago:20261207T190000
-SUMMARY:City of Wausau: Executive Committee Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/3669/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:c2d7d5f70a51023c78b9@marathon-meetings
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=America/Chicago:20261207T180000
-DTEND;TZID=America/Chicago:20261207T193000
-SUMMARY:Village of Weston: Community Life & Public Safety Committee
-URL:https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12072026-1995
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:909340da52e524e838c2@marathon-meetings
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=America/Chicago:20261207T180000
-DTEND;TZID=America/Chicago:20261207T193000
-SUMMARY:Village of Kronenwetter: Community Life\, Infrastructure and Public
-  Property (CLIPP) Committee Meeting
-URL:https://kronenwetter-wi.municodemeetings.com/bc-clipp/page/community-li
- fe-infrastructure-and-public-property-clipp-committee-meeting-28
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:3aead98e105c3d8b0c7a@marathon-meetings
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=America/Chicago:20261208T103000

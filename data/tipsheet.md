@@ -1,17 +1,9 @@
-# Reporter tip sheet: week of Monday, Dec 7
+# Reporter tip sheet: week of Tuesday, Dec 8
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
 ## Decisions coming up
 
-- [Monday, Dec 7, 5:00 PM: City of Wausau, Parks & Recreation Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/2459/overview)
-  - VOTE: Accept donation of accessible kayak launch for Gilbert Park. The committee will vote on whether to accept a donated kayak launch that will be installed at Gilbert Park.
-  - VOTE: Amend city park rules on animals, weapons, vehicles and conduct. The committee will vote on an ordinance that changes park rules in eight sections covering animals at large, throwing objects, vehicle use, pickup areas, personal conduct, property damage, animals and athletics.
-- [Monday, Dec 7, 5:30 PM: City of Wausau, Executive Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3669/overview)
-  - VOTE: Election of a Vice Chair. The committee will vote to elect one of its members as vice chair.
-- [Monday, Dec 7, 6:00 PM: Village of Weston, Community Life & Public Safety Committee (residents can speak)](https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12072026-1995)
-  - VOTE: Beer and liquor license for SEH III WI – 14 LLC at 4005 Westview Boulevard. The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business.
-  - VOTE: Beer and liquor license for SEH III WI – 24 LLC at 6606 County Road J. The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business.
 - [Tuesday, Dec 8, 10:30 AM: City of Wausau, Board of Public Works Meeting](https://wausauwi.portal.civicclerk.com/event/3697/overview)
   - VOTE: Able Stormwater Lift Station Rehabilitation final payment. The board is being asked to approve the final payment to Earth, Inc. for completed stormwater lift station rehabilitation work.
   - VOTE: Lead service line replacement Pay Estimate #36. The board is being asked to approve Pay Estimate #36 to Community Infrastructure Partners for ongoing replacement of lead service lines.
@@ -84,51 +76,46 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
-- Budgets & Spending: 4 ahead, 2 in the past week
-  - AHEAD: Monday, Dec 7: City of Wausau, Executive Committee Meeting
+- Budgets & Spending: 3 ahead, 2 in the past week
   - AHEAD: Tuesday, Dec 8: City of Wausau, Finance Committee Meeting
   - AHEAD: Tuesday, Dec 8: Village of Weston, S.A.F.E.R. Board of Directors
   - AHEAD: Tuesday, Dec 8: City of Wausau, Common Council Meeting
   - PAST WEEK: City of Wausau, Water Works (December 1, 2026)
   - PAST WEEK: Mosinee School Board, Special School Board Meeting (December 1, 2026)
-- Roads & Transportation: 1 ahead, 5 in the past week
+- Roads & Transportation: 1 ahead, 4 in the past week
   - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
   - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
   - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works (December 1, 2026)
-- Zoning & Land Use: 3 ahead, 3 in the past week
+- Zoning & Land Use: 3 ahead, 2 in the past week
   - AHEAD: Tuesday, Dec 8: City of Wausau, Common Council Meeting
   - AHEAD: Wednesday, Dec 9: City of Wausau, Building Advisory Board
   - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
   - PAST WEEK: City of Wausau, Economic Development Meeting (December 1, 2026)
   - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
-  - PAST WEEK: Village of Maine, Plan Commission (November 30, 2026)
-- Public Safety: 2 ahead, 2 in the past week
-  - AHEAD: Monday, Dec 7: Village of Weston, Community Life & Public Safety Committee
-  - AHEAD: Tuesday, Dec 8: Village of Weston, S.A.F.E.R. Board of Directors
-  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
-  - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
 - Water & Utilities: 1 ahead, 3 in the past week
   - AHEAD: Tuesday, Dec 8: City of Wausau, Board of Public Works Meeting
   - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
   - PAST WEEK: City of Wausau, Water Works (December 1, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works (December 1, 2026)
-- Environment & Energy: 3 in the past week
-  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
-  - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
-  - PAST WEEK: Marathon County, Board Executive Committee Special Meeting (November 30, 2026)
 - Growth & Development: 3 in the past week
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
   - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
   - PAST WEEK: City of Wausau, Economic Development Meeting (December 1, 2026)
-- Parks & Recreation: 1 ahead, 2 in the past week
-  - AHEAD: Monday, Dec 7: City of Wausau, Parks & Recreation Committee Meeting
-  - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
+- Public Safety: 1 ahead, 2 in the past week
+  - AHEAD: Tuesday, Dec 8: Village of Weston, S.A.F.E.R. Board of Directors
+  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
+  - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
+- Environment & Energy: 2 in the past week
+  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
   - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
 - Health & Human Services: 2 in the past week
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
   - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
+- Parks & Recreation: 2 in the past week
+  - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
+  - PAST WEEK: Marathon County, Environmental Resource Committee Meeting (December 1, 2026)
 - Public Building Projects: 1 ahead, 1 in the past week
   - AHEAD: Tuesday, Dec 8: City of Wausau, Board of Public Works Meeting
   - PAST WEEK: City of Wausau, Board of Public Works (December 1, 2026)
@@ -139,14 +126,12 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: City of Wausau, Water Works (December 1, 2026)
 - Elections & Open Government: 1 in the past week
   - PAST WEEK: Mosinee School Board, Special School Board Meeting (December 1, 2026)
-- Government Staffing & Pay: 1 in the past week
-  - PAST WEEK: Village of Maine, Board of Trustees Meeting (November 30, 2026)
 - Taxes & Fees: 1 ahead
   - AHEAD: Tuesday, Dec 8: City of Wausau, Common Council Meeting
 
 ## Crowded public comment, past week
 
-- [5 residents spoke: Marathon County, Board Executive Committee Special Meeting (November 30, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/XB9frM9066w/)
+No meeting in the past week had 3 or more residents speak.
 
 ## Recurring specifics, past 30 days
 
@@ -181,17 +166,17 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [Wausau School Board, Special Meeting (October 26, 2026): agenda only, 42 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_773231/)
-- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 28 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
-- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 27 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
-- [Village of Kronenwetter, Redevelopment Authority Meeting (November 12, 2026): agenda only, 25 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_72cd279271474fd5bb5d5a83fb451c72/)
+- [Wausau School Board, Special Meeting (October 26, 2026): agenda only, 43 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_773231/)
+- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 29 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
+- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 28 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
+- [Village of Kronenwetter, Redevelopment Authority Meeting (November 12, 2026): agenda only, 26 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_72cd279271474fd5bb5d5a83fb451c72/)
 
 ## Next week's meetings without a preview
 
 - City of Mosinee: 1 meeting with no agenda read yet
-- City of Wausau: 1 meeting with no agenda read yet
+- City of Wausau: 2 meetings with no agenda read yet
 - Marathon County: 4 meetings with no agenda read yet
-- Village of Kronenwetter: 1 meeting with no agenda read yet
+- Mosinee School Board: 1 meeting with no agenda read yet
 - Village of Rothschild: 1 meeting with no agenda read yet
 - Village of Weston: 2 meetings with no agenda read yet
 - Wausau School Board: 1 meeting with no agenda read yet
