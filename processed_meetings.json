@@ -3862,13 +3862,14 @@
     "xjMF82SnLmQ": {
       "title": "Wausau Finance Committee Meeting",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/2420/files",
       "upload_date": "20261208",
       "meeting_date": "20261208",
       "duration": 69,
       "video_url": null,
       "processed_at": "2026-12-09T00:55:50.689420+00:00",
-      "summary_file": "summaries/wausau-wausau-finance-committee-meeting-xjmf82snlmq.md"
+      "summary_file": "summaries/wausau-wausau-finance-committee-meeting-xjmf82snlmq.md",
+      "portal_votes_checked": "2026-12-09"
     }
   }
 }
