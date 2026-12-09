@@ -1,259 +1,133 @@
 {
   "marathon": [
     {
-      "date": "2026-12-08",
-      "time": "5:00 PM",
-      "name": "Public Safety Committee",
-      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
-      "source": "marathon"
-    },
-    {
       "date": "2026-12-09",
-      "time": "5:00 PM",
-      "name": "Extension, Education & Econ Dev Committee",
+      "time": "3:00 PM",
+      "name": "Human Resources, Finance, and Property Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-17",
       "time": "3:00 PM",
       "name": "Executive Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
-      "date": "2026-12-10",
-      "time": "5:00 PM",
-      "name": "Infrastructure Committee",
-      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
-      "source": "marathon"
-    },
-    {
       "date": "2026-12-17",
-      "time": "5:00 PM",
-      "name": "HR, Finance & Property Committee",
+      "time": "6:00 PM",
+      "name": "County Board",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
       "date": "2026-12-22",
-      "time": "5:00 PM",
+      "time": "3:00 PM",
+      "name": "Human Resources, Finance, and Property Committee",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "3:00 PM",
       "name": "Environmental Resources Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
-      "date": "2026-12-22",
-      "time": "7:00 PM",
-      "name": "County Board Meeting",
+      "date": "2027-01-06",
+      "time": "3:00 PM",
+      "name": "Health and Human Services Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
       "date": "2027-01-07",
-      "time": "5:00 PM",
-      "name": "Health & Human Services Committee",
+      "time": "9:00 AM",
+      "name": "Infrastructure Committee",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "3:00 PM",
+      "name": "Extension, Education, and Economic Development Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
       "date": "2027-01-12",
-      "time": "5:00 PM",
+      "time": "1:30 PM",
       "name": "Public Safety Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
       "date": "2027-01-13",
-      "time": "5:00 PM",
-      "name": "Extension, Education & Econ Dev Committee",
+      "time": "3:00 PM",
+      "name": "Human Resources, Finance, and Property Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
-      "date": "2027-01-14",
+      "date": "2027-01-21",
       "time": "3:00 PM",
       "name": "Executive Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
-      "date": "2027-01-14",
-      "time": "5:00 PM",
-      "name": "Infrastructure Committee",
-      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
-      "source": "marathon"
-    },
-    {
       "date": "2027-01-21",
-      "time": "5:00 PM",
-      "name": "HR, Finance & Property Committee",
+      "time": "6:00 PM",
+      "name": "County Board",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
       "date": "2027-01-26",
-      "time": "5:00 PM",
+      "time": "3:00 PM",
+      "name": "Human Resources, Finance, and Property Committee",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "6:00 PM",
+      "name": "Joint County Board & City Council Meeting",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
+    },
+    {
+      "date": "2027-02-02",
+      "time": "3:00 PM",
       "name": "Environmental Resources Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
-      "date": "2027-01-26",
-      "time": "7:00 PM",
-      "name": "County Board Meeting",
+      "date": "2027-02-03",
+      "time": "3:00 PM",
+      "name": "Health and Human Services Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     },
     {
       "date": "2027-02-04",
-      "time": "5:00 PM",
-      "name": "Health & Human Services Committee",
+      "time": "9:00 AM",
+      "name": "Infrastructure Committee",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
+    },
+    {
+      "date": "2027-02-04",
+      "time": "3:00 PM",
+      "name": "Extension, Education, and Economic Development Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
     }
   ],
   "wausau": [
-    {
-      "date": "2026-12-08",
-      "time": "10:30 AM",
-      "name": "Board of Public Works Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3697/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-05T15:15:35+00:00",
-        "hearings": [],
-        "issues": [
-          "water_utilities",
-          "buildings_facilities"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Able Stormwater Lift Station Rehabilitation final payment",
-            "why": "The board is being asked to approve the final payment to Earth, Inc. for completed stormwater lift station rehabilitation work."
-          },
-          {
-            "action": "vote",
-            "item": "Lead service line replacement Pay Estimate #36",
-            "why": "The board is being asked to approve Pay Estimate #36 to Community Infrastructure Partners for ongoing replacement of lead service lines."
-          },
-          {
-            "action": "vote",
-            "item": "Lead service line outreach grant program payment",
-            "why": "The board is being asked to approve a pay estimate to Community Infrastructure Partners for outreach grant program work completed in October."
-          },
-          {
-            "action": "vote",
-            "item": "Crocker Street Lift Station Replacement Change Order #1",
-            "why": "The board is being asked to approve Change Order #1 to Haas Sons, Inc. for the Crocker Street Lift Station Replacement project."
-          },
-          {
-            "action": "vote",
-            "item": "2025 Jefferson Parking Ramp Repairs final payment",
-            "why": "The board is being asked to approve Pay Estimate #4 and final payment to Masonry Restoration, Inc. for parking ramp repairs."
-          }
-        ],
-        "overview": "The Board of Public Works is scheduled to approve final payments and progress payments for several infrastructure projects. These include stormwater and lift station work, lead service line replacement, and parking ramp repairs.",
-        "publicComment": false
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "time": "5:15 PM",
-      "name": "Finance Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2420/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": true,
-        "generated": "2026-12-05T15:15:35+00:00",
-        "hearings": [],
-        "issues": [
-          "budgets_spending"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Authorize January 1, 2027 insurance proposals",
-            "why": "The committee will vote to approve the city's insurance coverage for the new year."
-          },
-          {
-            "action": "vote",
-            "item": "Approve budget change for Athletic Park lift purchase",
-            "why": "The committee will vote to approve spending and a sole source request for an outdoor vertical platform lift at Athletic Park."
-          },
-          {
-            "action": "vote",
-            "item": "Approve property assessment contract with Village of Maine",
-            "why": "The committee will vote to approve a contract for assessment services with the Village of Maine."
-          },
-          {
-            "action": "vote",
-            "item": "Approve agreement with Wausau Cemetery Association",
-            "why": "The committee will vote to approve an agreement between the city and the Wausau Cemetery Association."
-          },
-          {
-            "action": "report",
-            "item": "ARPA spending update",
-            "why": "The committee will receive a discussion update on how the city is spending federal pandemic relief funds."
-          }
-        ],
-        "overview": "The Finance Committee is scheduled to approve insurance proposals for 2027, a budget change for an athletic facility lift, and a contract with the Village of Maine for property assessment services.",
-        "publicComment": true
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "time": "6:30 PM",
-      "name": "Common Council Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/1972/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": true,
-        "generated": "2026-12-08T15:34:57+00:00",
-        "hearings": [],
-        "issues": [
-          "taxes_fees",
-          "zoning_land_use",
-          "budgets_spending"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Reconsider 2026 property tax equivalent for Wausau Water Works",
-            "why": "The Finance Committee is asking the council to reconsider its earlier decision on the water utility tax rate for 2026."
-          },
-          {
-            "action": "vote",
-            "item": "Rezone 317 East Kent Street to heavy industrial district",
-            "why": "The Plan Commission is asking the council to rezone the property from Urban Mixed-Use to Heavy Industrial."
-          },
-          {
-            "action": "vote",
-            "item": "Approve agreement with Wausau Cemetery Association",
-            "why": "The Finance Committee is asking the council to approve a contract between the city and the cemetery association."
-          },
-          {
-            "action": "vote",
-            "item": "Approve budget modification for Athletic Park lift purchase",
-            "why": "The Finance Committee is asking the council to approve spending for an outdoor vertical platform lift at Athletic Park."
-          },
-          {
-            "action": "vote",
-            "item": "Approve Albertsons opioid settlement participation",
-            "why": "The Common Council is asking to approve the city's participation in a direct opioid settlement with Albertsons."
-          },
-          {
-            "action": "vote",
-            "item": "Elect Common Council President",
-            "why": "The council will hold elections to choose its president."
-          }
-        ],
-        "overview": "The Common Council will reconsider the water utility tax rate for 2026 and vote on rezoning a property on East Kent Street from mixed-use to heavy industrial.",
-        "publicComment": true
-      }
-    },
     {
       "date": "2026-12-09",
       "time": "4:00 PM",
@@ -469,41 +343,6 @@
     }
   ],
   "weston": [
-    {
-      "date": "2026-12-08",
-      "time": "6:00 PM",
-      "name": "S.A.F.E.R. Board of Directors",
-      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12082026-1996",
-      "source": "weston",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-05T15:15:35+00:00",
-        "hearings": [],
-        "issues": [
-          "public_safety",
-          "budgets_spending"
-        ],
-        "items": [
-          {
-            "action": "report",
-            "item": "Five-year strategic plan for 2027-2031",
-            "why": "The board will hear a presentation on SAFER's strategic priorities and goals for the next five years, covering staffing, equipment, training, and service delivery."
-          },
-          {
-            "action": "vote",
-            "item": "Bid opening for radio purchase",
-            "why": "The board will open sealed bids for a radio system purchase and may vote to award a contract to one of the bidders."
-          },
-          {
-            "action": "report",
-            "item": "End-of-month budget review",
-            "why": "The board will review November spending and financial reports."
-          }
-        ],
-        "overview": "The S.A.F.E.R. Board will review a five-year strategic plan and open sealed bids for a radio purchase. Residents interested in emergency services planning or the district's equipment spending can attend.",
-        "publicComment": true
-      }
-    },
     {
       "date": "2026-12-14",
       "time": "6:00 PM",

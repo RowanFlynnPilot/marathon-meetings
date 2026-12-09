@@ -1,0 +1,150 @@
+{
+  "overview": "The Village of Weston Community Life & Public Safety Committee met on Monday, December 7, 2026 and took action on three items. The committee voted to recommend the village board approve liquor and beer licenses for Sunny Express Holdings at two locations after the company operated briefly without a license following a business ownership transfer. The committee also voted to install no-parking signs at the south end of Rich Street to allow emergency vehicles and snow plows to turn around. Members discussed a possible future agenda item on shooting and archery on private residential property in the village.",
+  "committee": "Community Life & Public Safety",
+  "presiding": "Not stated by name in transcript",
+  "agenda": [
+    {
+      "time": "0:00",
+      "item": "Call to order and Pledge of Allegiance"
+    },
+    {
+      "time": "1:30",
+      "item": "Roll call"
+    },
+    {
+      "time": "2:00",
+      "item": "Public comment"
+    },
+    {
+      "time": "4:30",
+      "item": "Item 5-7: Acknowledge reports from departments (code enforcement, fire/EMS, police)"
+    },
+    {
+      "time": "22:00",
+      "item": "Item 4: Approve minutes from previous meetings"
+    },
+    {
+      "time": "23:00",
+      "item": "Items 9 & 10: Application for Class A beer and Class A liquor licenses for Sunny Express Holdings at 405 Westview Boulevard and a second location"
+    },
+    {
+      "time": "38:00",
+      "item": "Item 11: No-parking regulations for south end of Rich Street"
+    },
+    {
+      "time": "57:00",
+      "item": "Announcements and remarks from committee members, including future agenda item on shooting ordinance"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Code Enforcement Update",
+      "body": "Staff presented an updated report showing 72 total case actions in November, including phone calls, emails, in-person meetings, and citation issuances. A committee member praised the added detail, especially the breakdown of 32 emails. Staff said a long-running case on Ross Avenue is close to being closed after the family made significant summer progress. The committee asked staff to bring before-and-after photos to a future meeting."
+    },
+    {
+      "item": "Fire and EMS Report",
+      "body": "The fire chief was not present. A committee member raised a news report from the Wausau Pilot Review about a possible new fire station build in 2028. Another member said the item came from the chief's strategic plan. The chair said she would ask the chief about it at a SAFER meeting the following day."
+    },
+    {
+      "item": "Police Department Report",
+      "body": "The police chief reported 2,223 calls, 44 accidents, 307 citations, and 471 traffic stops for the month. The chief noted 11 OWIs, up from recent months, including four in a single weekend tied to a two-car crash on Northwestern Avenue. The chief confirmed the new roundabout near Kennedy has not generated complaints. The chief also said the department's YouTube oversight page is now fully up to date."
+    },
+    {
+      "item": "Class A Beer and Class A Liquor Licenses — Sunny Express Holdings (Items 9 & 10)",
+      "body": "A clerk explained that Sunny Express Holdings took over two gas station locations from Reliance Fuel but did not apply for new licenses before selling age-restricted products. The company's operations representative explained they were unaware of Wisconsin's licensing transition rules, being new to the state. Products were pulled from shelves once the village notified them, and a provisional license was issued. The police chief said background checks were completed and his department had no objection. The committee voted to recommend village board approval of both licenses."
+    },
+    {
+      "item": "No-Parking Regulations — South End of Rich Street (Item 11)",
+      "body": "Police and public works staff said residents complained about parking blocking the turnaround at the dead-end of Rich Street, making it hard for garbage trucks, delivery vehicles, snow plows, and emergency vehicles to maneuver. Unlike circular cul-de-sacs, this road has a rectangular dead end with no room to turn around. The police chief said the department had no objection to no-parking signs at the tip of the road. A trustee noted existing ordinances already cover wrong-way parking. The committee voted to install two no-parking signs at the south end of the road."
+    },
+    {
+      "item": "Future Agenda Item: Shooting on Private Property",
+      "body": "The police chief said he has received multiple calls about residents using their property as shooting ranges, not just for hunting or sighting in rifles. He referenced a village ordinance, eventually identified as section 10.3, that may need clearer language. A committee member broadened the concern to include archery, noting a stray arrow had landed in a yard where children play. The committee agreed to add the topic to a future meeting agenda, likely in February."
+    }
+  ],
+  "publicComment": "One member of the public spoke. He asked why the village had no protocol to catch lapsed liquor licenses, questioned how a business could sell without a license, and urged staff to show more follow-up detail in the code enforcement report.",
+  "publicCommentSpeakers": "1",
+  "actionItems": [
+    "Refer Class A beer and Class A liquor license applications for Sunny Express Holdings at both locations to the village board for approval",
+    "Install two no-parking signs at the south end of Rich Street to protect the turnaround area",
+    "Staff to notify Sunny Express Holdings to attend the village board meeting where licenses will be voted on",
+    "Staff to bring before-and-after photos of the Ross Avenue code enforcement case to a future meeting",
+    "Chair to ask fire chief about the 2028 fire station mention at the next SAFER meeting",
+    "Add shooting and archery on private property to a future committee agenda, likely February"
+  ],
+  "issues": [
+    "public_safety",
+    "government_elections"
+  ],
+  "topics": [
+    "Public Safety",
+    "Liquor Licensing",
+    "Parking Regulations",
+    "Code Enforcement",
+    "Shooting Ordinance"
+  ],
+  "attendance": {
+    "present": [],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Acknowledge department reports (items 5, 6, and 7)",
+      "motion": "Motion to acknowledge reports from departments",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve minutes from previous meetings",
+      "motion": "Motion to approve minutes",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Recommend approval of Class A beer and Class A liquor licenses for Sunny Express Holdings at both locations (items 9 and 10)",
+      "motion": "Motion to recommend the village board approve both items 9 and 10, the Class A beer and Class A liquor licenses for the LLC",
+      "mover": "Brent Olson",
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Install two no-parking signs at the south end of Rich Street",
+      "motion": "Motion to install two no-parking signs on this road",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjourn",
+      "motion": "Motion to adjourn",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 32465,
+  "_transcript_hash": "656099a5c359fe0e",
+  "title": "Community Life & Public Safety",
+  "url": "https://www.youtube.com/watch?v=4Eox-kyTYJ4",
+  "source": "weston",
+  "doc_url": null,
+  "processed_at": "2026-12-09T00:22:50.649142+00:00"
+}

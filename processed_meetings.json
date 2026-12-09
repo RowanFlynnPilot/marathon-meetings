@@ -3373,7 +3373,7 @@
       "video_url": null,
       "processed_at": "2026-11-18T17:16:51.942601+00:00",
       "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cw6dquf-9vk.md",
-      "portal_votes_checked": "2026-12-08"
+      "portal_votes_checked": "2026-12-09"
     },
     "kPvpA6dRbYM": {
       "title": "Wausau Transit Commission Meeting",
@@ -3385,7 +3385,7 @@
       "video_url": null,
       "processed_at": "2026-11-21T01:40:08.157220+00:00",
       "summary_file": "summaries/wausau-wausau-transit-commission-meeting-kpvpa6drbym.md",
-      "portal_votes_checked": "2026-12-08"
+      "portal_votes_checked": "2026-12-09"
     },
     "dg_494": {
       "title": "Regular School Board Meeting - 2026-11-17",
@@ -3628,7 +3628,7 @@
       "video_url": null,
       "processed_at": "2026-11-25T14:32:20.456288+00:00",
       "summary_file": "summaries/wausau-wausau-city-council-meeting-pt2-wvgz3j7gbog.md",
-      "portal_votes_checked": "2026-12-08"
+      "portal_votes_checked": "2026-12-09"
     },
     "920E2RFqjPA": {
       "title": "Wausau City Council Finance Committee Meeting",
@@ -3754,7 +3754,7 @@
       "video_url": null,
       "processed_at": "2026-12-04T14:07:08.416492+00:00",
       "summary_file": "summaries/wausau-wausau-economic-development-meeting-dqoyjdfhwai.md",
-      "portal_votes_checked": "2026-12-08"
+      "portal_votes_checked": "2026-12-09"
     },
     "eTAz1r0DbJI": {
       "title": "Wausau Youth Workshop Meeting",
@@ -3811,6 +3811,50 @@
       "video_url": null,
       "processed_at": "2026-12-07T08:22:48.347595+00:00",
       "summary_file": "summaries/mosinee-schools-school-board-directors-attendance-2026-12-07-dg-502.md"
+    },
+    "4Eox-kyTYJ4": {
+      "title": "Community Life & Public Safety",
+      "source": "weston",
+      "doc_url": null,
+      "upload_date": "20261207",
+      "meeting_date": "20261207",
+      "duration": 2126,
+      "video_url": null,
+      "processed_at": "2026-12-09T00:22:50.650193+00:00",
+      "summary_file": "summaries/weston-community-life-public-safety-4eox-kytyj4.md"
+    },
+    "dMCrmhwkPkY": {
+      "title": "Wausau Executive Committee Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261207",
+      "meeting_date": "20261207",
+      "duration": 6464,
+      "video_url": null,
+      "processed_at": "2026-12-09T00:27:12.358626+00:00",
+      "summary_file": "summaries/wausau-wausau-executive-committee-meeting-dmcrmhwkpky.md"
+    },
+    "dfCbFPJr8DU": {
+      "title": "Wausau Board of Public Works Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261208",
+      "meeting_date": "20261208",
+      "duration": 260,
+      "video_url": null,
+      "processed_at": "2026-12-09T00:27:35.660711+00:00",
+      "summary_file": "summaries/wausau-wausau-board-of-public-works-meeting-dfcbfpjr8du.md"
+    },
+    "w74IbGG-ZHw": {
+      "title": "Wausau City Council Parks & Recreation Committee Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261207",
+      "meeting_date": "20261207",
+      "duration": 2403,
+      "video_url": null,
+      "processed_at": "2026-12-09T00:30:46.890959+00:00",
+      "summary_file": "summaries/wausau-wausau-city-council-parks-recreation-committee-meeting-w74ibgg-zhw.md"
     }
   }
 }

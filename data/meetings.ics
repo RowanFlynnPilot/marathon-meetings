@@ -27,52 +27,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3aead98e105c3d8b0c7a@marathon-meetings
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T103000
-DTEND;TZID=America/Chicago:20261208T120000
-SUMMARY:City of Wausau: Board of Public Works Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/3697/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:f1cae1f80de7e9c3cc8e@marathon-meetings
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T170000
-DTEND;TZID=America/Chicago:20261208T183000
-SUMMARY:Marathon County: Public Safety Committee
+UID:382a1d789c3535472809@marathon-meetings
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=America/Chicago:20261209T150000
+DTEND;TZID=America/Chicago:20261209T163000
+SUMMARY:Marathon County: Human Resources\, Finance\, and Property Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:691af92809fe1c89d5c3@marathon-meetings
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T171500
-DTEND;TZID=America/Chicago:20261208T184500
-SUMMARY:City of Wausau: Finance Committee Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/2420/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:3f17973f8a3c3ed07eca@marathon-meetings
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T180000
-DTEND;TZID=America/Chicago:20261208T193000
-SUMMARY:Village of Weston: S.A.F.E.R. Board of Directors
-URL:https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12082026-1996
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:fcf581f151d40f6d7e78@marathon-meetings
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=America/Chicago:20261208T183000
-DTEND;TZID=America/Chicago:20261208T200000
-SUMMARY:City of Wausau: Common Council Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/1972/overview
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -83,36 +43,6 @@ DTSTART;TZID=America/Chicago:20261209T160000
 DTEND;TZID=America/Chicago:20261209T173000
 SUMMARY:City of Wausau: Building Advisory Board
 URL:https://wausauwi.portal.civicclerk.com/event/3670/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:7201264a5fdac6573dcf@marathon-meetings
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=America/Chicago:20261209T170000
-DTEND;TZID=America/Chicago:20261209T183000
-SUMMARY:Marathon County: Extension\, Education & Econ Dev Committee
-URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:c9dc702240487050e5e8@marathon-meetings
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T150000
-DTEND;TZID=America/Chicago:20261210T163000
-SUMMARY:Marathon County: Executive Committee
-URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:9120ec1e12f5a523c3a1@marathon-meetings
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T170000
-DTEND;TZID=America/Chicago:20261210T183000
-SUMMARY:Marathon County: Infrastructure Committee
-URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -198,6 +128,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:78b383d7e8ed23baf551@marathon-meetings
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=America/Chicago:20261217T150000
+DTEND;TZID=America/Chicago:20261217T163000
+SUMMARY:Marathon County: Executive Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:bde0eea9448c0311b6b8@marathon-meetings
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=America/Chicago:20261217T164500
@@ -208,11 +148,11 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:fd823a99637d9e9e5d45@marathon-meetings
+UID:74992d64977421d3ad6b@marathon-meetings
 DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T170000
-DTEND;TZID=America/Chicago:20261217T183000
-SUMMARY:Marathon County: HR\, Finance & Property Committee
+DTSTART;TZID=America/Chicago:20261217T180000
+DTEND;TZID=America/Chicago:20261217T193000
+SUMMARY:Marathon County: County Board
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
@@ -258,21 +198,11 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:392d3fdd2b9f052ef8b3@marathon-meetings
+UID:616ae4a2db6816ef61a0@marathon-meetings
 DTSTAMP:20261222T000000Z
-DTSTART;TZID=America/Chicago:20261222T170000
-DTEND;TZID=America/Chicago:20261222T183000
-SUMMARY:Marathon County: Environmental Resources Committee
-URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:9e3a729988a7bbb5c3ad@marathon-meetings
-DTSTAMP:20261222T000000Z
-DTSTART;TZID=America/Chicago:20261222T190000
-DTEND;TZID=America/Chicago:20261222T203000
-SUMMARY:Marathon County: County Board Meeting
+DTSTART;TZID=America/Chicago:20261222T150000
+DTEND;TZID=America/Chicago:20261222T163000
+SUMMARY:Marathon County: Human Resources\, Finance\, and Property Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
@@ -338,6 +268,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:36305e9588b5e5db6c8c@marathon-meetings
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/Chicago:20270105T150000
+DTEND;TZID=America/Chicago:20270105T163000
+SUMMARY:Marathon County: Environmental Resources Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:3e35989685e990d09b1f@marathon-meetings
 DTSTAMP:20270105T000000Z
 DTSTART;TZID=America/Chicago:20270105T171500
@@ -368,11 +308,32 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:adbb722e3c087b803249@marathon-meetings
+UID:2e8bd41194d98b9eda18@marathon-meetings
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=America/Chicago:20270106T150000
+DTEND;TZID=America/Chicago:20270106T163000
+SUMMARY:Marathon County: Health and Human Services Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e929096eea66c93000b@marathon-meetings
 DTSTAMP:20270107T000000Z
-DTSTART;TZID=America/Chicago:20270107T170000
-DTEND;TZID=America/Chicago:20270107T183000
-SUMMARY:Marathon County: Health & Human Services Committee
+DTSTART;TZID=America/Chicago:20270107T090000
+DTEND;TZID=America/Chicago:20270107T103000
+SUMMARY:Marathon County: Infrastructure Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:26312d0e8a0bf7217c3a@marathon-meetings
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=America/Chicago:20270107T150000
+DTEND;TZID=America/Chicago:20270107T163000
+SUMMARY:Marathon County: Extension\, Education\, and Economic Development C
+ ommittee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
@@ -431,8 +392,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1c47b9fff70f4d9810fd@marathon-meetings
 DTSTAMP:20270112T000000Z
-DTSTART;TZID=America/Chicago:20270112T170000
-DTEND;TZID=America/Chicago:20270112T183000
+DTSTART;TZID=America/Chicago:20270112T133000
+DTEND;TZID=America/Chicago:20270112T150000
 SUMMARY:Marathon County: Public Safety Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
@@ -469,11 +430,11 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:80abb642381e2e0ee2ff@marathon-meetings
+UID:f5ded96c74d8430bcb42@marathon-meetings
 DTSTAMP:20270113T000000Z
-DTSTART;TZID=America/Chicago:20270113T170000
-DTEND;TZID=America/Chicago:20270113T183000
-SUMMARY:Marathon County: Extension\, Education & Econ Dev Committee
+DTSTART;TZID=America/Chicago:20270113T150000
+DTEND;TZID=America/Chicago:20270113T163000
+SUMMARY:Marathon County: Human Resources\, Finance\, and Property Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
@@ -485,26 +446,6 @@ DTSTART;TZID=America/Chicago:20270113T180000
 DTEND;TZID=America/Chicago:20270113T193000
 SUMMARY:City of Wausau: Airport Committee Meeting
 URL:https://wausauwi.portal.civicclerk.com/event/1960/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:fb4b62a7394aa5d712fe@marathon-meetings
-DTSTAMP:20270114T000000Z
-DTSTART;TZID=America/Chicago:20270114T150000
-DTEND;TZID=America/Chicago:20270114T163000
-SUMMARY:Marathon County: Executive Committee
-URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:be50a3ae84c41fd223c1@marathon-meetings
-DTSTAMP:20270114T000000Z
-DTSTART;TZID=America/Chicago:20270114T170000
-DTEND;TZID=America/Chicago:20270114T183000
-SUMMARY:Marathon County: Infrastructure Committee
-URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -579,6 +520,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:0f76ecbd9c47a2610fa0@marathon-meetings
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=America/Chicago:20270121T150000
+DTEND;TZID=America/Chicago:20270121T163000
+SUMMARY:Marathon County: Executive Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:c0e49785e81875ce7d9a@marathon-meetings
 DTSTAMP:20270121T000000Z
 DTSTART;TZID=America/Chicago:20270121T164500
@@ -589,11 +540,11 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:45cbbf2c52ee15e98061@marathon-meetings
+UID:37f34f01fac9b221ff7b@marathon-meetings
 DTSTAMP:20270121T000000Z
-DTSTART;TZID=America/Chicago:20270121T170000
-DTEND;TZID=America/Chicago:20270121T183000
-SUMMARY:Marathon County: HR\, Finance & Property Committee
+DTSTART;TZID=America/Chicago:20270121T180000
+DTEND;TZID=America/Chicago:20270121T193000
+SUMMARY:Marathon County: County Board
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
@@ -629,21 +580,21 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:ddd8dd2516a35f8e4a59@marathon-meetings
+UID:12f5286e8e8d823edbfb@marathon-meetings
 DTSTAMP:20270126T000000Z
-DTSTART;TZID=America/Chicago:20270126T170000
-DTEND;TZID=America/Chicago:20270126T183000
-SUMMARY:Marathon County: Environmental Resources Committee
+DTSTART;TZID=America/Chicago:20270126T150000
+DTEND;TZID=America/Chicago:20270126T163000
+SUMMARY:Marathon County: Human Resources\, Finance\, and Property Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:76fcffecd3e32063e9d3@marathon-meetings
+UID:73bb6c714a136f2fb68a@marathon-meetings
 DTSTAMP:20270126T000000Z
-DTSTART;TZID=America/Chicago:20270126T190000
-DTEND;TZID=America/Chicago:20270126T203000
-SUMMARY:Marathon County: County Board Meeting
+DTSTART;TZID=America/Chicago:20270126T180000
+DTEND;TZID=America/Chicago:20270126T193000
+SUMMARY:Marathon County: Joint County Board & City Council Meeting
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
@@ -659,11 +610,42 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:7b8bdf74679fa014c68e@marathon-meetings
+UID:4c18cebae0112297359c@marathon-meetings
+DTSTAMP:20270202T000000Z
+DTSTART;TZID=America/Chicago:20270202T150000
+DTEND;TZID=America/Chicago:20270202T163000
+SUMMARY:Marathon County: Environmental Resources Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:134b45495fd3bf626dc2@marathon-meetings
+DTSTAMP:20270203T000000Z
+DTSTART;TZID=America/Chicago:20270203T150000
+DTEND;TZID=America/Chicago:20270203T163000
+SUMMARY:Marathon County: Health and Human Services Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:9bcaa1ab0bd5e5bfdb10@marathon-meetings
 DTSTAMP:20270204T000000Z
-DTSTART;TZID=America/Chicago:20270204T170000
-DTEND;TZID=America/Chicago:20270204T183000
-SUMMARY:Marathon County: Health & Human Services Committee
+DTSTART;TZID=America/Chicago:20270204T090000
+DTEND;TZID=America/Chicago:20270204T103000
+SUMMARY:Marathon County: Infrastructure Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:a8db73d9f50dc2d9473a@marathon-meetings
+DTSTAMP:20270204T000000Z
+DTSTART;TZID=America/Chicago:20270204T150000
+DTEND;TZID=America/Chicago:20270204T163000
+SUMMARY:Marathon County: Extension\, Education\, and Economic Development C
+ ommittee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/

@@ -1,5 +1,615 @@
 [
   {
+    "id": "dfCbFPJr8DU",
+    "source": "wausau",
+    "title": "Board of Public Works Meeting",
+    "date": "December 8, 2026",
+    "shortDate": "DEC 8",
+    "committee": "Board of Public Works",
+    "duration": "4m",
+    "url": "https://www.youtube.com/watch?v=dfCbFPJr8DU",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Wausau Board of Public Works met on Tuesday, December 8, 2026 and approved several contractor payments totaling more than $1.96 million. The largest payment, nearly $1.72 million, went to Community Infrastructure Partners for ongoing replacement of lead service lines. The board also approved a change order for the Cracker Street lift station replacement and closed out the Jefferson parking ramp repair project. All items passed without debate.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Call to order"
+      },
+      {
+        "time": "0:15",
+        "item": "Item 1: Approval of December 1 Board of Public Works minutes"
+      },
+      {
+        "time": "0:35",
+        "item": "Item 2A: Abel Storm Water and Lift Station Rehabilitation — Earth Incorporated final payment ($49,075.76)"
+      },
+      {
+        "time": "1:10",
+        "item": "Item 2B: Pay estimate 36 — Community Infrastructure Partners, lead service line replacement ($1,720,678.48)"
+      },
+      {
+        "time": "1:45",
+        "item": "Item 2C: Pay estimate — Community Infrastructure Partners, Outreach Program, October work ($18,481.79)"
+      },
+      {
+        "time": "2:10",
+        "item": "Item 2D: Cracker Street lift station replacement — Haas Sons Inc. change order no. 1 ($24,254)"
+      },
+      {
+        "time": "2:55",
+        "item": "Item 2E: 2025 Jefferson parking ramp repairs — pay estimate 4 and final payment ($117,344 and $31,331.38)"
+      },
+      {
+        "time": "3:50",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Abel Storm Water and Lift Station Rehabilitation — Earth Incorporated final payment",
+        "body": "Staff noted the project is now finished. The board approved a final payment of $49,075.76 to Earth Incorporated. No debate was recorded."
+      },
+      {
+        "item": "Lead service line replacement — Community Infrastructure Partners pay estimate 36",
+        "body": "Staff presented pay estimate 36 for $1,720,678.48. The payment covers construction, engineering, and miscellaneous costs. Staff noted a reimbursement is expected from one or two recent payments. The board approved the payment without debate."
+      },
+      {
+        "item": "Lead service line Outreach Program — Community Infrastructure Partners pay estimate",
+        "body": "The board approved an $18,481.79 payment for public outreach work completed in October. Staff described it as grant-funded outreach work. No debate was recorded."
+      },
+      {
+        "item": "Cracker Street lift station replacement — Haas Sons Inc. change order no. 1",
+        "body": "Staff explained the $24,254 change order covers revised site grading, storm water system work, and repairs to sanitary and storm manholes found to need attention during construction. Staff added an inlet and drain tile to reduce runoff affecting nearby residents. Staff confirmed the change order is within budget. The board approved it without debate."
+      },
+      {
+        "item": "2025 Jefferson parking ramp repairs — pay estimate 4 and final payment",
+        "body": "Staff said the masonry restoration work is complete and was reviewed by Walker Parking Consultants. Pay estimate 4 is $117,344 and the final payment is $31,331.38. The board approved both to close out the project. No debate was recorded."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Approved final payment of $49,075.76 to Earth Incorporated for Abel Storm Water and Lift Station Rehabilitation",
+      "Approved pay estimate 36 of $1,720,678.48 to Community Infrastructure Partners for lead service line replacement",
+      "Approved pay estimate of $18,481.79 to Community Infrastructure Partners for October Outreach Program work",
+      "Approved change order no. 1 of $24,254 to Haas Sons Inc. for Cracker Street lift station replacement",
+      "Approved pay estimate 4 of $117,344 and final payment of $31,331.38 for 2025 Jefferson parking ramp masonry restoration"
+    ],
+    "topics": [
+      "Lead Service Line Replacement",
+      "Lift Station Rehabilitation",
+      "Jefferson Parking Ramp Repairs",
+      "Stormwater Infrastructure",
+      "Contractor Payments"
+    ],
+    "votes": [
+      {
+        "item": "Approval of December 1 Board of Public Works minutes",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Final payment of $49,075.76 to Earth Incorporated — Abel Storm Water and Lift Station Rehabilitation",
+        "motion": "Motion to approve final payment",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Pay estimate 36 of $1,720,678.48 to Community Infrastructure Partners — lead service line replacement",
+        "motion": "Motion to approve",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Pay estimate of $18,481.79 to Community Infrastructure Partners — Outreach Program, October work",
+        "motion": "Motion to approve",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Change order no. 1 of $24,254 — Haas Sons Inc., Cracker Street lift station replacement",
+        "motion": "Motion to approve",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Pay estimate 4 ($117,344) and final payment ($31,331.38) — 2025 Jefferson parking ramp masonry restoration",
+        "motion": "Motion to approve pay estimate four and final payment",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "water_utilities",
+      "buildings_facilities"
+    ]
+  },
+  {
+    "id": "w74IbGG-ZHw",
+    "source": "wausau",
+    "title": "City Council Parks & Recreation Committee Meeting",
+    "date": "December 7, 2026",
+    "shortDate": "DEC 7",
+    "committee": "Wausau City Council Parks & Recreation Committee",
+    "duration": "40m",
+    "url": "https://www.youtube.com/watch?v=w74IbGG-ZHw",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Wausau Parks and Recreation Committee met on Monday, December 7, 2026 and took action on two main items. The committee accepted a donated accessible kayak launch and voted to place it at Scofield Park on the west side of the river, rather than the originally proposed Gilbert Park. The committee also approved a package of park ordinance updates, but set aside the proposal to eliminate off-leash dog hours at three city parks. Instead, the committee unanimously voted to keep those three parks and add Two Hearts Dog Park as a fourth off-leash location in city code.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Call to order and quorum"
+      },
+      {
+        "time": "0:30",
+        "item": "Public comment on agenda items"
+      },
+      {
+        "time": "9:45",
+        "item": "Approval of minutes from October 5, 2026 meeting"
+      },
+      {
+        "time": "10:30",
+        "item": "3A: Accepting donation of an accessible kayak launch and deciding its location"
+      },
+      {
+        "time": "30:00",
+        "item": "3B: Ordinance amendments to park rules covering animals, prohibited items, vehicles, and encroachments"
+      },
+      {
+        "time": "32:00",
+        "item": "Discussion of off-leash dog hours at city parks"
+      },
+      {
+        "time": "58:00",
+        "item": "Staff reports placed on file"
+      },
+      {
+        "time": "59:00",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Public Comment",
+        "body": "Three members of the public submitted comments. A resident spoke in person about a proposed rezoning to heavy industrial near the Eau Claire Conservancy on Kent Street, asking committee members who also serve on the full council to vote no. An alderperson directed him to the full council meeting the following evening at 6:30. A written comment from a local recreation advocate urged the committee not to place the donated kayak launch at Gilbert Park, arguing the east side of the river is already well served and the west side and areas below the dam are underserved. A second written comment objected to removing off-leash dog hours, arguing better signage and enforcement would be more effective than elimination."
+      },
+      {
+        "item": "3A: Accepting donation of accessible kayak launch and choosing its location",
+        "body": "Staff explained the kayak launch was donated by the Marathon County Parks Foundation and had been at Clark Island, but Wisconsin Public Service asked for it to be removed. Staff originally recommended Gilbert Park as the furthest north option above the dam. After reviewing the written public comment, staff noted the city has multiple kayak launches above the dam and only one it manages below the dam. Tom Neal moved to accept the donation, which passed. The committee then debated placement and Kristin Slonski moved to place it at Scofield Park, directly across the river from Gilbert Park on the west side. The motion passed unanimously. Staff noted they would bring the item back if the site proves unsuitable."
+      },
+      {
+        "item": "3B: Park ordinance amendments — all sections except off-leash dog hours",
+        "body": "Staff walked through a package of ordinance updates. Changes included adding an encroachment rule for residents who build into parkland, fixing inconsistent wording across code sections, correcting the pickup and drop-off location from Everest to Blue Gill Bay, adding athletic fields to the no-dogs rule, and restoring the ice skating provision that was lost during a previous code update. Tom Neal moved to approve all changes except the off-leash dog section. Carol Lukens seconded. The motion passed."
+      },
+      {
+        "item": "3B: Off-leash dog hours at city parks — section 8.08.190",
+        "body": "Staff recommended removing off-leash dog hours at Oak Island, Picnic Island, and Memorial Park, citing the existence of Two Hearts Dog Park and confusion among residents. Lou Larson, Tom Neal, Carol Lukens, and Kristin Slonski all spoke against eliminating the hours. Larson said Two Hearts Dog Park is too small and lacks water access. Neal said the three parks serve neighborhood residents who do not want to drive to Two Hearts. Slonski floated the idea of allowing off-leash dogs at all city parks during early morning hours, but Carol Lukens asked for more time to review which parks would be appropriate. That broader idea was withdrawn. Tom Neal moved to add Two Hearts Dog Park as a fourth location in the ordinance while leaving the existing three parks unchanged. Slonski seconded. The motion passed unanimously."
+      }
+    ],
+    "publicComment": "Three members of the public commented. A resident representing a group called Friends of the Lower Eau Claire River spoke in person. He asked committee members to vote no at the full city council on a rezoning proposal near the Eau Claire Conservancy, citing stormwater runoff concerns from a five-acre parcel with no stormwater controls. A written comment from a local recreation advocate was read aloud. He argued against placing the donated kayak launch at Gilbert Park and recommended Oak Island Park or Memorial Park below the dam instead, noting the east side above the dam already has five kayak launches. A written comment from a resident was read aloud. She objected to removing off-leash dog hours, saying better signage and enforcement of existing rules would do more good than elimination.",
+    "actionItems": [
+      "Accept the donated accessible kayak launch from the Marathon County Parks Foundation",
+      "Install the accessible kayak launch at Scofield Park on the west side of the river; staff to confirm site suitability and report back if needed",
+      "Approve park ordinance amendments covering encroachments, wording consistency, athletic fields dog ban, pickup and drop-off location correction, and restoration of ice skating provision",
+      "Add Two Hearts Dog Park as a fourth off-leash location in ordinance section 8.08.190, keeping existing off-leash hours at Oak Island, Picnic Island, and Memorial Park",
+      "Committee may revisit expanding off-leash dog hours to additional parks at a future meeting",
+      "Staff reports placed on file; members may contact staff with questions"
+    ],
+    "topics": [
+      "Parks",
+      "Kayak Launch Relocation",
+      "Scofield Park",
+      "Off-Leash Dog Hours",
+      "Park Ordinance Updates"
+    ],
+    "votes": [
+      {
+        "item": "Approve minutes from October 5, 2026 meeting",
+        "motion": null,
+        "mover": "Tom Neal",
+        "second": "Kristin Slonski",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Accept donation of accessible kayak launch",
+        "motion": "Motion to accept the donation of the accessible kayak launch",
+        "mover": "Tom Neal",
+        "second": "Bruce Trueblood",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Install donated kayak launch at Scofield Park",
+        "motion": "Move to install the donated accessible launch at Scofield Park",
+        "mover": "Kristin Slonski",
+        "second": null,
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve park ordinance amendments — all sections except off-leash dog hours (section 8.08.190)",
+        "motion": "Motion to approve the requested changes with the exception of section 1B regarding off-leash dogs",
+        "mover": "Tom Neal",
+        "second": "Carol Lukens",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Add Two Hearts Dog Park as a fourth off-leash location in ordinance section 8.08.190, leaving existing three parks unchanged",
+        "motion": "Motion to add Two Hearts Dog Park to section 8.08.190 animals not to run at large",
+        "mover": "Tom Neal",
+        "second": "Kristin Slonski",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn",
+        "motion": "Motion to adjourn",
+        "mover": "Tom Neal",
+        "second": "Andrew Wiskowski",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "issues": [
+      "parks_recreation",
+      "zoning_land_use"
+    ]
+  },
+  {
+    "id": "dMCrmhwkPkY",
+    "source": "wausau",
+    "title": "Executive Committee Meeting",
+    "date": "December 7, 2026",
+    "shortDate": "DEC 7",
+    "committee": "City of Wausau Executive Committee",
+    "duration": "1h 47m",
+    "url": "https://www.youtube.com/watch?v=dMCrmhwkPkY",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Wausau Executive Committee met on December 7, 2026 to begin planning a comprehensive independent audit of city operations, following a unanimous 11-0 council vote in October approving the audit. The committee voted to condense nine proposed audit focus areas into five broader categories for use in a request for proposals. The committee also voted to recommend the full council approve hiring an audit manager — a single project coordinator — to oversee the audit, and to seek that person from the central Wisconsin area. Next steps include a tentative executive committee meeting on January 4, 2027 to draft an RFP for the audit manager, followed by full council consideration on January 12, 2027.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Election of Vice Chair"
+      },
+      {
+        "time": "3:45",
+        "item": "Public Comment on Agenda Items"
+      },
+      {
+        "time": "4:20",
+        "item": "Approval of Minutes — January 9, 2023 Regular Executive Committee Meeting"
+      },
+      {
+        "time": "5:10",
+        "item": "Presentation: Reintroduction of Proposal Passed October 13, 2026 — Comprehensive Independent Audit Resolution"
+      },
+      {
+        "time": "8:30",
+        "item": "Discussion and Possible Action 5A: Development of Scope of Audit"
+      },
+      {
+        "time": "35:00",
+        "item": "Discussion and Possible Action 5B: Proposed Structure of the Audit"
+      },
+      {
+        "time": "1:08:00",
+        "item": "Discussion and Possible Action 5C: Development of Request for Proposals"
+      },
+      {
+        "time": "1:25:00",
+        "item": "Discussion and Possible Action 5D: Establishment of Timeline Through Proposed Implementation"
+      },
+      {
+        "time": "1:58:00",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Election of Vice Chair",
+        "body": "The committee opened by nominating candidates for vice chair. Lou Larson nominated Michael Martens. Vicki Tierney nominated Sarah Watson, who declined. A member nominated Bruce Trueblood, who accepted. An initial vote ended in a 3-3 tie. Trueblood then withdrew, deferring to Martens's experience. Martens became vice chair without a contested vote and presided over the rest of the meeting."
+      },
+      {
+        "item": "Approval of Minutes — January 9, 2023 Regular Executive Committee Meeting",
+        "body": "Lou Larson moved to approve the minutes, noting he was one of the few members present at that original meeting. Sarah Watson seconded. The motion carried without dissent."
+      },
+      {
+        "item": "5A: Development of Scope of Audit",
+        "body": "Matt Hoenecke and Bruce Trueblood presented five proposed focus areas for the audit: financial management and long-term obligations; services, staffing, and organization; purchasing, projects, and controls; governance and follow-through; and the budget process. These five categories condense nine areas listed in the agenda packet. Mayor Doug Diny flagged what appeared to be a typo in the packet — a reported debt figure of $695.8 million — suggesting $215 million is more accurate when utility debt is considered. Larson moved to consolidate the nine scope areas into five categories for use in drafting the RFP (request for proposals, a formal document soliciting bids). Vicki Tierney seconded. The motion carried."
+      },
+      {
+        "item": "5B: Proposed Structure of the Audit",
+        "body": "Trueblood moved to structure the audit by first hiring a single audit manager — a project coordinator — to oversee the entire process rather than going directly to a large auditing firm. Hoenecke seconded and elaborated that the manager should have no prior ties to the city and broad municipal experience, such as a former county or city administrator. Larson amended the motion to seek the manager from the Wausau area to control costs; Trueblood seconded the amendment. Tierney and Watson argued the search area should be broader, citing the need for an unbiased candidate. Larson then changed the amendment to 'central Wisconsin area,' which Trueblood accepted. The amendment carried 5-1, with Watson voting no. The main motion as amended then carried. Hoenecke stressed that all committee recommendations must still be approved by the full Common Council."
+      },
+      {
+        "item": "5C: Development of Request for Proposals",
+        "body": "Trueblood suggested using a preliminary RFP from the September 2 committee-of-the-whole meeting as a starting point, noting it would need to be revised to fit the audit manager structure. Watson suggested pulling together past city RFPs — including those used for the annual financial audit and a fleet study — as additional templates. The committee agreed that drafting the RFP should wait until the council approves the audit manager structure, since the hired manager would also help shape the final RFP. No formal action was taken on this item."
+      },
+      {
+        "item": "5D: Establishment of Timeline Through Proposed Implementation",
+        "body": "The committee mapped out a rough schedule. The structure and scope recommendations will go to the full Common Council on January 12, 2027. A tentative executive committee meeting was set for January 4, 2027, at 5:30 p.m. for Hoenecke and Trueblood to present a draft RFP for the audit manager. Assuming council approves on January 12, the attorney's office would review the RFP for roughly two weeks, allowing the RFP to be released around February 1. With a six-week response window, proposals would be due around March 15. Tierney noted that cost estimates for the audit would not be known until proposals are returned. The committee also discussed having department staff identify internal points of contact ahead of the auditor's arrival."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Transmit committee recommendations on audit scope (five categories) and audit structure (hiring an audit manager from central Wisconsin) to the full Common Council for consideration on January 12, 2027.",
+      "Schedule an Executive Committee meeting on January 4, 2027 at 5:30 p.m. to review and draft an RFP for an audit manager.",
+      "Hoenecke and Trueblood to prepare a draft RFP for the audit manager position ahead of the January 4 meeting.",
+      "Committee members to submit RFP examples and ideas to the city clerk for inclusion in the January 4 meeting packet.",
+      "Direct city departments to identify an internal point of contact for the auditing process.",
+      "Hoenecke or another committee member to report on the committee's actions during council announcements on December 8.",
+      "Add assessment criteria for evaluating audit manager RFP responses as an agenda item for the January 4 meeting."
+    ],
+    "topics": [
+      "Comprehensive City Audit",
+      "Audit Manager Hiring",
+      "Budget Process Reform",
+      "Request for Proposals",
+      "Government Accountability"
+    ],
+    "votes": [
+      {
+        "item": "Election of Vice Chair — Michael Martens",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approval of January 9, 2023 Executive Committee minutes",
+        "motion": "Motion to accept the minutes",
+        "mover": "Lou Larson",
+        "second": "Sarah Watson",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Consolidate nine proposed audit scope areas into five categories for the RFP",
+        "motion": "Motion to take items A through I and condense them into five categories for the request for proposals",
+        "mover": "Lou Larson",
+        "second": "Vicki Tierney",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Amendment to audit manager motion — seek manager from central Wisconsin area",
+        "motion": "Amendment to seek a qualified audit manager from the central Wisconsin area",
+        "mover": "Lou Larson",
+        "second": "Bruce Trueblood",
+        "outcome": "Approved",
+        "tally": "5-1",
+        "no": [
+          "Watson"
+        ],
+        "abstain": []
+      },
+      {
+        "item": "Hire an audit manager to oversee the comprehensive city audit (as amended)",
+        "motion": "Motion that the structure of the audit be an audit manager-run audit, seeking a qualified person from the central Wisconsin area",
+        "mover": "Bruce Trueblood",
+        "second": "Matt Hoenecke",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjournment",
+        "motion": "Move to adjourn",
+        "mover": "Sarah Watson",
+        "second": "Lou Larson",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "budgets_spending",
+      "government_elections"
+    ]
+  },
+  {
+    "id": "4Eox-kyTYJ4",
+    "source": "weston",
+    "title": "Community Life & Public Safety",
+    "date": "December 7, 2026",
+    "shortDate": "DEC 7",
+    "committee": "Community Life & Public Safety",
+    "duration": "35m",
+    "url": "https://www.youtube.com/watch?v=4Eox-kyTYJ4",
+    "docUrl": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12072026-1995",
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Village of Weston Community Life & Public Safety Committee met on Monday, December 7, 2026 and took action on three items. The committee voted to recommend the village board approve liquor and beer licenses for Sunny Express Holdings at two locations after the company operated briefly without a license following a business ownership transfer. The committee also voted to install no-parking signs at the south end of Rich Street to allow emergency vehicles and snow plows to turn around. Members discussed a possible future agenda item on shooting and archery on private residential property in the village.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Call to order and Pledge of Allegiance"
+      },
+      {
+        "time": "1:30",
+        "item": "Roll call"
+      },
+      {
+        "time": "2:00",
+        "item": "Public comment"
+      },
+      {
+        "time": "4:30",
+        "item": "Item 5-7: Acknowledge reports from departments (code enforcement, fire/EMS, police)"
+      },
+      {
+        "time": "22:00",
+        "item": "Item 4: Approve minutes from previous meetings"
+      },
+      {
+        "time": "23:00",
+        "item": "Items 9 & 10: Application for Class A beer and Class A liquor licenses for Sunny Express Holdings at 405 Westview Boulevard and a second location"
+      },
+      {
+        "time": "38:00",
+        "item": "Item 11: No-parking regulations for south end of Rich Street"
+      },
+      {
+        "time": "57:00",
+        "item": "Announcements and remarks from committee members, including future agenda item on shooting ordinance"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Code Enforcement Update",
+        "body": "Staff presented an updated report showing 72 total case actions in November, including phone calls, emails, in-person meetings, and citation issuances. A committee member praised the added detail, especially the breakdown of 32 emails. Staff said a long-running case on Ross Avenue is close to being closed after the family made significant summer progress. The committee asked staff to bring before-and-after photos to a future meeting."
+      },
+      {
+        "item": "Fire and EMS Report",
+        "body": "The fire chief was not present. A committee member raised a news report from the Wausau Pilot Review about a possible new fire station build in 2028. Another member said the item came from the chief's strategic plan. The chair said she would ask the chief about it at a SAFER meeting the following day."
+      },
+      {
+        "item": "Police Department Report",
+        "body": "The police chief reported 2,223 calls, 44 accidents, 307 citations, and 471 traffic stops for the month. The chief noted 11 OWIs, up from recent months, including four in a single weekend tied to a two-car crash on Northwestern Avenue. The chief confirmed the new roundabout near Kennedy has not generated complaints. The chief also said the department's YouTube oversight page is now fully up to date."
+      },
+      {
+        "item": "Class A Beer and Class A Liquor Licenses — Sunny Express Holdings (Items 9 & 10)",
+        "body": "A clerk explained that Sunny Express Holdings took over two gas station locations from Reliance Fuel but did not apply for new licenses before selling age-restricted products. The company's operations representative explained they were unaware of Wisconsin's licensing transition rules, being new to the state. Products were pulled from shelves once the village notified them, and a provisional license was issued. The police chief said background checks were completed and his department had no objection. The committee voted to recommend village board approval of both licenses."
+      },
+      {
+        "item": "No-Parking Regulations — South End of Rich Street (Item 11)",
+        "body": "Police and public works staff said residents complained about parking blocking the turnaround at the dead-end of Rich Street, making it hard for garbage trucks, delivery vehicles, snow plows, and emergency vehicles to maneuver. Unlike circular cul-de-sacs, this road has a rectangular dead end with no room to turn around. The police chief said the department had no objection to no-parking signs at the tip of the road. A trustee noted existing ordinances already cover wrong-way parking. The committee voted to install two no-parking signs at the south end of the road."
+      },
+      {
+        "item": "Future Agenda Item: Shooting on Private Property",
+        "body": "The police chief said he has received multiple calls about residents using their property as shooting ranges, not just for hunting or sighting in rifles. He referenced a village ordinance, eventually identified as section 10.3, that may need clearer language. A committee member broadened the concern to include archery, noting a stray arrow had landed in a yard where children play. The committee agreed to add the topic to a future meeting agenda, likely in February."
+      }
+    ],
+    "publicComment": "One member of the public spoke. He asked why the village had no protocol to catch lapsed liquor licenses, questioned how a business could sell without a license, and urged staff to show more follow-up detail in the code enforcement report.",
+    "actionItems": [
+      "Refer Class A beer and Class A liquor license applications for Sunny Express Holdings at both locations to the village board for approval",
+      "Install two no-parking signs at the south end of Rich Street to protect the turnaround area",
+      "Staff to notify Sunny Express Holdings to attend the village board meeting where licenses will be voted on",
+      "Staff to bring before-and-after photos of the Ross Avenue code enforcement case to a future meeting",
+      "Chair to ask fire chief about the 2028 fire station mention at the next SAFER meeting",
+      "Add shooting and archery on private property to a future committee agenda, likely February"
+    ],
+    "topics": [
+      "Public Safety",
+      "Liquor Licensing",
+      "Parking Regulations",
+      "Code Enforcement",
+      "Shooting Ordinance"
+    ],
+    "votes": [
+      {
+        "item": "Acknowledge department reports (items 5, 6, and 7)",
+        "motion": "Motion to acknowledge reports from departments",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve minutes from previous meetings",
+        "motion": "Motion to approve minutes",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Recommend approval of Class A beer and Class A liquor licenses for Sunny Express Holdings at both locations (items 9 and 10)",
+        "motion": "Motion to recommend the village board approve both items 9 and 10, the Class A beer and Class A liquor licenses for the LLC",
+        "mover": "Brent Olson",
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Install two no-parking signs at the south end of Rich Street",
+        "motion": "Motion to install two no-parking signs on this road",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn",
+        "motion": "Motion to adjourn",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "issues": [
+      "public_safety",
+      "government_elections"
+    ]
+  },
+  {
     "id": "dg_502",
     "source": "mosinee_schools",
     "title": "School Board Director's Attendance",
@@ -20261,427 +20871,6 @@
       "public_safety",
       "staffing_pay",
       "budgets_spending"
-    ]
-  },
-  {
-    "id": "o1ODqgKozo8",
-    "source": "wausau",
-    "title": "Police & Fire Commission",
-    "date": "October 19, 2026",
-    "shortDate": "OCT 19",
-    "committee": "Wausau Police & Fire Commission",
-    "duration": "3m",
-    "url": "https://www.youtube.com/watch?v=o1ODqgKozo8",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Police & Fire Commission held a brief meeting in which it approved promotions for two firefighters and one police detective, then moved into closed session to consider an appeal of a dismissed citizen complaint. The closed session was convened to protect the reputation of the individuals referenced in the complaint.",
-    "agenda": [
-      {
-        "time": "0:00",
-        "item": "Approval of promotions for fire and police department personnel"
-      },
-      {
-        "time": "0:30",
-        "item": "Motion to enter closed session — reconsideration request of dismissed citizen complaint of JV"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Personnel Promotions",
-        "body": "The commission voted to approve the promotions of Brett Krueger and Brandon Stikley in the Wausau Fire Department, and Mike Hores in the Wausau Police Department to the rank of detective. A motion was made and seconded, and the vote passed unanimously. The chair offered congratulations to the newly promoted personnel."
-      },
-      {
-        "item": "Closed Session — Reconsideration of Dismissed Citizen Complaint",
-        "body": "Following the promotions, the commission moved to enter closed session pursuant to Wisconsin Statute Section 19.85(1)(f) to consider a reconsideration request regarding the dismissal of a citizen complaint identified only as 'JV.' A staff member identified as Lisa read the statutory basis for the closed session. A motion was made and seconded, and the commission voted unanimously to go into closed session."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Promotions of Brett Krueger and Brandon Stikley (Fire Department) and Mike Hores (Police Department, detective) officially approved",
-      "Commission entered closed session to consider reconsideration request of dismissed citizen complaint of JV under Wisconsin Statute Section 19.85(1)(f)"
-    ],
-    "topics": [
-      "Public Safety",
-      "Staffing",
-      "Personnel Promotions",
-      "Citizen Complaint Appeal",
-      "Closed Session"
-    ],
-    "votes": [
-      {
-        "item": "Approval of promotions for Brett Krueger and Brandon Stikley (Fire Department) and Mike Hores (Police Department, detective)",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Motion to enter closed session for reconsideration of dismissed citizen complaint of JV",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      }
-    ],
-    "issues": [
-      "public_safety",
-      "staffing_pay"
-    ]
-  },
-  {
-    "id": "jJSODjKNYEM",
-    "source": "wausau",
-    "title": "Police & Fire Commission",
-    "date": "October 19, 2026",
-    "shortDate": "OCT 19",
-    "committee": "Wausau Police & Fire Commission",
-    "duration": "13m",
-    "url": "https://www.youtube.com/watch?v=jJSODjKNYEM",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Police & Fire Commission held a brief public meeting that drew significant public comment focused on the city's Flock license plate reader camera system, with three residents raising privacy and oversight concerns. The commission then approved minutes from the prior meeting and moved into closed session to interview candidates for firefighter/paramedic and police detective positions, as well as to consider a citizen complaint reconsideration request.",
-    "agenda": [
-      {
-        "time": "0:00",
-        "item": "Roll Call"
-      },
-      {
-        "time": "0:30",
-        "item": "Public Comment"
-      },
-      {
-        "time": "10:45",
-        "item": "Consideration and Approval of Minutes from Preceding Meeting"
-      },
-      {
-        "time": "12:30",
-        "item": "Closed Session – Interviews of Two Candidates for Firefighter/Paramedic and One Candidate for Promotion to Detective"
-      },
-      {
-        "time": "12:50",
-        "item": "Closed Session – Reconsideration Request of Dismissal of Citizen Complaint of JV"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Public Comment – Flock License Plate Reader System",
-        "body": "Three residents spoke during public comment, all raising concerns about the Flock automated license plate reader (ALPR) system. Felix Gallow presented data alleging widespread surveillance abuse and called on the commission to close data sharing with outside agencies, limit search access to supervisors, require case IDs for every search, and overhaul the audit process. Courtney Olsen, also of 1206 Highland Park Boulevard, identified herself as a domestic violence advocate and police trainer, asking the commission to use its oversight role to request a report on arrests and convictions tied to Flock data, an audit of outside-agency searches, and the department's own camera location list before the city council votes on the $50,000 budget item. Mary CL of 127 Kent Street spoke as a concerned neighbor, citing personal experience with a stalker and expressing discomfort with private companies collecting movement data on residents without clear data security guarantees. The chair acknowledged the comments and noted the topic would be discussed during adjournment."
-      },
-      {
-        "item": "Consideration of Minutes from Preceding Meeting",
-        "body": "A commissioner requested a clarification on page five of the minutes regarding a fire/EMS audit reference to two agencies listed as 'USDA' and 'DEA,' asking which agency conducted the audit and that acronyms be spelled out. The chair confirmed the audit was conducted by the U.S. Drug Enforcement Agency (DEA) and directed that correction be made. The minutes were then approved with that correction on a voice vote."
-      },
-      {
-        "item": "Motion to Enter Closed Session",
-        "body": "The commission voted to enter closed session under Wisconsin State Statute 19.85(1)(c) to interview two candidates for firefighter/paramedic with the Wausau Fire Department and one candidate for promotion to detective with the Wausau Police Department, and under 19.85(1)(f) to consider a reconsideration request regarding the dismissal of a citizen complaint identified as JV. The motion passed on a voice vote."
-      }
-    ],
-    "publicComment": "Three speakers addressed the commission, all on the topic of the Flock license plate reader system. Felix Gallow cited research on surveillance abuse and made four specific policy recommendations. Courtney Olsen, a domestic violence advocate and police trainer, asked the commission to request accountability data from the police department before budget decisions are finalized. Mary CL spoke as a private citizen concerned about privacy, data security, and the potential for stalkers or other bad actors to access Flock data.",
-    "actionItems": [
-      "Correction to prior meeting minutes on page five: clarify that the audit agency referenced was the DEA (U.S. Drug Enforcement Agency) and spell out the acronym",
-      "Chair indicated public comment concerns about Flock would be discussed during adjournment",
-      "Commission to conduct closed-session interviews of two firefighter/paramedic candidates and one candidate for promotion to detective",
-      "Commission to consider in closed session a reconsideration request regarding dismissal of citizen complaint of JV"
-    ],
-    "topics": [
-      "Public Safety",
-      "Surveillance Technology",
-      "Flock ALPR System",
-      "Staffing",
-      "Citizen Complaints"
-    ],
-    "votes": [
-      {
-        "item": "Approval of minutes from preceding meeting (with correction to DEA acronym on page five)",
-        "motion": "Motion to approve minutes as corrected",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Motion to enter closed session",
-        "motion": "Motion to go into closed session pursuant to Wisconsin State Statutes 19.85(1)(c) and 19.85(1)(f)",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "public_safety",
-      "staffing_pay"
-    ]
-  },
-  {
-    "id": "kw_d0f58e7cc36042c8a67098eda7feab03",
-    "source": "kronenwetter",
-    "title": "Administrative Policy Committee and Village Board - Budget Workshop 1",
-    "date": "October 19, 2026",
-    "shortDate": "OCT 19",
-    "committee": "Village Board",
-    "duration": null,
-    "url": "https://kronenwetter-wi.municodemeetings.com/bc-apc/page/administrative-policy-committee-and-village-board-budget-workshop-1",
-    "docUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-d0f58e7cc36042c8a67098eda7feab03.pdf",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Village of Kronenwetter held its first budget workshop for the 2027 fiscal year on October 19, 2026, with joint participation from the Administrative Policy Committee and Village Board. Village Administrator John and Finance Director Jim presented a comprehensive budget overview proposing a 5.7% tax rate increase (from $4.03 to $4.26 per $1,000 assessed value), a 6.99% levy increase to $2.9 million, and a $30 garbage fee surcharge due to diesel fuel costs, with the combined residential impact estimated at $62–$97 annually. No formal votes were taken; the session was a discussion and review workshop with a second session planned for October 20.",
-    "agenda": [
-      {
-        "time": "0:00",
-        "item": "Call to Order and Pledge of Allegiance"
-      },
-      {
-        "time": "1:30",
-        "item": "Roll Call"
-      },
-      {
-        "time": "3:00",
-        "item": "Public Comment"
-      },
-      {
-        "time": "8:30",
-        "item": "Budget Workshop Overview - Tax Levy and Tax Rate"
-      },
-      {
-        "time": "15:00",
-        "item": "Water and Sewer Rates Discussion"
-      },
-      {
-        "time": "22:00",
-        "item": "Department Budget Overviews - General Government, Village Board, Attorney, Municipal Court"
-      },
-      {
-        "time": "45:00",
-        "item": "Police Department Budget"
-      },
-      {
-        "time": "1:10:00",
-        "item": "Fire and EMS Budget"
-      },
-      {
-        "time": "1:25:00",
-        "item": "Public Works, Parks, and Community Development Budgets"
-      },
-      {
-        "time": "2:15:00",
-        "item": "General Fund Revenue Overview and Fund Balance Discussion"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Public Comment",
-        "body": "One member of the public, Bernie Kramer, spoke during public comment. He expressed concern about the village moving away from municipal water service toward private wells and septic systems in new residential development, arguing this would hurt utility revenue (90% of which comes from residential users), increase costs for future homeowners, and undermine the village's own long-range planning within the septic service area utility."
-      },
-      {
-        "item": "Tax Levy and Tax Rate",
-        "body": "Village Administrator John presented a proposed tax rate increase from $4.03 to $4.26 per $1,000 assessed value, a 5.7% increase, and a levy increase from $2.7 million to $2.9 million (6.99%, approximately $190,000). He noted the village could legally levy as high as $4 million and a rate of $5.87 but was proposing well below that maximum. Trustee Mary Solheim raised concern that a 7% levy increase is unsustainable given only 0.651% net new construction, and staff acknowledged this while pointing to incoming developments (Green Tree, FAA property, TID 1 distribution center) as reasons for optimism."
-      },
-      {
-        "item": "Garbage Fee Surcharge",
-        "body": "Staff proposed a $30 garbage fee increase per household attributable entirely to a diesel fuel surcharge from Harter's contract, triggered when diesel exceeds $4 per gallon. The village has been absorbing roughly $6,000 per month in extra fuel costs since March 2026 (approximately $60,000 total) from contingency reserves and TID III closure revenues. Staff recommended the surcharge remain until diesel prices drop below $4, at which point it would be removed. The base rate increase of $9.12 previously planned was set aside in favor of this surcharge-only approach."
-      },
-      {
-        "item": "Water and Sewer Rates",
-        "body": "Staff reported no proposed rate increases for water or sewer in 2027. A 2.5% sewer rate increase had been anticipated for January 2027 tied to a borrowing, but the borrowing was delayed, pushing the first debt service payment to 2028. A new water well and water tower are planned but unlikely to be funded until 2028 or later, pending PSC review. No action was taken."
-      },
-      {
-        "item": "Police Department Budget",
-        "body": "A second new officer budgeted for Q4 2026 will not be hired this year due to a thin applicant pool; Chief Terry plans to wait for a stronger candidate pool, possibly December academy graduates. Both new officers will be fully funded for 12 months in 2027. Health insurance for the police union came in at 14.2% increase (down from an initial 17% quote). Staff are exploring moving police union employees to the TeamCare plan to reduce per-employee health costs, with the union reportedly not opposed. Crossing guard pay was proposed to increase from $16.48 to $20 per hour due to recruitment difficulties."
-      },
-      {
-        "item": "Fire and EMS Budget",
-        "body": "EMS ambulance runs are tracking at approximately 492 for 2026 against a budget of 420, and staff are projecting up to 500 runs for 2027, up from 390 actual in 2025. Administrator John said this requires a budget adjustment for 2026 and elevated funding in 2027. The Riverside formula for billing runs does not change for 2027 but includes a 1% increase effective 2028."
-      },
-      {
-        "item": "Public Works Budget",
-        "body": "The road maintenance budget is proposed to increase from $386,000 to $400,000 (3.63%), roughly in line with CPI at 3.7%. Winter plow blades are up $5,000 and road salt is up approximately $8,000. Marathon County landfill tipping fees are increasing about $7,000. The grader lease payment was already reduced by $4,000 after a prior board-approved trade-in. State highway aid to the village increased $52,000 (the maximum 15% allowed) due to increased infrastructure spending, including the Kronenwetter Drive project."
-      },
-      {
-        "item": "Community Development and Planning Tech Position",
-        "body": "Staff reported they are close to making an offer to a planning technician candidate to assist Planning Director Nathan. The position was only funded for nine months in 2026; it will be funded for a full 12 months in 2027. Administrator Jim emphasized urgency in hiring given high foot traffic at village hall for zoning questions and incoming development activity."
-      },
-      {
-        "item": "TID 1 Expenditure Period - Trustee Challenge",
-        "body": "Trustee Dan Lesniak raised a concern that it may not be legally permissible to make new expenditures from TID 1 because its expenditure period has ended, except potentially for administration costs. Administrator John said auditors and financial advisor Ehlers had previously indicated administration costs, assessment costs, and audit costs can flow through, but agreed to confirm the question definitively at the next night's meeting."
-      },
-      {
-        "item": "General Fund Revenue Overview",
-        "body": "Staff identified several revenue improvements: shared revenue up about $10,000 (2%); a $54,000 annual Magellan termination payment that had never been budgeted previously; highway aid up $52,000; and building permits trending up from $40,000 budget to an estimated $60,000. Cable franchise fee revenue is declining significantly, estimated at $60,500 for 2027 versus a prior budget of $90,000, attributed to residents switching to streaming services. Total general fund revenue is proposed to increase approximately $657,000 or 11%, with fund balance drawdowns for one-time items including $90,000 for year two of the revaluation, $75,000 for municipal building CIP projects, and a $10,000 carryover for potential TID 5 creation work."
-      }
-    ],
-    "publicComment": "One speaker offered public comment: Bernie Kramer. He criticized the village for allowing new residential development to proceed with private wells and septic systems rather than connecting to municipal water and sewer, arguing this undermines utility revenue, increases long-term costs for homeowners, and contradicts the village's own planning documents. He also criticized what he characterized as illogical decision-making and the reduction in lot count in some developments.",
-    "actionItems": [
-      "Staff to confirm with Ehlers financial advisors whether administration-related expenditures from TID 1 are permissible after the expenditure period has ended, and report back at the October 20 budget workshop",
-      "Police Chief Terry to provide data on crossing guard pay rates in comparable communities",
-      "Staff to explore moving police union employees to the TeamCare health insurance plan and report results; changes may be incorporated on the night of budget adoption if logistics align",
-      "Staff to publish the proposed budget by end of the week or early the following week to start the required two-week public review period before November adoption",
-      "Staff to review the village fee schedule including water/sewer hookup fees and park dedication fees to determine if updates are warranted",
-      "Staff to identify an expert on the new residential TID law (effective October 1, 2026) and arrange a presentation to the board",
-      "Administrator John to prepare a 2028 budget preview list of known upcoming cost increases and decreases, to be shared at an upcoming meeting",
-      "Planning Director Nathan to proceed toward making an offer to a planning technician candidate",
-      "Second budget workshop session scheduled for October 20, covering TIF districts, public safety (police and fire), and community development in detail"
-    ],
-    "topics": [
-      "Budget",
-      "Tax Levy",
-      "Utilities",
-      "Development",
-      "Public Safety",
-      "Roads",
-      "Staffing",
-      "TID Districts"
-    ],
-    "votes": [],
-    "issues": [
-      "budgets_spending",
-      "taxes_fees",
-      "public_safety"
-    ]
-  },
-  {
-    "id": "kw_bdf4cc06c02749e6864bd0e30592f00b",
-    "source": "kronenwetter",
-    "title": "Plan Commission Meeting",
-    "date": "October 19, 2026",
-    "shortDate": "OCT 19",
-    "committee": "Plan Commission",
-    "duration": null,
-    "url": "https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission-meeting-32",
-    "docUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-bdf4cc06c02749e6864bd0e30592f00b.pdf",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Kronenwetter Plan Commission held its October 19, 2026 meeting with only four of seven members present — a bare quorum. The commission approved a zoning change and certified survey map for a residential parcel split on Aspen Road, but voted to postpone action on a controversial conditional use permit for a non-metallic mine at 1320 Kowalski Road, citing the reduced commission membership and the significance of the decision.",
-    "agenda": [
-      {
-        "time": "0:00",
-        "item": "Call to Order and Pledge of Allegiance"
-      },
-      {
-        "time": "0:30",
-        "item": "Roll Call"
-      },
-      {
-        "time": "1:30",
-        "item": "Public Hearing: Conditional Use Permit — Oakley River LLC / Eau Claire River LLC, 1320 Kowalski Road (non-metallic mine)"
-      },
-      {
-        "time": "38:00",
-        "item": "Public Hearing: Zoning Change Request — Gene Pachinsky, 3115 Aspen Road (RR5 to RR2)"
-      },
-      {
-        "time": "40:00",
-        "item": "Public Comment (general)"
-      },
-      {
-        "time": "41:00",
-        "item": "Community Development Director Report — Nathan Sandwick"
-      },
-      {
-        "time": "48:00",
-        "item": "New Business: Certified Survey Map — Gene Pachinsky, 3115 Aspen Road"
-      },
-      {
-        "time": "49:30",
-        "item": "New Business: Zoning Change Request — Gene Pachinsky, 3115 Aspen Road"
-      },
-      {
-        "time": "55:00",
-        "item": "New Business: Conditional Use Permit — Eau Claire River LLC, 1320 Kowalski Road"
-      },
-      {
-        "time": "1:10:00",
-        "item": "Zoning Code Review Discussion"
-      },
-      {
-        "time": "1:20:00",
-        "item": "Agenda Items for Future Meetings / Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Public Hearing: Conditional Use Permit — Eau Claire River LLC, Non-Metallic Mine at 1320 Kowalski Road",
-        "body": "Multiple speakers addressed the commission. Guy Fridell, a longtime advocate for a Kowalski Road interchange, strongly opposed the permit, arguing it would undermine decades of village planning and investment, conflict with the comprehensive plan, and that the economic benefits of the interchange — 1,000–1,200 jobs and $100–125 million in new tax base — far outweigh speculative benefits from sand mining. Tom Redens, representing applicant Eau Claire River LLC with Gary Gert and Kurt Sebert, argued the mine would allow the flood-prone site to be graded to a buildable pad and that the village board had already voted months earlier to abandon the interchange committee, making the mine plan the viable path forward for TID-1 development. Neighbors Rich Barker, Dawn Barker (who raised concerns about fish — including walleye — in the existing pond), Dale Champagne, and others also spoke. A public commenter questioned the source of the projected 1,200 jobs and flood storage development challenges."
-      },
-      {
-        "item": "New Business: Zoning Change Request — Gene Pachinsky, 3115 Aspen Road (RR5 to RR2)",
-        "body": "Community Development Director Nathan Sandwick explained the request: Pachinsky wants to split an 11-acre parcel so the 2.89-acre portion containing the existing home can be sold, but that parcel is too small for RR5 zoning. The commission discussed road frontage (118 feet, deemed sufficient) and the dead-end, low-traffic nature of Aspen Road. Trustee Stowell moved to recommend approval to the village board; Terry Lewis-Burkett seconded. The motion carried 4-0 on a roll call vote."
-      },
-      {
-        "item": "New Business: Certified Survey Map — Gene Pachinsky, 3115 Aspen Road",
-        "body": "The commission considered approval of the CSM contingent on the village board enacting the zoning change to RR2. Sandwick clarified the plan commission — not the village board — approves CSMs of this type. Trustee Stowell moved approval contingent on the zoning change; Terry Lewis-Burkett seconded. The motion carried 4-0 on roll call."
-      },
-      {
-        "item": "New Business: Conditional Use Permit — Eau Claire River LLC, 1320 Kowalski Road",
-        "body": "After the public hearing, commissioners expressed reluctance to act with only four of seven members present on such a significant matter. Rick Grundman moved to postpone action; Trustee Stowell seconded. Commissioners noted a 60-day window from the public hearing to render a decision and agreed a special meeting would be scheduled. The postponement motion carried 4-0. Commissioners encouraged absent members to listen to the recorded public hearing testimony before the next meeting."
-      },
-      {
-        "item": "Community Development Director Report",
-        "body": "Nathan Sandwick highlighted the recent zoning workshop, upcoming Green Tree Trail subdivision final plat review, a potential public hearing on private sewage disposal system ordinance changes, and his attendance at the Wisconsin APA conference. He also flagged a new state law requiring more specificity in comprehensive plans regarding residential growth areas, with compliance required before January 2028 — recommending the village update its plan before that deadline."
-      },
-      {
-        "item": "Zoning Code Review",
-        "body": "The commission briefly discussed the zoning code review but deferred substantive discussion to the November 16th regular meeting due to the late hour and small attendance. Sandwick noted new state legislation allowing residential TIDs with smaller maximum lot sizes, which could require zoning code amendments if the village wishes to participate. A commissioner requested that someone with expertise on flood storage districts present at a future meeting to help commissioners better understand how flood storage, fill requirements, and development interact."
-      }
-    ],
-    "publicComment": "No general public comment was offered during the public comment period. However, multiple speakers testified during the public hearing on the Eau Claire River LLC conditional use permit: Guy Fridell opposed the permit at length, citing interchange planning history and economic impact studies; Tom Redens of Land Planning Services spoke on behalf of the applicant; Rich Barker spoke in opposition (brief); Dale Champagne asked a clarifying question about the acreage to be mined; Dawn Barker raised a concern about fish, including walleye, currently in the existing pond; and an unidentified speaker asked where the projected 1,200 jobs would come from. No speakers addressed the Pachinsky zoning change public hearing.",
-    "actionItems": [
-      "Schedule a special Plan Commission meeting to take up the Eau Claire River LLC conditional use permit with a fuller commission membership present",
-      "Forward the Pachinsky RR5-to-RR2 zoning change recommendation to the Village Board for action at the next Monday board meeting",
-      "CSM for Pachinsky parcel approved contingent on village board enacting zoning change",
-      "Place procedures for plan commission public hearings on the November 16 agenda",
-      "Sandwick to prepare a presentation or arrange an expert to explain flood storage district rules and TID implications for a future meeting",
-      "Village to begin comprehensive plan updates for residential growth area specificity before December 31, 2027 compliance deadline",
-      "Kim (clerk) to email all commissioners to identify a special meeting date for the Eau Claire River LLC CUP decision"
-    ],
-    "topics": [
-      "Zoning",
-      "Development",
-      "Non-Metallic Mining",
-      "Kowalski Road Interchange",
-      "Flood Storage District"
-    ],
-    "votes": [
-      {
-        "item": "Recommend approval of zoning change for Gene Pachinsky, 3115 Aspen Road, from RR5 to RR2",
-        "motion": "Motion to recommend to the village board approval of the zoning change from RR5 to RR2",
-        "mover": "Jessica Stowell",
-        "second": "Terry Lewis-Burkett",
-        "outcome": "Approved",
-        "tally": "4-0"
-      },
-      {
-        "item": "Approve certified survey map for Gene Pachinsky, 3115 Aspen Road, contingent on zoning change to RR2",
-        "motion": "Motion to approve the CSM contingent upon enactment of the proposed zoning change to RR2",
-        "mover": "Jessica Stowell",
-        "second": "Terry Lewis-Burkett",
-        "outcome": "Approved",
-        "tally": "4-0"
-      },
-      {
-        "item": "Postpone action on Eau Claire River LLC conditional use permit for non-metallic mine at 1320 Kowalski Road",
-        "motion": "Motion to postpone action on this item until a fuller group of the commission is present",
-        "mover": "Rick Grundman",
-        "second": "Jessica Stowell",
-        "outcome": "Approved",
-        "tally": "4-0"
-      },
-      {
-        "item": "Adjourn",
-        "motion": null,
-        "mover": "Rick Grundman",
-        "second": "Jessica Stowell",
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      }
-    ],
-    "issues": [
-      "zoning_land_use",
-      "growth_development"
     ]
   }
 ]

@@ -9558,5 +9558,45 @@
     "input_tokens": 3294,
     "output_tokens": 466,
     "usd": 0.005624
+  },
+  {
+    "ts": "2026-12-09T00:22:50.640372+00:00",
+    "meeting_id": "4Eox-kyTYJ4",
+    "jurisdiction": "weston",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 10218,
+    "output_tokens": 1907,
+    "usd": 0.059259
+  },
+  {
+    "ts": "2026-12-09T00:27:12.348820+00:00",
+    "meeting_id": "dMCrmhwkPkY",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 22251,
+    "output_tokens": 2352,
+    "usd": 0.102033
+  },
+  {
+    "ts": "2026-12-09T00:27:35.650932+00:00",
+    "meeting_id": "dfCbFPJr8DU",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 3123,
+    "output_tokens": 1699,
+    "usd": 0.034854
+  },
+  {
+    "ts": "2026-12-09T00:30:46.881334+00:00",
+    "meeting_id": "w74IbGG-ZHw",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 11505,
+    "output_tokens": 2152,
+    "usd": 0.066795
   }
 ]

@@ -1,6 +1,79 @@
 {
   "entries": [
     {
+      "id": "r_dfCbFPJr8DU",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Board of Public Works Meeting",
+      "date": "2026-12-08",
+      "time": "",
+      "issues": [
+        "water_utilities",
+        "buildings_facilities"
+      ],
+      "text": "The Wausau Board of Public Works met on Tuesday, December 8, 2026 and approved several contractor payments totaling more than $1.96 million. The largest payment, nearly $1.72 million, went to Community Infrastructure Partners for ongoing replacement of lead service lines. The board also approved a change order for the Cracker Street lift station replacement and closed out the Jefferson parking ramp repair project.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/dfCbFPJr8DU/",
+      "first_seen": "2026-12-09T00:31:32+00:00"
+    },
+    {
+      "id": "r_w74IbGG-ZHw",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "City Council Parks & Recreation Committee Meeting",
+      "date": "2026-12-07",
+      "time": "",
+      "issues": [
+        "parks_recreation",
+        "zoning_land_use"
+      ],
+      "text": "The Wausau Parks and Recreation Committee met on Monday, December 7, 2026 and took action on two main items. The committee accepted a donated accessible kayak launch and voted to place it at Scofield Park on the west side of the river, rather than the originally proposed Gilbert Park.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/w74IbGG-ZHw/",
+      "first_seen": "2026-12-09T00:31:32+00:00"
+    },
+    {
+      "id": "r_dMCrmhwkPkY",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Executive Committee Meeting",
+      "date": "2026-12-07",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "government_elections"
+      ],
+      "text": "The Wausau Executive Committee met on December 7, 2026 to begin planning a comprehensive independent audit of city operations, following a unanimous 11-0 council vote in October approving the audit. The committee voted to condense nine proposed audit focus areas into five broader categories for use in a request for proposals.",
+      "contested": [
+        {
+          "item": "Amendment to audit manager motion — seek manager from central Wisconsin area",
+          "why": "split 5-1"
+        }
+      ],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/dMCrmhwkPkY/",
+      "first_seen": "2026-12-09T00:31:32+00:00"
+    },
+    {
+      "id": "r_4Eox-kyTYJ4",
+      "kind": "result",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Community Life & Public Safety",
+      "date": "2026-12-07",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "government_elections"
+      ],
+      "text": "The Village of Weston Community Life & Public Safety Committee met on Monday, December 7, 2026 and took action on three items. The committee voted to recommend the village board approve liquor and beer licenses for Sunny Express Holdings at two locations after the company operated briefly without a license following a business ownership transfer.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/4Eox-kyTYJ4/",
+      "first_seen": "2026-12-09T00:31:32+00:00"
+    },
+    {
       "id": "r_bb_774423",
       "kind": "result",
       "source": "school_board",
@@ -2459,6 +2532,7 @@
     "r_1MuGCAijiwY": "2026-11-24T01:39:19+00:00",
     "r_1XBXalxLhkw": "2026-11-24T01:39:19+00:00",
     "r_3Xl6NL9Pn3Y": "2026-11-24T01:39:19+00:00",
+    "r_4Eox-kyTYJ4": "2026-12-09T00:31:32+00:00",
     "r_50NScWtJpvw": "2026-11-24T01:39:19+00:00",
     "r_5iujFRVxBrA": "2026-11-24T01:39:19+00:00",
     "r_68FOdDdxyIg": "2026-11-24T01:39:19+00:00",
@@ -2509,6 +2583,8 @@
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
     "r_cw6DqUF_9vk": "2026-11-24T01:39:19+00:00",
     "r_d4d1DWUqlLs": "2026-11-24T01:39:19+00:00",
+    "r_dMCrmhwkPkY": "2026-12-09T00:31:32+00:00",
+    "r_dfCbFPJr8DU": "2026-12-09T00:31:32+00:00",
     "r_dqoYjDFHwAI": "2026-12-04T14:13:10+00:00",
     "r_eTAz1r0DbJI": "2026-12-04T14:13:10+00:00",
     "r_jJSODjKNYEM": "2026-11-24T01:39:19+00:00",
@@ -2535,6 +2611,7 @@
     "r_ubLxX0CnB20": "2026-11-24T01:39:19+00:00",
     "r_vqL23xM50t8": "2026-11-24T01:39:19+00:00",
     "r_vsipbXHhWLg": "2026-11-24T01:39:19+00:00",
+    "r_w74IbGG-ZHw": "2026-12-09T00:31:32+00:00",
     "r_wJzPxkwVCJA": "2026-11-25T00:57:43+00:00",
     "r_x5ndfhfruMg": "2026-11-24T01:39:19+00:00",
     "r_y9ActBkcTx0": "2026-12-04T14:13:10+00:00"
