@@ -9608,5 +9608,25 @@
     "input_tokens": 2536,
     "output_tokens": 503,
     "usd": 0.015153
+  },
+  {
+    "ts": "2026-12-09T06:45:22.390166+00:00",
+    "meeting_id": "bb_773231",
+    "jurisdiction": "school_board",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 5536,
+    "output_tokens": 1485,
+    "usd": 0.038883
+  },
+  {
+    "ts": "2026-12-09T06:46:48.108131+00:00",
+    "meeting_id": "kw_72cd279271474fd5bb5d5a83fb451c72",
+    "jurisdiction": "kronenwetter",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 23889,
+    "output_tokens": 1996,
+    "usd": 0.101607
   }
 ]

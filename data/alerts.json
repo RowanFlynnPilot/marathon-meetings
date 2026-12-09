@@ -1,6 +1,41 @@
 {
   "entries": [
     {
+      "id": "r_kw_72cd279271474fd5bb5d5a83fb451c72",
+      "kind": "result",
+      "source": "kronenwetter",
+      "board": "Village of Kronenwetter",
+      "meeting": "Redevelopment Authority Meeting",
+      "date": "2026-11-12",
+      "time": "",
+      "issues": [
+        "growth_development",
+        "budgets_spending"
+      ],
+      "text": "The Kronenwetter Redevelopment Authority held its first meeting in several months on November 12, 2026, selecting a new chairperson and vice chairperson. Finance Director John Jacobs presented detailed updates on all four Tax Increment Financing (TIF) districts, which set aside future property tax growth to pay for development costs.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_72cd279271474fd5bb5d5a83fb451c72/",
+      "first_seen": "2026-12-09T06:48:21+00:00"
+    },
+    {
+      "id": "r_bb_773231",
+      "kind": "result",
+      "source": "school_board",
+      "board": "Wausau School Board",
+      "meeting": "Special Meeting",
+      "date": "2026-10-26",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "taxes_fees",
+        "borrowing_debt"
+      ],
+      "text": "The Wausau School Board held a special meeting on Monday, October 26, 2026 to adopt the final 2026-27 budget and set the tax levy. The board approved a total budget with a general fund of about $118.6 million in expenses. The board set the final tax levy at $44,385,271, the same as last year.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_773231/",
+      "first_seen": "2026-12-09T06:48:21+00:00"
+    },
+    {
       "id": "r_xjMF82SnLmQ",
       "kind": "result",
       "source": "wausau",
@@ -2592,6 +2627,7 @@
     "r_bb_763081": "2026-12-05T16:22:31+00:00",
     "r_bb_769562": "2026-11-24T01:39:19+00:00",
     "r_bb_773225": "2026-11-24T01:39:19+00:00",
+    "r_bb_773231": "2026-12-09T06:48:21+00:00",
     "r_bb_773904": "2026-11-25T00:57:43+00:00",
     "r_bb_774423": "2026-12-07T08:32:20+00:00",
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
@@ -2606,6 +2642,7 @@
     "r_kw_0649d76bc4ba4c3da152038af6e9845c": "2026-11-24T01:39:19+00:00",
     "r_kw_2d83bda595c54a729ff8a4b941648a6e": "2026-11-24T01:39:19+00:00",
     "r_kw_590ae932796b451bb27e6e444f98e22a": "2026-11-24T01:39:19+00:00",
+    "r_kw_72cd279271474fd5bb5d5a83fb451c72": "2026-12-09T06:48:21+00:00",
     "r_kw_781b3450287040eaac31f72144fa1b7d": "2026-11-24T01:39:19+00:00",
     "r_kw_bc64bc1cee794958999a4d624864a28e": "2026-11-24T01:39:19+00:00",
     "r_kw_bdf4cc06c02749e6864bd0e30592f00b": "2026-11-24T01:39:19+00:00",
