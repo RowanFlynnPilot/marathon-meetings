@@ -66,19 +66,23 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
+- Public Safety: 4 in the past week
+  - PAST WEEK: Marathon County, Public Safety Committee Meeting (December 8, 2026)
+  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
+  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
+  - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
 - Roads & Transportation: 1 ahead, 3 in the past week
   - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
   - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
   - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
-- Public Safety: 3 in the past week
-  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
-  - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
-  - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
 - Zoning & Land Use: 2 ahead, 1 in the past week
   - AHEAD: Wednesday, Dec 9: City of Wausau, Building Advisory Board
   - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
   - PAST WEEK: City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)
+- Budgets & Spending: 2 in the past week
+  - PAST WEEK: Marathon County, Public Safety Committee Meeting (December 8, 2026)
+  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
 - Elections & Open Government: 2 in the past week
   - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
   - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
@@ -94,8 +98,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Water & Utilities: 2 in the past week
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
   - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
-- Budgets & Spending: 1 in the past week
-  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
 - Environment & Energy: 1 in the past week
   - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
 - Public Building Projects: 1 in the past week
@@ -125,12 +127,12 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Demolition: 2 meetings (City of Wausau)
   - City of Wausau, Board of Public Works (December 1, 2026)
   - City of Wausau, Board of Public Works Meeting (November 17, 2026)
+- Flock License Plate Readers: 2 meetings (Marathon County)
+  - Marathon County, Public Safety Committee Meeting (December 8, 2026)
+  - Marathon County, Human Resources, Finance & Property Committee Meeting (November 9, 2026)
 - Hub City Wind Farm: 2 meetings (Marathon County)
   - Marathon County, Infrastructure Committee Meeting (December 3, 2026)
   - Marathon County, (Budget) Meeting (November 10, 2026)
-- Hub City Wind Project: 2 meetings (Marathon County)
-  - Marathon County, Board Executive Committee Special Meeting (November 30, 2026)
-  - Marathon County, Board Special Meeting (November 17, 2026)
 
 ## Check before quoting, past week
 

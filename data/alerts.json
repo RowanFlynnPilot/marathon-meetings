@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "id": "r_NdPXuUa-XQc",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Public Safety Committee Meeting",
+      "date": "2026-12-08",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "budgets_spending"
+      ],
+      "text": "The Marathon County Public Safety Committee met on Tuesday, December 8, 2026 and took up three main items. A resident urged the committee to drop the Flock license plate reader system, calling its data-sharing practices a privacy risk.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/NdPXuUa-XQc/",
+      "first_seen": "2026-12-09T12:10:18+00:00"
+    },
+    {
       "id": "r_kw_72cd279271474fd5bb5d5a83fb451c72",
       "kind": "result",
       "source": "kronenwetter",
@@ -2602,6 +2619,7 @@
     "r_LJW8KBfFsaY": "2026-11-24T01:39:19+00:00",
     "r_Mi_lKQH22Zo": "2026-11-24T01:39:19+00:00",
     "r_NK80DZtCkNg": "2026-11-24T01:39:19+00:00",
+    "r_NdPXuUa-XQc": "2026-12-09T12:10:18+00:00",
     "r_NmOIKtAOxEU": "2026-11-24T01:39:19+00:00",
     "r_Oohi-TzSdd8": "2026-12-01T22:51:01+00:00",
     "r_P2GhbpI7KkY": "2026-11-24T01:39:19+00:00",
