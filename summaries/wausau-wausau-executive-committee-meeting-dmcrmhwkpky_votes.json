@@ -1,0 +1,216 @@
+{
+  "event_id": 3669,
+  "agenda_id": 2776,
+  "items": [
+    {
+      "number": "1",
+      "name": "Election of a Vice Chair.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "3",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Regular Executive Committee Minutes",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "Approval of minutes",
+              "passed": true,
+              "initiator": " ",
+              "seconder": " ",
+              "yes": [
+                "Matt Hoenecke",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Bruce Trueblood",
+                "Sarah Watson",
+                "Lou Larson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Executive_Regular_01092023_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12682)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 23619
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Presentation.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Reintroduction of Proposal Passed October 13, 2026 by Resolution",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "executive committee presentation",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12759)",
+              "type": "application/pdf",
+              "size": 1910643
+            },
+            {
+              "name": "Oct. 13 reso and council mins approving audit",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12760)",
+              "type": "application/pdf",
+              "size": 4290893
+            },
+            {
+              "name": "Sept. 2 COW audit presentation",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12761)",
+              "type": "application/pdf",
+              "size": 8924866
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Development of Scope of Audit",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "Motion to Approve A through I",
+              "passed": false,
+              "initiator": "Lou Larson",
+              "seconder": "Vicki Tierney",
+              "yes": [
+                "Matt Hoenecke",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Bruce Trueblood",
+                "Sarah Watson",
+                "Lou Larson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Proposed Structure of Audit",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "Recommend a structure to include an audit manager to oversee audit",
+              "passed": false,
+              "initiator": "Bruce Trueblood",
+              "seconder": "Matt Hoenecke",
+              "yes": [
+                "Matt Hoenecke",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Bruce Trueblood",
+                "Sarah Watson",
+                "Lou Larson"
+              ],
+              "no": [],
+              "abstain": []
+            },
+            {
+              "motion": "Amend motion to seek qualified audit manager from central WI area",
+              "passed": false,
+              "initiator": "Lou Larson",
+              "seconder": "Bruce Trueblood",
+              "yes": [
+                "Matt Hoenecke",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Bruce Trueblood",
+                "Lou Larson"
+              ],
+              "no": [
+                "Sarah Watson"
+              ],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Development of Request for Proposals",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "d",
+          "name": "Establishment of Timeline through Proposed Implementation",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "",
+          "passed": false,
+          "initiator": "Sarah Watson",
+          "seconder": "Lou Larson",
+          "yes": [
+            "Matt Hoenecke",
+            "Michael  Martens",
+            "Vicki Tierney",
+            "Bruce Trueblood",
+            "Sarah Watson",
+            "Lou Larson"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

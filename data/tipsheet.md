@@ -13,8 +13,13 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Contested votes, past week
 
+- [City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/w74IbGG-ZHw/)
+  - FAILED 5-0: Accepting the Donation of an Accessible Kayak Launch to be Installed at Gilbert Park [Approve Donation of an Accessible Kayak Launch] (yes: Kristin Slonski, Carol Lukens, Tom Neal, Sarah Watson, Bruce Trueblood)
 - [City of Wausau, Executive Committee Meeting (December 7, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/dMCrmhwkPkY/)
-  - SPLIT 5-1: Amendment to audit manager motion — seek manager from central Wisconsin area (no: Watson)
+  - FAILED 6-0: Development of Scope of Audit [Motion to Approve A through I] (yes: Matt Hoenecke, Michael  Martens, Vicki Tierney, Bruce Trueblood, Sarah Watson, Lou Larson)
+  - FAILED 6-0: Proposed Structure of Audit [Recommend a structure to include an audit manager to oversee audit] (yes: Matt Hoenecke, Michael  Martens, Vicki Tierney, Bruce Trueblood, Sarah Watson, Lou Larson)
+  - FAILED 5-1: Proposed Structure of Audit [Amend motion to seek qualified audit manager from central WI area] (yes: Matt Hoenecke, Michael  Martens, Vicki Tierney, Bruce Trueblood, Lou Larson; no: Sarah Watson)
+  - FAILED 6-0: Adjournment. (yes: Matt Hoenecke, Michael  Martens, Vicki Tierney, Bruce Trueblood, Sarah Watson, Lou Larson)
 - [Marathon County, Infrastructure Committee Meeting (December 3, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/y9ActBkcTx0/)
   - SPLIT 3-2: Direct staff to begin process of seeking outside legal counsel on Flock cameras and sheriff's authority to use county infrastructure
 
@@ -51,6 +56,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Andrew Wiskowski (City of Wausau): 3 no votes
   - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)
   - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Approve] (City Council Meeting, November 10, 2026)
+  - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
+- Sarah Watson (City of Wausau): 2 no votes
+  - Proposed Structure of Audit [Amend motion to seek qualified audit manager from central WI area] (Executive Committee Meeting, December 7, 2026)
   - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
 - Tom Neal (City of Wausau): 2 no votes
   - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)

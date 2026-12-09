@@ -1,0 +1,219 @@
+{
+  "event_id": 3697,
+  "agenda_id": 2781,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "December 1, 2026 Regular Board of Public Works Minutes.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "Anne Jacobson",
+              "seconder": "Eric Lindman",
+              "yes": [
+                "Eric Lindman",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "BoardofPublicWorks_Regular_DRAFTMinutes_12012026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12784)",
+              "type": "application/pdf",
+              "size": 765789
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Able Stormwater Lift Station Rehabilitation: Earth, Inc., Final Payment.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the final payment in the amount of $49,075.76",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "Anne Jacobson",
+              "yes": [
+                "Eric Lindman",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Earth Able SW LS Pay Est Final",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12785)",
+              "type": "application/pdf",
+              "size": 1507622
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Pay Estimate #36 with Community Infrastructure Partners for replacement of lead service lines.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Pay Estimate #36 in the amount of $1,720,678.48",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "Anne Jacobson",
+              "yes": [
+                "Eric Lindman",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "CIP Year 3 LSL Disbursement Request Form 8700-366-CIP Request36",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12786)",
+              "type": "application/pdf",
+              "size": 1204626
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Pay Estimate with Community Infrastructure Partners for the Outreach Grant Program for work completed in October.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve pay estimate in the amount of $18,481.79 for Outreach Grant Program work completed in October",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "Anne Jacobson",
+              "yes": [
+                "Eric Lindman",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "CIP Year 3 LSL Disbursement Request Form 8700-366-CIP Request 36 Outreach Grant",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12787)",
+              "type": "application/pdf",
+              "size": 3870783
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "d",
+          "name": "Crocker Street Lift Station Replacement: Haas Sons, Inc., Change Order #1.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Change Order #1 in the amount of $24,254.00",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "Anne Jacobson",
+              "yes": [
+                "Eric Lindman",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Haas Crocker St LS CO 1",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12788)",
+              "type": "application/pdf",
+              "size": 3790452
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "e",
+          "name": "2025 Jefferson Parking Ramp Repairs: Masonry Restoration, Inc., Pay Estimate #4 and Final Payment.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Pay Estimate #4 in the amount of $117,344.00 and the final payment in the amount of $31,331.38",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "Anne Jacobson",
+              "yes": [
+                "Eric Lindman",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Masonry Restoration Jeff Ramp Pay Est 4",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12790)",
+              "type": "application/pdf",
+              "size": 2965385
+            },
+            {
+              "name": "Masonry Restoration Jeff Ramp Pay Est Final",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12791)",
+              "type": "application/pdf",
+              "size": 2967035
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve [AGENDA_ITEM_NAME]",
+          "passed": true,
+          "initiator": "Eric Lindman",
+          "seconder": "Anne Jacobson",
+          "yes": [
+            "Eric Lindman",
+            "Anne Jacobson"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

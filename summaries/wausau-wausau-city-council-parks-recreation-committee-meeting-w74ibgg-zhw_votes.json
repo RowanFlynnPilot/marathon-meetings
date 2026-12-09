@@ -1,0 +1,190 @@
+{
+  "event_id": 2459,
+  "agenda_id": 2779,
+  "items": [
+    {
+      "number": "1",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Regular Parks and Recreation Committee Minutes October 5, 2026",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve minutes of the October 5, 2026 Parks and Recreation Committee",
+              "passed": true,
+              "initiator": "Tom Neal",
+              "seconder": "Kristin Slonski",
+              "yes": [
+                "Kristin Slonski",
+                "Carol Lukens",
+                "Tom Neal",
+                "Sarah Watson",
+                "Bruce Trueblood"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "10 OCTOBER 05 2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12721)",
+              "type": "application/pdf",
+              "size": 399800
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Accepting the Donation of an Accessible Kayak Launch to be Installed at Gilbert Park",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "Approve Donation of an Accessible Kayak Launch",
+              "passed": false,
+              "initiator": "Tom Neal",
+              "seconder": "Bruce Trueblood",
+              "yes": [
+                "Kristin Slonski",
+                "Carol Lukens",
+                "Tom Neal",
+                "Sarah Watson",
+                "Bruce Trueblood"
+              ],
+              "no": [],
+              "abstain": []
+            },
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": false,
+              "initiator": " ",
+              "seconder": " ",
+              "yes": [],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Gilbert Park Launch location",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12794)",
+              "type": "application/pdf",
+              "size": 538397
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Ordinance from the Parks and Recreation Committee Amending Sections 8.08.190 Animals not to run at large, 9.08.020 Throwing or shooting of arrows, stones and other missiles prohibited, 9.20.010 Vehicle regulation, 9.20.030 Pickup and drop area, 9.20.050 Personal conduct and nuisance, 9.20.060 Destruction, entry, cleaning and refuse, 9.20.080 Animals, and 9.20.090 Athletics",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "Approve ordinance amendments",
+              "passed": true,
+              "initiator": "Tom Neal",
+              "seconder": "Carol Lukens",
+              "yes": [
+                "Kristin Slonski",
+                "Carol Lukens",
+                "Tom Neal",
+                "Sarah Watson",
+                "Bruce Trueblood"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "amend 8.08.190 9.08.020 and ch 9.20_ord",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12796)",
+              "type": "application/pdf",
+              "size": 160894
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Park Updates (400 Block, Pleasant View, Sylvan Hill, Playgrounds, Sawmill Timbers, Silver Star Award, Seasonal Maintenance)",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Visit Wausau Gravel Cycling Assessment Article",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Wisconsin Gravel - Visit Wausau Gravel Cycling Assessment of the Granite Belt",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12792)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 554970
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "Motion to adjourn",
+          "passed": true,
+          "initiator": "Tom Neal",
+          "seconder": "Kristin Slonski",
+          "yes": [
+            "Kristin Slonski",
+            "Carol Lukens",
+            "Tom Neal",
+            "Sarah Watson",
+            "Bruce Trueblood"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

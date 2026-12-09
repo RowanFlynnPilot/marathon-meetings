@@ -3826,35 +3826,49 @@
     "dMCrmhwkPkY": {
       "title": "Wausau Executive Committee Meeting",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/3669/files",
       "upload_date": "20261207",
       "meeting_date": "20261207",
       "duration": 6464,
       "video_url": null,
       "processed_at": "2026-12-09T00:27:12.358626+00:00",
-      "summary_file": "summaries/wausau-wausau-executive-committee-meeting-dmcrmhwkpky.md"
+      "summary_file": "summaries/wausau-wausau-executive-committee-meeting-dmcrmhwkpky.md",
+      "portal_votes_checked": "2026-12-09"
     },
     "dfCbFPJr8DU": {
       "title": "Wausau Board of Public Works Meeting",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/3697/files",
       "upload_date": "20261208",
       "meeting_date": "20261208",
       "duration": 260,
       "video_url": null,
       "processed_at": "2026-12-09T00:27:35.660711+00:00",
-      "summary_file": "summaries/wausau-wausau-board-of-public-works-meeting-dfcbfpjr8du.md"
+      "summary_file": "summaries/wausau-wausau-board-of-public-works-meeting-dfcbfpjr8du.md",
+      "portal_votes_checked": "2026-12-09"
     },
     "w74IbGG-ZHw": {
       "title": "Wausau City Council Parks & Recreation Committee Meeting",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/2459/files",
       "upload_date": "20261207",
       "meeting_date": "20261207",
       "duration": 2403,
       "video_url": null,
       "processed_at": "2026-12-09T00:30:46.890959+00:00",
-      "summary_file": "summaries/wausau-wausau-city-council-parks-recreation-committee-meeting-w74ibgg-zhw.md"
+      "summary_file": "summaries/wausau-wausau-city-council-parks-recreation-committee-meeting-w74ibgg-zhw.md",
+      "portal_votes_checked": "2026-12-09"
+    },
+    "xjMF82SnLmQ": {
+      "title": "Wausau Finance Committee Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261208",
+      "meeting_date": "20261208",
+      "duration": 69,
+      "video_url": null,
+      "processed_at": "2026-12-09T00:55:50.689420+00:00",
+      "summary_file": "summaries/wausau-wausau-finance-committee-meeting-xjmf82snlmq.md"
     }
   }
 }

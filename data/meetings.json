@@ -1,5 +1,62 @@
 [
   {
+    "id": "xjMF82SnLmQ",
+    "source": "wausau",
+    "title": "Finance Committee Meeting",
+    "date": "December 8, 2026",
+    "shortDate": "DEC 8",
+    "committee": "Finance",
+    "duration": "1m",
+    "url": "https://www.youtube.com/watch?v=xjMF82SnLmQ",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The transcript captures only the final moments of the December 8, 2026 Finance Committee meeting. The committee approved a contract for assessment services contingent on acceptance by the Village of Maine. The meeting then adjourned immediately after that vote. The transcript does not capture earlier agenda items or substantive debate.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Closed session item — contract for assessment services"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Contract for Assessment Services",
+        "body": "The committee voted to approve a contract for assessment services. Approval was conditional on the Village of Maine also accepting the contract. Only the closing seconds of this item appear in the transcript. No debate was recorded. The committee then voted to adjourn."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Approve contract for assessment services, contingent on acceptance by the Village of Maine"
+    ],
+    "topics": [
+      "Assessment Services",
+      "Contract Approval"
+    ],
+    "votes": [
+      {
+        "item": "Approve contract for assessment services, contingent on acceptance by the Village of Maine",
+        "motion": "Motion to approve the contract for assessment services contingent upon the acceptance of the Village of Maine",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn the meeting",
+        "motion": "Motion to adjourn",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0
+  },
+  {
     "id": "dfCbFPJr8DU",
     "source": "wausau",
     "title": "Board of Public Works Meeting",
@@ -8,7 +65,7 @@
     "committee": "Board of Public Works",
     "duration": "4m",
     "url": "https://www.youtube.com/watch?v=dfCbFPJr8DU",
-    "docUrl": null,
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3697/files",
     "isAgendaOnly": false,
     "badge": "new",
     "overview": "The Wausau Board of Public Works met on Tuesday, December 8, 2026 and approved several contractor payments totaling more than $1.96 million. The largest payment, nearly $1.72 million, went to Community Infrastructure Partners for ongoing replacement of lead service lines. The board also approved a change order for the Cracker Street lift station replacement and closed out the Jefferson parking ramp repair project. All items passed without debate.",
@@ -149,6 +206,221 @@
     "issues": [
       "water_utilities",
       "buildings_facilities"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "December 1, 2026 Regular Board of Public Works Minutes.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": true,
+                "initiator": "Anne Jacobson",
+                "seconder": "Eric Lindman",
+                "yes": [
+                  "Eric Lindman",
+                  "Anne Jacobson"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "BoardofPublicWorks_Regular_DRAFTMinutes_12012026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12784)",
+                "type": "application/pdf",
+                "size": 765789
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Able Stormwater Lift Station Rehabilitation: Earth, Inc., Final Payment.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve the final payment in the amount of $49,075.76",
+                "passed": true,
+                "initiator": "Eric Lindman",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Eric Lindman",
+                  "Anne Jacobson"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Earth Able SW LS Pay Est Final",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12785)",
+                "type": "application/pdf",
+                "size": 1507622
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Pay Estimate #36 with Community Infrastructure Partners for replacement of lead service lines.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve Pay Estimate #36 in the amount of $1,720,678.48",
+                "passed": true,
+                "initiator": "Eric Lindman",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Eric Lindman",
+                  "Anne Jacobson"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "CIP Year 3 LSL Disbursement Request Form 8700-366-CIP Request36",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12786)",
+                "type": "application/pdf",
+                "size": 1204626
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Pay Estimate with Community Infrastructure Partners for the Outreach Grant Program for work completed in October.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve pay estimate in the amount of $18,481.79 for Outreach Grant Program work completed in October",
+                "passed": true,
+                "initiator": "Eric Lindman",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Eric Lindman",
+                  "Anne Jacobson"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "CIP Year 3 LSL Disbursement Request Form 8700-366-CIP Request 36 Outreach Grant",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12787)",
+                "type": "application/pdf",
+                "size": 3870783
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "d",
+            "name": "Crocker Street Lift Station Replacement: Haas Sons, Inc., Change Order #1.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve Change Order #1 in the amount of $24,254.00",
+                "passed": true,
+                "initiator": "Eric Lindman",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Eric Lindman",
+                  "Anne Jacobson"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Haas Crocker St LS CO 1",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12788)",
+                "type": "application/pdf",
+                "size": 3790452
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "e",
+            "name": "2025 Jefferson Parking Ramp Repairs: Masonry Restoration, Inc., Pay Estimate #4 and Final Payment.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve Pay Estimate #4 in the amount of $117,344.00 and the final payment in the amount of $31,331.38",
+                "passed": true,
+                "initiator": "Eric Lindman",
+                "seconder": "Anne Jacobson",
+                "yes": [
+                  "Eric Lindman",
+                  "Anne Jacobson"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Masonry Restoration Jeff Ramp Pay Est 4",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12790)",
+                "type": "application/pdf",
+                "size": 2965385
+              },
+              {
+                "name": "Masonry Restoration Jeff Ramp Pay Est Final",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12791)",
+                "type": "application/pdf",
+                "size": 2967035
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [
+          {
+            "motion": "approve [AGENDA_ITEM_NAME]",
+            "passed": true,
+            "initiator": "Eric Lindman",
+            "seconder": "Anne Jacobson",
+            "yes": [
+              "Eric Lindman",
+              "Anne Jacobson"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
+        "docs": [],
+        "children": []
+      }
     ]
   },
   {
@@ -160,7 +432,7 @@
     "committee": "Wausau City Council Parks & Recreation Committee",
     "duration": "40m",
     "url": "https://www.youtube.com/watch?v=w74IbGG-ZHw",
-    "docUrl": null,
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/2459/files",
     "isAgendaOnly": false,
     "badge": "new",
     "overview": "The Wausau Parks and Recreation Committee met on Monday, December 7, 2026 and took action on two main items. The committee accepted a donated accessible kayak launch and voted to place it at Scofield Park on the west side of the river, rather than the originally proposed Gilbert Park. The committee also approved a package of park ordinance updates, but set aside the proposal to eliminate off-leash dog hours at three city parks. Instead, the committee unanimously voted to keep those three parks and add Two Hearts Dog Park as a fourth off-leash location in city code.",
@@ -297,6 +569,192 @@
     "issues": [
       "parks_recreation",
       "zoning_land_use"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Regular Parks and Recreation Committee Minutes October 5, 2026",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve minutes of the October 5, 2026 Parks and Recreation Committee",
+                "passed": true,
+                "initiator": "Tom Neal",
+                "seconder": "Kristin Slonski",
+                "yes": [
+                  "Kristin Slonski",
+                  "Carol Lukens",
+                  "Tom Neal",
+                  "Sarah Watson",
+                  "Bruce Trueblood"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "10 OCTOBER 05 2026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12721)",
+                "type": "application/pdf",
+                "size": 399800
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Accepting the Donation of an Accessible Kayak Launch to be Installed at Gilbert Park",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "Approve Donation of an Accessible Kayak Launch",
+                "passed": false,
+                "initiator": "Tom Neal",
+                "seconder": "Bruce Trueblood",
+                "yes": [
+                  "Kristin Slonski",
+                  "Carol Lukens",
+                  "Tom Neal",
+                  "Sarah Watson",
+                  "Bruce Trueblood"
+                ],
+                "no": [],
+                "abstain": []
+              },
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": false,
+                "initiator": " ",
+                "seconder": " ",
+                "yes": [],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Gilbert Park Launch location",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12794)",
+                "type": "application/pdf",
+                "size": 538397
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Ordinance from the Parks and Recreation Committee Amending Sections 8.08.190 Animals not to run at large, 9.08.020 Throwing or shooting of arrows, stones and other missiles prohibited, 9.20.010 Vehicle regulation, 9.20.030 Pickup and drop area, 9.20.050 Personal conduct and nuisance, 9.20.060 Destruction, entry, cleaning and refuse, 9.20.080 Animals, and 9.20.090 Athletics",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "Approve ordinance amendments",
+                "passed": true,
+                "initiator": "Tom Neal",
+                "seconder": "Carol Lukens",
+                "yes": [
+                  "Kristin Slonski",
+                  "Carol Lukens",
+                  "Tom Neal",
+                  "Sarah Watson",
+                  "Bruce Trueblood"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "amend 8.08.190 9.08.020 and ch 9.20_ord",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12796)",
+                "type": "application/pdf",
+                "size": 160894
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Discussion.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Park Updates (400 Block, Pleasant View, Sylvan Hill, Playgrounds, Sawmill Timbers, Silver Star Award, Seasonal Maintenance)",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Visit Wausau Gravel Cycling Assessment Article",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Wisconsin Gravel - Visit Wausau Gravel Cycling Assessment of the Granite Belt",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12792)",
+                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": 554970
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [
+          {
+            "motion": "Motion to adjourn",
+            "passed": true,
+            "initiator": "Tom Neal",
+            "seconder": "Kristin Slonski",
+            "yes": [
+              "Kristin Slonski",
+              "Carol Lukens",
+              "Tom Neal",
+              "Sarah Watson",
+              "Bruce Trueblood"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
+        "docs": [],
+        "children": []
+      }
     ]
   },
   {
@@ -308,7 +766,7 @@
     "committee": "City of Wausau Executive Committee",
     "duration": "1h 47m",
     "url": "https://www.youtube.com/watch?v=dMCrmhwkPkY",
-    "docUrl": null,
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3669/files",
     "isAgendaOnly": false,
     "badge": "new",
     "overview": "The Wausau Executive Committee met on December 7, 2026 to begin planning a comprehensive independent audit of city operations, following a unanimous 11-0 council vote in October approving the audit. The committee voted to condense nine proposed audit focus areas into five broader categories for use in a request for proposals. The committee also voted to recommend the full council approve hiring an audit manager — a single project coordinator — to oversee the audit, and to seek that person from the central Wisconsin area. Next steps include a tentative executive committee meeting on January 4, 2027 to draft an RFP for the audit manager, followed by full council consideration on January 12, 2027.",
@@ -461,6 +919,218 @@
     "issues": [
       "budgets_spending",
       "government_elections"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Election of a Vice Chair.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "3",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Regular Executive Committee Minutes",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "Approval of minutes",
+                "passed": true,
+                "initiator": " ",
+                "seconder": " ",
+                "yes": [
+                  "Matt Hoenecke",
+                  "Michael  Martens",
+                  "Vicki Tierney",
+                  "Bruce Trueblood",
+                  "Sarah Watson",
+                  "Lou Larson"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Executive_Regular_01092023_Minutes",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12682)",
+                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": 23619
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Presentation.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Reintroduction of Proposal Passed October 13, 2026 by Resolution",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "executive committee presentation",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12759)",
+                "type": "application/pdf",
+                "size": 1910643
+              },
+              {
+                "name": "Oct. 13 reso and council mins approving audit",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12760)",
+                "type": "application/pdf",
+                "size": 4290893
+              },
+              {
+                "name": "Sept. 2 COW audit presentation",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12761)",
+                "type": "application/pdf",
+                "size": 8924866
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Development of Scope of Audit",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "Motion to Approve A through I",
+                "passed": false,
+                "initiator": "Lou Larson",
+                "seconder": "Vicki Tierney",
+                "yes": [
+                  "Matt Hoenecke",
+                  "Michael  Martens",
+                  "Vicki Tierney",
+                  "Bruce Trueblood",
+                  "Sarah Watson",
+                  "Lou Larson"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Proposed Structure of Audit",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "Recommend a structure to include an audit manager to oversee audit",
+                "passed": false,
+                "initiator": "Bruce Trueblood",
+                "seconder": "Matt Hoenecke",
+                "yes": [
+                  "Matt Hoenecke",
+                  "Michael  Martens",
+                  "Vicki Tierney",
+                  "Bruce Trueblood",
+                  "Sarah Watson",
+                  "Lou Larson"
+                ],
+                "no": [],
+                "abstain": []
+              },
+              {
+                "motion": "Amend motion to seek qualified audit manager from central WI area",
+                "passed": false,
+                "initiator": "Lou Larson",
+                "seconder": "Bruce Trueblood",
+                "yes": [
+                  "Matt Hoenecke",
+                  "Michael  Martens",
+                  "Vicki Tierney",
+                  "Bruce Trueblood",
+                  "Lou Larson"
+                ],
+                "no": [
+                  "Sarah Watson"
+                ],
+                "abstain": []
+              }
+            ],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Development of Request for Proposals",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "d",
+            "name": "Establishment of Timeline through Proposed Implementation",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [
+          {
+            "motion": "",
+            "passed": false,
+            "initiator": "Sarah Watson",
+            "seconder": "Lou Larson",
+            "yes": [
+              "Matt Hoenecke",
+              "Michael  Martens",
+              "Vicki Tierney",
+              "Bruce Trueblood",
+              "Sarah Watson",
+              "Lou Larson"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
+        "docs": [],
+        "children": []
+      }
     ]
   },
   {
@@ -20759,118 +21429,6 @@
       "borrowing_debt",
       "public_safety",
       "water_utilities"
-    ]
-  },
-  {
-    "id": "vsipbXHhWLg",
-    "source": "wausau",
-    "title": "Police & Fire Commission",
-    "date": "October 19, 2026",
-    "shortDate": "OCT 19",
-    "committee": "Wausau Police & Fire Commission",
-    "duration": "30m",
-    "url": "https://www.youtube.com/watch?v=vsipbXHhWLg",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Police & Fire Commission held a brief meeting that included dismissal of a citizen complaint reconsideration, followed by presentations from police and fire department leadership on budget proposals, recruitment, and technology updates. Key topics included proposed 2027 budget cuts for both departments, an active police recruitment process targeting 8-10 new hires, fire department apprentice program updates, and an informational presentation on the Flock Safety automated license plate reader (ALPR) system ahead of a public health and safety committee meeting that evening.",
-    "agenda": [
-      {
-        "time": "0:00",
-        "item": "Motion to dismiss reconsideration of citizen complaint of JV"
-      },
-      {
-        "time": "1:10",
-        "item": "Police Department presentation: 2027 budget overview"
-      },
-      {
-        "time": "4:45",
-        "item": "Police Department: recruitment update (Captain Pauls)"
-      },
-      {
-        "time": "8:30",
-        "item": "Flock Safety ALPR system update (Captain Graham)"
-      },
-      {
-        "time": "28:00",
-        "item": "Commission questions on Flock Safety data access and privacy"
-      },
-      {
-        "time": "35:00",
-        "item": "Fire Department presentation: 2027 budget, hiring, and apprentice program"
-      },
-      {
-        "time": "42:00",
-        "item": "Fire Department: succession planning and org chart update"
-      },
-      {
-        "time": "45:30",
-        "item": "Upcoming meeting schedule discussion and adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Dismissal of citizen complaint reconsideration (JV)",
-        "body": "The meeting opened with a motion to dismiss the reconsideration of a citizen complaint identified only as 'JV.' The motion was made and seconded without debate, and was approved by voice vote. No discussion of the complaint's substance was recorded."
-      },
-      {
-        "item": "Wausau Police Department 2027 Budget Overview",
-        "body": "In Chief Barnes's absence, a deputy chief-level official presented the proposed 2027 police budget. Key changes include ending the All Cities Management contract for adult crossing guards (saving ~$40,000), cutting the CSO budget by 50% (~$45,000 savings), maintaining the humane society non-dog stray contract at $18,500, restructuring the SRO contract to seek 100% school-year coverage by the district (~$50,000 savings), and reducing authorized sworn staff from 81 to 80 as foundation funding for the downtown officer program phases out. The city council also approved a $50,000 feasibility study into the UW-Stevens Point campus as a potential future police and fire facility."
-      },
-      {
-        "item": "Police Recruitment Update",
-        "body": "Captain Pauls reported that a recruitment process launched in August drew just over 40 applicants, down sharply from approximately 400 applicants 25 years ago, though the quality of candidates was described as strong. The department is hiring 8 to 10 officers to address current vacancies and four anticipated retirements in early 2025. Twelve background investigations are currently underway, with at least three candidates expected to be brought to the commission at a special November 5th PFC meeting, as some candidates are also considering other departments."
-      },
-      {
-        "item": "Flock Safety ALPR System Update",
-        "body": "Captain Graham provided an update on the department's Flock Safety automated license plate reader program, which has been before committee or council approximately seven or eight times since a contract was signed in 2023. He illustrated the system's reactive and proactive capabilities with a retail theft case in which ALPR identified a suspect vehicle, linked it to over $5,000 in additional thefts, and enabled a traffic stop while the suspect was returning to commit another theft. A commission member raised privacy concerns about potential misuse by officers or third parties, particularly in domestic violence situations; Captain Graham explained that public access to the system is not possible, that officer access requires multi-factor authentication, and that the system is CJIS compliant with monthly and annual audits. A transparency portal on the department's website was noted. The chair reminded the commission that its jurisdiction is largely limited to hiring, discipline, and investigations, making the discussion informational in nature."
-      },
-      {
-        "item": "Fire Department 2027 Budget and Hiring Update",
-        "body": "Fire Chief [name not stated in transcript] reported that proposed 2027 budget cuts are achieved primarily by leaving the Division Chief of Training position—vacant since January 2025—open until July 1, 2027, and leaving a second position in the inspection bureau open for six months following an upcoming retirement. On hiring, the department interviewed two candidates in closed session earlier that day and had three more interviews scheduled that afternoon, with an additional application received the prior Friday. Nine new firefighter apprentices began three weeks prior and are now on 48-hour shifts while attending NTC two to three days per week."
-      },
-      {
-        "item": "Fire Department Succession Planning",
-        "body": "The fire chief described plans to present a revised organizational chart to HR and the finance department before year-end, aimed at building redundancy and succession pathways. A key element would formally integrate the community care paramedic position under the EMS Division Chief, given that roughly 80% of city calls are EMS-related and the division currently has limited leadership redundancy. The chief noted a Lieutenant promotion interview will also need to be scheduled, potentially requiring a special December PFC meeting."
-      }
-    ],
-    "publicComment": "No public comment was offered during this meeting, though a reference was made to prior public comment from a citizen who mentioned concerns about a stalker in the context of the Flock Safety discussion.",
-    "actionItems": [
-      "Schedule a special PFC meeting on November 5th to conduct listening sessions for the prospective deputy chief of police position and to advance police officer candidate approvals for candidates who are also considering other departments",
-      "Schedule a December PFC meeting (or special meeting) to handle fire department lieutenant promotion interviews and additional police officer hiring",
-      "Fire chief to present succession planning and revised organizational chart to HR and finance department before end of year",
-      "Police department to continue background investigations on 12 candidates and bring at least three to the November 5th PFC meeting",
-      "Next regular organized PFC meeting confirmed for November 23rd"
-    ],
-    "topics": [
-      "Public Safety",
-      "Staffing",
-      "Budget",
-      "Flock Safety ALPR",
-      "Fire Department Apprentice Program"
-    ],
-    "votes": [
-      {
-        "item": "Dismiss reconsideration of citizen complaint of JV",
-        "motion": "Motion to dismiss the reconsideration of the citizen complaint of JV",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Adjourn the meeting",
-        "motion": "Motion to adjourn",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "public_safety",
-      "staffing_pay",
-      "budgets_spending"
     ]
   }
 ]

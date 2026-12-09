@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "id": "r_xjMF82SnLmQ",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Finance Committee Meeting",
+      "date": "2026-12-08",
+      "time": "",
+      "issues": [],
+      "text": "The transcript captures only the final moments of the December 8, 2026 Finance Committee meeting. The committee approved a contract for assessment services contingent on acceptance by the Village of Maine. The meeting then adjourned immediately after that vote. The transcript does not capture earlier agenda items or substantive debate.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/xjMF82SnLmQ/",
+      "first_seen": "2026-12-09T00:58:08+00:00"
+    },
+    {
       "id": "r_dfCbFPJr8DU",
       "kind": "result",
       "source": "wausau",
@@ -2614,6 +2628,7 @@
     "r_w74IbGG-ZHw": "2026-12-09T00:31:32+00:00",
     "r_wJzPxkwVCJA": "2026-11-25T00:57:43+00:00",
     "r_x5ndfhfruMg": "2026-11-24T01:39:19+00:00",
+    "r_xjMF82SnLmQ": "2026-12-09T00:58:08+00:00",
     "r_y9ActBkcTx0": "2026-12-04T14:13:10+00:00"
   }
 }
