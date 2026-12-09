@@ -10,6 +10,8 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Vacate portion of right of way near 15 Fulton Street. The committee will hear public comment and vote on whether to vacate a portion of public right of way near this address.
   - VOTE: State Municipal Agreement Project ID 6999-18-15/85, South 17th Avenue. The committee will discuss and vote on a state municipal agreement project covering South 17th Avenue from Pardee Street to Stewart Avenue.
   - VOTE: Easement and Access Agreement with Wausau Cemetery Association. The committee will vote on approving a First Amendment and Restatement of Easement and Access Agreement with Wausau Cemetery Association.
+- [Monday, Dec 14, 4:45 PM: City of Wausau, Human Resources Committee Meeting (residents can speak; closed session)](https://wausauwi.portal.civicclerk.com/event/2036/overview)
+  - VOTE: Elect Chairperson and Vice Chairperson for 2026-2028 term. The committee will vote to select a chairperson and vice chairperson for the remainder of its current term.
 
 ## Contested votes, past week
 
@@ -76,6 +78,10 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
   - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
+- Elections & Open Government: 1 ahead, 2 in the past week
+  - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
+  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
+  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
 - Zoning & Land Use: 2 ahead, 1 in the past week
   - AHEAD: Wednesday, Dec 9: City of Wausau, Building Advisory Board
   - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
@@ -83,9 +89,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Budgets & Spending: 2 in the past week
   - PAST WEEK: Marathon County, Public Safety Committee Meeting (December 8, 2026)
   - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
-- Elections & Open Government: 2 in the past week
-  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
-  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
 - Growth & Development: 2 in the past week
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
   - PAST WEEK: City of Wausau, Youth Workshop Meeting (December 2, 2026)
@@ -100,6 +103,8 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Marathon County, Health & Human Services Committee Meeting (December 2, 2026)
 - Environment & Energy: 1 in the past week
   - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
+- Government Staffing & Pay: 1 ahead
+  - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
 - Public Building Projects: 1 in the past week
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
 

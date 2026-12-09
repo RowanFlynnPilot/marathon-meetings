@@ -9638,5 +9638,15 @@
     "input_tokens": 12651,
     "output_tokens": 1481,
     "usd": 0.060168
+  },
+  {
+    "ts": "2026-12-09T17:59:27.564510+00:00",
+    "meeting_id": "1f2b5a6ff7bea0f5b8a4",
+    "jurisdiction": "wausau",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2450,
+    "output_tokens": 295,
+    "usd": 0.003925
   }
 ]

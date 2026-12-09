@@ -1,6 +1,38 @@
 {
   "entries": [
     {
+      "id": "a_1f2b5a6ff7bea0f5b8a4",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Human Resources Committee Meeting",
+      "date": "2026-12-14",
+      "time": "4:45 PM",
+      "issues": [
+        "staffing_pay",
+        "government_elections"
+      ],
+      "text": "The Human Resources Committee is scheduled to elect new leadership and consider a draft ordinance creating a City Administrator position. The committee will also hold a closed session to discuss findings from an internal investigation involving city employees.",
+      "items": [
+        {
+          "item": "Elect Chairperson and Vice Chairperson for 2026-2028 term",
+          "action": "vote"
+        },
+        {
+          "item": "Draft ordinances establishing a City Administrator position",
+          "action": "discussion"
+        },
+        {
+          "item": "Internal investigation findings involving city employees",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/2036/overview",
+      "first_seen": "2026-12-09T18:05:54+00:00"
+    },
+    {
       "id": "r_NdPXuUa-XQc",
       "kind": "result",
       "source": "marathon",
@@ -2575,6 +2607,7 @@
     "a_0c89150ef3ccc6c635df": "2026-11-26T14:05:40+00:00",
     "a_158b12686fb1c1ad040a": "2026-12-04T14:13:10+00:00",
     "a_1840f1f9e200f1ed5335": "2026-11-24T01:39:19+00:00",
+    "a_1f2b5a6ff7bea0f5b8a4": "2026-12-09T18:05:54+00:00",
     "a_3a44246273eee2e25e4c": "2026-11-26T14:05:40+00:00",
     "a_3aead98e105c3d8b0c7a": "2026-12-04T14:13:10+00:00",
     "a_3f17973f8a3c3ed07eca": "2026-12-04T23:26:04+00:00",

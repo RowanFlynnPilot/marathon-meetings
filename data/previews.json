@@ -33,6 +33,43 @@
     "prompt": "5",
     "source": "wausau"
   },
+  "1f2b5a6ff7bea0f5b8a4": {
+    "checked": "2026-12-09T17:59:19+00:00",
+    "date": "2026-12-14",
+    "generations": 1,
+    "hash": "29554b9ddd19494d17f5ec0feb69d9e7f6dd6a8c",
+    "name": "Human Resources Committee Meeting",
+    "preview": {
+      "closedSession": true,
+      "generated": "2026-12-09T17:59:19+00:00",
+      "hearings": [],
+      "issues": [
+        "staffing_pay",
+        "government_elections"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Elect Chairperson and Vice Chairperson for 2026-2028 term",
+          "why": "The committee will vote to select a chairperson and vice chairperson for the remainder of its current term."
+        },
+        {
+          "action": "discussion",
+          "item": "Draft ordinances establishing a City Administrator position",
+          "why": "The committee will consider and possibly approve draft ordinances that would create a new City Administrator position."
+        },
+        {
+          "action": "discussion",
+          "item": "Internal investigation findings involving city employees",
+          "why": "The committee will adjourn to a closed session to review findings from an internal investigation affecting specific employees and personnel matters."
+        }
+      ],
+      "overview": "The Human Resources Committee is scheduled to elect new leadership and consider a draft ordinance creating a City Administrator position. The committee will also hold a closed session to discuss findings from an internal investigation involving city employees.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
+  },
   "3aead98e105c3d8b0c7a": {
     "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-08",
