@@ -1,0 +1,367 @@
+{
+  "event_id": 2420,
+  "agenda_id": 2700,
+  "items": [
+    {
+      "number": "1",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve",
+          "passed": true,
+          "initiator": "Sarah Watson",
+          "seconder": "Tom Neal",
+          "yes": [
+            "Sarah Watson",
+            "Tom Neal",
+            "Michael  Martens",
+            "Vicki Tierney",
+            "Matt Hoenecke"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Joint Room Tax Commission and Finance Committee Minutes",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "RoomTaxFinance_Joint_10262026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12718)",
+              "type": "application/pdf",
+              "size": 294077
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Regular Finance Committee Minutes",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Finance_Regular_11242026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12691)",
+              "type": "application/pdf",
+              "size": 230618
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "ARPA Spending Update.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Authorizing the January 1, 2027 Insurance Proposals.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Approving agreement between City of Wausau and the Wausau Cemetery Association.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "Vicki Tierney",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Sarah Watson",
+                "Tom Neal",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Matt Hoenecke"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Staff Memo",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12807)",
+              "type": "application/pdf",
+              "size": 2266081
+            },
+            {
+              "name": "Wausau Cemetery Agreement",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12815)",
+              "type": "application/pdf",
+              "size": 3680134
+            },
+            {
+              "name": "Finance_Regular_11242026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12742)",
+              "type": "application/pdf",
+              "size": 1249437
+            },
+            {
+              "name": "Finance_Regular_10272026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12741)",
+              "type": "application/pdf",
+              "size": 1278725
+            },
+            {
+              "name": "The Tree Fella Tree Removal Estimate",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12743)",
+              "type": "application/pdf",
+              "size": 461668
+            },
+            {
+              "name": "Parks & Recreation Department Tree Removal Estimate",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12744)",
+              "type": "application/pdf",
+              "size": 243662
+            },
+            {
+              "name": "Wausau Cemetery Association Agreement 2016",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12693)",
+              "type": "application/pdf",
+              "size": 737841
+            },
+            {
+              "name": "FinanceCommittee_Regular_09082021_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12696)",
+              "type": "application/pdf",
+              "size": 1323323
+            },
+            {
+              "name": "RE: Snow Disposal Lease with Wausau Cemetery Association",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12810)",
+              "type": "application/pdf",
+              "size": 609186
+            },
+            {
+              "name": "Resolution 01-0906",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12811)",
+              "type": "application/pdf",
+              "size": 375941
+            },
+            {
+              "name": "CommonCouncil_Regular_10122021_Packet",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12812)",
+              "type": "application/pdf",
+              "size": 414110
+            },
+            {
+              "name": "Finance_Regular_09272016_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12813)",
+              "type": "application/pdf",
+              "size": 1405753
+            },
+            {
+              "name": "Finance_Regular_09272016_Packet",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12694)",
+              "type": "application/pdf",
+              "size": 821336
+            },
+            {
+              "name": "Wausau Cemetery Association Agreement - 1st Amendment ",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12695)",
+              "type": "application/pdf",
+              "size": 504692
+            },
+            {
+              "name": "Wausau Cemetery Association Agreement - 2nd Amendment",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12697)",
+              "type": "application/pdf",
+              "size": 783282
+            },
+            {
+              "name": "FinanceCommittee_Regular_04092024_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12698)",
+              "type": "application/pdf",
+              "size": 1404363
+            },
+            {
+              "name": "Wausau Cemetery Trust Agreement",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12699)",
+              "type": "application/pdf",
+              "size": 1806290
+            },
+            {
+              "name": "FinanceCommittee_Regular_04142015_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12700)",
+              "type": "application/pdf",
+              "size": 9782455
+            },
+            {
+              "name": "FinanceCommittee_Regular_06102015_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12701)",
+              "type": "application/pdf",
+              "size": 453228
+            },
+            {
+              "name": "Wausau Cemetery Trust Agreement - 1st Amendment",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12702)",
+              "type": "application/pdf",
+              "size": 904218
+            },
+            {
+              "name": "FinanceCommittee_Regular_06092020_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12703)",
+              "type": "application/pdf",
+              "size": 2088935
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Approve budget modification and Sole Source Request for the purchase of Outdoor Vertical Platform Lift for Athletic Park.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "ArrowLift Quote",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12704)",
+              "type": "application/pdf",
+              "size": 378878
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "d",
+          "name": "Approving Contract for Assessment Services of Real Property with the Village of Maine.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Closed Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Adjourn to Closed Session pursuant to Wisconsin State Statute \u00a7 19.85(1)(e) for deliberating or negotiating the purchasing of public properties, the investing of public funds, or conducting other specified public business, whenever competitive or bargaining reasons require a closed session regarding proposed Contract for Assessment Services of Real Property with the Village of Maine.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "[AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "Matt Hoenecke",
+              "seconder": "Sarah Watson",
+              "yes": [
+                "Sarah Watson",
+                "Tom Neal",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Matt Hoenecke"
+              ],
+              "no": [],
+              "abstain": []
+            },
+            {
+              "motion": "Reconvene into Open Session.",
+              "passed": true,
+              "initiator": "Tom Neal",
+              "seconder": "Matt Hoenecke",
+              "yes": [
+                "Sarah Watson",
+                "Tom Neal",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Matt Hoenecke"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Reconvene into Open Session, if necessary, to take action on Closed Session items.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve the contract for assessment services contingent on the selection by the Village of Maine",
+          "passed": true,
+          "initiator": "Michael  Martens",
+          "seconder": "Matt Hoenecke",
+          "yes": [
+            "Sarah Watson",
+            "Tom Neal",
+            "Michael  Martens",
+            "Vicki Tierney",
+            "Matt Hoenecke"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "7",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "adjourn",
+          "passed": true,
+          "initiator": "Matt Hoenecke",
+          "seconder": "Sarah Watson",
+          "yes": [],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

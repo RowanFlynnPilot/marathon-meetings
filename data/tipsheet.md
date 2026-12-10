@@ -19,10 +19,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 ## Contested votes, past week
 
 - [City of Wausau, City Council Meeting (December 8, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/OnATUaljZjw/)
-  - SPLIT 9-1: Consent Agenda
-  - FAILED 5-5: Motion to postpone PILOT payment resolution to January
-  - FAILED 0-10: Ordinance to Rezone 317 East Kent Street from Urban Mixed Use to Heavy Industrial
-  - SPLIT 7-3: Suspension of Council Rules to take up late Finance Committee items
+  - SPLIT 9-1: Consent agenda. [Approve] (no: Matt Hoenecke)
+  - SPLIT 5-5: Reconsideration of the Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Postpone to January meeting] (no: Andrew Wiskowski, Kristin Slonski, Matt Hoenecke, Sarah Watson, Vicki Tierney)
+  - FAILED 0-10: Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (no: Carol Lukens, Michael  Martens, Tom Neal, Andrew Wiskowski, Kristin Slonski, Matt Hoenecke, Sarah Watson, Vicki Tierney, Lou Larson, Bruce Trueblood)
+  - SPLIT 7-3: Suspend Rule 1(D) Transmission of Committee business to the Council, 6(B) Filing, and 12(A) Referral of resolutions. [Approve] (no: Matt Hoenecke, Vicki Tierney, Lou Larson)
+  - FAILED 10-0: Common Council Elections. [Approve] (yes: Carol Lukens, Michael  Martens, Tom Neal, Andrew Wiskowski, Kristin Slonski, Matt Hoenecke, Sarah Watson, Vicki Tierney, Lou Larson, Bruce Trueblood)
 - [City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/w74IbGG-ZHw/)
   - FAILED 5-0: Accepting the Donation of an Accessible Kayak Launch to be Installed at Gilbert Park [Approve Donation of an Accessible Kayak Launch] (yes: Kristin Slonski, Carol Lukens, Tom Neal, Sarah Watson, Bruce Trueblood)
 - [City of Wausau, Executive Committee Meeting (December 7, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/dMCrmhwkPkY/)
@@ -35,43 +36,56 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Who voted no most, past 30 days
 
-- Vicki Tierney (City of Wausau): 6 no votes
+- Matt Hoenecke (City of Wausau): 9 no votes
+  - Consent agenda. [Approve] (City Council Meeting, December 8, 2026)
+  - Reconsideration of the Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Postpone to January meeting] (City Council Meeting, December 8, 2026)
+  - Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (City Council Meeting, December 8, 2026)
+  - Suspend Rule 1(D) Transmission of Committee business to the Council, 6(B) Filing, and 12(A) Referral of resolutions. [Approve] (City Council Meeting, December 8, 2026)
+  - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)
+- Vicki Tierney (City of Wausau): 9 no votes
+  - Reconsideration of the Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Postpone to January meeting] (City Council Meeting, December 8, 2026)
+  - Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (City Council Meeting, December 8, 2026)
+  - Suspend Rule 1(D) Transmission of Committee business to the Council, 6(B) Filing, and 12(A) Referral of resolutions. [Approve] (City Council Meeting, December 8, 2026)
   - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)
   - Resolution from the Finance Committee Approving Comprehensive Purchasing Card Policy. [Approve] (City Council Meeting, November 24, 2026)
-  - Resolution from the Common Council Addressing District 9 Aldermanic Vacancy. [Amend] (City Council Meeting, November 24, 2026)
-  - Approving Sole Source Request for the purchase of Zoll Monitors and Ventilators for the Fire Department. [Approve as Amended] (Joint Finance and Human Resources Meeting, November 10, 2026)
-  - Approving Sole Source Request for the purchase of Zoll Monitors and Ventilators for the Fire Department. [Neal Amendment] (Joint Finance and Human Resources Meeting, November 10, 2026)
-- Bruce Trueblood (City of Wausau): 5 no votes
+- Bruce Trueblood (City of Wausau): 6 no votes
+  - Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (City Council Meeting, December 8, 2026)
   - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)
   - Resolution from the Finance Committee Approving Comprehensive Purchasing Card Policy. [Approve] (City Council Meeting, November 24, 2026)
   - Resolution from the Common Council Addressing District 9 Aldermanic Vacancy. [Amend] (City Council Meeting, November 24, 2026)
   - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Approve] (City Council Meeting, November 10, 2026)
-  - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
-- Matt Hoenecke (City of Wausau): 5 no votes
-  - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)
-  - Resolution from the Finance Committee Approving Comprehensive Purchasing Card Policy. [Approve] (City Council Meeting, November 24, 2026)
-  - Resolution from the Common Council Addressing District 9 Aldermanic Vacancy. [Amend] (City Council Meeting, November 24, 2026)
-  - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Approve] (City Council Meeting, November 10, 2026)
-  - Suspend Rule 1(D) Transmission of Committee business to the Council. [Suspend Rule 1(D) Transmission of Committee business to the Council] (City Council Meeting, November 10, 2026)
-- Lou Larson (City of Wausau): 4 no votes
+- Lou Larson (City of Wausau): 6 no votes
+  - Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (City Council Meeting, December 8, 2026)
+  - Suspend Rule 1(D) Transmission of Committee business to the Council, 6(B) Filing, and 12(A) Referral of resolutions. [Approve] (City Council Meeting, December 8, 2026)
   - Resolution from the Economic Development Committee Approving Deed Restrictions and Clarifying Existing Non-Conforming Uses on City-Owned Property at 1300 Cleveland Avenue as Amended. [Approve] (City Council Meeting, November 24, 2026)
   - Resolution from the Common Council Addressing District 9 Aldermanic Vacancy. [Approve as amended] (City Council Meeting, November 24, 2026)
   - Resolution from the Common Council Addressing District 9 Aldermanic Vacancy. [Amend] (City Council Meeting, November 24, 2026)
+- Andrew Wiskowski (City of Wausau): 5 no votes
+  - Reconsideration of the Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Postpone to January meeting] (City Council Meeting, December 8, 2026)
+  - Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (City Council Meeting, December 8, 2026)
+  - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)
+  - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Approve] (City Council Meeting, November 10, 2026)
+  - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
+- Sarah Watson (City of Wausau): 4 no votes
+  - Reconsideration of the Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Postpone to January meeting] (City Council Meeting, December 8, 2026)
+  - Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (City Council Meeting, December 8, 2026)
+  - Proposed Structure of Audit [Amend motion to seek qualified audit manager from central WI area] (Executive Committee Meeting, December 7, 2026)
   - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
 - Terry Kilian (City of Wausau): 4 no votes
   - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)
   - Resolution from the Finance Committee Approving Comprehensive Purchasing Card Policy. [Approve] (City Council Meeting, November 24, 2026)
   - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Approve] (City Council Meeting, November 10, 2026)
   - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
-- Andrew Wiskowski (City of Wausau): 3 no votes
-  - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)
-  - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Approve] (City Council Meeting, November 10, 2026)
+- Kristin Slonski (City of Wausau): 3 no votes
+  - Reconsideration of the Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Postpone to January meeting] (City Council Meeting, December 8, 2026)
+  - Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (City Council Meeting, December 8, 2026)
   - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
-- Sarah Watson (City of Wausau): 2 no votes
-  - Proposed Structure of Audit [Amend motion to seek qualified audit manager from central WI area] (Executive Committee Meeting, December 7, 2026)
-  - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
-- Tom Neal (City of Wausau): 2 no votes
+- Tom Neal (City of Wausau): 3 no votes
+  - Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (City Council Meeting, December 8, 2026)
   - Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Approve] (City Council Meeting, November 24, 2026)
+  - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
+- Carol Lukens (City of Wausau): 2 no votes
+  - Ordinance from Plan Commission Rezoning 317 East Kent St. from a (UMU) Urban Mixed-Use Zoning District to a (HI) Heavy Industrial Zoning District (David Sether). [Approve] (City Council Meeting, December 8, 2026)
   - Adopting the 2027 City of Wausau Budget and General Property Tax to Support Same. [Motion to Amend MH] (City Council Meeting, November 10, 2026)
 
 ## By issue, next week and past week

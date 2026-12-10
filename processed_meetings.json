@@ -3885,24 +3885,26 @@
     "NUaomnAnMuw": {
       "title": "Wausau Finance Committee Meeting",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/2420/files",
       "upload_date": "20261208",
       "meeting_date": "20261208",
       "duration": 2978,
       "video_url": null,
       "processed_at": "2026-12-10T02:51:32.806489+00:00",
-      "summary_file": "summaries/wausau-wausau-finance-committee-meeting-nuaomnanmuw.md"
+      "summary_file": "summaries/wausau-wausau-finance-committee-meeting-nuaomnanmuw.md",
+      "portal_votes_checked": "2026-12-10"
     },
     "OnATUaljZjw": {
       "title": "Wausau City Council Meeting",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/1972/files",
       "upload_date": "20261208",
       "meeting_date": "20261208",
-      "duration": null,
+      "duration": 4599,
       "video_url": null,
       "processed_at": "2026-12-10T02:52:48.373560+00:00",
-      "summary_file": "summaries/wausau-wausau-city-council-meeting-onatualjzjw.md"
+      "summary_file": "summaries/wausau-wausau-city-council-meeting-onatualjzjw.md",
+      "portal_votes_checked": "2026-12-10"
     },
     "kGlsOrxl_5A": {
       "title": "Marathon County Human Resources, Finance, & Property Committee Meeting Pt.1",
