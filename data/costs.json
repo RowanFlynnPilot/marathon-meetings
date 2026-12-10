@@ -9718,5 +9718,15 @@
     "input_tokens": 4229,
     "output_tokens": 1520,
     "usd": 0.035487
+  },
+  {
+    "ts": "2026-12-10T12:05:32.954093+00:00",
+    "meeting_id": "MopQLp6-CMM",
+    "jurisdiction": "marathon",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 9203,
+    "output_tokens": 2264,
+    "usd": 0.061569
   }
 ]

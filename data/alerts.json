@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "id": "r_MopQLp6-CMM",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Human Resources, Finance, & Property Committee Meeting Pt.2",
+      "date": "2026-12-09",
+      "time": "",
+      "issues": [
+        "zoning_land_use",
+        "budgets_spending",
+        "buildings_facilities"
+      ],
+      "text": "The Marathon County Human Resources, Finance & Property Committee met December 9, 2026 and acted on several property and operations items. The committee voted to decline the City of Wausau's offer on the West Street property while keeping talks open.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/MopQLp6-CMM/",
+      "first_seen": "2026-12-10T12:11:17+00:00"
+    },
+    {
       "id": "a_368ad7b822f141b8279e",
       "kind": "agenda",
       "source": "weston",
@@ -2800,6 +2818,7 @@
     "r_JlCDth7F-RQ": "2026-11-24T01:39:19+00:00",
     "r_LJW8KBfFsaY": "2026-11-24T01:39:19+00:00",
     "r_Mi_lKQH22Zo": "2026-11-24T01:39:19+00:00",
+    "r_MopQLp6-CMM": "2026-12-10T12:11:17+00:00",
     "r_NK80DZtCkNg": "2026-11-24T01:39:19+00:00",
     "r_NUaomnAnMuw": "2026-12-10T02:59:26+00:00",
     "r_NdPXuUa-XQc": "2026-12-09T12:10:18+00:00",

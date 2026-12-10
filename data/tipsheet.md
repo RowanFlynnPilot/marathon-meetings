@@ -90,22 +90,23 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
-- Budgets & Spending: 1 ahead, 5 in the past week
+- Budgets & Spending: 1 ahead, 6 in the past week
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
+  - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
   - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
-  - PAST WEEK: Marathon County, Public Safety Committee Meeting (December 8, 2026)
+- Zoning & Land Use: 1 ahead, 4 in the past week
+  - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
+  - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
+  - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
+  - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
+  - PAST WEEK: City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)
 - Roads & Transportation: 2 ahead, 2 in the past week
   - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
   - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
-- Zoning & Land Use: 1 ahead, 3 in the past week
-  - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
-  - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
-  - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
-  - PAST WEEK: City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)
 - Elections & Open Government: 1 ahead, 2 in the past week
   - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
   - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
@@ -121,6 +122,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Government Staffing & Pay: 1 ahead, 1 in the past week
   - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
   - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
+- Public Building Projects: 2 in the past week
+  - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
+  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
 - Environment & Energy: 1 in the past week
   - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
 - Growth & Development: 1 in the past week
@@ -129,8 +133,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
 - Parks & Recreation: 1 in the past week
   - PAST WEEK: City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)
-- Public Building Projects: 1 in the past week
-  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
 
 ## Crowded public comment, past week
 
