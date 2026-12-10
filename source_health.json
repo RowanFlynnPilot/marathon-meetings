@@ -1,7 +1,1 @@
-{
-  "wausau:upcoming": {
-    "checks": 2,
-    "failing_since": "2026-12-10T03:54:09+00:00",
-    "last_error": "https://wausauwi.api.civicclerk.com/v1/Events?%24filter=eventDate%20ge%202026-12-10T00%3A00%3A00Z%20and%20eventDate%20le%202027-01-24T23%3A59%3A59Z%20and%20isDeleted%20eq%20false&%24orderby=eventDate&%24top=30: no answer after 3 attempt(s): HTTPSConnectionPool(host='wausauwi.api.civicclerk.com', por"
-  }
-}
+{}
