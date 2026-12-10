@@ -101,6 +101,12 @@
     "seen": "2026-11-23T02:04:33+00:00",
     "source": "wausau"
   },
+  "673660a407d19fc22815": {
+    "date": "2026-12-14",
+    "name": "Municipal Projects & Public Property",
+    "seen": "2026-12-10T22:02:27+00:00",
+    "source": "maine"
+  },
   "691af92809fe1c89d5c3": {
     "date": "2026-12-08",
     "name": "Finance Committee Meeting",
@@ -131,17 +137,41 @@
     "seen": "2026-11-26T13:58:22+00:00",
     "source": "wausau"
   },
+  "7fc4b240625bbaece3a4": {
+    "date": "2026-12-14",
+    "name": "Plan Commission",
+    "seen": "2026-12-10T22:02:27+00:00",
+    "source": "weston"
+  },
   "80136b5bc1300db5c8be": {
     "date": "2026-12-01",
     "name": "Board of Public Works Meeting",
     "seen": "2026-11-23T00:58:31+00:00",
     "source": "wausau"
   },
+  "82a8cfd0e44691a4b708": {
+    "date": "2026-12-15",
+    "name": "Regular School Board Meeting",
+    "seen": "2026-12-10T22:02:27+00:00",
+    "source": "mosinee_schools"
+  },
+  "9f7b9fa10b32b532207c": {
+    "date": "2026-12-15",
+    "name": "Instructional Programs Committee Meeting",
+    "seen": "2026-12-10T22:02:27+00:00",
+    "source": "mosinee_schools"
+  },
   "aaeaa5b29ac16f864fcb": {
     "date": "2026-11-30",
     "name": "Plan Commission",
     "seen": "2026-11-25T00:50:10+00:00",
     "source": "maine"
+  },
+  "ac4f13d532ba4e80581c": {
+    "date": "2026-12-15",
+    "name": "Finance & Building Committee Meeting",
+    "seen": "2026-12-10T22:02:27+00:00",
+    "source": "mosinee_schools"
   },
   "b46119fc786a09bd3ddf": {
     "date": "2026-11-23",
@@ -155,11 +185,23 @@
     "seen": "2026-11-23T00:58:31+00:00",
     "source": "wausau"
   },
+  "c0fd749d1c555be1d1d3": {
+    "date": "2026-12-15",
+    "name": "Personnel Committee Meeting",
+    "seen": "2026-12-10T22:02:27+00:00",
+    "source": "mosinee_schools"
+  },
   "c2d7d5f70a51023c78b9": {
     "date": "2026-12-07",
     "name": "Community Life & Public Safety Committee",
     "seen": "2026-12-04T13:59:19+00:00",
     "source": "weston"
+  },
+  "c7e18e5f967e1846e6d0": {
+    "date": "2026-12-14",
+    "name": "Board of Trustees Meeting",
+    "seen": "2026-12-10T22:02:27+00:00",
+    "source": "maine"
   },
   "cd396637cc1ec0e66e04": {
     "date": "2026-11-23",

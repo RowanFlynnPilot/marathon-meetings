@@ -9738,5 +9738,75 @@
     "input_tokens": 2339,
     "output_tokens": 247,
     "usd": 0.003574
+  },
+  {
+    "ts": "2026-12-10T22:03:37.639386+00:00",
+    "meeting_id": "7fc4b240625bbaece3a4",
+    "jurisdiction": "weston",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 9864,
+    "output_tokens": 625,
+    "usd": 0.012989
+  },
+  {
+    "ts": "2026-12-10T22:03:42.685654+00:00",
+    "meeting_id": "ac4f13d532ba4e80581c",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2061,
+    "output_tokens": 431,
+    "usd": 0.004216
+  },
+  {
+    "ts": "2026-12-10T22:03:46.808603+00:00",
+    "meeting_id": "9f7b9fa10b32b532207c",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2024,
+    "output_tokens": 391,
+    "usd": 0.003979
+  },
+  {
+    "ts": "2026-12-10T22:03:49.813588+00:00",
+    "meeting_id": "c0fd749d1c555be1d1d3",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1942,
+    "output_tokens": 243,
+    "usd": 0.003157
+  },
+  {
+    "ts": "2026-12-10T22:03:54.269336+00:00",
+    "meeting_id": "82a8cfd0e44691a4b708",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2579,
+    "output_tokens": 432,
+    "usd": 0.004739
+  },
+  {
+    "ts": "2026-12-10T22:03:56.951879+00:00",
+    "meeting_id": "673660a407d19fc22815",
+    "jurisdiction": "maine",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1986,
+    "output_tokens": 257,
+    "usd": 0.003271
+  },
+  {
+    "ts": "2026-12-10T22:04:02.106236+00:00",
+    "meeting_id": "c7e18e5f967e1846e6d0",
+    "jurisdiction": "maine",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2615,
+    "output_tokens": 514,
+    "usd": 0.005185
   }
 ]

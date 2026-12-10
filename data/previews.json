@@ -205,6 +205,44 @@
     "prompt": "5",
     "source": "wausau"
   },
+  "673660a407d19fc22815": {
+    "checked": "2026-12-10T22:02:27+00:00",
+    "date": "2026-12-14",
+    "generations": 1,
+    "hash": "a7e5e5426e8d9dd2b9c40f543278074986261bbf",
+    "name": "Municipal Projects & Public Property",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-10T22:02:27+00:00",
+      "hearings": [],
+      "issues": [
+        "roads_transportation",
+        "buildings_facilities",
+        "budgets_spending"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Project Priority List",
+          "why": "The committee will discuss and vote on which municipal projects should be prioritized for the village."
+        },
+        {
+          "action": "vote",
+          "item": "Village Hall Roof",
+          "why": "The committee will discuss and vote on whether to approve a roof project for Village Hall."
+        },
+        {
+          "action": "report",
+          "item": "Roads Spreadsheet",
+          "why": "The committee will review a spreadsheet tracking the village's roads and their condition."
+        }
+      ],
+      "overview": "The Village of Maine's Municipal Projects & Public Property Committee is scheduled to review the village's road maintenance needs and decide on project priorities and a roof repair for Village Hall.",
+      "publicComment": false
+    },
+    "prompt": "5",
+    "source": "maine"
+  },
   "691af92809fe1c89d5c3": {
     "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-08",
@@ -250,6 +288,297 @@
     },
     "prompt": "5",
     "source": "wausau"
+  },
+  "7fc4b240625bbaece3a4": {
+    "checked": "2026-12-10T22:02:27+00:00",
+    "date": "2026-12-14",
+    "generations": 1,
+    "hash": "b5985528032f90daf6842efca75a279642317845",
+    "name": "Plan Commission",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-10T22:02:27+00:00",
+      "hearings": [],
+      "issues": [
+        "zoning_land_use",
+        "growth_development"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Conditional Use Permit for Ganster Construction contractor shop",
+          "why": "Ganster Construction LLC is seeking approval to operate a contractor shop with minimal equipment maintenance at 5900 Mesker Street in the B-3 General Business District. The Plan Commission deferred this decision in November and will now vote on the permit and whether to waive the requirement for an enclosed dumpster area."
+        },
+        {
+          "action": "vote",
+          "item": "Site plan approval for accessory structure at 3706 River Meadow Drive",
+          "why": "The Commission will vote on allowing a 192-square-foot detached storage building to stay in its current location between the main house and the front lot line, as part of a property survey map project."
+        },
+        {
+          "action": "vote",
+          "item": "Sign permits for Wausau Supply and Studio A",
+          "why": "The Commission will vote on sign special exceptions for two businesses: Wausau Supply at 7102 Commerce Drive and Studio A (Backcountry Investments, LLC) at 6211 Volkman Street."
+        },
+        {
+          "action": "vote",
+          "item": "Mountain Bay Metro Police Department site plan amendment",
+          "why": "The Commission will vote to approve a revised site plan for the police department facility at 3600 Community Center Drive, including an amendment due to a gas easement and approval for an additional cold storage building."
+        },
+        {
+          "action": "discussion",
+          "item": "Proposed zoning code amendments on retail, sales, and structures",
+          "why": "Staff will present preliminary changes to Chapter 94 (the zoning code) covering outdoor retail display, seasonal sales, greenhouses, temporary shelters, fences, and landscape walls. The Commission will discuss and may request further changes before a later vote."
+        },
+        {
+          "action": "report",
+          "item": "November building permit report and department updates",
+          "why": "Staff will report on building permits issued in November and provide project updates on three ongoing conditional use permits: USSAM, Tommy Car Wash, and BUG Properties."
+        }
+      ],
+      "overview": "The Plan Commission will decide whether to approve a contractor shop operation at 5900 Mesker Street and may vote to waive a trash enclosure requirement.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "weston"
+  },
+  "82a8cfd0e44691a4b708": {
+    "checked": "2026-12-10T22:02:27+00:00",
+    "date": "2026-12-15",
+    "generations": 1,
+    "hash": "a1973ea596b26d8716f10146b84c145b325cebf0",
+    "name": "Regular School Board Meeting",
+    "preview": {
+      "closedSession": true,
+      "generated": "2026-12-10T22:02:27+00:00",
+      "hearings": [],
+      "issues": [
+        "schools_learning",
+        "budgets_spending"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Second Reading of Policy 2240.01 - Classroom Displays",
+          "why": "The board is scheduled to vote on adopting a new policy governing what can be displayed in classrooms."
+        },
+        {
+          "action": "vote",
+          "item": "Policy 5517.01 - Bullying",
+          "why": "The board is scheduled to vote on a bullying policy."
+        },
+        {
+          "action": "vote",
+          "item": "Change in Funding for Girls Hockey Cooperative",
+          "why": "The board is scheduled to vote on how the district funds its girls hockey program."
+        },
+        {
+          "action": "vote",
+          "item": "Lease Agreement with Turf Tank for Robotic Line Painter",
+          "why": "The board is scheduled to vote on leasing a robotic machine to paint field lines."
+        },
+        {
+          "action": "report",
+          "item": "Audit Report and Management Letter",
+          "why": "District finance staff will present the results of an external audit of district finances."
+        },
+        {
+          "action": "discussion",
+          "item": "Evaluations of School Violence Drills",
+          "why": "The board will discuss how well the district's emergency drills are working."
+        }
+      ],
+      "overview": "The Mosinee School Board is scheduled to make decisions on several policies and programs, including bullying rules, girls hockey funding, and a robotic field painter lease.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "mosinee_schools"
+  },
+  "9f7b9fa10b32b532207c": {
+    "checked": "2026-12-10T22:02:27+00:00",
+    "date": "2026-12-15",
+    "generations": 1,
+    "hash": "c512306ff9ed5bc2f1f3a88ea67ab07463c6ff52",
+    "name": "Instructional Programs Committee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-10T22:02:27+00:00",
+      "hearings": [],
+      "issues": [
+        "schools_learning"
+      ],
+      "items": [
+        {
+          "action": "discussion",
+          "item": "New high school courses for 2027-28 school year",
+          "why": "The committee will discuss and possibly recommend adding courses including Introduction to Organic Chemistry and Robotic Applications for next school year."
+        },
+        {
+          "action": "discussion",
+          "item": "High school course and career guide for 2027-28",
+          "why": "The committee will discuss and possibly recommend the high school course and career guide that students use to plan their coursework."
+        },
+        {
+          "action": "discussion",
+          "item": "K-5 reading materials review",
+          "why": "The committee will discuss and possibly recommend changes to the elementary English language arts materials used in grades kindergarten through five."
+        },
+        {
+          "action": "discussion",
+          "item": "Extended field trip approval",
+          "why": "The committee will discuss and possibly recommend approval of an extended field trip for students."
+        },
+        {
+          "action": "report",
+          "item": "Wisconsin School Counselor Association presentation recap",
+          "why": "The committee will receive a presentation about a recap from the Wisconsin School Counselor Association."
+        }
+      ],
+      "overview": "The Mosinee School Board's Instructional Programs Committee is scheduled to consider adding new high school courses for the 2027-28 school year. The committee will also review elementary reading materials and discuss an extended field trip.",
+      "publicComment": false
+    },
+    "prompt": "5",
+    "source": "mosinee_schools"
+  },
+  "ac4f13d532ba4e80581c": {
+    "checked": "2026-12-10T22:02:27+00:00",
+    "date": "2026-12-15",
+    "generations": 1,
+    "hash": "2dd83994baeca2dc29d181fec4ab3f6fdead4170",
+    "name": "Finance & Building Committee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-10T22:02:27+00:00",
+      "hearings": [],
+      "issues": [
+        "budgets_spending",
+        "buildings_facilities"
+      ],
+      "items": [
+        {
+          "action": "discussion",
+          "item": "10-year construction plan review",
+          "why": "The committee will discuss and review the district's long-term building projects and needs over the next decade."
+        },
+        {
+          "action": "discussion",
+          "item": "Playground project review",
+          "why": "The committee will discuss and review a playground project, though no specific details are listed on the agenda."
+        },
+        {
+          "action": "discussion",
+          "item": "FD46 investment opportunities",
+          "why": "The committee will discuss and possibly recommend approval of investment opportunities, with details to be provided at the meeting."
+        },
+        {
+          "action": "discussion",
+          "item": "School resource officer invoices",
+          "why": "The committee will discuss and possibly recommend approval of invoices related to school resource officers."
+        },
+        {
+          "action": "discussion",
+          "item": "Monthly financial reports and vouchers",
+          "why": "The committee will discuss and possibly recommend acceptance of the monthly treasurer's report and approval of the monthly voucher list."
+        },
+        {
+          "action": "report",
+          "item": "OPEB conference call with Foster & Foster",
+          "why": "The committee will participate in a conference call with Foster & Foster regarding OPEB (other post-employment benefits) funding."
+        }
+      ],
+      "overview": "The Mosinee School Board's Finance & Building Committee will review the district's 10-year construction plan and discuss playground improvements. The committee will also consider investment opportunities and school resource officer costs.",
+      "publicComment": false
+    },
+    "prompt": "5",
+    "source": "mosinee_schools"
+  },
+  "c0fd749d1c555be1d1d3": {
+    "checked": "2026-12-10T22:02:27+00:00",
+    "date": "2026-12-15",
+    "generations": 1,
+    "hash": "d4c769422596fa1a1534913a64a80552330739d9",
+    "name": "Personnel Committee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-10T22:02:27+00:00",
+      "hearings": [],
+      "issues": [
+        "staffing_pay"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Spring coaches for 2027",
+          "why": "The committee will discuss and vote on hiring coaches for spring sports programs."
+        },
+        {
+          "action": "discussion",
+          "item": "Schedule G analysis",
+          "why": "The committee will discuss Schedule G, which likely relates to pay scales or staff compensation."
+        },
+        {
+          "action": "discussion",
+          "item": "January in-service agenda and staffing projections",
+          "why": "The committee will review plans for staff training in January and discuss future hiring needs."
+        }
+      ],
+      "overview": "The Mosinee School Board Personnel Committee is scheduled to decide on spring coaches for 2027. The committee will also discuss staffing analysis and future staffing projections.",
+      "publicComment": false
+    },
+    "prompt": "5",
+    "source": "mosinee_schools"
+  },
+  "c7e18e5f967e1846e6d0": {
+    "checked": "2026-12-10T22:02:27+00:00",
+    "date": "2026-12-14",
+    "generations": 1,
+    "hash": "137e3fd9543e19bc0441ccbadd9b07feaed34652",
+    "name": "Board of Trustees Meeting",
+    "preview": {
+      "closedSession": true,
+      "generated": "2026-12-10T22:02:27+00:00",
+      "hearings": [],
+      "issues": [
+        "zoning_land_use",
+        "public_safety",
+        "roads_transportation"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Three zoning rule changes for accessory structures and residential districts",
+          "why": "The board will vote on amendments to village zoning rules covering accessory uses and structures, principal building area in residential districts, and principal building lot area in multiple family residence districts."
+        },
+        {
+          "action": "vote",
+          "item": "River Country Co-op Grain Mill conditional use permit",
+          "why": "The board will vote on whether to approve a conditional use permit (a special approval for a use not normally allowed in a zoning district) for a grain mill operation."
+        },
+        {
+          "action": "vote",
+          "item": "Fire protection agreements with Towns of Berlin and Stettin for 2027",
+          "why": "The board will vote to approve two fire protection and emergency responder services agreements with neighboring towns for the coming year."
+        },
+        {
+          "action": "vote",
+          "item": "Fire Department Bylaws ordinance and Fire Chief wage setting",
+          "why": "The board will vote on a Fire Department Bylaws ordinance and will hold a closed session to set the Fire Chief's wage."
+        },
+        {
+          "action": "vote",
+          "item": "Assessor contract and 2027 insurance quotes",
+          "why": "The board will vote on a contract with the property assessor and approve 2027 insurance quotes."
+        },
+        {
+          "action": "discussion",
+          "item": "Wausau/Maine Evergreen Road project",
+          "why": "The board will discuss and possibly vote on the Wausau/Maine Evergreen Road project."
+        }
+      ],
+      "overview": "The Village of Maine board will vote on three zoning rule changes, approve fire protection agreements with neighboring towns, and decide on a conditional use permit for a grain mill operation.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "maine"
   },
   "d817efe7bb4f36cfd03c": {
     "checked": "2026-12-09T06:42:20+00:00",

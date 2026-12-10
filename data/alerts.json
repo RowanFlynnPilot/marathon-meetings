@@ -1,6 +1,50 @@
 {
   "entries": [
     {
+      "id": "a_7fc4b240625bbaece3a4",
+      "kind": "agenda",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Plan Commission",
+      "date": "2026-12-14",
+      "time": "6:00 PM",
+      "issues": [
+        "zoning_land_use",
+        "growth_development"
+      ],
+      "text": "The Plan Commission will decide whether to approve a contractor shop operation at 5900 Mesker Street and may vote to waive a trash enclosure requirement.",
+      "items": [
+        {
+          "item": "Conditional Use Permit for Ganster Construction contractor shop",
+          "action": "vote"
+        },
+        {
+          "item": "Site plan approval for accessory structure at 3706 River Meadow Drive",
+          "action": "vote"
+        },
+        {
+          "item": "Sign permits for Wausau Supply and Studio A",
+          "action": "vote"
+        },
+        {
+          "item": "Mountain Bay Metro Police Department site plan amendment",
+          "action": "vote"
+        },
+        {
+          "item": "Proposed zoning code amendments on retail, sales, and structures",
+          "action": "discussion"
+        },
+        {
+          "item": "November building permit report and department updates",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12142026-2000",
+      "first_seen": "2026-12-10T22:10:19+00:00"
+    },
+    {
       "id": "a_41ba41c0390d57fce9ca",
       "kind": "agenda",
       "source": "wausau",
@@ -2813,6 +2857,7 @@
     "a_691af92809fe1c89d5c3": "2026-12-04T14:13:10+00:00",
     "a_6de66db983eb14bf5ba3": "2026-11-25T14:35:42+00:00",
     "a_71d8c2e923b3642681bb": "2026-11-26T14:05:40+00:00",
+    "a_7fc4b240625bbaece3a4": "2026-12-10T22:10:19+00:00",
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
     "a_c0025436f0c30c706fd8": "2026-11-24T01:39:19+00:00",
     "a_c2d7d5f70a51023c78b9": "2026-12-04T14:13:10+00:00",
