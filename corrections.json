@@ -134,5 +134,117 @@
     "date": "2026-11-20",
     "kind": "correction",
     "note": "Summary gave the wrong date for the meeting; corrected to the date the meeting was held."
+  },
+  {
+    "id": "bb_778459",
+    "find": "and approved several items for full board consideration",
+    "replace": "and recommended several items to the full board for approval",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The committee voted to recommend this to the full board; the summary said it was approved."
+  },
+  {
+    "id": "bb_778459",
+    "find": "It also approved a new 6-12 social studies scope and sequence that shifts",
+    "replace": "It also recommended a new 6-12 social studies scope and sequence that shifts",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The committee voted to recommend this to the full board; the summary said it was approved."
+  },
+  {
+    "id": "bb_778459",
+    "find": "The board approved $50,000 from referendum savings to refresh the Wausau East weight room and authorized using remaining referendum funds toward a new roof at River View Elementary.",
+    "replace": "The board recommended that the full board approve $50,000 from referendum savings to refresh the Wausau East weight room and use the remaining referendum funds toward a new roof at River View Elementary.",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The committee voted to recommend this to the full board; the summary said it was approved."
+  },
+  {
+    "id": "bb_778459",
+    "find": "The board voted unanimously to approve the $50,000 for Wausau East and the River View roof funding.",
+    "replace": "The board voted to recommend that the full board approve the $50,000 for Wausau East and the River View roof funding.",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The committee voted to recommend this to the full board; the summary said it was approved."
+  },
+  {
+    "id": "bb_778459",
+    "find": "Approve $50,000 from referendum savings for Wausau East weight room refresh",
+    "replace": "Recommend full board approval of $50,000 from referendum savings for Wausau East weight room refresh",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The committee voted to recommend this to the full board; the summary said it was approved."
+  },
+  {
+    "id": "bb_778459",
+    "find": "Approve use of remaining 2022 referendum balance toward",
+    "replace": "Recommend full board approval of using the remaining 2022 referendum balance toward",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The committee voted to recommend this to the full board; the summary said it was approved."
+  },
+  {
+    "id": "bb_778459",
+    "find": "The board voted unanimously to recommend full board approval",
+    "replace": "The board voted to recommend full board approval",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "These were voice votes with no count taken; the recording does not show they were unanimous."
+  },
+  {
+    "id": "bb_778459",
+    "find": "Teacher turnover hit its lowest point in the period at about 6 percent this year, below the state average of 9 percent.",
+    "replace": "Teacher turnover in 2025-26 was the lowest of the 10 years. A board member said projections for 2026 put it at about 6 percent, against a state average of 9 percent.",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The 6 percent and 9 percent figures were a board member's, given as projections; the summary attributed them to the staff report."
+  },
+  {
+    "id": "bb_778459",
+    "find": "though nutrition and paraprofessional staff still top 20 percent",
+    "replace": "though turnover among nutrition and paraprofessional staff has averaged more than 20 percent over those 10 years",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The 20 percent figure is a 10-year average, not the current rate."
+  },
+  {
+    "id": "bb_778459",
+    "find": "HR to add raw employee numbers and peer-district comparisons to future turnover reports",
+    "replace": "HR to add raw employee numbers to future turnover reports",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "Staff agreed to add raw numbers only."
+  },
+  {
+    "id": "bb_778459",
+    "find": "Communications staff to develop a before-and-after video showcasing referendum project outcomes for the community",
+    "replace": "Board member suggested a before-and-after video showing the community what the referendum paid for",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The video was a board member's suggestion; no one was assigned to make it."
+  },
+  {
+    "id": "bb_778498",
+    "find": "Residents were not given an opportunity for public comment.",
+    "replace": "No public comment was taken before the closed session.",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The recording shows no public comment before the closed session; it does not show that residents were refused one."
+  },
+  {
+    "id": "bb_778459",
+    "find": "Approve $50,000 for Wausau East weight room and remaining referendum balance for River View roof",
+    "replace": "Recommend full board approval of $50,000 for Wausau East weight room and remaining referendum balance for River View roof",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The committee voted to recommend this to the full board; the summary said it was approved."
+  },
+  {
+    "id": "bb_778498",
+    "find": "state statutes 19.851(e)(g) and 19.851(c)",
+    "replace": "state statutes 19.85(1)(e), (g) and (c)",
+    "date": "2026-12-09",
+    "kind": "correction",
+    "note": "The statute numbers were garbled by the recording's captions."
   }
 ]

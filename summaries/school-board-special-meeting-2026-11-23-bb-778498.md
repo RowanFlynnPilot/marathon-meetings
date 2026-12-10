@@ -8,7 +8,7 @@
 ---
 
 ## Meeting Overview
-The Wausau School Board held a special meeting on Monday, November 23, 2026 at 6:10 p.m. The board voted to enter closed session to discuss contract matters, including preliminary notices of nonrenewal and an administrator contract review. The meeting moved directly into closed session with no public business transacted. Residents were not given an opportunity for public comment.
+The Wausau School Board held a special meeting on Monday, November 23, 2026 at 6:10 p.m. The board voted to enter closed session to discuss contract matters, including preliminary notices of nonrenewal and an administrator contract review. The meeting moved directly into closed session with no public business transacted. No public comment was taken before the closed session.
 
 ## Key Discussions
 ### Motion to enter closed session

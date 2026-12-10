@@ -1,5 +1,5 @@
 {
-  "overview": "The Wausau School Board held a special meeting on Monday, November 23, 2026 at 6:10 p.m. The board voted to enter closed session to discuss contract matters, including preliminary notices of nonrenewal and an administrator contract review. The meeting moved directly into closed session with no public business transacted. Residents were not given an opportunity for public comment.",
+  "overview": "The Wausau School Board held a special meeting on Monday, November 23, 2026 at 6:10 p.m. The board voted to enter closed session to discuss contract matters, including preliminary notices of nonrenewal and an administrator contract review. The meeting moved directly into closed session with no public business transacted. No public comment was taken before the closed session.",
   "committee": "Wausau School Board",
   "presiding": "James Bouché, President",
   "agenda": [
@@ -44,7 +44,7 @@
   "votes": [
     {
       "item": "Enter closed session for contract evaluation, preliminary notices of nonrenewal, and administrator contract review",
-      "motion": "Move to enter closed session pursuant to state statutes 19.851(e)(g) and 19.851(c)",
+      "motion": "Move to enter closed session pursuant to state statutes 19.85(1)(e), (g) and (c)",
       "mover": null,
       "second": null,
       "outcome": "Approved",
