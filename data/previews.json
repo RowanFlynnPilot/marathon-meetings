@@ -37,7 +37,7 @@
     "source": "wausau"
   },
   "368ad7b822f141b8279e": {
-    "checked": "2026-12-10T02:48:40+00:00",
+    "checked": "2026-12-10T17:02:12+00:00",
     "date": "2026-12-14",
     "generations": 1,
     "hash": "5081ca9d60ca30a89e1cde589f737a0ffcffc89f",
@@ -173,6 +173,38 @@
     "prompt": "5",
     "source": "weston"
   },
+  "41ba41c0390d57fce9ca": {
+    "checked": "2026-12-10T17:02:12+00:00",
+    "date": "2026-12-15",
+    "generations": 1,
+    "hash": "03f6bd2fcf90359ddf99c51e834b3e5319bc0823",
+    "name": "Plan Commission Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-10T17:02:12+00:00",
+      "hearings": [],
+      "issues": [
+        "zoning_land_use",
+        "growth_development"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Vacating a portion of right of way near Fulton Street",
+          "why": "The commission is being asked to vote on whether to vacate a portion of public right of way near 15 Fulton Street."
+        },
+        {
+          "action": "report",
+          "item": "City of Wausau Comprehensive Plan Update Check-In",
+          "why": "City staff will update the commission on progress with the Comprehensive Plan, which guides future growth and development."
+        }
+      ],
+      "overview": "The Plan Commission is scheduled to vote on vacating a portion of a right of way near Fulton Street. The commission will also discuss an update to the City of Wausau Comprehensive Plan.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
+  },
   "691af92809fe1c89d5c3": {
     "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-08",
@@ -248,7 +280,7 @@
     "source": "wausau"
   },
   "fa742bb390d4608a3685": {
-    "checked": "2026-12-10T02:48:40+00:00",
+    "checked": "2026-12-10T17:02:12+00:00",
     "date": "2026-12-10",
     "generations": 1,
     "hash": "ab1b8ddef6ba0e3cb6377f5855091e21906191c8",

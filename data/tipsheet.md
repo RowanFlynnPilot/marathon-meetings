@@ -15,6 +15,8 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Concord Ave Change Order #1. The committee will vote on a change order for the Concord Avenue reconstruction project.
   - VOTE: Pusher Axle Quote for Triaxle Truck. The committee will consider a quote to purchase and install a pusher axle (equipment) for a village dump truck.
   - VOTE: Surplus Auction Items. The committee will discuss and vote on which village equipment or items to sell at a public auction.
+- [Tuesday, Dec 15, 5:00 PM: City of Wausau, Plan Commission Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3522/overview)
+  - VOTE: Vacating a portion of right of way near Fulton Street. The commission is being asked to vote on whether to vacate a portion of public right of way near 15 Fulton Street.
 
 ## Contested votes, past week
 
@@ -96,8 +98,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
   - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
-- Zoning & Land Use: 1 ahead, 4 in the past week
+- Zoning & Land Use: 2 ahead, 4 in the past week
   - AHEAD: Thursday, Dec 10: City of Wausau, Infrastructure & Facilities Committee Meeting
+  - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
@@ -122,13 +125,14 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Government Staffing & Pay: 1 ahead, 1 in the past week
   - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
   - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
+- Growth & Development: 1 ahead, 1 in the past week
+  - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
+  - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
 - Public Building Projects: 2 in the past week
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
 - Environment & Energy: 1 in the past week
   - PAST WEEK: Marathon County, Infrastructure Committee Meeting (December 3, 2026)
-- Growth & Development: 1 in the past week
-  - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
 - Health & Human Services: 1 in the past week
   - PAST WEEK: Marathon County, Extension, Education & Economic Development Committee Meeting (December 3, 2026)
 - Parks & Recreation: 1 in the past week
@@ -179,7 +183,7 @@ Every decision the past week's summaries state has a vote listed for it.
 ## Next week's meetings without a preview
 
 - City of Mosinee: 1 meeting with no agenda read yet
-- City of Wausau: 3 meetings with no agenda read yet
+- City of Wausau: 2 meetings with no agenda read yet
 - DC Everest School Board: 1 meeting with no agenda read yet
 - Marathon County: 2 meetings with no agenda read yet
 - Mosinee School Board: 1 meeting with no agenda read yet

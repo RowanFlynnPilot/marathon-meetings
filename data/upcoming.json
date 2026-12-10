@@ -215,7 +215,30 @@
       "time": "5:00 PM",
       "name": "Plan Commission Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/3522/overview",
-      "source": "wausau"
+      "source": "wausau",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-10T17:02:12+00:00",
+        "hearings": [],
+        "issues": [
+          "zoning_land_use",
+          "growth_development"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Vacating a portion of right of way near Fulton Street",
+            "why": "The commission is being asked to vote on whether to vacate a portion of public right of way near 15 Fulton Street."
+          },
+          {
+            "action": "report",
+            "item": "City of Wausau Comprehensive Plan Update Check-In",
+            "why": "City staff will update the commission on progress with the Comprehensive Plan, which guides future growth and development."
+          }
+        ],
+        "overview": "The Plan Commission is scheduled to vote on vacating a portion of a right of way near Fulton Street. The commission will also discuss an update to the City of Wausau Comprehensive Plan.",
+        "publicComment": true
+      }
     },
     {
       "date": "2026-12-17",
