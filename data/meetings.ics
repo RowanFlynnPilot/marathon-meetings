@@ -27,22 +27,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:382a1d789c3535472809@marathon-meetings
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=America/Chicago:20261209T150000
-DTEND;TZID=America/Chicago:20261209T163000
-SUMMARY:Marathon County: Human Resources\, Finance\, and Property Committee
-URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:d817efe7bb4f36cfd03c@marathon-meetings
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=America/Chicago:20261209T160000
-DTEND;TZID=America/Chicago:20261209T173000
-SUMMARY:City of Wausau: Building Advisory Board
-URL:https://wausauwi.portal.civicclerk.com/event/3670/overview
+UID:782816a6d368712468d8@marathon-meetings
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Village of Weston: Mountain Bay Metropolitan Police Oversight Board
+URL:https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12102026-1999
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -77,21 +66,21 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:7fc4b240625bbaece3a4@marathon-meetings
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=America/Chicago:20261214T180000
-DTEND;TZID=America/Chicago:20261214T193000
-SUMMARY:Village of Weston: Plan Commission
-URL:https://www.westonwi.gov/agendacenter
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:368ad7b822f141b8279e@marathon-meetings
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=America/Chicago:20261214T180000
 DTEND;TZID=America/Chicago:20261214T193000
 SUMMARY:Village of Weston: Public Works Committee
+URL:https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12142026-1997
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:7fc4b240625bbaece3a4@marathon-meetings
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=America/Chicago:20261214T180000
+DTEND;TZID=America/Chicago:20261214T193000
+SUMMARY:Village of Weston: Plan Commission
 URL:https://www.westonwi.gov/agendacenter
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
@@ -667,6 +656,36 @@ DTEND;TZID=America/Chicago:20270204T163000
 SUMMARY:Marathon County: Extension\, Education\, and Economic Development C
  ommittee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:e5a7cf8890d7993e41eb@marathon-meetings
+DTSTAMP:20270208T000000Z
+DTSTART;TZID=America/Chicago:20270208T170000
+DTEND;TZID=America/Chicago:20270208T183000
+SUMMARY:Wausau School Board: Regular Board Meeting
+URL:https://meetings.boardbook.org/Public/Organization/1360
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:1381e6f2317946e1f560@marathon-meetings
+DTSTAMP:20270208T000000Z
+DTSTART;TZID=America/Chicago:20270208T180000
+DTEND;TZID=America/Chicago:20270208T193000
+SUMMARY:Village of Weston: Plan Commission
+URL:https://www.westonwi.gov/agendacenter
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:c90419a503b27d1ea038@marathon-meetings
+DTSTAMP:20270208T000000Z
+DTSTART;TZID=America/Chicago:20270208T180000
+DTEND;TZID=America/Chicago:20270208T193000
+SUMMARY:Village of Weston: Public Works Committee
+URL:https://www.westonwi.gov/agendacenter
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT

@@ -3,29 +3,29 @@
 **Organization:** Mosinee School Board  
 **Source:** https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=492  
 **Documents:** https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=492  
-**Summarized:** 2026-11-21 07:28 UTC
+**Summarized:** 2026-12-10 02:47 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Mosinee School Board's Instructional Programs Committee was scheduled to meet to review and consider recommendations regarding high school crew programming, alongside updates on English language arts material review and mathematics adoption processes.
+The Mosinee School Board's Instructional Programs Committee met on Tuesday, November 17, 2026 and took up three curriculum-related topics. Members heard a presentation on a high school crew program and received updates on English Language Arts and math materials reviews. All procedural votes passed 3-0. No formal recommendations or final decisions on the curriculum items were recorded in the minutes.
 
 ## Key Discussions
-### HS Crew Presentation
-The committee was scheduled to discuss and consider a possible recommendation regarding a high school crew program presentation. This item was set for formal consideration with a potential recommendation to follow.
+### High School Crew Presentation
+The committee heard a presentation about a high school crew program. The minutes do not record debate or a formal motion. No recommendation or vote on the program was recorded.
 
 ### ELA Material Review Update
-The committee was set to receive an update on the English language arts material review process. This was expected to provide status information on the ongoing evaluation of instructional materials.
+The committee received an update on the English Language Arts (ELA) materials review. No vote or formal action was recorded in the minutes.
 
 ### Math Adoption Update
-The committee was scheduled to receive an update on the mathematics adoption process. This item was set to inform the committee of progress on selecting and implementing new math curricula.
+The committee received an update on the math materials adoption process. No vote or formal action was recorded in the minutes.
+
+### Future Agenda Items
+The committee noted two items for a future agenda: new course approval and the high school course and career guide. No votes were taken on these items.
 
 ## Public Comment
-Not indicated on agenda.
+No public comment was recorded.
 
 ## Action Items
-- scheduled to consider a recommendation on high school crew programming
-- expected to review updates on ELA material selection
-- expected to review updates on mathematics curriculum adoption
-- scheduled to consider new course approval at a future meeting
-- scheduled to review high school course and career guide at a future meeting
+- New Course Approval placed on a future agenda
+- High School Course and Career Guide placed on a future agenda

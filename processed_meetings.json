@@ -3373,7 +3373,7 @@
       "video_url": null,
       "processed_at": "2026-11-18T17:16:51.942601+00:00",
       "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cw6dquf-9vk.md",
-      "portal_votes_checked": "2026-12-09"
+      "portal_votes_checked": "2026-12-10"
     },
     "kPvpA6dRbYM": {
       "title": "Wausau Transit Commission Meeting",
@@ -3385,7 +3385,7 @@
       "video_url": null,
       "processed_at": "2026-11-21T01:40:08.157220+00:00",
       "summary_file": "summaries/wausau-wausau-transit-commission-meeting-kpvpa6drbym.md",
-      "portal_votes_checked": "2026-12-09"
+      "portal_votes_checked": "2026-12-10"
     },
     "dg_494": {
       "title": "Regular School Board Meeting - 2026-11-17",
@@ -3581,7 +3581,7 @@
       "upload_date": "20261123",
       "meeting_date": "20261123",
       "duration": null,
-      "video_url": null,
+      "video_url": "https://www.youtube.com/watch?v=nDsnELeiNkU",
       "processed_at": "2026-11-23T00:56:53.268734+00:00",
       "summary_file": "summaries/school-board-special-meeting-2026-11-23-bb-778498.md"
     },
@@ -3592,7 +3592,7 @@
       "upload_date": "20261123",
       "meeting_date": "20261123",
       "duration": null,
-      "video_url": null,
+      "video_url": "https://www.youtube.com/watch?v=nDsnELeiNkU",
       "processed_at": "2026-11-23T00:57:05.043424+00:00",
       "summary_file": "summaries/school-board-committee-of-the-whole-meeting-2026-11-23-bb-778459.md"
     },
@@ -3628,7 +3628,7 @@
       "video_url": null,
       "processed_at": "2026-11-25T14:32:20.456288+00:00",
       "summary_file": "summaries/wausau-wausau-city-council-meeting-pt2-wvgz3j7gbog.md",
-      "portal_votes_checked": "2026-12-09"
+      "portal_votes_checked": "2026-12-10"
     },
     "920E2RFqjPA": {
       "title": "Wausau City Council Finance Committee Meeting",
@@ -3754,7 +3754,7 @@
       "video_url": null,
       "processed_at": "2026-12-04T14:07:08.416492+00:00",
       "summary_file": "summaries/wausau-wausau-economic-development-meeting-dqoyjdfhwai.md",
-      "portal_votes_checked": "2026-12-09"
+      "portal_votes_checked": "2026-12-10"
     },
     "eTAz1r0DbJI": {
       "title": "Wausau Youth Workshop Meeting",
@@ -3881,6 +3881,39 @@
       "video_url": null,
       "processed_at": "2026-12-09T12:05:05.850406+00:00",
       "summary_file": "summaries/marathon-marathon-county-public-safety-committee-meeting-ndpxuua-xqc.md"
+    },
+    "NUaomnAnMuw": {
+      "title": "Wausau Finance Committee Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261208",
+      "meeting_date": "20261208",
+      "duration": 2978,
+      "video_url": null,
+      "processed_at": "2026-12-10T02:51:32.806489+00:00",
+      "summary_file": "summaries/wausau-wausau-finance-committee-meeting-nuaomnanmuw.md"
+    },
+    "OnATUaljZjw": {
+      "title": "Wausau City Council Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261208",
+      "meeting_date": "20261208",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-10T02:52:48.373560+00:00",
+      "summary_file": "summaries/wausau-wausau-city-council-meeting-onatualjzjw.md"
+    },
+    "kGlsOrxl_5A": {
+      "title": "Marathon County Human Resources, Finance, & Property Committee Meeting Pt.1",
+      "source": "marathon",
+      "doc_url": null,
+      "upload_date": "20261209",
+      "meeting_date": "20261209",
+      "duration": 721,
+      "video_url": null,
+      "processed_at": "2026-12-10T02:56:44.890895+00:00",
+      "summary_file": "summaries/marathon-marathon-county-human-resources-finance-property-committee-meeting-pt1-kglsorxl-5a.md"
     }
   }
 }

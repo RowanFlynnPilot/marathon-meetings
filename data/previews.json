@@ -1,38 +1,4 @@
 {
-  "158b12686fb1c1ad040a": {
-    "checked": "2026-12-07T08:23:22+00:00",
-    "date": "2026-12-07",
-    "generations": 2,
-    "hash": "67e961adb291a08596e3b20703bb7d2791863fcf",
-    "name": "Wausau Arts Commission",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-05T15:15:35+00:00",
-      "hearings": [],
-      "issues": [],
-      "items": [
-        {
-          "action": "discussion",
-          "item": "Review commission purpose and possible rule changes",
-          "why": "The commission will discuss its role under city code and consider whether to propose changes to the ordinance governing the Arts Commission."
-        },
-        {
-          "action": "discussion",
-          "item": "Outside funding and collaboration opportunities",
-          "why": "The commission will discuss potential sources of funding and ways to work with other organizations."
-        },
-        {
-          "action": "discussion",
-          "item": "Establish regular meeting time",
-          "why": "The commission will decide on a regular schedule for its meetings."
-        }
-      ],
-      "overview": "The Wausau Arts Commission will review its purpose and consider changes to the city rules that govern it. The commission will also discuss funding opportunities and decide on a regular meeting time.",
-      "publicComment": false
-    },
-    "prompt": "5",
-    "source": "wausau"
-  },
   "1f2b5a6ff7bea0f5b8a4": {
     "checked": "2026-12-09T17:59:19+00:00",
     "date": "2026-12-14",
@@ -69,6 +35,59 @@
     },
     "prompt": "5",
     "source": "wausau"
+  },
+  "368ad7b822f141b8279e": {
+    "checked": "2026-12-10T02:48:40+00:00",
+    "date": "2026-12-14",
+    "generations": 1,
+    "hash": "5081ca9d60ca30a89e1cde589f737a0ffcffc89f",
+    "name": "Public Works Committee",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-10T02:48:40+00:00",
+      "hearings": [],
+      "issues": [
+        "roads_transportation",
+        "water_utilities",
+        "budgets_spending"
+      ],
+      "items": [
+        {
+          "action": "discussion",
+          "item": "Snow and Ice Removal Policy Updates",
+          "why": "The committee will review and potentially revise the village's snow and ice removal policies to clarify current practices and routes."
+        },
+        {
+          "action": "vote",
+          "item": "Bloedel Ave Change Order #1",
+          "why": "The committee will vote on a change order (modification to the construction contract) for the Bloedel Avenue project."
+        },
+        {
+          "action": "vote",
+          "item": "Concord Ave Change Order #1",
+          "why": "The committee will vote on a change order for the Concord Avenue reconstruction project."
+        },
+        {
+          "action": "vote",
+          "item": "Pusher Axle Quote for Triaxle Truck",
+          "why": "The committee will consider a quote to purchase and install a pusher axle (equipment) for a village dump truck."
+        },
+        {
+          "action": "report",
+          "item": "Capital Improvement Program Review",
+          "why": "Staff will present updates on the status of ongoing street, utility and subdivision projects across the village."
+        },
+        {
+          "action": "vote",
+          "item": "Surplus Auction Items",
+          "why": "The committee will discuss and vote on which village equipment or items to sell at a public auction."
+        }
+      ],
+      "overview": "The Public Works Committee will review street and utility projects underway in Weston and consider several spending decisions on road maintenance and equipment. Members will discuss updates to snow and ice removal policies and approve change orders for two street reconstruction projects.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "weston"
   },
   "3aead98e105c3d8b0c7a": {
     "checked": "2026-12-08T15:34:57+00:00",
@@ -154,24 +173,6 @@
     "prompt": "5",
     "source": "weston"
   },
-  "58d276d97fe05b2dfa4c": {
-    "checked": "2026-12-07T08:23:22+00:00",
-    "date": "2026-12-07",
-    "generations": 2,
-    "hash": "b61ddd2176e8ab73a2a1394e98cb7b0282abcbe7",
-    "name": "School Board Director's Attendance",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-05T16:14:22+00:00",
-      "hearings": [],
-      "issues": [],
-      "items": [],
-      "overview": "The Mosinee School Board is holding an agenda planning meeting with no votes or decisions scheduled.",
-      "publicComment": false
-    },
-    "prompt": "5",
-    "source": "mosinee_schools"
-  },
   "691af92809fe1c89d5c3": {
     "checked": "2026-12-08T15:34:57+00:00",
     "date": "2026-12-08",
@@ -218,129 +219,6 @@
     "prompt": "5",
     "source": "wausau"
   },
-  "c2d7d5f70a51023c78b9": {
-    "checked": "2026-12-07T08:23:22+00:00",
-    "date": "2026-12-07",
-    "generations": 2,
-    "hash": "bc46943c358c21befca863999c50202d744b9226",
-    "name": "Community Life & Public Safety Committee",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-05T15:15:35+00:00",
-      "hearings": [],
-      "issues": [
-        "public_safety"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Beer and liquor license for SEH III WI – 14 LLC at 4005 Westview Boulevard",
-          "why": "The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business."
-        },
-        {
-          "action": "vote",
-          "item": "Beer and liquor license for SEH III WI – 24 LLC at 6606 County Road J",
-          "why": "The committee will vote on whether to recommend approval of a Class A Beer and Class A Liquor License for this business."
-        },
-        {
-          "action": "discussion",
-          "item": "No Parking regulations for south end of Richflex Street",
-          "why": "The committee will discuss and vote on new parking rules for this street location."
-        },
-        {
-          "action": "report",
-          "item": "Code Enforcement Update",
-          "why": "Staff will report on 51 open code enforcement cases, including progress on violations and compliance efforts."
-        },
-        {
-          "action": "report",
-          "item": "Fire/EMS and Police Department reports",
-          "why": "Department heads will provide monthly updates on calls, activities, and operations."
-        }
-      ],
-      "overview": "The committee will decide whether to approve two new beer and liquor licenses for businesses in Weston. It will also discuss new parking rules for Richflex Street.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "weston"
-  },
-  "cfffc878ec13aac024ff": {
-    "checked": "2026-12-07T08:23:22+00:00",
-    "date": "2026-12-07",
-    "generations": 2,
-    "hash": "65c1e32544ef2eadce644202e8ccd3b3051d6a20",
-    "name": "Parks & Recreation Committee Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-05T15:15:35+00:00",
-      "hearings": [],
-      "issues": [
-        "parks_recreation"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Accept donation of accessible kayak launch for Gilbert Park",
-          "why": "The committee will vote on whether to accept a donated kayak launch that will be installed at Gilbert Park."
-        },
-        {
-          "action": "vote",
-          "item": "Amend city park rules on animals, weapons, vehicles and conduct",
-          "why": "The committee will vote on an ordinance that changes park rules in eight sections covering animals at large, throwing objects, vehicle use, pickup areas, personal conduct, property damage, animals and athletics."
-        },
-        {
-          "action": "report",
-          "item": "Park updates on multiple city parks and projects",
-          "why": "The committee will hear updates on work at the 400 Block, Pleasant View, Sylvan Hill and playground areas, plus Sawmill Timbers, Silver Star Award and seasonal maintenance."
-        },
-        {
-          "action": "discussion",
-          "item": "Visit Wausau gravel cycling assessment article",
-          "why": "The committee will hear about a gravel cycling assessment article from Visit Wausau."
-        }
-      ],
-      "overview": "The Parks & Recreation Committee will decide whether to accept a donated accessible kayak launch for Gilbert Park. The committee will also vote on rule changes for city parks covering animals, weapons, vehicles, conduct and athletics.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "wausau"
-  },
-  "d78892cece5e0fb3dad8": {
-    "checked": "2026-12-07T08:23:22+00:00",
-    "date": "2026-12-07",
-    "generations": 2,
-    "hash": "35ce061d4a4972864959c15b38d75ce3b55e4781",
-    "name": "Executive Committee Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-05T15:15:35+00:00",
-      "hearings": [],
-      "issues": [
-        "budgets_spending"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Election of a Vice Chair",
-          "why": "The committee will vote to elect one of its members as vice chair."
-        },
-        {
-          "action": "discussion",
-          "item": "City audit scope, structure, and request for proposals",
-          "why": "The committee will discuss and decide on how to design the audit, what it will cover, how to request proposals from audit firms, and when to complete it."
-        },
-        {
-          "action": "report",
-          "item": "Reintroduction of proposal passed October 13, 2026",
-          "why": "The committee will hear a presentation on a proposal it previously passed by resolution."
-        }
-      ],
-      "overview": "The Executive Committee will elect a new vice chair and discuss plans for an upcoming city audit, including its scope, structure, and timeline.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "wausau"
-  },
   "d817efe7bb4f36cfd03c": {
     "checked": "2026-12-09T06:42:20+00:00",
     "date": "2026-12-09",
@@ -370,7 +248,7 @@
     "source": "wausau"
   },
   "fa742bb390d4608a3685": {
-    "checked": "2026-12-09T06:42:20+00:00",
+    "checked": "2026-12-10T02:48:40+00:00",
     "date": "2026-12-10",
     "generations": 1,
     "hash": "ab1b8ddef6ba0e3cb6377f5855091e21906191c8",

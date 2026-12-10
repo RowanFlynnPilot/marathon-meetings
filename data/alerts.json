@@ -1,6 +1,154 @@
 {
   "entries": [
     {
+      "id": "a_368ad7b822f141b8279e",
+      "kind": "agenda",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Public Works Committee",
+      "date": "2026-12-14",
+      "time": "6:00 PM",
+      "issues": [
+        "roads_transportation",
+        "water_utilities",
+        "budgets_spending"
+      ],
+      "text": "The Public Works Committee will review street and utility projects underway in Weston and consider several spending decisions on road maintenance and equipment. Members will discuss updates to snow and ice removal policies and approve change orders for two street reconstruction projects.",
+      "items": [
+        {
+          "item": "Snow and Ice Removal Policy Updates",
+          "action": "discussion"
+        },
+        {
+          "item": "Bloedel Ave Change Order #1",
+          "action": "vote"
+        },
+        {
+          "item": "Concord Ave Change Order #1",
+          "action": "vote"
+        },
+        {
+          "item": "Pusher Axle Quote for Triaxle Truck",
+          "action": "vote"
+        },
+        {
+          "item": "Capital Improvement Program Review",
+          "action": "report"
+        },
+        {
+          "item": "Surplus Auction Items",
+          "action": "vote"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12142026-1997",
+      "first_seen": "2026-12-10T02:59:26+00:00"
+    },
+    {
+      "id": "r_kGlsOrxl_5A",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Human Resources, Finance, & Property Committee Meeting Pt.1",
+      "date": "2026-12-09",
+      "time": "",
+      "issues": [
+        "zoning_land_use",
+        "budgets_spending"
+      ],
+      "text": "The Marathon County Human Resources, Finance, and Property Committee met on Wednesday, December 9, 2026 to discuss the sale or lease of three county properties: River Drive, Thomas Street, and West Street. The county received a $300,000 offer to purchase River Drive and a $1.4 million option-to-purchase offer from the city of Wausau for the West Street highway shop.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/kGlsOrxl_5A/",
+      "first_seen": "2026-12-10T02:59:26+00:00"
+    },
+    {
+      "id": "r_OnATUaljZjw",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "City Council Meeting",
+      "date": "2026-12-08",
+      "time": "",
+      "issues": [
+        "zoning_land_use",
+        "water_utilities",
+        "budgets_spending"
+      ],
+      "text": "The Wausau City Council voted 10-0 to reject a rezoning request that would have changed a property at 317 East Kent Street from urban mixed use to heavy industrial, following strong opposition from residents and city planning staff.",
+      "contested": [
+        {
+          "item": "Consent Agenda",
+          "why": "split 9-1"
+        },
+        {
+          "item": "Motion to postpone PILOT payment resolution to January",
+          "why": "failed 5-5"
+        },
+        {
+          "item": "Ordinance to Rezone 317 East Kent Street from Urban Mixed Use to Heavy Industrial",
+          "why": "failed 0-10"
+        },
+        {
+          "item": "Suspension of Council Rules to take up late Finance Committee items",
+          "why": "split 7-3"
+        }
+      ],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/OnATUaljZjw/",
+      "first_seen": "2026-12-10T02:59:26+00:00"
+    },
+    {
+      "id": "r_NUaomnAnMuw",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Finance Committee Meeting",
+      "date": "2026-12-08",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "staffing_pay"
+      ],
+      "text": "The Wausau Finance Committee met on Tuesday, December 8, 2026 and took up four main items. The committee heard a brief update on ARPA (federal pandemic relief) spending, with staff reporting all funds will be spent by year's end.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/NUaomnAnMuw/",
+      "first_seen": "2026-12-10T02:59:26+00:00"
+    },
+    {
+      "id": "r_bb_778498",
+      "kind": "result",
+      "source": "school_board",
+      "board": "Wausau School Board",
+      "meeting": "Special Meeting",
+      "date": "2026-11-23",
+      "time": "",
+      "issues": [
+        "staffing_pay"
+      ],
+      "text": "The Wausau School Board held a special meeting on Monday, November 23, 2026 at 6:10 p.m. The board voted to enter closed session to discuss contract matters, including preliminary notices of nonrenewal and an administrator contract review. The meeting moved directly into closed session with no public business transacted. Residents were not given an opportunity for public comment.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_778498/",
+      "first_seen": "2026-12-10T02:59:26+00:00"
+    },
+    {
+      "id": "r_bb_778459",
+      "kind": "result",
+      "source": "school_board",
+      "board": "Wausau School Board",
+      "meeting": "Committee of the Whole Meeting",
+      "date": "2026-11-23",
+      "time": "",
+      "issues": [
+        "schools_learning",
+        "buildings_facilities",
+        "staffing_pay"
+      ],
+      "text": "The Wausau School Board's Committee of the Whole met Monday, November 23, 2026, and approved several items for full board consideration. The board recommended approval of the 4K community partner program agreements for the 2027-2028 school year. It also approved a new 6-12 social studies scope and sequence that shifts US history to earlier grades and opens junior-year requirements to elective choices.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_778459/",
+      "first_seen": "2026-12-10T02:59:26+00:00"
+    },
+    {
       "id": "a_1f2b5a6ff7bea0f5b8a4",
       "kind": "agenda",
       "source": "wausau",
@@ -2608,6 +2756,7 @@
     "a_158b12686fb1c1ad040a": "2026-12-04T14:13:10+00:00",
     "a_1840f1f9e200f1ed5335": "2026-11-24T01:39:19+00:00",
     "a_1f2b5a6ff7bea0f5b8a4": "2026-12-09T18:05:54+00:00",
+    "a_368ad7b822f141b8279e": "2026-12-10T02:59:26+00:00",
     "a_3a44246273eee2e25e4c": "2026-11-26T14:05:40+00:00",
     "a_3aead98e105c3d8b0c7a": "2026-12-04T14:13:10+00:00",
     "a_3f17973f8a3c3ed07eca": "2026-12-04T23:26:04+00:00",
@@ -2652,8 +2801,10 @@
     "r_LJW8KBfFsaY": "2026-11-24T01:39:19+00:00",
     "r_Mi_lKQH22Zo": "2026-11-24T01:39:19+00:00",
     "r_NK80DZtCkNg": "2026-11-24T01:39:19+00:00",
+    "r_NUaomnAnMuw": "2026-12-10T02:59:26+00:00",
     "r_NdPXuUa-XQc": "2026-12-09T12:10:18+00:00",
     "r_NmOIKtAOxEU": "2026-11-24T01:39:19+00:00",
+    "r_OnATUaljZjw": "2026-12-10T02:59:26+00:00",
     "r_Oohi-TzSdd8": "2026-12-01T22:51:01+00:00",
     "r_P2GhbpI7KkY": "2026-11-24T01:39:19+00:00",
     "r_PZjmUPDVbTE": "2026-11-24T01:39:19+00:00",
@@ -2681,6 +2832,8 @@
     "r_bb_773231": "2026-12-09T06:48:21+00:00",
     "r_bb_773904": "2026-11-25T00:57:43+00:00",
     "r_bb_774423": "2026-12-07T08:32:20+00:00",
+    "r_bb_778459": "2026-12-10T02:59:26+00:00",
+    "r_bb_778498": "2026-12-10T02:59:26+00:00",
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
     "r_cw6DqUF_9vk": "2026-11-24T01:39:19+00:00",
     "r_d4d1DWUqlLs": "2026-11-24T01:39:19+00:00",
@@ -2689,6 +2842,7 @@
     "r_dqoYjDFHwAI": "2026-12-04T14:13:10+00:00",
     "r_eTAz1r0DbJI": "2026-12-04T14:13:10+00:00",
     "r_jJSODjKNYEM": "2026-11-24T01:39:19+00:00",
+    "r_kGlsOrxl_5A": "2026-12-10T02:59:26+00:00",
     "r_kPvpA6dRbYM": "2026-11-24T01:39:19+00:00",
     "r_kw_0649d76bc4ba4c3da152038af6e9845c": "2026-11-24T01:39:19+00:00",
     "r_kw_2d83bda595c54a729ff8a4b941648a6e": "2026-11-24T01:39:19+00:00",

@@ -1,0 +1,120 @@
+{
+  "overview": "The Wausau Finance Committee met on Tuesday, December 8, 2026 and took up four main items. The committee heard a brief update on ARPA (federal pandemic relief) spending, with staff reporting all funds will be spent by year's end. The committee debated switching city insurance from longtime provider Civmec to the League of Wisconsin Municipalities but decided not to choose a carrier yet, scheduling a special meeting for December 22 to finalize the decision. The committee approved an agreement with the Wausau Cemetery Association, then adjourned to closed session to negotiate a property assessment contract with the Village of Maine.",
+  "committee": "City of Wausau Finance Committee",
+  "presiding": "Terry Kilian, Council President",
+  "agenda": [
+    {
+      "time": "0:00",
+      "item": "Call to order and public comment on agenda items"
+    },
+    {
+      "time": "3:10",
+      "item": "Approval of minutes: October 26 and November 24, 2026"
+    },
+    {
+      "time": "4:05",
+      "item": "ARPA spending update"
+    },
+    {
+      "time": "8:30",
+      "item": "Discussion and possible action: authorizing January 1, 2027 insurance proposals"
+    },
+    {
+      "time": "56:20",
+      "item": "Approving agreement between City of Wausau and Wausau Cemetery Association"
+    },
+    {
+      "time": "58:10",
+      "item": "Approving contract for assessment services with Village of Maine — motion to adjourn to closed session"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "ARPA spending update",
+      "body": "Staff reported that all ARPA (federal pandemic relief) money will be spent by December 31. Between $300,000 and $500,000 is expected to go to the city's motor pool fleet. Fleet trucks ordered before the end of 2024 arrived in October, which helped with timing. Staff said the fourth-quarter compliance report is due January 31 of the following year and will show 100% of funds spent. No questions were raised by committee members."
+    },
+    {
+      "item": "Authorizing January 1, 2027 insurance proposals",
+      "body": "The city's acting HR director spoke in public comment supporting staying with current insurer Civmec, noting it provides training platforms, HR consulting, and workers compensation support worth roughly $78,000 per year in equivalent services. City staff and consultant Joy Gander of Gander Consulting explained that the city received competing proposals from Civmec (Cities and Villages Mutual) and the League of Wisconsin Municipalities, with the league's bid about $55,000 cheaper. The league's bid is incomplete because it lacks pollution liability insurance, which covers unexpected contamination on city property. Gander said she could not recommend the league without that coverage. Committee members including Alderperson Hoenecke and Alderperson Neal said they were not comfortable choosing a carrier that evening. The committee reached consensus to revisit the decision at a special finance meeting on December 22, by which time the league expects to have at least one pollution insurance option available. Staff confirmed the 2027 budget has sufficient funds for either proposal."
+    },
+    {
+      "item": "Approving agreement between City of Wausau and Wausau Cemetery Association",
+      "body": "Chair Kilian noted the agreement had been worked on for several months and was ready for a vote. No debate was recorded. Alderperson Tierney moved to approve. Alderperson Neal seconded. The committee approved the agreement on a voice vote."
+    },
+    {
+      "item": "Approving contract for assessment services of real property with Village of Maine — closed session",
+      "body": "City Assessor Rick Ruber recommended the committee vote on any agreement reached in closed session so it could go to the full Common Council that same evening. Alderperson Hoenecke moved to adjourn to closed session under Wisconsin State Statute section 19.85(1)(e), covering negotiations when competitive or bargaining reasons require privacy. Alderperson Watson seconded. The committee approved the closed session on a 5-0 roll call vote and planned to return to open session to act if needed."
+    }
+  ],
+  "publicComment": "One speaker addressed the committee. The city's acting HR director spoke in support of continuing the city's insurance partnership with Civmec. She described the training programs, HR consulting, workers compensation support, and hiring platforms Civmec provides, and said switching providers would cost the city roughly $78,000 per year in replacement software and services alone.",
+  "publicCommentSpeakers": 0,
+  "actionItems": [
+    "Schedule a special Finance Committee meeting on December 22 to make a final decision on the 2027 insurance carrier",
+    "Bring a resolution to the full Common Council this evening delegating authority to the Finance Committee to decide on the insurance carrier",
+    "Staff to have 2027 budgeted insurance figures ready for the December 22 meeting",
+    "League broker to deliver pollution liability insurance quote options by mid-week or early the following week",
+    "Agreement between City of Wausau and Wausau Cemetery Association approved and forwarded",
+    "Committee to return to open session after closed session to vote on Village of Maine assessment services contract before it goes to Common Council"
+  ],
+  "issues": [
+    "budgets_spending",
+    "staffing_pay"
+  ],
+  "topics": [
+    "Insurance Coverage",
+    "ARPA Spending",
+    "Cemetery Association Agreement",
+    "Village of Maine Assessment Contract",
+    "Municipal Risk Management"
+  ],
+  "attendance": {
+    "present": [
+      "Terry Kilian",
+      "Tom Neal",
+      "Matt Hoenecke",
+      "Sarah Watson",
+      "Vicki Tierney"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approval of October 26 and November 24, 2026 Finance Committee minutes",
+      "motion": null,
+      "mover": "Sarah Watson",
+      "second": "Tom Neal",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Agreement between City of Wausau and Wausau Cemetery Association",
+      "motion": "Motion to approve the agreement between the City of Wausau and the Wausau Cemetery Association",
+      "mover": "Vicki Tierney",
+      "second": "Tom Neal",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjourn to closed session to discuss contract for assessment services with Village of Maine",
+      "motion": "Motion to adjourn to closed session pursuant to Wisconsin State Statute section 19.85(1)(e) regarding proposed contract for assessment services of real property with the Village of Maine",
+      "mover": "Matt Hoenecke",
+      "second": "Sarah Watson",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 37646,
+  "_transcript_hash": "4c636fcfe30af268",
+  "title": "Wausau Finance Committee Meeting",
+  "url": "https://www.youtube.com/watch?v=NUaomnAnMuw",
+  "source": "wausau",
+  "doc_url": null,
+  "processed_at": "2026-12-10T02:51:32.805538+00:00"
+}

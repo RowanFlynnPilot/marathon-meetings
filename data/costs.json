@@ -9648,5 +9648,75 @@
     "input_tokens": 2450,
     "output_tokens": 295,
     "usd": 0.003925
+  },
+  {
+    "ts": "2026-12-10T02:47:52.883497+00:00",
+    "meeting_id": "dg_492",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2514,
+    "output_tokens": 852,
+    "usd": 0.020322
+  },
+  {
+    "ts": "2026-12-10T02:49:05.982304+00:00",
+    "meeting_id": "368ad7b822f141b8279e",
+    "jurisdiction": "weston",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 10427,
+    "output_tokens": 464,
+    "usd": 0.012747
+  },
+  {
+    "ts": "2026-12-10T02:51:32.797378+00:00",
+    "meeting_id": "NUaomnAnMuw",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 11209,
+    "output_tokens": 1669,
+    "usd": 0.058662
+  },
+  {
+    "ts": "2026-12-10T02:52:48.363852+00:00",
+    "meeting_id": "OnATUaljZjw",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 15279,
+    "output_tokens": 3595,
+    "usd": 0.099762
+  },
+  {
+    "ts": "2026-12-10T02:55:24.980591+00:00",
+    "meeting_id": "bb_778459",
+    "jurisdiction": "school_board",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 16607,
+    "output_tokens": 2600,
+    "usd": 0.088821
+  },
+  {
+    "ts": "2026-12-10T02:55:41.720511+00:00",
+    "meeting_id": "bb_778498",
+    "jurisdiction": "school_board",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2509,
+    "output_tokens": 550,
+    "usd": 0.015777
+  },
+  {
+    "ts": "2026-12-10T02:56:44.881720+00:00",
+    "meeting_id": "kGlsOrxl_5A",
+    "jurisdiction": "marathon",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 4229,
+    "output_tokens": 1520,
+    "usd": 0.035487
   }
 ]

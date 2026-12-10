@@ -1,69 +1,64 @@
 {
-  "overview": "Based on the published agenda, the Wausau School District Board of Education was scheduled to convene for a special meeting on November 23, 2026, primarily to consider contract-related matters in closed session. The board was expected to evaluate contracts and review administrator contracts under state open meetings law exemptions, with potential follow-up actions in open session.",
-  "committee": "Special Meeting",
+  "overview": "The Wausau School Board held a special meeting on Monday, November 23, 2026 at 6:10 p.m. The board voted to enter closed session to discuss contract matters, including preliminary notices of nonrenewal and an administrator contract review. The meeting moved directly into closed session with no public business transacted. Residents were not given an opportunity for public comment.",
+  "committee": "Wausau School Board",
+  "presiding": "James Bouché, President",
   "agenda": [
     {
-      "time": "N/A",
-      "item": "Call to Order"
+      "time": "0:00",
+      "item": "Call to order"
     },
     {
-      "time": "N/A",
-      "item": "Request for Closed Session Pursuant to State Statutes"
-    },
-    {
-      "time": "N/A",
-      "item": "Contract Evaluation S. 19.85 (1)(e)(g)"
-    },
-    {
-      "time": "N/A",
-      "item": "Consideration of contracts for Preliminary Notice of Non-renewal ss. 19.85(1)(c)"
-    },
-    {
-      "time": "N/A",
-      "item": "Administrator Contract Review s. 19.85 (1)(c)"
-    },
-    {
-      "time": "N/A",
-      "item": "Reconvene in Open Session, to take further action if necessary and appropriate"
-    },
-    {
-      "time": "N/A",
-      "item": "Adjourn"
+      "time": "0:15",
+      "item": "Motion to enter closed session for contract evaluation, preliminary notices of nonrenewal, and administrator contract review"
     }
   ],
   "discussions": [
     {
-      "item": "Contract Evaluation S. 19.85 (1)(e)(g)",
-      "body": "The board was scheduled to evaluate contracts in closed session pursuant to Wisconsin state statute 19.85(1)(e)(g), which permits discussion of contract matters in private session before any potential public action."
-    },
-    {
-      "item": "Consideration of contracts for Preliminary Notice of Non-renewal ss. 19.85(1)(c)",
-      "body": "The board was expected to consider contracts for preliminary notice of non-renewal under state statute 19.85(1)(c), which allows closed-session discussion of personnel and contract matters related to employee evaluations and renewals."
-    },
-    {
-      "item": "Administrator Contract Review s. 19.85 (1)(c)",
-      "body": "The board was scheduled to review administrator contracts in closed session under state statute 19.85(1)(c), potentially addressing renewal, evaluation, or other contract considerations for district administrative staff."
+      "item": "Motion to enter closed session",
+      "body": "Board President James Bouché called the meeting to order at 6:10 p.m. He announced the board would seek closed session under state statutes covering contract evaluation, preliminary notices of nonrenewal, and administrator contract review. A motion was made and seconded. The board voted unanimously to enter closed session. No public discussion of the substance took place before the vote."
     }
   ],
-  "publicComment": "No public comment period was included on this agenda.",
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "Board was expected to convene in closed session to evaluate and review contracts",
-    "Board was expected to consider preliminary notice of non-renewal for contracts",
-    "Board was expected to reconvene in open session and take further action if necessary and appropriate"
+    "Board entered closed session to discuss preliminary notices of nonrenewal and administrator contract review"
   ],
-  "topics": [
-    "Staffing",
-    "Contracts",
-    "Administrator Relations",
-    "Policy"
-  ],
-  "_source": "boardbook_agenda",
-  "title": "Special Meeting - 2026-11-23",
-  "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=778498",
-  "source": "school_board",
-  "doc_url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=778498",
-  "processed_at": "2026-11-23T00:56:53.268613+00:00",
   "issues": [
     "staffing_pay"
-  ]
+  ],
+  "topics": [
+    "Closed Session",
+    "Administrator Contracts",
+    "Nonrenewal Notices",
+    "Contract Evaluation"
+  ],
+  "attendance": {
+    "present": [
+      "James Bouché",
+      "Lance Trollop",
+      "Sarah Brock",
+      "Cory Sillars"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Enter closed session for contract evaluation, preliminary notices of nonrenewal, and administrator contract review",
+      "motion": "Move to enter closed session pursuant to state statutes 19.851(e)(g) and 19.851(c)",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 659,
+  "_transcript_hash": "818cc3ff4b64f7fb",
+  "title": "Special Meeting - 2026-11-23",
+  "url": "https://www.youtube.com/watch?v=nDsnELeiNkU",
+  "source": "school_board",
+  "doc_url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=778498",
+  "processed_at": "2026-12-10T02:55:41.728932+00:00"
 }

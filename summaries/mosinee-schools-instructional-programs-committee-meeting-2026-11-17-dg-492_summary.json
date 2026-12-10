@@ -1,35 +1,27 @@
 {
-  "overview": "Based on the published agenda, the Mosinee School Board's Instructional Programs Committee was scheduled to meet to review and consider recommendations regarding high school crew programming, alongside updates on English language arts material review and mathematics adoption processes.",
-  "committee": "Instructional Programs Committee",
-  "presiding": "",
+  "overview": "The Mosinee School Board's Instructional Programs Committee met on Tuesday, November 17, 2026 and took up three curriculum-related topics. Members heard a presentation on a high school crew program and received updates on English Language Arts and math materials reviews. All procedural votes passed 3-0. No formal recommendations or final decisions on the curriculum items were recorded in the minutes.",
+  "committee": "Instructional Programs Committee - Mosinee School Board",
+  "presiding": "Not recorded",
   "agenda": [
-    {
-      "time": "5:15 p.m.",
-      "item": "Meeting Called to Order"
-    },
-    {
-      "time": "N/A",
-      "item": "Roll Call of Committee Members"
-    },
     {
       "time": "N/A",
       "item": "Approval of Agenda"
     },
     {
       "time": "N/A",
-      "item": "Approval of Minutes from October 27, 2026 Regular Instructional Programs Meeting"
+      "item": "Approval of Minutes - October 27, 2026 Regular Instructional Programs Committee Meeting"
     },
     {
       "time": "N/A",
-      "item": "Discussion and Possible Recommendation: HS Crew Presentation"
+      "item": "New Business: High School Crew Presentation"
     },
     {
       "time": "N/A",
-      "item": "ELA Material Review Update"
+      "item": "New Business: ELA Material Review Update"
     },
     {
       "time": "N/A",
-      "item": "Math Adoption Update"
+      "item": "New Business: Math Adoption Update"
     },
     {
       "time": "N/A",
@@ -37,52 +29,85 @@
     },
     {
       "time": "N/A",
-      "item": "Future Agenda Items - New Course Approval"
-    },
-    {
-      "time": "N/A",
-      "item": "Future Agenda Items - High School Course and Career Guide"
-    },
-    {
-      "time": "N/A",
-      "item": "Adjournment"
+      "item": "Future Agenda Items: New Course Approval and High School Course and Career Guide"
     }
   ],
   "discussions": [
     {
-      "item": "HS Crew Presentation",
-      "body": "The committee was scheduled to discuss and consider a possible recommendation regarding a high school crew program presentation. This item was set for formal consideration with a potential recommendation to follow."
+      "item": "High School Crew Presentation",
+      "body": "The committee heard a presentation about a high school crew program. The minutes do not record debate or a formal motion. No recommendation or vote on the program was recorded."
     },
     {
       "item": "ELA Material Review Update",
-      "body": "The committee was set to receive an update on the English language arts material review process. This was expected to provide status information on the ongoing evaluation of instructional materials."
+      "body": "The committee received an update on the English Language Arts (ELA) materials review. No vote or formal action was recorded in the minutes."
     },
     {
       "item": "Math Adoption Update",
-      "body": "The committee was scheduled to receive an update on the mathematics adoption process. This item was set to inform the committee of progress on selecting and implementing new math curricula."
+      "body": "The committee received an update on the math materials adoption process. No vote or formal action was recorded in the minutes."
+    },
+    {
+      "item": "Future Agenda Items",
+      "body": "The committee noted two items for a future agenda: new course approval and the high school course and career guide. No votes were taken on these items."
     }
   ],
-  "publicComment": "Not indicated on agenda.",
+  "publicComment": "No public comment was recorded.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "scheduled to consider a recommendation on high school crew programming",
-    "expected to review updates on ELA material selection",
-    "expected to review updates on mathematics curriculum adoption",
-    "scheduled to consider new course approval at a future meeting",
-    "scheduled to review high school course and career guide at a future meeting"
+    "New Course Approval placed on a future agenda",
+    "High School Course and Career Guide placed on a future agenda"
+  ],
+  "issues": [
+    "schools_learning"
   ],
   "topics": [
-    "Curriculum",
-    "High School Programs",
-    "Instructional Materials",
-    "Course Development"
+    "Curriculum Review",
+    "High School Crew Program",
+    "English Language Arts Materials",
+    "Math Adoption"
   ],
-  "_source": "agenda",
+  "attendance": {
+    "present": [
+      "Calandra Zebro",
+      "Megan Stankowski"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approval of agenda",
+      "motion": "Motion to approve the agenda",
+      "mover": "Calandra Zebro",
+      "second": "Megan Stankowski",
+      "outcome": "Approved",
+      "tally": "3-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approval of October 27, 2026 meeting minutes",
+      "motion": "Motion to approve the minutes",
+      "mover": "Calandra Zebro",
+      "second": "Megan Stankowski",
+      "outcome": "Approved",
+      "tally": "3-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjournment",
+      "motion": "Motion to adjourn",
+      "mover": "Calandra Zebro",
+      "second": "Megan Stankowski",
+      "outcome": "Approved",
+      "tally": "3-0",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "minutes",
   "title": "Instructional Programs Committee Meeting - 2026-11-17",
   "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=492",
   "source": "mosinee_schools",
   "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=492",
-  "processed_at": "2026-11-21T07:28:42.395336+00:00",
-  "issues": [
-    "schools_learning"
-  ]
+  "processed_at": "2026-12-10T02:47:52.891801+00:00"
 }

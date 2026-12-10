@@ -1,42 +1,47 @@
 # Committee of the Whole Meeting - 2026-11-23
 
 **Organization:** Wausau School Board  
-**Source:** https://meetings.boardbook.org/Public/Agenda/1360?meeting=778459  
+**Source:** https://www.youtube.com/watch?v=nDsnELeiNkU  
 **Documents:** https://meetings.boardbook.org/Public/Agenda/1360?meeting=778459  
-**Summarized:** 2026-11-23 00:57 UTC
+**Summarized:** 2026-12-10 02:55 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Committee of the Whole meeting was scheduled to address operational and curricular matters including 4K program partnerships, staff turnover analysis, and secondary social studies curriculum updates. The board was expected to consider action items related to 4K program agreements, policy updates, and a referendum budget summary, while also receiving presentations on student demographics and excellence initiatives at Riverview Elementary School.
+The Wausau School Board's Committee of the Whole met Monday, November 23, 2026, and approved several items for full board consideration. The board recommended approval of the 4K community partner program agreements for the 2027-2028 school year. It also approved a new 6-12 social studies scope and sequence that shifts US history to earlier grades and opens junior-year requirements to elective choices. The board approved $50,000 from referendum savings to refresh the Wausau East weight room and authorized using remaining referendum funds toward a new roof at River View Elementary. Finally, staff presented a 10-year turnover report showing teacher turnover at its lowest point in a decade, though nutrition and paraprofessional staff still top 20 percent.
 
 ## Key Discussions
-### Excellence in Action: Riverview Elementary School
-The board was scheduled to receive a presentation from Riverview Elementary School highlighting school leadership team initiatives and Habit 3 announcements. The presentation materials were included in the agenda packet.
+### River View Student Lighthouse Team Presentation
+River View principal Sarah Bundy and two teachers introduced a group of fifth-grade students who are the school's Student Lighthouse Team. The students presented their leadership roles, including mentoring younger students every Wednesday, running school-wide assemblies, and tracking behavior goals called WIGs (Wildly Important Goals). The team raised $180 at a color run lemonade stand and donated it back to the PTO for a gym sound system. Board members praised the students and noted the competitive application process as a valuable lesson. The board received the presentation as an informational item with no vote required.
 
-### 4K Program Agreement
-Kara Rakowski, 4K Principal and Early Childhood Coordinator, and Julie Schell, Director of Elementary Education, were scheduled to present and request board approval for 2027-2028 Program Agreements with community partners. The presentation was expected to cover partnerships with current sites including Wausau Child Care, Mountain View Montessori, and Newman Catholic Schools - St. Michael, as well as re-engagement options with Woodson YMCA - Wausau Branch and Marathon County Child Development Agency Head Start Program - Barrington Center.
+### 4K Community Partner Program Agreements for 2027-2028
+Early childhood coordinator Cara Rakowski and elementary education director Julie Schao presented the annual 4K program agreements. Current partners are Wausau Child Care, Mountain View Montessori, and Newman Catholic Schools at St. Michael. The district also seeks to re-engage the YMCA Wausau branch and Marathon County Child Development Agency Head Start. One minor contract change removes a parent engagement section to align with updated state requirements. A board member asked whether all families have equal geographic access; staff said open slots remain at partner sites. The board voted unanimously to recommend full board approval.
+
+### Secondary Social Studies Scope and Sequence
+Director John presented a new 6-12 social studies curriculum framework developed over more than a year with a representative staff committee and support from CESA 9. The biggest change moves US History to eighth grade, shifts a second year of US History to ninth grade, moves World History from junior to sophomore year, and replaces the required junior-year course with student-choice electives including AP, IB, and dual-credit options. Board members asked about staff buy-in, AI integration into curriculum, alignment with other districts, and consistency in teaching American history. Full implementation is planned through the 2030-31 school year, with middle school and ninth-grade teams starting standards alignment in January. The board voted unanimously to recommend full board approval.
+
+### Review of Proposed Policy Revisions
+Staff walked the board through roughly 39 proposed policy changes covering topics from curriculum development to food services and transportation. One board member raised concern about smart glasses such as Meta Ray-Bans being used to cheat on tests or invade privacy. Staff confirmed wearable technology is already covered under policy 5136 and that smart watches are specifically named; the board discussed potentially adding Meta glasses as a named example. Most remaining changes were described as technical corrections requiring no board action. The board voted unanimously to recommend full board approval of the proposed revisions.
+
+### Demographics Report for 2026-2027
+Staff reported total enrollment of 7,318 students, a drop of 3.53 percent from the prior year. Open enrollment out rose slightly to 561 students, while open enrollment in declined. The district still attracts 84 percent of potential kindergarten students, down from 85 percent. Free and reduced meal eligibility rose from 44 percent to 47 percent. A board member noted the incoming kindergarten class of 461 is 147 fewer than last year's graduating class of 606, which staff said matched budget projections. No vote was taken; this was an informational item.
+
+### Referendum Budget Update
+Assistant Superintendent of Operations Dr. Elizabeth Channel reported the district's 2022 construction referendum (a voter-approved borrowing program for school building work) is nearing completion. The district projects $3.3 million in remaining funds, partly from interest earned. She asked the board to approve $50,000 of that balance for a weight room refresh at Wausau East and to authorize using the remaining balance toward a new roof at River View, supplemented by Fund 46 (a capital reserve account the district has been building for five years). A board member suggested producing a before-and-after video to thank the community. The board voted unanimously to approve the $50,000 for Wausau East and the River View roof funding.
 
 ### Staff Turnover Report
-Tabatha Gundrum was scheduled to present a turnover and retention report for the district's employee groups, with an estimated presentation time of 10 minutes. The presentation was expected to discuss areas the district will address in the coming year based on specific information from the report.
-
-### Neola Update
-The board was expected to receive a comprehensive policy update from Neola Vol. 35 No. 2, which included general updates to 24 policies covering curriculum, student activities, assessment, professional growth, technology, health services, food services, and transportation, along with technical corrections and district-initiated updates to additional policies.
-
-### 2026-2027 Student Demographic Report
-Ralph Williams, Director of Technology, was scheduled to present the Demographics Report for the 2026-2027 school year, with an estimated presentation time of 10 minutes.
-
-### Referendum Budget Summary Updates
-Dr. Elizabeth Channel, Assistant Superintendent of Operations, was scheduled to provide an update on the Referendum Budget with an estimated presentation time of 10 minutes.
-
-### Secondary Social Studies Update
-The board was expected to receive a presentation on an adjusted 6-12th grade scope and sequence for secondary social studies. The presentation was scheduled to include an overview of the process, adjustments made, and timeline, with an estimated presentation time of 10 minutes.
+HR director Beth Kundert presented a 10-year turnover analysis across employee groups. Teacher turnover hit its lowest point in the period at about 6 percent this year, below the state average of 9 percent. Administrator turnover was also among its lowest. Nutrition and paraprofessional and clerical staff (called the administrative and educational support group) both average above 20 percent turnover over 10 years, which Kundert flagged as the main concern. She cited poor on-site onboarding, limited professional development days for support staff, and calendar structure as key factors. Board members asked for raw numbers alongside percentages and comparisons to neighboring districts for more context. No vote was taken; this was an informational item.
 
 ## Public Comment
-A public and student comment period was included on the agenda.
+No public comment was offered.
 
 ## Action Items
-- Board was expected to approve 2027-2028 4K Program Agreements with community partners
-- Board was expected to consider and vote on Neola policy updates (Vol. 35 No. 2 and technical corrections)
-- Board was expected to approve updates to the Secondary Social Studies curriculum scope and sequence
-- Board was expected to review and act on Referendum Budget Summary Updates
+- Recommend full board approval of 4K program agreements with current and re-engaged partner sites for 2027-2028
+- Recommend full board approval of the new 6-12 social studies scope and sequence and implementation timeline
+- Recommend full board approval of proposed revisions to district policies; consider adding Meta glasses as a named example under wearable technology policy
+- Approve $50,000 from referendum savings for Wausau East weight room refresh
+- Approve use of remaining 2022 referendum balance toward River View roof replacement, supplemented by Fund 46
+- Social studies committee to convene January 13 to begin aligning standards and skills for grades 6-9
+- Staff to bring textbook and curriculum resource recommendations to board for approval in spring
+- HR to add raw employee numbers and peer-district comparisons to future turnover reports
+- Communications staff to develop a before-and-after video showcasing referendum project outcomes for the community

@@ -1,13 +1,6 @@
 {
   "marathon": [
     {
-      "date": "2026-12-09",
-      "time": "3:00 PM",
-      "name": "Human Resources, Finance, and Property Committee",
-      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
-      "source": "marathon"
-    },
-    {
       "date": "2026-12-17",
       "time": "3:00 PM",
       "name": "Executive Committee",
@@ -128,32 +121,6 @@
     }
   ],
   "wausau": [
-    {
-      "date": "2026-12-09",
-      "time": "4:00 PM",
-      "name": "Building Advisory Board",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3670/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-05T15:15:35+00:00",
-        "hearings": [
-          "Appeal for detached garage at 3727 N 14th Street"
-        ],
-        "issues": [
-          "zoning_land_use"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Appeal for detached garage at 3727 N 14th Street",
-            "why": "Owners Gary and Tonia Dziak are seeking board approval to build a 960-square-foot detached garage, increasing total garage space on the property to more than 1,800 square feet."
-          }
-        ],
-        "overview": "The Building Advisory Board will hold a public hearing on a request to build a 960-square-foot detached garage at 3727 N 14th Street. The board is scheduled to decide whether to approve this addition, which would bring the total garage space on the property to more than 1,800 square feet.",
-        "publicComment": true
-      }
-    },
     {
       "date": "2026-12-10",
       "time": "5:00 PM",
@@ -386,16 +353,67 @@
   ],
   "weston": [
     {
-      "date": "2026-12-14",
-      "time": "6:00 PM",
-      "name": "Plan Commission",
-      "url": "https://www.westonwi.gov/agendacenter",
+      "date": "2026-12-10",
+      "time": "",
+      "name": "Mountain Bay Metropolitan Police Oversight Board",
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12102026-1999",
       "source": "weston"
     },
     {
       "date": "2026-12-14",
       "time": "6:00 PM",
       "name": "Public Works Committee",
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12142026-1997",
+      "source": "weston",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-10T02:48:40+00:00",
+        "hearings": [],
+        "issues": [
+          "roads_transportation",
+          "water_utilities",
+          "budgets_spending"
+        ],
+        "items": [
+          {
+            "action": "discussion",
+            "item": "Snow and Ice Removal Policy Updates",
+            "why": "The committee will review and potentially revise the village's snow and ice removal policies to clarify current practices and routes."
+          },
+          {
+            "action": "vote",
+            "item": "Bloedel Ave Change Order #1",
+            "why": "The committee will vote on a change order (modification to the construction contract) for the Bloedel Avenue project."
+          },
+          {
+            "action": "vote",
+            "item": "Concord Ave Change Order #1",
+            "why": "The committee will vote on a change order for the Concord Avenue reconstruction project."
+          },
+          {
+            "action": "vote",
+            "item": "Pusher Axle Quote for Triaxle Truck",
+            "why": "The committee will consider a quote to purchase and install a pusher axle (equipment) for a village dump truck."
+          },
+          {
+            "action": "report",
+            "item": "Capital Improvement Program Review",
+            "why": "Staff will present updates on the status of ongoing street, utility and subdivision projects across the village."
+          },
+          {
+            "action": "vote",
+            "item": "Surplus Auction Items",
+            "why": "The committee will discuss and vote on which village equipment or items to sell at a public auction."
+          }
+        ],
+        "overview": "The Public Works Committee will review street and utility projects underway in Weston and consider several spending decisions on road maintenance and equipment. Members will discuss updates to snow and ice removal policies and approve change orders for two street reconstruction projects.",
+        "publicComment": true
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "time": "6:00 PM",
+      "name": "Plan Commission",
       "url": "https://www.westonwi.gov/agendacenter",
       "source": "weston"
     },
@@ -489,6 +507,20 @@
       "name": "Community Life & Public Safety Committee",
       "url": "https://www.westonwi.gov/agendacenter",
       "source": "weston"
+    },
+    {
+      "date": "2027-02-08",
+      "time": "6:00 PM",
+      "name": "Plan Commission",
+      "url": "https://www.westonwi.gov/agendacenter",
+      "source": "weston"
+    },
+    {
+      "date": "2027-02-08",
+      "time": "6:00 PM",
+      "name": "Public Works Committee",
+      "url": "https://www.westonwi.gov/agendacenter",
+      "source": "weston"
     }
   ],
   "school_board": [
@@ -517,6 +549,13 @@
       "date": "2027-01-25",
       "time": "5:00 PM",
       "name": "Education & Operations Committee",
+      "url": "https://meetings.boardbook.org/Public/Organization/1360",
+      "source": "school_board"
+    },
+    {
+      "date": "2027-02-08",
+      "time": "5:00 PM",
+      "name": "Regular Board Meeting",
       "url": "https://meetings.boardbook.org/Public/Organization/1360",
       "source": "school_board"
     }
@@ -572,6 +611,13 @@
     },
     {
       "date": "2027-01-11",
+      "time": "7:30 PM",
+      "name": "Common Council - Regular Meeting",
+      "url": "https://mosineecitywi.iqm2.com/Citizens/Default.aspx",
+      "source": "mosinee"
+    },
+    {
+      "date": "2027-02-08",
       "time": "7:30 PM",
       "name": "Common Council - Regular Meeting",
       "url": "https://mosineecitywi.iqm2.com/Citizens/Default.aspx",
