@@ -1,36 +1,35 @@
 {
   "1f2b5a6ff7bea0f5b8a4": {
-    "checked": "2026-12-10T07:02:24+00:00",
+    "checked": "2026-12-11T17:02:27+00:00",
     "date": "2026-12-14",
-    "generations": 1,
-    "hash": "29554b9ddd19494d17f5ec0feb69d9e7f6dd6a8c",
+    "generations": 2,
+    "hash": "ab72a75d742d3757640eb26178fd8530d947ae3d",
     "name": "Human Resources Committee Meeting",
     "preview": {
       "closedSession": true,
-      "generated": "2026-12-09T17:59:19+00:00",
+      "generated": "2026-12-11T17:02:27+00:00",
       "hearings": [],
       "issues": [
-        "staffing_pay",
-        "government_elections"
+        "staffing_pay"
       ],
       "items": [
         {
           "action": "vote",
           "item": "Elect Chairperson and Vice Chairperson for 2026-2028 term",
-          "why": "The committee will vote to select a chairperson and vice chairperson for the remainder of its current term."
+          "why": "The committee is scheduled to vote on who leads the Human Resources Committee for the remainder of the current term."
         },
         {
           "action": "discussion",
           "item": "Draft ordinances establishing a City Administrator position",
-          "why": "The committee will consider and possibly approve draft ordinances that would create a new City Administrator position."
+          "why": "The committee is scheduled to consider and possibly vote on ordinances that would create a new City Administrator position."
         },
         {
-          "action": "discussion",
-          "item": "Internal investigation findings involving city employees",
-          "why": "The committee will adjourn to a closed session to review findings from an internal investigation affecting specific employees and personnel matters."
+          "action": "vote",
+          "item": "Approve purchase of Neogov Insight and Learn products",
+          "why": "The committee is scheduled to vote on whether to approve a sole source purchase of Neogov software if CVMIC is not selected as the city's insurance company."
         }
       ],
-      "overview": "The Human Resources Committee is scheduled to elect new leadership and consider a draft ordinance creating a City Administrator position. The committee will also hold a closed session to discuss findings from an internal investigation involving city employees.",
+      "overview": "The Human Resources Committee is scheduled to elect new leadership and consider a draft ordinance creating a City Administrator position. The committee will also meet in closed session to discuss findings from an internal investigation involving city employees.",
       "publicComment": true
     },
     "prompt": "5",
@@ -158,6 +157,58 @@
     },
     "prompt": "5",
     "source": "maine"
+  },
+  "79b501d8ef793513b2cf": {
+    "checked": "2026-12-11T17:02:27+00:00",
+    "date": "2026-12-15",
+    "generations": 1,
+    "hash": "f7f67acad8def8f64e53af4a54294c1d8069923e",
+    "name": "Community Development Authority Board Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-11T17:02:27+00:00",
+      "hearings": [],
+      "issues": [
+        "growth_development",
+        "budgets_spending"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Amendment to Sub-Recipient Agreement for 405 S 8th Avenue redevelopment",
+          "why": "The board is asked to authorize changes to how Community Development Department funds are used for redevelopment and construction at this address."
+        },
+        {
+          "action": "vote",
+          "item": "Resolution #26-013: 2026 Doubtful Accounts for Public Housing Program",
+          "why": "The board is asked to approve an accounting resolution for the public housing program."
+        },
+        {
+          "action": "vote",
+          "item": "Resolution #26-014: 2026 Doubtful Account for Riverview Towers LLC",
+          "why": "The board is asked to approve an accounting resolution for Riverview Towers LLC."
+        },
+        {
+          "action": "vote",
+          "item": "Resolution #26-015: Section 18 Repositioning Application to Special Applications Center",
+          "why": "The board is asked to approve an application to convert public housing scattered sites to project-based vouchers."
+        },
+        {
+          "action": "report",
+          "item": "Update on 405 S 8th Avenue redevelopment project",
+          "why": "The board will receive an update on the status of this redevelopment project."
+        },
+        {
+          "action": "report",
+          "item": "Scattered Sites Concrete Repair Project update",
+          "why": "The board will receive an update on repairs to the scattered sites program."
+        }
+      ],
+      "overview": "The Community Development Authority is scheduled to vote on amendments to a redevelopment agreement for 405 S 8th Avenue and three resolutions affecting public housing programs. The board will also hear updates on housing projects and repairs.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
   },
   "7fc4b240625bbaece3a4": {
     "checked": "2026-12-11T12:02:30+00:00",
@@ -309,6 +360,34 @@
     "prompt": "5",
     "source": "mosinee_schools"
   },
+  "a18807bf8e79f3d42c92": {
+    "checked": "2026-12-11T17:02:27+00:00",
+    "date": "2026-12-15",
+    "generations": 1,
+    "hash": "19fa63f2de1e934c8af2f6222b6bdca98eba77f9",
+    "name": "Board of Public Works Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-11T17:02:27+00:00",
+      "hearings": [
+        "2027 Street Construction Projects: South 11th Avenue from West Thomas Street to Flieth Street; Ethel Street from Grand Avenue to Zimmerman Street; Emerson Street from Ethel Street to Eau Claire Boulevard; Mount View Boulevard from Ethel Street to Eau Claire Boulevard; Pied Piper Lane from Ethel Street to Eau Claire Boulevard"
+      ],
+      "issues": [
+        "roads_transportation"
+      ],
+      "items": [
+        {
+          "action": "hearing",
+          "item": "2027 Street Construction Projects public hearing",
+          "why": "The board will hear from residents about planned street work on South 11th Avenue, Ethel Street, Emerson Street, Mount View Boulevard, and Pied Piper Lane."
+        }
+      ],
+      "overview": "The Board of Public Works is scheduled to hold a public hearing on five street construction projects planned for 2027. Residents can comment on improvements to streets across the city.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
+  },
   "ac4f13d532ba4e80581c": {
     "checked": "2026-12-11T12:02:30+00:00",
     "date": "2026-12-15",
@@ -360,6 +439,24 @@
     },
     "prompt": "5",
     "source": "mosinee_schools"
+  },
+  "bde0eea9448c0311b6b8": {
+    "checked": "2026-12-11T17:02:27+00:00",
+    "date": "2026-12-17",
+    "generations": 1,
+    "hash": "746cbc126b6a100be218010a44aa3da8afba3edf",
+    "name": "Transit Commission Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-11T17:02:27+00:00",
+      "hearings": [],
+      "issues": [],
+      "items": [],
+      "overview": "This Transit Commission meeting has only routine business on the agenda. There are no votes, hearings, or major decisions scheduled.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
   },
   "c0fd749d1c555be1d1d3": {
     "checked": "2026-12-11T12:02:30+00:00",

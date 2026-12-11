@@ -8,7 +8,8 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Project Priority List. The committee will discuss and vote on which municipal projects should be prioritized for the village.
   - VOTE: Village Hall Roof. The committee will discuss and vote on whether to approve a roof project for Village Hall.
 - [Monday, Dec 14, 4:45 PM: City of Wausau, Human Resources Committee Meeting (residents can speak; closed session)](https://wausauwi.portal.civicclerk.com/event/2036/overview)
-  - VOTE: Elect Chairperson and Vice Chairperson for 2026-2028 term. The committee will vote to select a chairperson and vice chairperson for the remainder of its current term.
+  - VOTE: Elect Chairperson and Vice Chairperson for 2026-2028 term. The committee is scheduled to vote on who leads the Human Resources Committee for the remainder of the current term.
+  - VOTE: Approve purchase of Neogov Insight and Learn products. The committee is scheduled to vote on whether to approve a sole source purchase of Neogov software if CVMIC is not selected as the city's insurance company.
 - [Monday, Dec 14, 5:00 PM: Village of Maine, Board of Trustees Meeting (residents can speak; closed session)](https://villageofmaine.org/?post_type=twd_repository&p=1943)
   - VOTE: Three zoning rule changes for accessory structures and residential districts. The board will vote on amendments to village zoning rules covering accessory uses and structures, principal building area in residential districts, and principal building lot area in multiple family residence districts.
   - VOTE: River Country Co-op Grain Mill conditional use permit. The board will vote on whether to approve a conditional use permit (a special approval for a use not normally allowed in a zoning district) for a grain mill operation.
@@ -25,6 +26,14 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Concord Ave Change Order #1. The committee will vote on a change order for the Concord Avenue reconstruction project.
   - VOTE: Pusher Axle Quote for Triaxle Truck. The committee will consider a quote to purchase and install a pusher axle (equipment) for a village dump truck.
   - VOTE: Surplus Auction Items. The committee will discuss and vote on which village equipment or items to sell at a public auction.
+- [Tuesday, Dec 15, 12:00 PM: City of Wausau, Community Development Authority Board Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3768/overview)
+  - VOTE: Amendment to Sub-Recipient Agreement for 405 S 8th Avenue redevelopment. The board is asked to authorize changes to how Community Development Department funds are used for redevelopment and construction at this address.
+  - VOTE: Resolution #26-013: 2026 Doubtful Accounts for Public Housing Program. The board is asked to approve an accounting resolution for the public housing program.
+  - VOTE: Resolution #26-014: 2026 Doubtful Account for Riverview Towers LLC. The board is asked to approve an accounting resolution for Riverview Towers LLC.
+  - VOTE: Resolution #26-015: Section 18 Repositioning Application to Special Applications Center. The board is asked to approve an application to convert public housing scattered sites to project-based vouchers.
+- [Tuesday, Dec 15, 4:00 PM: City of Wausau, Board of Public Works Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3698/overview)
+  - HEARING: 2027 Street Construction Projects public hearing. The board will hear from residents about planned street work on South 11th Avenue, Ethel Street, Emerson Street, Mount View Boulevard, and Pied Piper Lane.
+  - HEARING: 2027 Street Construction Projects: South 11th Avenue from West Thomas Street to Flieth Street; Ethel Street from Grand Avenue to Zimmerman Street; Emerson Street from Ethel Street to Eau Claire Boulevard; Mount View Boulevard from Ethel Street to Eau Claire Boulevard; Pied Piper Lane from Ethel Street to Eau Claire Boulevard
 - [Tuesday, Dec 15, 5:00 PM: City of Wausau, Plan Commission Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3522/overview)
   - VOTE: Vacating a portion of right of way near Fulton Street. The commission is being asked to vote on whether to vacate a portion of public right of way near 15 Fulton Street.
 - [Tuesday, Dec 15, 5:30 PM: Mosinee School Board, Personnel Committee Meeting](https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=498)
@@ -96,11 +105,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
-- Budgets & Spending: 4 ahead, 6 in the past week
+- Budgets & Spending: 5 ahead, 6 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
+  - AHEAD: Tuesday, Dec 15: City of Wausau, Community Development Authority Board Meeting
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Finance & Building Committee Meeting
-  - AHEAD: Tuesday, Dec 15: Mosinee School Board, Regular School Board Meeting
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
@@ -118,29 +127,30 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Finance & Building Committee Meeting
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
-- Elections & Open Government: 1 ahead, 2 in the past week
-  - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
-  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
-  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
+- Roads & Transportation: 4 ahead
+  - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
+  - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
+  - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
+  - AHEAD: Tuesday, Dec 15: City of Wausau, Board of Public Works Meeting
 - Government Staffing & Pay: 2 ahead, 1 in the past week
   - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Personnel Committee Meeting
   - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
+- Growth & Development: 3 ahead
+  - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
+  - AHEAD: Tuesday, Dec 15: City of Wausau, Community Development Authority Board Meeting
+  - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
 - Public Safety: 1 ahead, 2 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
   - PAST WEEK: Marathon County, Public Safety Committee Meeting (December 8, 2026)
   - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
-- Roads & Transportation: 3 ahead
-  - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
-  - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
-  - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
 - Water & Utilities: 1 ahead, 2 in the past week
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
-- Growth & Development: 2 ahead
-  - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
-  - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
+- Elections & Open Government: 2 in the past week
+  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
+  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
 - Schools & Learning: 2 ahead
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Instructional Programs Committee Meeting
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Regular School Board Meeting
@@ -183,7 +193,6 @@ Every decision the past week's summaries state has a vote listed for it.
 ## Next week's meetings without a preview
 
 - City of Mosinee: 1 meeting with no agenda read yet
-- City of Wausau: 3 meetings with no agenda read yet
 - DC Everest School Board: 1 meeting with no agenda read yet
 - Marathon County: 2 meetings with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet

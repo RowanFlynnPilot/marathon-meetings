@@ -1,6 +1,91 @@
 {
   "entries": [
     {
+      "id": "a_bde0eea9448c0311b6b8",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Transit Commission Meeting",
+      "date": "2026-12-17",
+      "time": "4:45 PM",
+      "issues": [],
+      "text": "This Transit Commission meeting has only routine business on the agenda. There are no votes, hearings, or major decisions scheduled.",
+      "items": [],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/2186/overview",
+      "first_seen": "2026-12-11T17:09:46+00:00"
+    },
+    {
+      "id": "a_a18807bf8e79f3d42c92",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Board of Public Works Meeting",
+      "date": "2026-12-15",
+      "time": "4:00 PM",
+      "issues": [
+        "roads_transportation"
+      ],
+      "text": "The Board of Public Works is scheduled to hold a public hearing on five street construction projects planned for 2027. Residents can comment on improvements to streets across the city.",
+      "items": [
+        {
+          "item": "2027 Street Construction Projects public hearing",
+          "action": "hearing"
+        }
+      ],
+      "hearings": [
+        "2027 Street Construction Projects: South 11th Avenue from West Thomas Street to Flieth Street; Ethel Street from Grand Avenue to Zimmerman Street; Emerson Street from Ethel Street to Eau Claire Boulevard; Mount View Boulevard from Ethel Street to Eau Claire Boulevard; Pied Piper Lane from Ethel Street to Eau Claire Boulevard"
+      ],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/3698/overview",
+      "first_seen": "2026-12-11T17:09:46+00:00"
+    },
+    {
+      "id": "a_79b501d8ef793513b2cf",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Community Development Authority Board Meeting",
+      "date": "2026-12-15",
+      "time": "12:00 PM",
+      "issues": [
+        "growth_development",
+        "budgets_spending"
+      ],
+      "text": "The Community Development Authority is scheduled to vote on amendments to a redevelopment agreement for 405 S 8th Avenue and three resolutions affecting public housing programs. The board will also hear updates on housing projects and repairs.",
+      "items": [
+        {
+          "item": "Amendment to Sub-Recipient Agreement for 405 S 8th Avenue redevelopment",
+          "action": "vote"
+        },
+        {
+          "item": "Resolution #26-013: 2026 Doubtful Accounts for Public Housing Program",
+          "action": "vote"
+        },
+        {
+          "item": "Resolution #26-014: 2026 Doubtful Account for Riverview Towers LLC",
+          "action": "vote"
+        },
+        {
+          "item": "Resolution #26-015: Section 18 Repositioning Application to Special Applications Center",
+          "action": "vote"
+        },
+        {
+          "item": "Update on 405 S 8th Avenue redevelopment project",
+          "action": "report"
+        },
+        {
+          "item": "Scattered Sites Concrete Repair Project update",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/3768/overview",
+      "first_seen": "2026-12-11T17:09:46+00:00"
+    },
+    {
       "id": "a_7fc4b240625bbaece3a4",
       "kind": "agenda",
       "source": "weston",
@@ -2857,8 +2942,11 @@
     "a_691af92809fe1c89d5c3": "2026-12-04T14:13:10+00:00",
     "a_6de66db983eb14bf5ba3": "2026-11-25T14:35:42+00:00",
     "a_71d8c2e923b3642681bb": "2026-11-26T14:05:40+00:00",
+    "a_79b501d8ef793513b2cf": "2026-12-11T17:09:46+00:00",
     "a_7fc4b240625bbaece3a4": "2026-12-10T22:10:19+00:00",
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
+    "a_a18807bf8e79f3d42c92": "2026-12-11T17:09:46+00:00",
+    "a_bde0eea9448c0311b6b8": "2026-12-11T17:09:46+00:00",
     "a_c0025436f0c30c706fd8": "2026-11-24T01:39:19+00:00",
     "a_c2d7d5f70a51023c78b9": "2026-12-04T14:13:10+00:00",
     "a_cfffc878ec13aac024ff": "2026-12-04T14:13:10+00:00",
