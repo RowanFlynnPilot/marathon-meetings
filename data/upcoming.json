@@ -118,56 +118,16 @@
       "name": "Extension, Education, and Economic Development Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
+    },
+    {
+      "date": "2027-02-09",
+      "time": "1:30 PM",
+      "name": "Public Safety Committee",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
     }
   ],
   "wausau": [
-    {
-      "date": "2026-12-10",
-      "time": "5:00 PM",
-      "name": "Infrastructure & Facilities Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2446/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-05T15:15:35+00:00",
-        "hearings": [
-          "Vacate portion of right of way near 15 Fulton Street"
-        ],
-        "issues": [
-          "roads_transportation",
-          "zoning_land_use"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Vacate portion of right of way near 15 Fulton Street",
-            "why": "The committee will hear public comment and vote on whether to vacate a portion of public right of way near this address."
-          },
-          {
-            "action": "vote",
-            "item": "State Municipal Agreement Project ID 6999-18-15/85, South 17th Avenue",
-            "why": "The committee will discuss and vote on a state municipal agreement project covering South 17th Avenue from Pardee Street to Stewart Avenue."
-          },
-          {
-            "action": "vote",
-            "item": "Easement and Access Agreement with Wausau Cemetery Association",
-            "why": "The committee will vote on approving a First Amendment and Restatement of Easement and Access Agreement with Wausau Cemetery Association."
-          },
-          {
-            "action": "discussion",
-            "item": "Vacant city properties disposition and policy",
-            "why": "The committee will discuss how the city should handle vacant properties it owns and what policies should guide those decisions."
-          },
-          {
-            "action": "discussion",
-            "item": "E-bike issue",
-            "why": "The committee will discuss e-bike issues, though the agenda does not specify what aspect will be covered."
-          }
-        ],
-        "overview": "The Infrastructure & Facilities Committee will hold a public hearing and vote on vacating a portion of right of way near 15 Fulton Street. The committee will also discuss city policy on vacant properties and e-bike issues.",
-        "publicComment": true
-      }
-    },
     {
       "date": "2026-12-14",
       "time": "4:45 PM",
@@ -379,16 +339,30 @@
       "name": "Transit Commission Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/2187/overview",
       "source": "wausau"
+    },
+    {
+      "date": "2027-01-25",
+      "time": "7:30 AM",
+      "name": "Police & Fire Commission Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2490/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-25",
+      "time": "4:00 PM",
+      "name": "Room Tax Commission Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2339/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-25",
+      "time": "5:00 PM",
+      "name": "Bicycle & Pedestrian Advisory Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2130/overview",
+      "source": "wausau"
     }
   ],
   "weston": [
-    {
-      "date": "2026-12-10",
-      "time": "",
-      "name": "Mountain Bay Metropolitan Police Oversight Board",
-      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12102026-1999",
-      "source": "weston"
-    },
     {
       "date": "2026-12-14",
       "time": "6:00 PM",
@@ -592,6 +566,13 @@
       "date": "2027-02-08",
       "time": "6:00 PM",
       "name": "Public Works Committee",
+      "url": "https://www.westonwi.gov/agendacenter",
+      "source": "weston"
+    },
+    {
+      "date": "2027-02-09",
+      "time": "6:00 PM",
+      "name": "S.A.F.E.R. Board of Directors",
       "url": "https://www.westonwi.gov/agendacenter",
       "source": "weston"
     }
@@ -885,6 +866,13 @@
     },
     {
       "date": "2027-01-11",
+      "time": "6:30 PM",
+      "name": "Village Board",
+      "url": "https://www.rothschildwi.com/government/village_agendas_recordings___minute_meetings/index.php",
+      "source": "rothschild"
+    },
+    {
+      "date": "2027-01-25",
       "time": "6:30 PM",
       "name": "Village Board",
       "url": "https://www.rothschildwi.com/government/village_agendas_recordings___minute_meetings/index.php",

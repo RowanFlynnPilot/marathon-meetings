@@ -89,90 +89,6 @@
     "prompt": "5",
     "source": "weston"
   },
-  "3aead98e105c3d8b0c7a": {
-    "checked": "2026-12-08T15:34:57+00:00",
-    "date": "2026-12-08",
-    "generations": 2,
-    "hash": "79f4a5d1654ee1b580f800015981f41158e6f92a",
-    "name": "Board of Public Works Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-05T15:15:35+00:00",
-      "hearings": [],
-      "issues": [
-        "water_utilities",
-        "buildings_facilities"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Able Stormwater Lift Station Rehabilitation final payment",
-          "why": "The board is being asked to approve the final payment to Earth, Inc. for completed stormwater lift station rehabilitation work."
-        },
-        {
-          "action": "vote",
-          "item": "Lead service line replacement Pay Estimate #36",
-          "why": "The board is being asked to approve Pay Estimate #36 to Community Infrastructure Partners for ongoing replacement of lead service lines."
-        },
-        {
-          "action": "vote",
-          "item": "Lead service line outreach grant program payment",
-          "why": "The board is being asked to approve a pay estimate to Community Infrastructure Partners for outreach grant program work completed in October."
-        },
-        {
-          "action": "vote",
-          "item": "Crocker Street Lift Station Replacement Change Order #1",
-          "why": "The board is being asked to approve Change Order #1 to Haas Sons, Inc. for the Crocker Street Lift Station Replacement project."
-        },
-        {
-          "action": "vote",
-          "item": "2025 Jefferson Parking Ramp Repairs final payment",
-          "why": "The board is being asked to approve Pay Estimate #4 and final payment to Masonry Restoration, Inc. for parking ramp repairs."
-        }
-      ],
-      "overview": "The Board of Public Works is scheduled to approve final payments and progress payments for several infrastructure projects. These include stormwater and lift station work, lead service line replacement, and parking ramp repairs.",
-      "publicComment": false
-    },
-    "prompt": "5",
-    "source": "wausau"
-  },
-  "3f17973f8a3c3ed07eca": {
-    "checked": "2026-12-08T15:34:57+00:00",
-    "date": "2026-12-08",
-    "generations": 2,
-    "hash": "761831acfa1a8dac40bf06d88ddae9be9388441e",
-    "name": "S.A.F.E.R. Board of Directors",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-05T15:15:35+00:00",
-      "hearings": [],
-      "issues": [
-        "public_safety",
-        "budgets_spending"
-      ],
-      "items": [
-        {
-          "action": "report",
-          "item": "Five-year strategic plan for 2027-2031",
-          "why": "The board will hear a presentation on SAFER's strategic priorities and goals for the next five years, covering staffing, equipment, training, and service delivery."
-        },
-        {
-          "action": "vote",
-          "item": "Bid opening for radio purchase",
-          "why": "The board will open sealed bids for a radio system purchase and may vote to award a contract to one of the bidders."
-        },
-        {
-          "action": "report",
-          "item": "End-of-month budget review",
-          "why": "The board will review November spending and financial reports."
-        }
-      ],
-      "overview": "The S.A.F.E.R. Board will review a five-year strategic plan and open sealed bids for a radio purchase. Residents interested in emergency services planning or the district's equipment spending can attend.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "weston"
-  },
   "41ba41c0390d57fce9ca": {
     "checked": "2026-12-10T17:02:12+00:00",
     "date": "2026-12-15",
@@ -242,52 +158,6 @@
     },
     "prompt": "5",
     "source": "maine"
-  },
-  "691af92809fe1c89d5c3": {
-    "checked": "2026-12-08T15:34:57+00:00",
-    "date": "2026-12-08",
-    "generations": 2,
-    "hash": "3ed7c9596584a133e83a3cf355b8f1d6a8a12ad0",
-    "name": "Finance Committee Meeting",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-12-05T15:15:35+00:00",
-      "hearings": [],
-      "issues": [
-        "budgets_spending"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Authorize January 1, 2027 insurance proposals",
-          "why": "The committee will vote to approve the city's insurance coverage for the new year."
-        },
-        {
-          "action": "vote",
-          "item": "Approve budget change for Athletic Park lift purchase",
-          "why": "The committee will vote to approve spending and a sole source request for an outdoor vertical platform lift at Athletic Park."
-        },
-        {
-          "action": "vote",
-          "item": "Approve property assessment contract with Village of Maine",
-          "why": "The committee will vote to approve a contract for assessment services with the Village of Maine."
-        },
-        {
-          "action": "vote",
-          "item": "Approve agreement with Wausau Cemetery Association",
-          "why": "The committee will vote to approve an agreement between the city and the Wausau Cemetery Association."
-        },
-        {
-          "action": "report",
-          "item": "ARPA spending update",
-          "why": "The committee will receive a discussion update on how the city is spending federal pandemic relief funds."
-        }
-      ],
-      "overview": "The Finance Committee is scheduled to approve insurance proposals for 2027, a budget change for an athletic facility lift, and a contract with the Village of Maine for property assessment services.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "wausau"
   },
   "7fc4b240625bbaece3a4": {
     "checked": "2026-12-10T22:02:27+00:00",
@@ -652,59 +522,6 @@
         }
       ],
       "overview": "The Infrastructure & Facilities Committee will hold a public hearing and vote on vacating a portion of right of way near 15 Fulton Street. The committee will also discuss city policy on vacant properties and e-bike issues.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "wausau"
-  },
-  "fcf581f151d40f6d7e78": {
-    "checked": "2026-12-08T15:34:57+00:00",
-    "date": "2026-12-08",
-    "generations": 3,
-    "hash": "9775dbad67839e3b47d0e0e3ab85589a00fd21be",
-    "name": "Common Council Meeting",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-12-08T15:34:57+00:00",
-      "hearings": [],
-      "issues": [
-        "taxes_fees",
-        "zoning_land_use",
-        "budgets_spending"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Reconsider 2026 property tax equivalent for Wausau Water Works",
-          "why": "The Finance Committee is asking the council to reconsider its earlier decision on the water utility tax rate for 2026."
-        },
-        {
-          "action": "vote",
-          "item": "Rezone 317 East Kent Street to heavy industrial district",
-          "why": "The Plan Commission is asking the council to rezone the property from Urban Mixed-Use to Heavy Industrial."
-        },
-        {
-          "action": "vote",
-          "item": "Approve agreement with Wausau Cemetery Association",
-          "why": "The Finance Committee is asking the council to approve a contract between the city and the cemetery association."
-        },
-        {
-          "action": "vote",
-          "item": "Approve budget modification for Athletic Park lift purchase",
-          "why": "The Finance Committee is asking the council to approve spending for an outdoor vertical platform lift at Athletic Park."
-        },
-        {
-          "action": "vote",
-          "item": "Approve Albertsons opioid settlement participation",
-          "why": "The Common Council is asking to approve the city's participation in a direct opioid settlement with Albertsons."
-        },
-        {
-          "action": "vote",
-          "item": "Elect Common Council President",
-          "why": "The council will hold elections to choose its president."
-        }
-      ],
-      "overview": "The Common Council will reconsider the water utility tax rate for 2026 and vote on rezoning a property on East Kent Street from mixed-use to heavy industrial.",
       "publicComment": true
     },
     "prompt": "5",

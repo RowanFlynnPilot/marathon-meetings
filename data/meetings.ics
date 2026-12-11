@@ -27,25 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:782816a6d368712468d8@marathon-meetings
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-SUMMARY:Village of Weston: Mountain Bay Metropolitan Police Oversight Board
-URL:https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12102026-1999
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:fa742bb390d4608a3685@marathon-meetings
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=America/Chicago:20261210T170000
-DTEND;TZID=America/Chicago:20261210T183000
-SUMMARY:City of Wausau: Infrastructure & Facilities Committee Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/2446/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:1f2b5a6ff7bea0f5b8a4@marathon-meetings
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=America/Chicago:20261214T164500
@@ -579,6 +560,36 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:87c4a512c232bdd14627@marathon-meetings
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=America/Chicago:20270125T073000
+DTEND;TZID=America/Chicago:20270125T090000
+SUMMARY:City of Wausau: Police & Fire Commission Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/2490/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:8afee0a59f19345da583@marathon-meetings
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=America/Chicago:20270125T160000
+DTEND;TZID=America/Chicago:20270125T173000
+SUMMARY:City of Wausau: Room Tax Commission Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/2339/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:1510209332daa44efb56@marathon-meetings
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=America/Chicago:20270125T170000
+DTEND;TZID=America/Chicago:20270125T183000
+SUMMARY:City of Wausau: Bicycle & Pedestrian Advisory Committee Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/2130/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:3095f18529aa01e2f856@marathon-meetings
 DTSTAMP:20270125T000000Z
 DTSTART;TZID=America/Chicago:20270125T170000
@@ -695,6 +706,26 @@ DTSTAMP:20270208T000000Z
 DTSTART;TZID=America/Chicago:20270208T180000
 DTEND;TZID=America/Chicago:20270208T193000
 SUMMARY:Village of Weston: Public Works Committee
+URL:https://www.westonwi.gov/agendacenter
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:96630db2fe159fed817d@marathon-meetings
+DTSTAMP:20270209T000000Z
+DTSTART;TZID=America/Chicago:20270209T133000
+DTEND;TZID=America/Chicago:20270209T150000
+SUMMARY:Marathon County: Public Safety Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:68d0ce797f696d270614@marathon-meetings
+DTSTAMP:20270209T000000Z
+DTSTART;TZID=America/Chicago:20270209T180000
+DTEND;TZID=America/Chicago:20270209T193000
+SUMMARY:Village of Weston: S.A.F.E.R. Board of Directors
 URL:https://www.westonwi.gov/agendacenter
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
