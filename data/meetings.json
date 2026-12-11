@@ -1,5 +1,139 @@
 [
   {
+    "id": "H2L9MztpQeQ",
+    "source": "wausau",
+    "title": "City Infrastructure and Facilities Meeting",
+    "date": "December 10, 2026",
+    "shortDate": "DEC 10",
+    "committee": "Infrastructure & Facilities",
+    "duration": "55m",
+    "url": "https://www.youtube.com/watch?v=H2L9MztpQeQ",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Wausau City Infrastructure and Facilities Committee met on Thursday, December 10, 2026 and took action on three items. The committee voted to vacate a portion of right-of-way near 15th and Fulton Street. It also approved a State Municipal Agreement for road reconstruction on South 17th Avenue and approved an amendment to an easement agreement with the Wausau Cemetery Association. The committee spent significant time discussing how to dispose of small, vacant city-owned parcels more efficiently, and debated concerns about electric motorcycles being misused by youth downtown.",
+    "agenda": [
+      {
+        "time": "0:04",
+        "item": "Call to order and public comment on agenda items"
+      },
+      {
+        "time": "0:04",
+        "item": "Approval of minutes from preceding meeting"
+      },
+      {
+        "time": "0:04",
+        "item": "Public hearing: vacation of a portion of right-of-way near 15th and Fulton Street"
+      },
+      {
+        "time": "0:04",
+        "item": "Discussion and action: vacating a portion of right-of-way near 15th and Fulton Street"
+      },
+      {
+        "time": "0:04",
+        "item": "State Municipal Agreement, Project ID 6999-18-15/85, South 17th Avenue from Party Street to Stewart Avenue"
+      },
+      {
+        "time": "0:04",
+        "item": "Approving first amendment and restatement of easement and access agreement with Wausau Cemetery Association"
+      },
+      {
+        "time": "10:00",
+        "item": "Discussion: disposition of vacant city properties, focusing on policy"
+      },
+      {
+        "time": "30:01",
+        "item": "Discussion: e-bike and electric motorcycle issues in the city"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Vacation of right-of-way near 15th and Fulton Street",
+        "body": "The committee held a public hearing on vacating part of a right-of-way near 15th and Fulton Street. No members of the public appeared at the hearing. One member asked whether the vacation would affect plowing; staff said it would not. Another member asked why only one side was being vacated; staff said no request was made for the other side. The committee approved the vacation unanimously."
+      },
+      {
+        "item": "State Municipal Agreement, Project ID 6999-18-15/85, South 17th Avenue",
+        "body": "Staff presented a State Municipal Agreement — a standard state contract that sets out project costs and cost-sharing — for reconstructing South 17th Avenue from Party Street to Stewart Avenue. Staff noted the city got a better deal than usual because the state agreed to pay 73% of design and state review costs, which it typically does not cover on STP Urban projects. Andrew Wiskowski asked about the overall cost split; staff clarified that sewer and water costs are 100% ineligible for state funding, making the real split closer to 60-40. Staff noted the project is roughly three to four years out and the city bears any cost overruns. A member asked whether lead pipe replacement would fit into this timeline; staff said it would likely happen before or alongside the road work, noting there are few lead lateral lines in that corridor. The committee approved the agreement."
+      },
+      {
+        "item": "First amendment and restatement of easement and access agreement with Wausau Cemetery Association",
+        "body": "The committee voted to approve an amendment to the easement and access agreement with the Wausau Cemetery Association. No discussion was recorded. The item passed."
+      },
+      {
+        "item": "Disposition of vacant city properties — policy discussion",
+        "body": "Staff presented a list of potentially vacant city-owned parcels, many of them small remnants left over from road projects. Members noted the city is spending money mowing tiny slivers of land and that the parcels generate no property tax revenue. Andrew Wiskowski said the goal should be returning these properties to the tax roll and ending city maintenance obligations. Members debated whether the current bidding process — required for selling city property — is too cumbersome for tiny parcels. City Attorney Venino clarified that remnant parcels not earmarked for redevelopment fall under this committee's authority and that policy could be written to give adjacent property owners first opportunity to buy. Staff mentioned Wisconsin Surplus as a potential auction platform the county uses successfully. The committee directed staff to bring the item back for action at the next meeting and suggested coordinating a joint session with the Economic Development Committee."
+      },
+      {
+        "item": "E-bike and electric motorcycle safety concerns",
+        "body": "The committee chair said he had received many complaints about e-bikes and referred the matter to the Bike and Pedestrian Advisory Committee for review. A police representative clarified the key distinction: true e-bikes have functioning pedals and are legal on city streets, while electric motorcycles without pedals — called emotos — are illegal anywhere in the city except private property. The officer said the main problem is a small number of youth riding emotos and that police are using body camera footage and follow-up visits to identify and charge riders rather than chase them in squad cars. Kristin Slonski described a constituent altercation with riders that turned physical and left the constituent hospitalized. The committee discussed stricter fines, licensing, segregated bike lanes, and better public education. Andrew Wiskowski drew on experience from London to argue that physical separation of bike lanes — not just painted lines — is what makes cyclists genuinely safe. The committee agreed bike and pedestrian policy and enforcement issues should go to the Bike and Ped committee first."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Vacation of right-of-way near 15th and Fulton Street approved",
+      "State Municipal Agreement for South 17th Avenue reconstruction (Project ID 6999-18-15/85) approved",
+      "First amendment and restatement of easement agreement with Wausau Cemetery Association approved",
+      "Staff to bring vacant city property disposition policy back for discussion and action at the next committee meeting",
+      "Committee chairs to coordinate a joint session with the Economic Development Committee on vacant property disposition",
+      "E-bike and electric motorcycle concerns referred to the Bike and Pedestrian Advisory Committee for review, with police liaison asked to attend"
+    ],
+    "topics": [
+      "Vacant City Property Disposal",
+      "South 17th Avenue Reconstruction",
+      "E-Bikes and Electric Motorcycles",
+      "Right-of-Way Vacation",
+      "Bike and Pedestrian Safety"
+    ],
+    "votes": [
+      {
+        "item": "Approval of minutes with correction",
+        "motion": null,
+        "mover": null,
+        "second": "Andrew Wiskowski",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Vacation of a portion of right-of-way near 15th and Fulton Street",
+        "motion": null,
+        "mover": null,
+        "second": "Michael Martens",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "State Municipal Agreement, Project ID 6999-18-15/85, South 17th Avenue from Party Street to Stewart Avenue",
+        "motion": "Move to approve",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "First amendment and restatement of easement and access agreement with Wausau Cemetery Association",
+        "motion": "Move to approve",
+        "mover": "Kristin Slonski",
+        "second": "Andrew Wiskowski",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "roads_transportation",
+      "zoning_land_use",
+      "public_safety"
+    ]
+  },
+  {
     "id": "MopQLp6-CMM",
     "source": "marathon",
     "title": "Human Resources, Finance, & Property Committee Meeting Pt.2",
@@ -22990,172 +23124,6 @@
       "zoning_land_use",
       "budgets_spending",
       "roads_transportation"
-    ]
-  },
-  {
-    "id": "_Fnn432j7r0",
-    "source": "wausau",
-    "title": "Plan Commission Meeting",
-    "date": "October 20, 2026",
-    "shortDate": "OCT 20",
-    "committee": "Plan Commission",
-    "duration": "14m",
-    "url": "https://www.youtube.com/watch?v=_Fnn432j7r0",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Plan Commission met on October 20, 2026 and approved five action items, including the landmark designation of Yawkey Park, a rezoning at 909 South 60th Avenue from medium to heavy industrial, a preliminary plat for the West Hill First Addition subdivision, and two alley/road vacations. The Yawkey Park landmarking, supported by public comment from the Yawkey family heirs and a unanimous Historic Preservation Commission vote, will advance to City Council for final approval.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Consideration of Minutes – September 15, 2026 Regular Meeting"
-      },
-      {
-        "time": "N/A",
-        "item": "Item E (moved up): Potential Landmarking of Yawkey Park"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Hearing: Rezoning of 909 South 60th Avenue from Medium Industrial to Heavy Industrial"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 4A: Rezoning 909 South 60th Avenue – Medium Industrial to Heavy Industrial"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 4B: West Hill First Addition Preliminary Plat"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 4C: Vacating and Discontinuing Alley Bounded by Lakeview Drive, Bertha Street, Elmwood Boulevard, and Midway Boulevard"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 4D: Vacating and Discontinuing 134-ft Southerly Extension of Liberty Ridgeway"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Public Comment – Yawkey Park Landmarking",
-        "body": "Two speakers addressed the commission. Kathy Foley read a statement on behalf of the Yawkey family heirs — great-grandchildren Alice Woodson Smith, A. Woodson Haigie, Abigail Spire, Lee Tuckey, and Nancy Lee Fischer — expressing full support for designating Yawkey Park as a historic landmark and calling for protection of its 106-year-old footprint 'deeded for use by the public in perpetuity.' Christine Martins noted she authored the nomination document and that the Historic Preservation Commission had already passed it unanimously with no opposition at the public hearing stage."
-      },
-      {
-        "item": "Consideration of Minutes – September 15, 2026",
-        "body": "A motion to approve the September 15, 2026 minutes was made by Bruggeman and seconded by Balkin. No corrections were offered and the minutes were approved by voice vote."
-      },
-      {
-        "item": "Potential Landmarking of Yawkey Park (Item E, moved up)",
-        "body": "The mayor moved this item up on the agenda to accommodate attending citizens. A motion to approve was made by Bruggeman and seconded by Balkin with no discussion. The commission approved the landmarking unanimously by voice vote; the mayor noted the measure would proceed to City Council for final action."
-      },
-      {
-        "item": "Rezoning of 909 South 60th Avenue – Medium Industrial to Heavy Industrial (Item 4A)",
-        "body": "Assistant City Planner Edmonson explained that the parcel is surrounded by heavy industrial uses and natural features that buffer it from other development, and noted that a neighboring parcel to the north had recently received a similar rezoning. Staff found no concerns with the application and recommended approval as consistent with surrounding properties. The commission approved the rezoning unanimously by voice vote; the mayor confirmed it would go to November City Council."
-      },
-      {
-        "item": "West Hill First Addition Preliminary Plat (Item 4B)",
-        "body": "Planner Lenz explained the preliminary plat covers a new subdivision west of Stettin Elementary School, with Arborvitae Drive designed to connect to the adjacent Greentree subdivision to the west. The INF Committee had previously recommended approval unanimously. The commission approved the preliminary plat unanimously; the developer will return with a final plat for the phase-one lots."
-      },
-      {
-        "item": "Vacating and Discontinuing Alley Bounded by Lakeview Drive, Bertha Street, Elmwood Boulevard, and Midway Boulevard (Item 4C)",
-        "body": "The mayor described the alley as an unpaved grass strip with limited use and no garage access dependency. All adjacent property owners except 2514 signed a petition to vacate, and a utility easement would remain in place. The INF Committee had previously recommended approval. The commission approved the vacation unanimously by voice vote."
-      },
-      {
-        "item": "Vacating and Discontinuing 134-ft Southerly Extension of Liberty Ridgeway (Item 4D)",
-        "body": "Commissioner Trueblood explained that Liberty Way continues to the east and north, making this southern stub an undeveloped dead end; a large home is being constructed in the area, making vacation appropriate. He stated he 'strongly advised' approval. A utility easement will remain. The commission approved the vacation unanimously by voice vote."
-      }
-    ],
-    "publicComment": "Two speakers offered public comment, both regarding Yawkey Park landmarking. Kathy Foley read a written statement from five Yawkey family heirs supporting the landmark designation to protect the park's 106-year-old footprint for public use in perpetuity. Christine Martins, who authored the nomination, noted the Historic Preservation Commission had passed it unanimously and that no opposition had been raised at any prior public hearing.",
-    "actionItems": [
-      "Yawkey Park landmark designation forwarded to Wausau City Council for final approval",
-      "Rezoning of 909 South 60th Avenue from medium to heavy industrial forwarded to November City Council",
-      "West Hill First Addition Preliminary Plat approved; developer to return with final plat for phase-one lots",
-      "Alley vacation (Lakeview/Bertha/Elmwood/Midway) approved, utility easement to remain",
-      "Liberty Ridgeway 134-ft southerly stub vacation approved, utility easement to remain",
-      "Next regular Plan Commission meeting scheduled for November 17, 2026 at 5:00 p.m."
-    ],
-    "topics": [
-      "Zoning",
-      "Development",
-      "Historic Preservation",
-      "Yawkey Park",
-      "West Hill First Addition",
-      "Liberty Ridgeway"
-    ],
-    "votes": [
-      {
-        "item": "Approval of September 15, 2026 meeting minutes",
-        "motion": null,
-        "mover": "Bruggeman",
-        "second": "Balkin",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Landmarking of Yawkey Park",
-        "motion": "Motion to approve",
-        "mover": "Bruggeman",
-        "second": "Balkin",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Rezoning of 909 South 60th Avenue from medium industrial to heavy industrial",
-        "motion": null,
-        "mover": "Bruggeman",
-        "second": "Balkin",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "West Hill First Addition Preliminary Plat",
-        "motion": null,
-        "mover": "Bruggeman",
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Vacating and discontinuing alley bounded by Lakeview Drive, Bertha Street, Elmwood Boulevard, and Midway Boulevard",
-        "motion": null,
-        "mover": "Bruggeman",
-        "second": "Watson",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Vacating and discontinuing 134-ft southerly extension of Liberty Ridgeway",
-        "motion": null,
-        "mover": "Bruggeman",
-        "second": "Trueblood",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Adjournment",
-        "motion": "Motion to adjourn",
-        "mover": "Borneman",
-        "second": "Balkin",
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "zoning_land_use",
-      "growth_development",
-      "parks_recreation"
     ]
   }
 ]

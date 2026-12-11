@@ -334,13 +334,6 @@
       "source": "wausau"
     },
     {
-      "date": "2027-01-05",
-      "time": "5:15 PM",
-      "name": "Economic Development Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3630/overview",
-      "source": "wausau"
-    },
-    {
       "date": "2027-01-07",
       "time": "5:00 PM",
       "name": "Sustainability, Energy & Environment Committee Meeting",
@@ -651,9 +644,53 @@
     {
       "date": "2026-12-14",
       "time": "5:00 PM",
-      "name": "Regular Board Meeting",
-      "url": "https://meetings.boardbook.org/Public/Organization/1360",
-      "source": "school_board"
+      "name": "Regular Meeting",
+      "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222",
+      "source": "school_board",
+      "preview": {
+        "closedSession": true,
+        "generated": "2026-12-11T22:02:32+00:00",
+        "hearings": [],
+        "issues": [
+          "budgets_spending",
+          "staffing_pay",
+          "schools_learning"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Approve 2025-2026 Audit Report",
+            "why": "Amber Ebert from Hawkins Ash CPAs will present the results of the district's June 30, 2026 audited financial statements, and the board is asked to approve the audit."
+          },
+          {
+            "action": "vote",
+            "item": "Vote on substitute teacher contract with EduStaff",
+            "why": "Director of Human Resources Tabatha Gundrum will recommend that the board enter a contract with EduStaff to handle substitute teacher process administration for the district."
+          },
+          {
+            "action": "vote",
+            "item": "Review and vote on 44 district policies",
+            "why": "The board will review policy updates from Neola covering curriculum, student conduct, health services, transportation, food services, surveillance, and other areas, and vote to adopt them."
+          },
+          {
+            "action": "vote",
+            "item": "Approve 4K Program Agreement for 2027-2028",
+            "why": "Kara Rakowski and Julie Schell will present the program agreement for the district's 4K program, and the board is asked to approve it."
+          },
+          {
+            "action": "report",
+            "item": "Referendum Budget Summary Updates",
+            "why": "Dr. Elizabeth Channel will provide an update on the Referendum Budget that was discussed at the November Committee of the Whole meeting."
+          },
+          {
+            "action": "report",
+            "item": "Staff Turnover Report",
+            "why": "Tabatha Gundrum will share the district's turnover and retention report for employee groups and discuss plans to address findings."
+          }
+        ],
+        "overview": "The school board is scheduled to approve an audit report for the 2025-2026 school year and vote on a new contract to manage substitute teacher hiring. The board will also review and vote on dozens of district policies.",
+        "publicComment": true
+      }
     },
     {
       "date": "2026-12-28",
@@ -902,7 +939,46 @@
       "time": "7:30 PM",
       "name": "Common Council - Regular Meeting",
       "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3520",
-      "source": "mosinee"
+      "source": "mosinee",
+      "preview": {
+        "closedSession": true,
+        "generated": "2026-12-11T22:02:32+00:00",
+        "hearings": [],
+        "issues": [
+          "budgets_spending",
+          "staffing_pay",
+          "water_utilities"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "2027 Utility Budget",
+            "why": "The Public Works Committee is asking the council to discuss and vote on the city's utility budget for next year."
+          },
+          {
+            "action": "vote",
+            "item": "2027 Salary Compensation for city employees",
+            "why": "The Personnel and Finance Committee is asking the council to discuss and vote on pay for non-represented full-time and part-time city staff."
+          },
+          {
+            "action": "vote",
+            "item": "Stray Cat and Animal Impoundment Services Agreements",
+            "why": "The Public Safety Committee is asking the council to discuss and vote on two agreements with the Humane Society of Marathon County for animal services."
+          },
+          {
+            "action": "vote",
+            "item": "Fehr Graham 2027 Safety Training Proposal",
+            "why": "The Public Works Committee is asking the council to discuss and vote on a safety training proposal."
+          },
+          {
+            "action": "report",
+            "item": "Drinking Water PFAS update",
+            "why": "City staff will update the council on PFAS contamination in the East drinking water system."
+          }
+        ],
+        "overview": "The Mosinee Common Council is scheduled to vote on the 2027 utility budget and approve several service agreements. The council may also vote on 2027 salary compensation for city employees.",
+        "publicComment": true
+      }
     },
     {
       "date": "2027-01-11",

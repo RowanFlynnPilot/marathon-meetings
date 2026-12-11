@@ -16,6 +16,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Fire protection agreements with Towns of Berlin and Stettin for 2027. The board will vote to approve two fire protection and emergency responder services agreements with neighboring towns for the coming year.
   - VOTE: Fire Department Bylaws ordinance and Fire Chief wage setting. The board will vote on a Fire Department Bylaws ordinance and will hold a closed session to set the Fire Chief's wage.
   - VOTE: Assessor contract and 2027 insurance quotes. The board will vote on a contract with the property assessor and approve 2027 insurance quotes.
+- [Monday, Dec 14, 5:00 PM: Wausau School Board, Regular Meeting (residents can speak; closed session)](https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222)
+  - VOTE: Approve 2025-2026 Audit Report. Amber Ebert from Hawkins Ash CPAs will present the results of the district's June 30, 2026 audited financial statements, and the board is asked to approve the audit.
+  - VOTE: Vote on substitute teacher contract with EduStaff. Director of Human Resources Tabatha Gundrum will recommend that the board enter a contract with EduStaff to handle substitute teacher process administration for the district.
+  - VOTE: Review and vote on 44 district policies. The board will review policy updates from Neola covering curriculum, student conduct, health services, transportation, food services, surveillance, and other areas, and vote to adopt them.
+  - VOTE: Approve 4K Program Agreement for 2027-2028. Kara Rakowski and Julie Schell will present the program agreement for the district's 4K program, and the board is asked to approve it.
 - [Monday, Dec 14, 6:00 PM: Village of Weston, Plan Commission (residents can speak)](https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12142026-2000)
   - VOTE: Conditional Use Permit for Ganster Construction contractor shop. Ganster Construction LLC is seeking approval to operate a contractor shop with minimal equipment maintenance at 5900 Mesker Street in the B-3 General Business District. The Plan Commission deferred this decision in November and will now vote on the permit and whether to waive the requirement for an enclosed dumpster area.
   - VOTE: Site plan approval for accessory structure at 3706 River Meadow Drive. The Commission will vote on allowing a 192-square-foot detached storage building to stay in its current location between the main house and the front lot line, as part of a property survey map project.
@@ -26,6 +31,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Concord Ave Change Order #1. The committee will vote on a change order for the Concord Avenue reconstruction project.
   - VOTE: Pusher Axle Quote for Triaxle Truck. The committee will consider a quote to purchase and install a pusher axle (equipment) for a village dump truck.
   - VOTE: Surplus Auction Items. The committee will discuss and vote on which village equipment or items to sell at a public auction.
+- [Monday, Dec 14, 7:30 PM: City of Mosinee, Common Council - Regular Meeting (residents can speak; closed session)](https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3520)
+  - VOTE: 2027 Utility Budget. The Public Works Committee is asking the council to discuss and vote on the city's utility budget for next year.
+  - VOTE: 2027 Salary Compensation for city employees. The Personnel and Finance Committee is asking the council to discuss and vote on pay for non-represented full-time and part-time city staff.
+  - VOTE: Stray Cat and Animal Impoundment Services Agreements. The Public Safety Committee is asking the council to discuss and vote on two agreements with the Humane Society of Marathon County for animal services.
+  - VOTE: Fehr Graham 2027 Safety Training Proposal. The Public Works Committee is asking the council to discuss and vote on a safety training proposal.
 - [Tuesday, Dec 15, 12:00 PM: City of Wausau, Community Development Authority Board Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3768/overview)
   - VOTE: Amendment to Sub-Recipient Agreement for 405 S 8th Avenue redevelopment. The board is asked to authorize changes to how Community Development Department funds are used for redevelopment and construction at this address.
   - VOTE: Resolution #26-013: 2026 Doubtful Accounts for Public Housing Program. The board is asked to approve an accounting resolution for the public housing program.
@@ -105,55 +115,61 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
-- Budgets & Spending: 5 ahead, 6 in the past week
+- Budgets & Spending: 7 ahead, 6 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
+  - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
-  - AHEAD: Tuesday, Dec 15: City of Wausau, Community Development Authority Board Meeting
-  - AHEAD: Tuesday, Dec 15: Mosinee School Board, Finance & Building Committee Meeting
+  - AHEAD: Monday, Dec 14: City of Mosinee, Common Council - Regular Meeting
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
   - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
-- Zoning & Land Use: 3 ahead, 4 in the past week
+- Zoning & Land Use: 3 ahead, 5 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
   - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
   - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
+  - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
-  - PAST WEEK: City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)
+- Government Staffing & Pay: 4 ahead, 1 in the past week
+  - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
+  - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
+  - AHEAD: Monday, Dec 14: City of Mosinee, Common Council - Regular Meeting
+  - AHEAD: Tuesday, Dec 15: Mosinee School Board, Personnel Committee Meeting
+  - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
+- Roads & Transportation: 4 ahead, 1 in the past week
+  - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
+  - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
+  - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
+  - AHEAD: Tuesday, Dec 15: City of Wausau, Board of Public Works Meeting
+  - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
 - Public Building Projects: 2 ahead, 2 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Finance & Building Committee Meeting
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
-- Roads & Transportation: 4 ahead
-  - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
+- Public Safety: 1 ahead, 3 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
+  - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
+  - PAST WEEK: Marathon County, Public Safety Committee Meeting (December 8, 2026)
+  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
+- Water & Utilities: 2 ahead, 2 in the past week
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
-  - AHEAD: Tuesday, Dec 15: City of Wausau, Board of Public Works Meeting
-- Government Staffing & Pay: 2 ahead, 1 in the past week
-  - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
-  - AHEAD: Tuesday, Dec 15: Mosinee School Board, Personnel Committee Meeting
-  - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
+  - AHEAD: Monday, Dec 14: City of Mosinee, Common Council - Regular Meeting
+  - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
+  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
 - Growth & Development: 3 ahead
   - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
   - AHEAD: Tuesday, Dec 15: City of Wausau, Community Development Authority Board Meeting
   - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
-- Public Safety: 1 ahead, 2 in the past week
-  - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
-  - PAST WEEK: Marathon County, Public Safety Committee Meeting (December 8, 2026)
-  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
-- Water & Utilities: 1 ahead, 2 in the past week
-  - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
-  - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
-  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
+- Schools & Learning: 3 ahead
+  - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
+  - AHEAD: Tuesday, Dec 15: Mosinee School Board, Instructional Programs Committee Meeting
+  - AHEAD: Tuesday, Dec 15: Mosinee School Board, Regular School Board Meeting
 - Elections & Open Government: 2 in the past week
   - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
   - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
-- Schools & Learning: 2 ahead
-  - AHEAD: Tuesday, Dec 15: Mosinee School Board, Instructional Programs Committee Meeting
-  - AHEAD: Tuesday, Dec 15: Mosinee School Board, Regular School Board Meeting
 - Parks & Recreation: 1 in the past week
   - PAST WEEK: City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)
 
@@ -192,10 +208,8 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Next week's meetings without a preview
 
-- City of Mosinee: 1 meeting with no agenda read yet
 - DC Everest School Board: 1 meeting with no agenda read yet
 - Marathon County: 2 meetings with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet
 - Village of Rothschild: 1 meeting with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet
-- Wausau School Board: 1 meeting with no agenda read yet

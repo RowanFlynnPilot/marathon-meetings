@@ -1,6 +1,69 @@
 {
   "entries": [
     {
+      "id": "a_66d060e64238d3058f96",
+      "kind": "agenda",
+      "source": "school_board",
+      "board": "Wausau School Board",
+      "meeting": "Regular Meeting",
+      "date": "2026-12-14",
+      "time": "5:00 PM",
+      "issues": [
+        "budgets_spending",
+        "staffing_pay",
+        "schools_learning"
+      ],
+      "text": "The school board is scheduled to approve an audit report for the 2025-2026 school year and vote on a new contract to manage substitute teacher hiring. The board will also review and vote on dozens of district policies.",
+      "items": [
+        {
+          "item": "Approve 2025-2026 Audit Report",
+          "action": "vote"
+        },
+        {
+          "item": "Vote on substitute teacher contract with EduStaff",
+          "action": "vote"
+        },
+        {
+          "item": "Review and vote on 44 district policies",
+          "action": "vote"
+        },
+        {
+          "item": "Approve 4K Program Agreement for 2027-2028",
+          "action": "vote"
+        },
+        {
+          "item": "Referendum Budget Summary Updates",
+          "action": "report"
+        },
+        {
+          "item": "Staff Turnover Report",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222",
+      "first_seen": "2026-12-11T22:10:45+00:00"
+    },
+    {
+      "id": "r_H2L9MztpQeQ",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "City Infrastructure and Facilities Meeting",
+      "date": "2026-12-10",
+      "time": "",
+      "issues": [
+        "roads_transportation",
+        "zoning_land_use",
+        "public_safety"
+      ],
+      "text": "The Wausau City Infrastructure and Facilities Committee met on Thursday, December 10, 2026 and took action on three items. The committee voted to vacate a portion of right-of-way near 15th and Fulton Street. It also approved a State Municipal Agreement for road reconstruction on South 17th Avenue and approved an amendment to an easement agreement with the Wausau Cemetery Association.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/H2L9MztpQeQ/",
+      "first_seen": "2026-12-11T22:10:45+00:00"
+    },
+    {
       "id": "a_bde0eea9448c0311b6b8",
       "kind": "agenda",
       "source": "wausau",
@@ -2939,6 +3002,7 @@
     "a_475a2e1dc00cf556c98b": "2026-11-24T15:02:39+00:00",
     "a_5cef5fc6072fa237b04f": "2026-11-24T15:02:39+00:00",
     "a_662de08195fcb475353f": "2026-11-24T01:39:19+00:00",
+    "a_66d060e64238d3058f96": "2026-12-11T22:10:45+00:00",
     "a_691af92809fe1c89d5c3": "2026-12-04T14:13:10+00:00",
     "a_6de66db983eb14bf5ba3": "2026-11-25T14:35:42+00:00",
     "a_71d8c2e923b3642681bb": "2026-11-26T14:05:40+00:00",
@@ -2974,6 +3038,7 @@
     "r_EwyT8MJXctI": "2026-11-24T01:39:19+00:00",
     "r_EyftyU37JDQ": "2026-11-24T01:39:19+00:00",
     "r_FbHVlv1qUyI": "2026-11-24T01:39:19+00:00",
+    "r_H2L9MztpQeQ": "2026-12-11T22:10:45+00:00",
     "r_IF_YvRGk-64": "2026-11-24T01:39:19+00:00",
     "r_JMnn_Xfhsm0": "2026-11-24T01:39:19+00:00",
     "r_Jh604oscGRM": "2026-11-24T01:39:19+00:00",
