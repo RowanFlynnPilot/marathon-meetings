@@ -4159,6 +4159,39 @@
       "video_url": null,
       "processed_at": "2026-12-12T19:04:33.001633+00:00",
       "summary_file": "summaries/weston-mountain-bay-metropolitan-police-oversight-board-2026-12-10-ac-2820261210.md"
+    },
+    "ac_2820261102": {
+      "title": "Mountain Bay Metropolitan Police Oversight Board - 2026-11-02",
+      "source": "weston",
+      "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11022026-1986",
+      "upload_date": "20261102",
+      "meeting_date": "20261102",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T19:32:30.671137+00:00",
+      "summary_file": "summaries/weston-mountain-bay-metropolitan-police-oversight-board-2026-11-02-ac-2820261102.md"
+    },
+    "ac_720261110": {
+      "title": "S.A.F.E.R. Board of Directors - 2026-11-10",
+      "source": "weston",
+      "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11102026-1989",
+      "upload_date": "20261110",
+      "meeting_date": "20261110",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T19:32:45.605063+00:00",
+      "summary_file": "summaries/weston-safer-board-of-directors-2026-11-10-ac-720261110.md"
+    },
+    "ac_2820261123": {
+      "title": "Mountain Bay Metropolitan Police Oversight Board - 2026-11-23",
+      "source": "weston",
+      "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11232026-1994",
+      "upload_date": "20261123",
+      "meeting_date": "20261123",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T19:33:32.744075+00:00",
+      "summary_file": "summaries/weston-mountain-bay-metropolitan-police-oversight-board-2026-11-23-ac-2820261123.md"
     }
   }
 }

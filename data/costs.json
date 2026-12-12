@@ -10158,5 +10158,35 @@
     "input_tokens": 5804,
     "output_tokens": 1328,
     "usd": 0.012444
+  },
+  {
+    "ts": "2026-12-12T19:32:30.659386+00:00",
+    "meeting_id": "ac_2820261102",
+    "jurisdiction": "weston",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 5521,
+    "output_tokens": 931,
+    "usd": 0.010176
+  },
+  {
+    "ts": "2026-12-12T19:32:45.596008+00:00",
+    "meeting_id": "ac_720261110",
+    "jurisdiction": "weston",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 5112,
+    "output_tokens": 1222,
+    "usd": 0.011222
+  },
+  {
+    "ts": "2026-12-12T19:33:32.735776+00:00",
+    "meeting_id": "ac_2820261123",
+    "jurisdiction": "weston",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 6078,
+    "output_tokens": 1146,
+    "usd": 0.011808
   }
 ]
