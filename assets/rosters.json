@@ -125,5 +125,27 @@
       "Dan Brandenburg (Trustee)",
       "Jamie Heindl (Village Clerk)"
     ]
+  },
+  "rib_mountain": {
+    "body": "Village of Rib Mountain",
+    "officials": [
+      "Allen Opall (Village President)",
+      "Fred Schaefer (Trustee)",
+      "Gerry Klein (Trustee)",
+      "Cory Sillars (Trustee)",
+      "Barb Newton (Trustee)"
+    ]
+  },
+  "stettin": {
+    "body": "Town of Stettin",
+    "officials": [
+      "Tim Buttke (Town Chairman)",
+      "Dave Thunder (Supervisor)",
+      "Dale Skrzypchak (Supervisor)",
+      "Marlo Turner (Clerk)",
+      "Faye Zernicke (Treasurer)",
+      "Bob Voigt (Plan Commission Chairman)",
+      "Pat Kage (Zoning Board of Appeals Chairman)"
+    ]
   }
 }

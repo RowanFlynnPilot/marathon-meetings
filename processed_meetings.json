@@ -3373,7 +3373,7 @@
       "video_url": null,
       "processed_at": "2026-11-18T17:16:51.942601+00:00",
       "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cw6dquf-9vk.md",
-      "portal_votes_checked": "2026-12-11"
+      "portal_votes_checked": "2026-12-12"
     },
     "kPvpA6dRbYM": {
       "title": "Wausau Transit Commission Meeting",
@@ -3385,7 +3385,7 @@
       "video_url": null,
       "processed_at": "2026-11-21T01:40:08.157220+00:00",
       "summary_file": "summaries/wausau-wausau-transit-commission-meeting-kpvpa6drbym.md",
-      "portal_votes_checked": "2026-12-11"
+      "portal_votes_checked": "2026-12-12"
     },
     "dg_494": {
       "title": "Regular School Board Meeting - 2026-11-17",
@@ -3628,7 +3628,7 @@
       "video_url": null,
       "processed_at": "2026-11-25T14:32:20.456288+00:00",
       "summary_file": "summaries/wausau-wausau-city-council-meeting-pt2-wvgz3j7gbog.md",
-      "portal_votes_checked": "2026-12-11"
+      "portal_votes_checked": "2026-12-12"
     },
     "920E2RFqjPA": {
       "title": "Wausau City Council Finance Committee Meeting",
@@ -3754,7 +3754,7 @@
       "video_url": null,
       "processed_at": "2026-12-04T14:07:08.416492+00:00",
       "summary_file": "summaries/wausau-wausau-economic-development-meeting-dqoyjdfhwai.md",
-      "portal_votes_checked": "2026-12-11"
+      "portal_votes_checked": "2026-12-12"
     },
     "eTAz1r0DbJI": {
       "title": "Wausau Youth Workshop Meeting",
@@ -3931,13 +3931,146 @@
     "H2L9MztpQeQ": {
       "title": "Wausau City Infrastructure and Facilities Meeting",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/2446/files",
       "upload_date": "20261210",
       "meeting_date": "20261210",
       "duration": 3305,
       "video_url": null,
       "processed_at": "2026-12-11T22:05:10.784306+00:00",
-      "summary_file": "summaries/wausau-wausau-city-infrastructure-and-facilities-meeting-h2l9mztpqeq.md"
+      "summary_file": "summaries/wausau-wausau-city-infrastructure-and-facilities-meeting-h2l9mztpqeq.md",
+      "portal_votes_checked": "2026-12-12"
+    },
+    "rv_936971": {
+      "title": "Plan Commission Regular Meeting - 2026-12-09",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Plan%20Commission/2026/Agendas/00%20Mtg_PC_261209_Agenda.pdf#rz971",
+      "upload_date": "20261209",
+      "meeting_date": "20261209",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:45:12.145193+00:00",
+      "summary_file": "summaries/rib-mountain-plan-commission-regular-meeting-2026-12-09-rv-936971.md"
+    },
+    "rv_936970": {
+      "title": "Village Board Regular Meeting - 2026-12-01",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261201%20VB%20Agenda.pdf#rz970",
+      "upload_date": "20261201",
+      "meeting_date": "20261201",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:45:23.998844+00:00",
+      "summary_file": "summaries/rib-mountain-village-board-regular-meeting-2026-12-01-rv-936970.md"
+    },
+    "rv_936969": {
+      "title": "Tourism Commission Regular Meeting - 2026-12-01",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Tourism%20Commission/2026/Agenda/01%20261201%20Tourism%20Agenda.pdf#rz969",
+      "upload_date": "20261201",
+      "meeting_date": "20261201",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:45:32.518320+00:00",
+      "summary_file": "summaries/rib-mountain-tourism-commission-regular-meeting-2026-12-01-rv-936969.md"
+    },
+    "rv_936968": {
+      "title": "Pedestrian & Bicycle Safety Subcommittee Regular Meeting - 2026-11-19",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Pedestrian%20&%20Bicycle%20Safety%20Subcommittee/2026/Agendas/261119%20Bike%20&%20Ped%20Agenda.pdf#rz968",
+      "upload_date": "20261119",
+      "meeting_date": "20261119",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:45:39.924144+00:00",
+      "summary_file": "summaries/rib-mountain-pedestrian-bicycle-safety-subcommittee-regular-meeting-2026-11-19-rv-936968.md"
+    },
+    "rv_936967": {
+      "title": "Village Board Regular Meeting - 2026-11-17",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261117%20VB%20Agenda.pdf#rz967",
+      "upload_date": "20261117",
+      "meeting_date": "20261117",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:46:53.869322+00:00",
+      "summary_file": "summaries/rib-mountain-village-board-regular-meeting-2026-11-17-rv-936967.md"
+    },
+    "rv_936966": {
+      "title": "Village Board Special Budget Hearing - 2026-11-17",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261117%20%20VB%20Agenda%20Budget%20Hearing.pdf#rz966",
+      "upload_date": "20261117",
+      "meeting_date": "20261117",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:47:13.546351+00:00",
+      "summary_file": "summaries/rib-mountain-village-board-special-budget-hearing-2026-11-17-rv-936966.md"
+    },
+    "rv_936965": {
+      "title": "Public Safety Committee Regular Meeting - 2026-11-17",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Public%20Safety%20Committee/2026/Agendas/01%20111726%20PS%20Agenda.pdf#rz965",
+      "upload_date": "20261117",
+      "meeting_date": "20261117",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:47:25.400865+00:00",
+      "summary_file": "summaries/rib-mountain-public-safety-committee-regular-meeting-2026-11-17-rv-936965.md"
+    },
+    "rv_936964": {
+      "title": "Plan Commission Regular Meeting - 2026-11-11",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Plan%20Commission/2026/Agendas/00%20Mtg_PC_261111_Agenda.pdf#rz964",
+      "upload_date": "20261111",
+      "meeting_date": "20261111",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:48:09.537757+00:00",
+      "summary_file": "summaries/rib-mountain-plan-commission-regular-meeting-2026-11-11-rv-936964.md"
+    },
+    "rv_936963": {
+      "title": "Park Commission Regular Meeting - 2026-11-09",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Park%20Commission/2026/Agendas/261109%20Park%20Agenda.pdf#rz963",
+      "upload_date": "20261109",
+      "meeting_date": "20261109",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:48:17.751519+00:00",
+      "summary_file": "summaries/rib-mountain-park-commission-regular-meeting-2026-11-09-rv-936963.md"
+    },
+    "rv_936962": {
+      "title": "Village Board Re-scheduled Regular Meeting - 2026-11-05",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261105%20VB%20Agenda.pdf#rz962",
+      "upload_date": "20261105",
+      "meeting_date": "20261105",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:49:17.715561+00:00",
+      "summary_file": "summaries/rib-mountain-village-board-re-scheduled-regular-meeting-2026-11-05-rv-936962.md"
+    },
+    "hg_2170685116363180157154244463327501371": {
+      "title": "Town Board: Special Town Meeting - 2026-12-03",
+      "source": "stettin",
+      "doc_url": "https://app.heygov.com/townofstettin.org/meetings/me_01m87gm0vn14bwtnspy64ghq1v",
+      "upload_date": "20261203",
+      "meeting_date": "20261203",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:49:20.286235+00:00",
+      "summary_file": "summaries/stettin-town-board-special-town-meeting-2026-12-03-hg-2170685116363180157154244463327501371.md"
+    },
+    "hg_2171245014629128062469678808205205047": {
+      "title": "Plan Commission: Planning Commission - 2026-12-01",
+      "source": "stettin",
+      "doc_url": "https://app.heygov.com/townofstettin.org/meetings/me_01m8na9v2km4shbwrb0ecd37hq",
+      "upload_date": "20261201",
+      "meeting_date": "20261201",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T00:49:26.216114+00:00",
+      "summary_file": "summaries/stettin-plan-commission-planning-commission-2026-12-01-hg-2171245014629128062469678808205205047.md"
     }
   }
 }

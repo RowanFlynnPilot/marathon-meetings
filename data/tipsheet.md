@@ -1,9 +1,16 @@
-# Reporter tip sheet: week of Friday, Dec 11
+# Reporter tip sheet: week of Saturday, Dec 12
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
 ## Decisions coming up
 
+- [Monday, Dec 14: Town of Stettin, Town Board Meeting (residents can speak; closed session)](https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w)
+  - VOTE: Planning commission member reappointments for 2027-2028. The board will discuss and vote on reappointing Robert Voigt, Ed Schmidt, Kris Schumacher, Perry Nikolai, Bruce Jaecks, Roger Lang and Bill Buttke to the planning commission for the two-year term beginning January 1, 2027.
+  - VOTE: Dog license fee changes. The board will discuss and vote on Resolution No. 1-2027, which sets dog license fees for town residents.
+  - VOTE: Attorney rate increase. The board will discuss and vote on a proposed rate increase for the town attorney's services.
+  - VOTE: Employee review. The board will hold a closed session to review an employee, then reconvene in open session to discuss and vote on personnel matters.
+- [Monday, Dec 14: Village of Rothschild, Water Utility Commission](https://www.rothschildwi.com/12-14-2026%20Water%20Utility%20Agenda.pdf#rz1011)
+  - VOTE: Resolution 2026-09: Direct charging for public fire protection. The commission will vote on whether the Rothschild Waterworks should bill residents directly for public fire protection costs.
 - [Monday, Dec 14, 10:00 AM: Village of Maine, Municipal Projects & Public Property](https://villageofmaine.org/?post_type=twd_repository&p=1947)
   - VOTE: Project Priority List. The committee will discuss and vote on which municipal projects should be prioritized for the village.
   - VOTE: Village Hall Roof. The committee will discuss and vote on whether to approve a roof project for Village Hall.
@@ -31,6 +38,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Concord Ave Change Order #1. The committee will vote on a change order for the Concord Avenue reconstruction project.
   - VOTE: Pusher Axle Quote for Triaxle Truck. The committee will consider a quote to purchase and install a pusher axle (equipment) for a village dump truck.
   - VOTE: Surplus Auction Items. The committee will discuss and vote on which village equipment or items to sell at a public auction.
+- [Monday, Dec 14, 6:30 PM: Village of Rothschild, Village Board (residents can speak; closed session)](https://www.rothschildwi.com/12-14-2026%20Village%20Board%20Agenda.pdf#rz1010)
+  - VOTE: 2027 Fee Schedule. The board will discuss and vote on fees residents and businesses pay to the village for 2027.
+  - VOTE: Salary Resolution 2026-10. The board will discuss and vote on employee salary changes.
+  - VOTE: Intergovernmental Agreement with Villages of Kronenwetter and Rothschild. The board will discuss and vote on an agreement between the two villages.
+  - VOTE: Intergovernmental Agreement with Villages of Weston and Rothschild and City of Schofield. The board will discuss and vote on an agreement between the three municipalities.
 - [Monday, Dec 14, 7:30 PM: City of Mosinee, Common Council - Regular Meeting (residents can speak; closed session)](https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3520)
   - VOTE: 2027 Utility Budget. The Public Works Committee is asking the council to discuss and vote on the city's utility budget for next year.
   - VOTE: 2027 Salary Compensation for city employees. The Personnel and Finance Committee is asking the council to discuss and vote on pay for non-represented full-time and part-time city staff.
@@ -49,13 +61,19 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - [Tuesday, Dec 15, 5:30 PM: Mosinee School Board, Personnel Committee Meeting](https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=498)
   - VOTE: Spring coaches for 2027. The committee will discuss and vote on hiring coaches for spring sports programs.
 - [Tuesday, Dec 15, 6:00 PM: Mosinee School Board, Regular School Board Meeting (residents can speak; closed session)](https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=499)
-  - VOTE: Second Reading of Policy 2240.01 - Classroom Displays. The board is scheduled to vote on adopting a new policy governing what can be displayed in classrooms.
-  - VOTE: Policy 5517.01 - Bullying. The board is scheduled to vote on a bullying policy.
-  - VOTE: Change in Funding for Girls Hockey Cooperative. The board is scheduled to vote on how the district funds its girls hockey program.
-  - VOTE: Lease Agreement with Turf Tank for Robotic Line Painter. The board is scheduled to vote on leasing a robotic machine to paint field lines.
+  - VOTE: Second reading of Policy 2240.01 on classroom displays. The board is scheduled to vote on a revised policy governing what can be displayed in school classrooms.
+  - VOTE: Policy 5517.01 on bullying. The board is scheduled to discuss and vote on the district's bullying policy.
+  - VOTE: Change in funding for girls hockey cooperative. The board is scheduled to discuss and vote on how the district will fund its girls hockey program going forward.
+  - VOTE: Lease agreement with Turf Tank for robotic line painter. The board is scheduled to discuss and vote on leasing equipment to paint athletic field lines.
+- [Tuesday, Dec 15, 6:00 PM: Village of Rib Mountain, Village Board Regular Meeting (residents can speak)](https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/261215%20VB%20Agenda.pdf#rz973)
+  - VOTE: Floodplain zoning ordinance amendment implementing state law. The board will vote on Ordinance #26-11, which repeals the Floodplain Overlay District chapter and modifies floodplain zoning rules to comply with 2019 state law. It also adopts two map revisions and a dam failure analysis approved by the Wisconsin DNR.
+  - VOTE: One-time spending for Liberty Park project. The board will discuss and vote on how to use one-time expense money for the Liberty Park project.
+  - VOTE: Emergency Management Plan. The board will discuss and vote on the village's Emergency Management Plan.
 
 ## Contested votes, past week
 
+- [City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/H2L9MztpQeQ/)
+  - FAILED 5-0: November 12, 2026 Regular Infrastructure & Facilities Committee Minutes [approve [AGENDA_ITEM_NAME]] (yes: Bruce Trueblood, Matt Hoenecke, Michael  Martens, Andrew Wiskowski, Kristin Slonski)
 - [City of Wausau, City Council Meeting (December 8, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/OnATUaljZjw/)
   - SPLIT 9-1: Consent agenda. [Approve] (no: Matt Hoenecke)
   - SPLIT 5-5: Reconsideration of the Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Postpone to January meeting] (no: Andrew Wiskowski, Kristin Slonski, Matt Hoenecke, Sarah Watson, Vicki Tierney)
@@ -124,19 +142,20 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
   - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
-- Zoning & Land Use: 3 ahead, 5 in the past week
+- Zoning & Land Use: 4 ahead, 6 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
   - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
   - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
+  - AHEAD: Tuesday, Dec 15: Village of Rib Mountain, Village Board Regular Meeting
   - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
-  - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
-- Government Staffing & Pay: 4 ahead, 1 in the past week
+  - PAST WEEK: Village of Rib Mountain, Plan Commission Regular Meeting (December 9, 2026)
+- Government Staffing & Pay: 6 ahead, 1 in the past week
+  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
   - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
   - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
-  - AHEAD: Monday, Dec 14: City of Mosinee, Common Council - Regular Meeting
-  - AHEAD: Tuesday, Dec 15: Mosinee School Board, Personnel Committee Meeting
+  - AHEAD: Monday, Dec 14: Village of Rothschild, Village Board
   - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
 - Roads & Transportation: 4 ahead, 1 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
@@ -144,6 +163,17 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
   - AHEAD: Tuesday, Dec 15: City of Wausau, Board of Public Works Meeting
   - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
+- Water & Utilities: 3 ahead, 2 in the past week
+  - AHEAD: Monday, Dec 14: Village of Rothschild, Water Utility Commission
+  - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
+  - AHEAD: Monday, Dec 14: City of Mosinee, Common Council - Regular Meeting
+  - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
+  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
+- Growth & Development: 3 ahead, 1 in the past week
+  - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
+  - AHEAD: Tuesday, Dec 15: City of Wausau, Community Development Authority Board Meeting
+  - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
+  - PAST WEEK: Village of Rib Mountain, Plan Commission Regular Meeting (December 9, 2026)
 - Public Building Projects: 2 ahead, 2 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Finance & Building Committee Meeting
@@ -154,24 +184,22 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
   - PAST WEEK: Marathon County, Public Safety Committee Meeting (December 8, 2026)
   - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
-- Water & Utilities: 2 ahead, 2 in the past week
-  - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
-  - AHEAD: Monday, Dec 14: City of Mosinee, Common Council - Regular Meeting
-  - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
-  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
-- Growth & Development: 3 ahead
-  - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
-  - AHEAD: Tuesday, Dec 15: City of Wausau, Community Development Authority Board Meeting
-  - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
+- Elections & Open Government: 1 ahead, 2 in the past week
+  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
+  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
+  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
+- Parks & Recreation: 2 ahead, 1 in the past week
+  - AHEAD: Monday, Dec 14: Village of Rib Mountain, Park Commission Regular Meeting
+  - AHEAD: Tuesday, Dec 15: Village of Rib Mountain, Village Board Regular Meeting
+  - PAST WEEK: City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)
 - Schools & Learning: 3 ahead
   - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Instructional Programs Committee Meeting
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Regular School Board Meeting
-- Elections & Open Government: 2 in the past week
-  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
-  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
-- Parks & Recreation: 1 in the past week
-  - PAST WEEK: City of Wausau, City Council Parks & Recreation Committee Meeting (December 7, 2026)
+- Taxes & Fees: 3 ahead
+  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
+  - AHEAD: Monday, Dec 14: Village of Rothschild, Water Utility Commission
+  - AHEAD: Monday, Dec 14: Village of Rothschild, Village Board
 
 ## Crowded public comment, past week
 
@@ -187,6 +215,12 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Liquor Licensing: 2 meetings (City of Wausau, Village of Weston)
   - Village of Weston, Community Life & Public Safety (December 7, 2026)
   - City of Wausau, City Council Public Health & Safety Committee Meeting (November 16, 2026)
+- Stormwater Management: 2 meetings (Village of Kronenwetter, Village of Rib Mountain)
+  - Village of Rib Mountain, Village Board Regular Meeting (December 1, 2026)
+  - Village of Kronenwetter, Plan Commission Meeting (November 16, 2026)
+- Traffic Safety: 2 meetings (Village of Kronenwetter, Village of Rib Mountain)
+  - Village of Rib Mountain, Village Board Regular Meeting (December 1, 2026)
+  - Village of Kronenwetter, Plan Commission Meeting (November 16, 2026)
 - Demolition: 2 meetings (City of Wausau)
   - City of Wausau, Board of Public Works (December 1, 2026)
   - City of Wausau, Board of Public Works Meeting (November 17, 2026)
@@ -203,13 +237,12 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 32 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
-- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 31 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
+- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 33 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
+- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 32 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
 
 ## Next week's meetings without a preview
 
 - DC Everest School Board: 1 meeting with no agenda read yet
 - Marathon County: 2 meetings with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet
-- Village of Rothschild: 1 meeting with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet

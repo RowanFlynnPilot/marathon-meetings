@@ -125,6 +125,13 @@
       "name": "Public Safety Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
+    },
+    {
+      "date": "2027-02-10",
+      "time": "3:00 PM",
+      "name": "Human Resources, Finance, and Property Committee",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
     }
   ],
   "wausau": [
@@ -422,6 +429,27 @@
       "time": "5:00 PM",
       "name": "Bicycle & Pedestrian Advisory Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/2130/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "10:30 AM",
+      "name": "Board of Public Works Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/3662/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "5:15 PM",
+      "name": "Finance Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2435/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "6:30 PM",
+      "name": "Common Council Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/1986/overview",
       "source": "wausau"
     }
   ],
@@ -883,7 +911,7 @@
       "source": "mosinee_schools",
       "preview": {
         "closedSession": true,
-        "generated": "2026-12-10T22:02:27+00:00",
+        "generated": "2026-12-12T00:49:56+00:00",
         "hearings": [],
         "issues": [
           "schools_learning",
@@ -892,36 +920,36 @@
         "items": [
           {
             "action": "vote",
-            "item": "Second Reading of Policy 2240.01 - Classroom Displays",
-            "why": "The board is scheduled to vote on adopting a new policy governing what can be displayed in classrooms."
+            "item": "Second reading of Policy 2240.01 on classroom displays",
+            "why": "The board is scheduled to vote on a revised policy governing what can be displayed in school classrooms."
           },
           {
             "action": "vote",
-            "item": "Policy 5517.01 - Bullying",
-            "why": "The board is scheduled to vote on a bullying policy."
+            "item": "Policy 5517.01 on bullying",
+            "why": "The board is scheduled to discuss and vote on the district's bullying policy."
           },
           {
             "action": "vote",
-            "item": "Change in Funding for Girls Hockey Cooperative",
-            "why": "The board is scheduled to vote on how the district funds its girls hockey program."
+            "item": "Change in funding for girls hockey cooperative",
+            "why": "The board is scheduled to discuss and vote on how the district will fund its girls hockey program going forward."
           },
           {
             "action": "vote",
-            "item": "Lease Agreement with Turf Tank for Robotic Line Painter",
-            "why": "The board is scheduled to vote on leasing a robotic machine to paint field lines."
+            "item": "Lease agreement with Turf Tank for robotic line painter",
+            "why": "The board is scheduled to discuss and vote on leasing equipment to paint athletic field lines."
           },
           {
             "action": "report",
-            "item": "Audit Report and Management Letter",
-            "why": "District finance staff will present the results of an external audit of district finances."
+            "item": "2026 financial audit report and management letter",
+            "why": "District staff will present the results of the annual audit of school finances for the year ending 2026."
           },
           {
-            "action": "discussion",
-            "item": "Evaluations of School Violence Drills",
-            "why": "The board will discuss how well the district's emergency drills are working."
+            "action": "report",
+            "item": "High school and summer school presentations",
+            "why": "District staff will present information about high school and summer school programs."
           }
         ],
-        "overview": "The Mosinee School Board is scheduled to make decisions on several policies and programs, including bullying rules, girls hockey funding, and a robotic field painter lease.",
+        "overview": "The Mosinee School Board is scheduled to consider several policy changes and funding decisions, including a new bullying policy and a funding shift for girls hockey.",
         "publicComment": true
       }
     },
@@ -998,10 +1026,83 @@
   "rothschild": [
     {
       "date": "2026-12-14",
+      "time": "",
+      "name": "Water Utility Commission",
+      "url": "https://www.rothschildwi.com/12-14-2026%20Water%20Utility%20Agenda.pdf#rz1011",
+      "source": "rothschild",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-12T00:49:56+00:00",
+        "hearings": [],
+        "issues": [
+          "water_utilities",
+          "taxes_fees"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Resolution 2026-09: Direct charging for public fire protection",
+            "why": "The commission will vote on whether the Rothschild Waterworks should bill residents directly for public fire protection costs."
+          },
+          {
+            "action": "discussion",
+            "item": "Lead exceedance water quality contract",
+            "why": "The commission will discuss and possibly vote on a contract related to lead exceeding safe levels in the water system."
+          }
+        ],
+        "overview": "The Water Utility Commission is scheduled to vote on how to charge residents for public fire protection and address a water quality issue involving lead.",
+        "publicComment": false
+      }
+    },
+    {
+      "date": "2026-12-14",
       "time": "6:30 PM",
       "name": "Village Board",
-      "url": "https://www.rothschildwi.com/government/village_agendas_recordings___minute_meetings/index.php",
-      "source": "rothschild"
+      "url": "https://www.rothschildwi.com/12-14-2026%20Village%20Board%20Agenda.pdf#rz1010",
+      "source": "rothschild",
+      "preview": {
+        "closedSession": true,
+        "generated": "2026-12-12T00:49:56+00:00",
+        "hearings": [],
+        "issues": [
+          "taxes_fees",
+          "staffing_pay"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "2027 Fee Schedule",
+            "why": "The board will discuss and vote on fees residents and businesses pay to the village for 2027."
+          },
+          {
+            "action": "vote",
+            "item": "Salary Resolution 2026-10",
+            "why": "The board will discuss and vote on employee salary changes."
+          },
+          {
+            "action": "vote",
+            "item": "Intergovernmental Agreement with Villages of Kronenwetter and Rothschild",
+            "why": "The board will discuss and vote on an agreement between the two villages."
+          },
+          {
+            "action": "vote",
+            "item": "Intergovernmental Agreement with Villages of Weston and Rothschild and City of Schofield",
+            "why": "The board will discuss and vote on an agreement between the three municipalities."
+          },
+          {
+            "action": "discussion",
+            "item": "Cedar Creek Recreation Area and Aquatics Newsletter Draft",
+            "why": "The board will discuss and approve the draft newsletter for the recreation area."
+          },
+          {
+            "action": "discussion",
+            "item": "Property purchase and sale along Weston Avenue",
+            "why": "The board will discuss possible property purchases and sales in a private session."
+          }
+        ],
+        "overview": "The Rothschild Village Board is scheduled to decide on the 2027 fee schedule and salary changes for village employees. The board will also discuss property purchases and sales along Weston Avenue in a closed session.",
+        "publicComment": true
+      }
     },
     {
       "date": "2026-12-28",
@@ -1112,6 +1213,181 @@
         "overview": "The Village of Maine board will vote on three zoning rule changes, approve fire protection agreements with neighboring towns, and decide on a conditional use permit for a grain mill operation.",
         "publicComment": true
       }
+    }
+  ],
+  "rib_mountain": [
+    {
+      "date": "2026-12-14",
+      "time": "5:00 PM",
+      "name": "Park Commission Regular Meeting",
+      "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Park%20Commission/2026/Agendas/261214%20Park%20Agenda.pdf#rz972",
+      "source": "rib_mountain",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-12T00:49:56+00:00",
+        "hearings": [],
+        "issues": [
+          "parks_recreation"
+        ],
+        "items": [
+          {
+            "action": "discussion",
+            "item": "Rookery Park use request from Wausau Noon Optimists",
+            "why": "The commission will discuss and recommend on a request from the Wausau Noon Optimists to use Rookery Park."
+          },
+          {
+            "action": "discussion",
+            "item": "Future of tennis courts at Rib Mountain and South Mountain Elementary",
+            "why": "The commission will discuss what to do with the tennis courts at these two school locations."
+          },
+          {
+            "action": "report",
+            "item": "Street and Park Director report",
+            "why": "The director will give an update on park and street matters."
+          }
+        ],
+        "overview": "The Village of Rib Mountain Park Commission will discuss a request to use Rookery Park and decide the future of tennis courts at two elementary schools.",
+        "publicComment": true
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "time": "6:00 PM",
+      "name": "Village Board Regular Meeting",
+      "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/261215%20VB%20Agenda.pdf#rz973",
+      "source": "rib_mountain",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-12T00:49:56+00:00",
+        "hearings": [],
+        "issues": [
+          "zoning_land_use",
+          "parks_recreation"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Floodplain zoning ordinance amendment implementing state law",
+            "why": "The board will vote on Ordinance #26-11, which repeals the Floodplain Overlay District chapter and modifies floodplain zoning rules to comply with 2019 state law. It also adopts two map revisions and a dam failure analysis approved by the Wisconsin DNR."
+          },
+          {
+            "action": "vote",
+            "item": "One-time spending for Liberty Park project",
+            "why": "The board will discuss and vote on how to use one-time expense money for the Liberty Park project."
+          },
+          {
+            "action": "vote",
+            "item": "Emergency Management Plan",
+            "why": "The board will discuss and vote on the village's Emergency Management Plan."
+          }
+        ],
+        "overview": "The Village Board is scheduled to vote on changes to floodplain zoning rules that implement state law and a dam failure analysis. The board will also decide how to spend one-time money for the Liberty Park project.",
+        "publicComment": true
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "time": "6:00 PM",
+      "name": "Village Board Regular Meeting",
+      "url": "https://www.ribmountainwi.gov/government/meetings/town_board.php",
+      "source": "rib_mountain"
+    },
+    {
+      "date": "2027-01-11",
+      "time": "5:00 PM",
+      "name": "Park Commission Regular Meeting",
+      "url": "https://www.ribmountainwi.gov/government/meetings/park_commission.php",
+      "source": "rib_mountain"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "5:00 PM",
+      "name": "Plan Commission Regular Meeting",
+      "url": "https://www.ribmountainwi.gov/government/meetings/plan_commission.php",
+      "source": "rib_mountain"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "6:00 PM",
+      "name": "Village Board Regular Meeting",
+      "url": "https://www.ribmountainwi.gov/government/meetings/town_board.php",
+      "source": "rib_mountain"
+    }
+  ],
+  "stettin": [
+    {
+      "date": "2026-12-14",
+      "time": "",
+      "name": "Town Board Meeting",
+      "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w",
+      "source": "stettin",
+      "preview": {
+        "closedSession": true,
+        "generated": "2026-12-12T00:49:56+00:00",
+        "hearings": [],
+        "issues": [
+          "government_elections",
+          "taxes_fees",
+          "staffing_pay"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Planning commission member reappointments for 2027-2028",
+            "why": "The board will discuss and vote on reappointing Robert Voigt, Ed Schmidt, Kris Schumacher, Perry Nikolai, Bruce Jaecks, Roger Lang and Bill Buttke to the planning commission for the two-year term beginning January 1, 2027."
+          },
+          {
+            "action": "vote",
+            "item": "Dog license fee changes",
+            "why": "The board will discuss and vote on Resolution No. 1-2027, which sets dog license fees for town residents."
+          },
+          {
+            "action": "vote",
+            "item": "Attorney rate increase",
+            "why": "The board will discuss and vote on a proposed rate increase for the town attorney's services."
+          },
+          {
+            "action": "discussion",
+            "item": "DNR PFAS community sampling grant program",
+            "why": "The board will discuss and vote on the Marathon County DNR PFAS Community Sampling Grant Program, which addresses drinking water contamination."
+          },
+          {
+            "action": "vote",
+            "item": "Employee review",
+            "why": "The board will hold a closed session to review an employee, then reconvene in open session to discuss and vote on personnel matters."
+          }
+        ],
+        "overview": "The Town of Stettin board is scheduled to vote on dog license fees and consider reappointing planning commission members. The board will also discuss a rate increase for the town attorney.",
+        "publicComment": true
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "time": "7:00 PM",
+      "name": "Town Board Meeting",
+      "url": "https://townofstettin.org/agendas-minutes",
+      "source": "stettin"
+    },
+    {
+      "date": "2027-01-11",
+      "time": "7:00 PM",
+      "name": "Town Board Meeting",
+      "url": "https://townofstettin.org/agendas-minutes",
+      "source": "stettin"
+    },
+    {
+      "date": "2027-01-25",
+      "time": "7:00 PM",
+      "name": "Town Board Meeting",
+      "url": "https://townofstettin.org/agendas-minutes",
+      "source": "stettin"
+    },
+    {
+      "date": "2027-02-08",
+      "time": "7:00 PM",
+      "name": "Town Board Meeting",
+      "url": "https://townofstettin.org/agendas-minutes",
+      "source": "stettin"
     }
   ]
 }

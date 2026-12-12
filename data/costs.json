@@ -9878,5 +9878,185 @@
     "input_tokens": 13775,
     "output_tokens": 1949,
     "usd": 0.07056
+  },
+  {
+    "ts": "2026-12-12T00:45:12.139327+00:00",
+    "meeting_id": "rv_936971",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2308,
+    "output_tokens": 1482,
+    "usd": 0.009718
+  },
+  {
+    "ts": "2026-12-12T00:45:23.993032+00:00",
+    "meeting_id": "rv_936970",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2138,
+    "output_tokens": 1448,
+    "usd": 0.009378
+  },
+  {
+    "ts": "2026-12-12T00:45:32.511675+00:00",
+    "meeting_id": "rv_936969",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2087,
+    "output_tokens": 1238,
+    "usd": 0.008277
+  },
+  {
+    "ts": "2026-12-12T00:45:39.918294+00:00",
+    "meeting_id": "rv_936968",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2009,
+    "output_tokens": 1007,
+    "usd": 0.007044
+  },
+  {
+    "ts": "2026-12-12T00:46:53.863436+00:00",
+    "meeting_id": "rv_936967",
+    "jurisdiction": "rib_mountain",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 6665,
+    "output_tokens": 4427,
+    "usd": 0.0864
+  },
+  {
+    "ts": "2026-12-12T00:47:13.540321+00:00",
+    "meeting_id": "rv_936966",
+    "jurisdiction": "rib_mountain",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 3427,
+    "output_tokens": 1316,
+    "usd": 0.030021
+  },
+  {
+    "ts": "2026-12-12T00:47:25.395480+00:00",
+    "meeting_id": "rv_936965",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1955,
+    "output_tokens": 1298,
+    "usd": 0.008445
+  },
+  {
+    "ts": "2026-12-12T00:48:09.531701+00:00",
+    "meeting_id": "rv_936964",
+    "jurisdiction": "rib_mountain",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 5274,
+    "output_tokens": 2478,
+    "usd": 0.052992
+  },
+  {
+    "ts": "2026-12-12T00:48:17.746337+00:00",
+    "meeting_id": "rv_936963",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1945,
+    "output_tokens": 962,
+    "usd": 0.006755
+  },
+  {
+    "ts": "2026-12-12T00:49:17.709682+00:00",
+    "meeting_id": "rv_936962",
+    "jurisdiction": "rib_mountain",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 6091,
+    "output_tokens": 3317,
+    "usd": 0.068028
+  },
+  {
+    "ts": "2026-12-12T00:49:20.280541+00:00",
+    "meeting_id": "hg_2170685116363180157154244463327501371",
+    "jurisdiction": "stettin",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1579,
+    "output_tokens": 187,
+    "usd": 0.002514
+  },
+  {
+    "ts": "2026-12-12T00:49:26.210319+00:00",
+    "meeting_id": "hg_2171245014629128062469678808205205047",
+    "jurisdiction": "stettin",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1852,
+    "output_tokens": 815,
+    "usd": 0.005927
+  },
+  {
+    "ts": "2026-12-12T00:50:44.866113+00:00",
+    "meeting_id": "82a8cfd0e44691a4b708",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2594,
+    "output_tokens": 434,
+    "usd": 0.004764
+  },
+  {
+    "ts": "2026-12-12T00:50:47.695795+00:00",
+    "meeting_id": "290039c19b18963dfcce",
+    "jurisdiction": "rothschild",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2089,
+    "output_tokens": 219,
+    "usd": 0.003184
+  },
+  {
+    "ts": "2026-12-12T00:50:51.711227+00:00",
+    "meeting_id": "1765afc32a2b689e2809",
+    "jurisdiction": "rothschild",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2592,
+    "output_tokens": 441,
+    "usd": 0.004797
+  },
+  {
+    "ts": "2026-12-12T00:50:54.700859+00:00",
+    "meeting_id": "73b9f221a0dc16e0765f",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2215,
+    "output_tokens": 267,
+    "usd": 0.00355
+  },
+  {
+    "ts": "2026-12-12T00:50:58.557911+00:00",
+    "meeting_id": "4cf8698235a23e9a673d",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2338,
+    "output_tokens": 318,
+    "usd": 0.003928
+  },
+  {
+    "ts": "2026-12-12T00:51:03.092100+00:00",
+    "meeting_id": "806da0137101b1782a04",
+    "jurisdiction": "stettin",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2170,
+    "output_tokens": 455,
+    "usd": 0.004445
   }
 ]

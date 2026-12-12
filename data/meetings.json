@@ -8,7 +8,7 @@
     "committee": "Infrastructure & Facilities",
     "duration": "55m",
     "url": "https://www.youtube.com/watch?v=H2L9MztpQeQ",
-    "docUrl": null,
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/2446/files",
     "isAgendaOnly": false,
     "badge": "new",
     "overview": "The Wausau City Infrastructure and Facilities Committee met on Thursday, December 10, 2026 and took action on three items. The committee voted to vacate a portion of right-of-way near 15th and Fulton Street. It also approved a State Municipal Agreement for road reconstruction on South 17th Avenue and approved an amendment to an easement agreement with the Wausau Cemetery Association. The committee spent significant time discussing how to dispose of small, vacant city-owned parcels more efficiently, and debated concerns about electric motorcycles being misused by youth downtown.",
@@ -131,6 +131,264 @@
       "roads_transportation",
       "zoning_land_use",
       "public_safety"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "November 12, 2026 Regular Infrastructure & Facilities Committee Minutes",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": false,
+                "initiator": "Kristin Slonski",
+                "seconder": "Andrew Wiskowski",
+                "yes": [
+                  "Bruce Trueblood",
+                  "Matt Hoenecke",
+                  "Michael  Martens",
+                  "Andrew Wiskowski",
+                  "Kristin Slonski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Infrastructures&Facilities_DRAFT_11122026_Minutes",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12753)",
+                "type": "application/pdf",
+                "size": 1301814
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Public hearing",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Public hearing to vacate a portion of Right Of Way near 15 Fulton St",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Proposed_Fulton_ROW_Vac",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10045)",
+                "type": "application/pdf",
+                "size": 884010
+              },
+              {
+                "name": "Fulton RW Vacation Legal Description",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10046)",
+                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": 14854
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Discussion and possible action on vacating a portion of Right Of Way near 15 Fulton St",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": true,
+                "initiator": "Kristin Slonski",
+                "seconder": "Michael  Martens",
+                "yes": [
+                  "Bruce Trueblood",
+                  "Matt Hoenecke",
+                  "Michael  Martens",
+                  "Andrew Wiskowski",
+                  "Kristin Slonski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Fulton RW Vacation Legal Description ",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12847)",
+                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": 14854
+              },
+              {
+                "name": "Proposed_Fulton_ROW_Vac ",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12848)",
+                "type": "application/pdf",
+                "size": 884010
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "State Municipal Agreement Project ID 6999-18-15/85, South 17th Avenue, Pardee Street to Stewart Avenue",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": true,
+                "initiator": " ",
+                "seconder": " ",
+                "yes": [
+                  "Bruce Trueblood",
+                  "Matt Hoenecke",
+                  "Michael  Martens",
+                  "Andrew Wiskowski",
+                  "Kristin Slonski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "SMA S 17th Ave Project ID 699-18-15/85",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12740)",
+                "type": "application/pdf",
+                "size": 213373
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Approving First Amendment and Restatement of Easement and Access Agreement with Wausau Cemetery Association",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": true,
+                "initiator": " ",
+                "seconder": " ",
+                "yes": [
+                  "Bruce Trueblood",
+                  "Matt Hoenecke",
+                  "Michael  Martens",
+                  "Andrew Wiskowski",
+                  "Kristin Slonski"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "wausau cemetery first amendment and restatment of easement and access agreement",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12814)",
+                "type": "application/pdf",
+                "size": 1465331
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "name": "Discussion.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Assist the committee with information on the disposition of vacant city properties, focusing on policy",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "3.12.020___Various_departments_to_be_notified_Recommendations.",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12749)",
+                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": 20708
+              },
+              {
+                "name": "20251007 Property Disposition Policy Update",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12756)",
+                "type": "application/pdf",
+                "size": 293184
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "E-bike issue",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Future agenda items",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [
+          {
+            "motion": "approve [AGENDA_ITEM_NAME]",
+            "passed": true,
+            "initiator": "Michael  Martens",
+            "seconder": "Matt Hoenecke",
+            "yes": [
+              "Bruce Trueblood",
+              "Matt Hoenecke",
+              "Michael  Martens",
+              "Andrew Wiskowski",
+              "Kristin Slonski"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
+        "docs": [],
+        "children": []
+      }
     ]
   },
   {
@@ -414,6 +672,116 @@
         "Jong"
       ]
     }
+  },
+  {
+    "id": "rv_936971",
+    "source": "rib_mountain",
+    "title": "Plan Commission Regular Meeting",
+    "date": "December 9, 2026",
+    "shortDate": "DEC 9",
+    "committee": "Plan Commission",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Plan%20Commission/2026/Agendas/00%20Mtg_PC_261209_Agenda.pdf#rz971",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Plan%20Commission/2026/Agendas/00%20Mtg_PC_261209_Agenda.pdf#rz971",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Rib Mountain Plan Commission was scheduled to meet on December 9, 2026, to consider zoning changes related to floodplain overlay districts, review a new multi-family housing development proposal, and discuss modifications to previously approved development plans. The meeting also included a broader discussion of potential updates to the village's zoning and subdivision rules.",
+    "agenda": [
+      {
+        "time": "5:00 P.M.",
+        "item": "Call to Order – Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on the Minutes of the November 11, 2026, Regular Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Hearing and Discussion and recommendation on Docket #2026-017: A Zoning Ordinance Amendment repealing Chapter 26 Floodplain Overlay District and modifying Floodplain Overlay Zoning Subsection 17.2.04(3) implementing 2019 Act 175, adopting Letter of Map Revision Case #25-05-2073P and Case #26-05-0730P, and Rothschild Dam Failure analysis approved by the Wisconsin DNR on August 13, 1991"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Docket 2026-018: Preapplication on a multi-family development at 225665 Lilac Ave"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Docket #2026-013: Modification of an approved Precise Implementation Plan at 227305, 227280, & 227290 Boulder Ridge Cir"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Docket #2026-014: Modification of an approved Precise Implementation Plan at 226500 Rib Mountain Dr"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Chapter 17 Zoning Ordinance changes, modifications, or amendments"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Chapter 18 Subdivision Ordinance and potential comprehensive update"
+      },
+      {
+        "time": "N/A",
+        "item": "Community Development Department Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Update from Commissioners"
+      },
+      {
+        "time": "N/A",
+        "item": "2027 Plan Commission schedule discussion"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Comment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Docket #2026-017: Zoning Ordinance Amendment for Floodplain Overlay District",
+        "body": "The Plan Commission was scheduled to hold a public hearing and make a recommendation on repealing Chapter 26 of the Floodplain Overlay District. The amendment would modify Floodplain Overlay Zoning rules to implement 2019 Act 175 and adopt federal map revisions. The changes reflect a Rothschild Dam Failure analysis approved by the Wisconsin Department of Natural Resources in 1991."
+      },
+      {
+        "item": "Docket 2026-018: Preapplication on Multi-Family Development at 225665 Lilac Ave",
+        "body": "The Commission was set to discuss a preapplication proposal for a multi-family housing development. This early-stage discussion was expected to allow the developer to present initial plans before formal application."
+      },
+      {
+        "item": "Docket #2026-013: Modification of Precise Implementation Plan at Boulder Ridge Circle",
+        "body": "The Commission was scheduled to discuss and vote on modifications to a previously approved Precise Implementation Plan for three properties on Boulder Ridge Circle. These modifications relate to detailed development rules for the site."
+      },
+      {
+        "item": "Docket #2026-014: Modification of Precise Implementation Plan at Rib Mountain Drive",
+        "body": "The Commission was scheduled to discuss and vote on modifications to a previously approved Precise Implementation Plan at 226500 Rib Mountain Drive. The changes would update development requirements for this property."
+      },
+      {
+        "item": "Chapter 17 Zoning Ordinance Changes and Chapter 18 Subdivision Ordinance Update",
+        "body": "The Commission was set to discuss potential changes to the village's zoning rules and a comprehensive update to subdivision rules. These discussions were expected to address broader land development standards and processes."
+      }
+    ],
+    "publicComment": "Public comment was scheduled both for items related to agenda items at the start and as a general public comment period near the end of the meeting.",
+    "actionItems": [
+      "Expected to vote on a recommendation for Docket #2026-017 regarding floodplain overlay zoning changes.",
+      "Scheduled to discuss and potentially vote on Docket #2026-013 modifications to the Precise Implementation Plan at Boulder Ridge Circle.",
+      "Scheduled to discuss and potentially vote on Docket #2026-014 modifications to the Precise Implementation Plan at Rib Mountain Drive.",
+      "Set to discuss Docket #2026-018 preapplication for multi-family development at Lilac Avenue.",
+      "Expected to discuss potential amendments to Chapter 17 Zoning Ordinance and Chapter 18 Subdivision Ordinance."
+    ],
+    "topics": [
+      "Floodplain Zoning",
+      "Multi-Family Housing",
+      "Zoning Ordinance",
+      "Subdivision Rules",
+      "Development Plans"
+    ],
+    "votes": [],
+    "issues": [
+      "zoning_land_use",
+      "growth_development"
+    ]
   },
   {
     "id": "OnATUaljZjw",
@@ -4091,6 +4459,34 @@
     ]
   },
   {
+    "id": "hg_2170685116363180157154244463327501371",
+    "source": "stettin",
+    "title": "Town Board: Special Town Meeting",
+    "date": "December 3, 2026",
+    "shortDate": "DEC 3",
+    "committee": "Town Board",
+    "duration": null,
+    "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m87gm0vn14bwtnspy64ghq1v",
+    "docUrl": "https://app.heygov.com/townofstettin.org/meetings/me_01m87gm0vn14bwtnspy64ghq1v",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Town of Stettin Board scheduled a special meeting with the town road crew on December 3, 2026. The agenda does not specify discussion topics, stating only that the board would meet with road staff. No substantive items for action or debate are listed.",
+    "agenda": [
+      {
+        "time": "7:00 AM",
+        "item": "Special Town Board meeting with Town Road Crew"
+      }
+    ],
+    "discussions": [],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [],
+    "topics": [
+      "Roads",
+      "Staff Meeting"
+    ],
+    "votes": []
+  },
+  {
     "id": "eTAz1r0DbJI",
     "source": "wausau",
     "title": "Youth Workshop Meeting",
@@ -5594,6 +5990,342 @@
         "docs": [],
         "children": []
       }
+    ]
+  },
+  {
+    "id": "hg_2171245014629128062469678808205205047",
+    "source": "stettin",
+    "title": "Plan Commission: Planning Commission",
+    "date": "December 1, 2026",
+    "shortDate": "DEC 1",
+    "committee": "Plan Commission",
+    "duration": null,
+    "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m8na9v2km4shbwrb0ecd37hq",
+    "docUrl": "https://app.heygov.com/townofstettin.org/meetings/me_01m8na9v2km4shbwrb0ecd37hq",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Stettin Plan Commission was scheduled to hold a regular meeting to consider a special exception request from property owner Alicia Shelly to operate a roadside stand in an agricultural zoning district. The commission was also set to review zoning code updates related to shipping containers.",
+    "agenda": [
+      {
+        "time": "6:30 P.M.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "6:30 P.M.",
+        "item": "Roll Call"
+      },
+      {
+        "time": "6:30 P.M.",
+        "item": "Approval of Plan Commission Minutes from 10/6/26"
+      },
+      {
+        "time": "6:30 P.M.",
+        "item": "Town Board Reports"
+      },
+      {
+        "time": "7:00 P.M.",
+        "item": "Public hearing: Alicia Shelly special exception request to operate a roadside stand at 142957 Stettin Drive, Wausau, WI 54401 (A-1 zoning district)"
+      },
+      {
+        "time": "After hearing",
+        "item": "Review Standards for Special exception for Shelly roadside stand request"
+      },
+      {
+        "time": "N/A",
+        "item": "Zoning Code update discussion - shipping containers ordinance"
+      },
+      {
+        "time": "N/A",
+        "item": "Correspondence / Questions / Public Comment"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Alicia Shelly Special Exception Request - Roadside Stand",
+        "body": "The commission was set to hold a public hearing at 7:00 p.m. on Alicia Shelly's request for a special exception under Stettin Zoning Code 4.10 (3)(x). Shelly seeks to operate a roadside stand on her property at 142957 Stettin Drive in an A-1 agricultural zoning district. After the public hearing, the commission was scheduled to review the standards that apply to this type of special exception request."
+      },
+      {
+        "item": "Zoning Code Update - Shipping Containers",
+        "body": "The Plan Commission was set to discuss updates to the town's zoning ordinance regarding shipping containers. The agenda does not specify what changes are being considered or proposed."
+      }
+    ],
+    "publicComment": "Public comment was scheduled as part of the agenda under \"Correspondence / Questions / Public Comment.\"",
+    "actionItems": [
+      "Scheduled to hold a public hearing on Alicia Shelly's special exception request to operate a roadside stand",
+      "Expected to review standards for the special exception request",
+      "Set to discuss zoning code updates related to shipping containers"
+    ],
+    "topics": [
+      "Zoning",
+      "Special Exception Permit",
+      "Roadside Stand",
+      "Shipping Containers Ordinance",
+      "Agricultural Zoning"
+    ],
+    "votes": [],
+    "issues": [
+      "zoning_land_use"
+    ]
+  },
+  {
+    "id": "rv_936969",
+    "source": "rib_mountain",
+    "title": "Tourism Commission Regular Meeting",
+    "date": "December 1, 2026",
+    "shortDate": "DEC 1",
+    "committee": "Tourism Commission",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Tourism%20Commission/2026/Agenda/01%20261201%20Tourism%20Agenda.pdf#rz969",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Tourism%20Commission/2026/Agenda/01%20261201%20Tourism%20Agenda.pdf#rz969",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Rib Mountain Tourism Commission was scheduled to meet to decide on three grant requests for local events and to review its agreement with the Wausau/Central Wisconsin Convention & Visitor Bureau. The commission was also set to consider appointing a board representative and hear updates from the visitor bureau and commission members.",
+    "agenda": [
+      {
+        "time": "5:00 p.m.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Minutes of the 6/2/2026 Tourism Commission Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Grant Request for Big Bull Falls Blues Fest"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Grant Request for Wings Over Wausau"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Grant Request for Wausau Youth Hockey"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Visitor Bureau Board Representative for Village of Rib Mountain"
+      },
+      {
+        "time": "N/A",
+        "item": "Update by Visitor Bureau Executive Director"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from Grant Awards"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from Commission Members"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from Staff"
+      },
+      {
+        "time": "N/A",
+        "item": "Consideration of motion to adjourn into Closed Session"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Wausau/Central Wisconsin Convention & Visitor Bureau Agreement"
+      },
+      {
+        "time": "N/A",
+        "item": "Future Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Discussion and Action on Grant Request for Big Bull Falls Blues Fest",
+        "body": "The commission was scheduled to discuss and decide on a grant request for the Big Bull Falls Blues Fest. This would involve reviewing the grant application and voting on whether to award funding to support the event."
+      },
+      {
+        "item": "Discussion and Action on Grant Request for Wings Over Wausau",
+        "body": "The commission was set to review and decide on a grant request for Wings Over Wausau. The commission would consider whether to approve funding for this event."
+      },
+      {
+        "item": "Discussion and Action on Grant Request for Wausau Youth Hockey",
+        "body": "The commission was scheduled to discuss and vote on a grant request for Wausau Youth Hockey. The decision would determine whether the program receives tourism grant funding."
+      },
+      {
+        "item": "Discussion and Action on Visitor Bureau Board Representative for Village of Rib Mountain",
+        "body": "The commission was set to appoint a village representative to serve on the Wausau/Central Wisconsin Convention & Visitor Bureau Board. This position would help coordinate tourism efforts between the village and the visitor bureau."
+      },
+      {
+        "item": "Discussion and Action on Wausau/Central Wisconsin Convention & Visitor Bureau Agreement",
+        "body": "The commission was scheduled to discuss and vote on the agreement with the Wausau/Central Wisconsin Convention & Visitor Bureau. The agreement was first to be reviewed in a closed session before the public vote."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda for items listed on the meeting notice.",
+    "actionItems": [
+      "Scheduled to vote on approval of June 2, 2026 meeting minutes",
+      "Scheduled to vote on grant request for Big Bull Falls Blues Fest",
+      "Scheduled to vote on grant request for Wings Over Wausau",
+      "Scheduled to vote on grant request for Wausau Youth Hockey",
+      "Scheduled to vote on appointment of Visitor Bureau Board Representative",
+      "Scheduled to vote on Wausau/Central Wisconsin Convention & Visitor Bureau Agreement"
+    ],
+    "topics": [
+      "Tourism Grants",
+      "Event Funding",
+      "Big Bull Falls Blues Fest",
+      "Wings Over Wausau",
+      "Wausau Youth Hockey",
+      "Visitor Bureau",
+      "Tourism Commission"
+    ],
+    "votes": [],
+    "issues": [
+      "growth_development",
+      "budgets_spending"
+    ]
+  },
+  {
+    "id": "rv_936970",
+    "source": "rib_mountain",
+    "title": "Village Board Regular Meeting",
+    "date": "December 1, 2026",
+    "shortDate": "DEC 1",
+    "committee": "Village Board",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261201%20VB%20Agenda.pdf#rz970",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261201%20VB%20Agenda.pdf#rz970",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Rib Mountain Board of Trustees was scheduled to meet on December 1, 2026, to consider several items including a stop sign ordinance, the sale of public works vehicles, a stormwater coalition agreement, and funding for the 2027 Fourth of July celebration. The board also planned a closed session to discuss a potential Sheriff's Department agreement and other confidential matters.",
+    "agenda": [
+      {
+        "time": "6:00 P.M.",
+        "item": "Call to Order, Pledge of Allegiance, Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Minutes of the 11/17/2026 Regular Meeting and 11/17/2026 Special Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Ordinance #26-10 Stop Signs on South Mountain Road and Bellflower Street"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Sale of Public Works Vehicles"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Memorandum of Agreement for Stormwater Coalition"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Clark-Dietz Contract for Sandy's Bark Park Trail Design"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Request for Hotel/Motel Funds for 4th of July Celebration – 2027"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports by Board Members, Outside Agencies, Attorney, and Staff"
+      },
+      {
+        "time": "N/A",
+        "item": "Commission & Committee Reports"
+      },
+      {
+        "time": "N/A",
+        "item": "General Comments"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Convene into Closed Session for Purchasing of Public Properties and Negotiating Public Business"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Approve October 20, 2026, Closed Session Minutes"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Marathon County Sheriff's Department Agreement"
+      },
+      {
+        "time": "N/A",
+        "item": "Reconvene into Open Session"
+      },
+      {
+        "time": "N/A",
+        "item": "Possible Action on Closed Session Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Ordinance #26-10 Stop Signs on South Mountain Road and Bellflower Street",
+        "body": "The board was scheduled to discuss and act on a new ordinance about stop signs. This ordinance addresses stop sign placement on two specific streets in the village. The board expected to vote on whether to approve this traffic safety measure."
+      },
+      {
+        "item": "Sale of Public Works Vehicles",
+        "body": "The board was set to consider the sale of vehicles owned by the village's public works department. This action likely involves disposing of surplus or outdated equipment to free up funds or space."
+      },
+      {
+        "item": "Memorandum of Agreement for Stormwater Coalition",
+        "body": "The board was scheduled to review and act on a stormwater coalition agreement. A memorandum of agreement is a formal document between organizations committing to work together on a shared issue."
+      },
+      {
+        "item": "Clark-Dietz Contract for Sandy's Bark Park Trail Design",
+        "body": "The board was expected to consider approving a contract with Clark-Dietz for designing a trail at Sandy's Bark Park. This contract would likely cover professional engineering or design services for a park improvement project."
+      },
+      {
+        "item": "Request for Hotel/Motel Funds for 4th of July Celebration – 2027",
+        "body": "The board was scheduled to discuss a request for funding the 2027 Fourth of July celebration. The funding appears to come from hotel and motel tax revenue collected from visitors."
+      },
+      {
+        "item": "Discussion on Marathon County Sheriff's Department Agreement",
+        "body": "The board was expected to discuss and potentially act on an agreement with the Marathon County Sheriff's Department. This discussion was planned for a closed session to protect the village's negotiating position."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda as \"Comments From the Public Related to Agenda Items.\"",
+    "actionItems": [
+      "scheduled to vote on Ordinance #26-10 for stop signs on South Mountain Road and Bellflower Street",
+      "scheduled to vote on the sale of public works vehicles",
+      "scheduled to vote on the Memorandum of Agreement for Stormwater Coalition",
+      "scheduled to vote on the Clark-Dietz contract for Sandy's Bark Park trail design",
+      "scheduled to vote on hotel/motel funds for the 2027 Fourth of July celebration",
+      "scheduled to vote on a Marathon County Sheriff's Department agreement in closed session"
+    ],
+    "topics": [
+      "Traffic Safety",
+      "Public Works",
+      "Stormwater Management",
+      "Parks and Recreation",
+      "Community Events"
+    ],
+    "votes": [],
+    "issues": [
+      "roads_transportation",
+      "parks_recreation",
+      "water_utilities"
     ]
   },
   {
@@ -8274,6 +9006,118 @@
     ]
   },
   {
+    "id": "rv_936968",
+    "source": "rib_mountain",
+    "title": "Pedestrian & Bicycle Safety Subcommittee Regular Meeting",
+    "date": "November 19, 2026",
+    "shortDate": "NOV 19",
+    "committee": "Pedestrian & Bicycle Safety",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Pedestrian%20&%20Bicycle%20Safety%20Subcommittee/2026/Agendas/261119%20Bike%20&%20Ped%20Agenda.pdf#rz968",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Pedestrian%20&%20Bicycle%20Safety%20Subcommittee/2026/Agendas/261119%20Bike%20&%20Ped%20Agenda.pdf#rz968",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Rib Mountain Pedestrian and Bicycle Safety Subcommittee was scheduled to meet to discuss bike and pedestrian safety priorities. The committee planned to review an outdoor recreation plan update, discuss bicycle accommodations on Morning Glory road, and hear reports from other groups including the park commission and the metropolitan planning organization.",
+    "agenda": [
+      {
+        "time": "8:00 A.M.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Minutes of August 20, 2026"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from other Groups Representatives: Rib Mountain Park Commission"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from other Groups Representatives: Staff – Construction Update"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from other Groups Representatives: MPO Bicycle & Pedestrian Committee"
+      },
+      {
+        "time": "N/A",
+        "item": "New Business – Discussion and Possible Action: Outdoor Park/Recreation Plan Update – Bike and Pedestrian Input"
+      },
+      {
+        "time": "N/A",
+        "item": "New Business – Discussion and Possible Action: Morning Glory Bicycle Accommodations Update"
+      },
+      {
+        "time": "N/A",
+        "item": "Old Business – Discussion and Possible Action"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from Members"
+      },
+      {
+        "time": "N/A",
+        "item": "Items for Next Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Items for Village Board"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Comment"
+      },
+      {
+        "time": "N/A",
+        "item": "Next Meeting Date – December 17, 2026"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Outdoor Park/Recreation Plan Update – Bike and Pedestrian Input",
+        "body": "The committee was set to discuss and possibly take action on bike and pedestrian input for the village's outdoor park and recreation plan update. This item allows the committee to shape how the village plans for trails, paths and recreational facilities."
+      },
+      {
+        "item": "Morning Glory Bicycle Accommodations Update",
+        "body": "The committee was scheduled to review and possibly take action on an update regarding bicycle accommodations on Morning Glory road. This appears to involve infrastructure or facilities for cyclists in a specific area of the village."
+      },
+      {
+        "item": "Staff – Construction Update",
+        "body": "Staff was set to present an update on construction projects. The agenda does not specify which projects would be covered."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda in two places: comments related to agenda items and a general public comment period.",
+    "actionItems": [
+      "Scheduled to approve or revise minutes from August 20, 2026 meeting",
+      "Expected to consider bike and pedestrian input for the outdoor park and recreation plan update",
+      "Expected to consider an update on Morning Glory bicycle accommodations"
+    ],
+    "topics": [
+      "Bicycle Infrastructure",
+      "Pedestrian Safety",
+      "Parks & Recreation Planning",
+      "Morning Glory Road",
+      "Construction Updates"
+    ],
+    "votes": [],
+    "issues": [
+      "roads_transportation",
+      "parks_recreation"
+    ]
+  },
+  {
     "id": "bb_773904",
     "source": "dc_everest",
     "title": "Regular School Board Meeting",
@@ -9693,6 +10537,579 @@
       "environment_energy",
       "zoning_land_use"
     ]
+  },
+  {
+    "id": "rv_936965",
+    "source": "rib_mountain",
+    "title": "Public Safety Committee Regular Meeting",
+    "date": "November 17, 2026",
+    "shortDate": "NOV 17",
+    "committee": "Public Safety",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Public%20Safety%20Committee/2026/Agendas/01%20111726%20PS%20Agenda.pdf#rz965",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Public%20Safety%20Committee/2026/Agendas/01%20111726%20PS%20Agenda.pdf#rz965",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Rib Mountain Public Safety Committee was scheduled to meet on November 17, 2026, to discuss and act on several public safety and infrastructure matters. The committee was set to consider an ordinance on pedestrian activities in streets, traffic concerns on two roads, security camera installation, after-hours activity at a park facility, and the future of animal control services.",
+    "agenda": [
+      {
+        "time": "4:30 P.M.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on the Minutes of the 9/1/26 Public Safety Committee Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Recommendation on Ordinance Prohibiting Pedestrian Activities in Street Right-of-Way"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Recommendation on Traffic Concerns on South Mountain"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Recommendation on Traffic Concerns on Bellflower Street"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Recommendation on Tunnel Cameras via Arlo"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Recommendation on Activities After Hours at Flax Lane Tot Lot"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Recommendation on Future Animal Control Officer"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from Committee Members"
+      },
+      {
+        "time": "N/A",
+        "item": "Future Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Ordinance Prohibiting Pedestrian Activities in Street Right-of-Way",
+        "body": "The committee was scheduled to discuss and make a recommendation on a proposed ordinance that would prohibit pedestrian activities in street right-of-way areas. Street right-of-way is the land a village owns or controls along streets where it can place utilities and sidewalks. The recommendation would likely go to the village board for final action."
+      },
+      {
+        "item": "Traffic Concerns on South Mountain",
+        "body": "The committee was set to discuss traffic safety or congestion issues on South Mountain Road. The agenda does not specify what traffic concerns prompted this review. The committee was expected to make a recommendation on how to address them."
+      },
+      {
+        "item": "Traffic Concerns on Bellflower Street",
+        "body": "The committee was scheduled to address traffic concerns on Bellflower Street. Like the South Mountain discussion, the specific nature of the concerns was not detailed in the agenda. A recommendation was expected to follow the discussion."
+      },
+      {
+        "item": "Tunnel Cameras via Arlo",
+        "body": "The committee was set to discuss and make a recommendation on installing tunnel cameras made by Arlo, a security camera brand. The agenda does not specify which tunnel or tunnels would receive cameras or what the cameras would monitor. This may relate to village facilities or pedestrian infrastructure."
+      },
+      {
+        "item": "Activities After Hours at Flax Lane Tot Lot",
+        "body": "The committee was scheduled to discuss after-hours activity at the Flax Lane Tot Lot, a neighborhood play area for young children. The agenda does not specify what activities or problems have occurred after hours. The committee was expected to make a recommendation on managing or preventing unwanted after-hours use."
+      },
+      {
+        "item": "Future Animal Control Officer",
+        "body": "The committee was set to discuss the future of the village's animal control officer position. The agenda does not detail whether this concerns hiring, staffing changes, or the role's future direction. A recommendation was expected from the discussion."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda for items related to the meeting agenda.",
+    "actionItems": [
+      "Scheduled to approve or revise minutes from the September 1, 2026 Public Safety Committee meeting",
+      "Expected to make a recommendation on an ordinance prohibiting pedestrian activities in street right-of-way",
+      "Expected to make a recommendation on addressing traffic concerns on South Mountain",
+      "Expected to make a recommendation on addressing traffic concerns on Bellflower Street",
+      "Expected to make a recommendation on installing Arlo tunnel cameras",
+      "Expected to make a recommendation on after-hours activities at Flax Lane Tot Lot",
+      "Expected to make a recommendation on the future animal control officer position"
+    ],
+    "topics": [
+      "Public Safety",
+      "Traffic Concerns",
+      "Animal Control",
+      "Security Cameras",
+      "Parks"
+    ],
+    "votes": [],
+    "issues": [
+      "public_safety",
+      "roads_transportation"
+    ]
+  },
+  {
+    "id": "rv_936966",
+    "source": "rib_mountain",
+    "title": "Village Board Special Budget Hearing",
+    "date": "November 17, 2026",
+    "shortDate": "NOV 17",
+    "committee": "Village Board",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261117%20%20VB%20Agenda%20Budget%20Hearing.pdf#rz966",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261117%20%20VB%20Agenda%20Budget%20Hearing.pdf#rz966",
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Village of Rib Mountain Board of Trustees held a special budget hearing on November 17, 2026 to present the proposed FY 2027 budget and five-year Capital Improvement Plan. The proposed village property tax rate rises from $2.67 to $2.92 per $1,000 of assessed value. That means about $75 more per year for a $300,000 home and about $100 more for a $400,000 home. A 6% sewer rate increase was already approved by the Utility Commission, and a 3% water rate increase is pending state approval. No residents asked questions during the public hearing.",
+    "agenda": [
+      {
+        "time": "5:30 PM",
+        "item": "Call to Order and Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Presentation of the FY 2027 Budget and Capital Improvement Plan 2027-2031"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Open Public Hearing"
+      },
+      {
+        "time": "N/A",
+        "item": "Questions from the Public"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Close Public Hearing"
+      },
+      {
+        "time": "5:55 PM",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Presentation of the FY 2027 Budget and Capital Improvement Plan 2027-2031",
+        "body": "Administrator Gaylene Rhoden presented the proposed FY 2027 budget. The village property tax rate would rise from $2.67 to $2.92 per $1,000 of assessed value. Tax levy accounts for about 54% of village revenue. The largest spending increase is in public safety, driven by a new deputy position starting April 2027, three added SAFER firefighters on a staggered schedule, a $60,000 vehicle, and higher county costs. Health insurance costs rose 14.35%. Water Utility Director Mike Heyroth reported a combined utility budget of $2,225,000, down 0.7%, with a 6% sewer rate increase already approved and a 3% water rate increase pending state Public Service Commission approval."
+      },
+      {
+        "item": "Motion to Open Public Hearing",
+        "body": "Trustee Newton moved and Trustee Sillars seconded to open the public hearing. The motion carried 5-0."
+      },
+      {
+        "item": "Questions from the Public",
+        "body": "Village President Opall called for questions from the audience. No members of the public asked questions."
+      },
+      {
+        "item": "Motion to Close Public Hearing",
+        "body": "Trustee Schaefer moved and Trustee Newton seconded to close the public hearing. The motion carried 4-0. The minutes note that Trustee Klein left the meeting at 5:40 PM before this vote."
+      }
+    ],
+    "publicComment": "No public questions or comments were received during the public hearing.",
+    "actionItems": [
+      "FY 2027 budget and Capital Improvement Plan 2027-2031 were presented; no vote to adopt was taken at this hearing",
+      "A 6% sewer rate increase was approved by the Utility Commission",
+      "The utility will file a simplified water rate case with the Public Service Commission in March for a 3% increase",
+      "A conventional water rate case is planned for 2027, with any resulting increase likely taking effect in 2028",
+      "Law enforcement contract, including a new deputy position starting April 2027, is still being negotiated",
+      "A conventional water rate case is planned for 2027 to replace the simplified filing"
+    ],
+    "topics": [
+      "Budget",
+      "Property Tax Rate",
+      "Water and Sewer Rates",
+      "Capital Improvement Plan",
+      "Public Safety Spending"
+    ],
+    "votes": [
+      {
+        "item": "Open public hearing",
+        "motion": "Moved to open the public hearing",
+        "mover": "Barb Newton",
+        "second": "Cory Sillars",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Close public hearing",
+        "motion": "Moved to close the public hearing",
+        "mover": "Fred Schaefer",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn",
+        "motion": "Moved to adjourn at 5:55 PM",
+        "mover": "Barb Newton",
+        "second": "Fred Schaefer",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "budgets_spending",
+      "taxes_fees",
+      "water_utilities"
+    ],
+    "attendance": {
+      "present": [
+        "Allen Opall",
+        "Gerry Klein",
+        "Barb Newton",
+        "Fred Schaefer",
+        "Cory Sillars"
+      ],
+      "absent": []
+    }
+  },
+  {
+    "id": "rv_936967",
+    "source": "rib_mountain",
+    "title": "Village Board Regular Meeting",
+    "date": "November 17, 2026",
+    "shortDate": "NOV 17",
+    "committee": "Village Board",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261117%20VB%20Agenda.pdf#rz967",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261117%20VB%20Agenda.pdf#rz967",
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Rib Mountain Village Board set the 2026 tax levy at $4,031,357, payable in 2027, and approved the fiscal year 2027 budget and five-year capital plan. The budget passed 3-1, with Trustee Sillars opposed. The board also approved a new general liability insurance carrier after Rural Mutual dropped the Village, and held off on a permanent alcohol and tobacco license while state agencies investigate possible illegal sales at a transferred store. A traffic study contract with MSA was approved to gather independent data on Rib Mountain Drive congestion.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Minutes of the 10/20/26 Special Budget #4 Meeting and 11/5/26 Rescheduled Regular Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Acknowledgement of November 11, 2026, Plan Commission Minutes"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Approval of 2026 General and Debt Levy Payable in 2027"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Resolution #26-12 Adoption of the Village Tax Levy"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Approval of FY 2027 Budget and 5-Year Capital Plan"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Resolution #26-14 Establishing Water Property Tax Equivalent for Water Utility"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Marathon County Humane Society Non-Dog Stray Impoundment 2027 Agreement"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Amendment to E-Plan Exam Agreement"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Resolution #26-13 2027 Fee Schedule"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on League Mutual Insurance Services"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on APS Morning Glory Lane"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Contract with MSA for Traffic Study"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Operators License"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Alcohol and Cigarette License"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports by Board Members, Outside Agencies, Attorney, and Staff"
+      },
+      {
+        "time": "N/A",
+        "item": "Commission and Committee Reports"
+      },
+      {
+        "time": "N/A",
+        "item": "General Comments"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Approval of 2026 General and Debt Levy Payable in 2027",
+        "body": "Staff asked the board to approve the total tax levy as presented at budget workshops and a public hearing. Trustee Schaefer moved and Trustee Newton seconded. The motion carried. Staff then flagged a typographical error in the levy amount. Trustee Schaefer moved and Trustee Newton seconded an amendment to set the correct total at $4,031,357. That motion also carried."
+      },
+      {
+        "item": "Resolution #26-12 Adoption of the Village Tax Levy",
+        "body": "The board confirmed that the resolution's 'now, therefore' section showed the correct levy of $4,031,357. Trustee Schaefer moved to adopt Resolution 26-12. Trustee Newton seconded. The motion carried."
+      },
+      {
+        "item": "Approval of FY 2027 Budget and 5-Year Capital Plan",
+        "body": "Staff asked the board to approve the fiscal year 2027 budget and the 2027–2031 capital improvement plan — a five-year spending roadmap. Trustee Newton moved and Trustee Schaefer seconded. The motion carried with Trustee Sillars opposed. Trustee Sillars later said he had intended to vote no on all three budget-related items. He cited the addition of a fourth sheriff's deputy and a coming water rate study that could add $30 to $40 per resident."
+      },
+      {
+        "item": "Resolution #26-14 Establishing Water Property Tax Equivalent for Water Utility",
+        "body": "Staff explained the resolution sets the public fire protection charge for 2027 at $92,887, which is included in the approved budget. Trustee Schaefer moved and Trustee Sillars seconded. The motion carried."
+      },
+      {
+        "item": "Amendment to E-Plan Exam Agreement",
+        "body": "Staff explained the Village's share of plan exam fees will rise from 5 percent to 10 percent, matching what other municipalities receive. The original contract with E-Plan Exam was signed in November 2023. The amendment also adjusts project square footage allocations and plumbing plan review. Trustee Schaefer moved and Trustee Newton seconded. The motion carried."
+      },
+      {
+        "item": "Resolution #26-13 2027 Fee Schedule",
+        "body": "Staff said the schedule had been presented earlier, with one change: a slight increase in fees for amusement devices. All adjustments are in the approved budget. Trustee Schaefer moved and Trustee Newton seconded. The motion carried."
+      },
+      {
+        "item": "League Mutual Insurance Services",
+        "body": "Staff reported that Rural Mutual dropped the Village as its general liability carrier. The Village sought bids from League Mutual and M3; M3 did not respond. The League Mutual quote is within budget and lower than the prior coverage would have cost for 2027. Coverage limits are slightly better, and the carrier offers additional public safety training resources. Trustee Sillars moved and Trustee Newton seconded. The motion carried."
+      },
+      {
+        "item": "APS Morning Glory Lane",
+        "body": "An Accessible Pedestrian Signal (APS) gives a verbal alert when a crosswalk is activated. This project carried over from the 2025 capital plan. Total cost is $12,335, funded with $8,000 from general fund balance and $4,335 from the fiscal year 2026 pavement maintenance surplus. Trustee Newton moved and Trustee Schaefer seconded. The motion carried."
+      },
+      {
+        "item": "Contract with MSA for Traffic Study",
+        "body": "Traffic on Rib Mountain Drive has grown significantly. The MSA contract covers three parts: collecting traffic counts, building a signal timing model, and developing an improved signal plan. Trustee Schaefer said Village-owned count data would let the board challenge developer traffic analyses, which he said have sometimes been collected at unrepresentative times. Staff added the data would inform future development proposals along the corridor. A WisDOT exit ramp expansion is planned for next fall and may affect timing. Trustee Sillars moved and Trustee Schaefer seconded. The motion carried."
+      },
+      {
+        "item": "Operators License",
+        "body": "Clerk Kolden reported one operator license application for an agent of SEH II Wisconsin. Background checks raised no concerns. Trustee Sillars moved and Trustee Schaefer seconded. The motion carried."
+      },
+      {
+        "item": "Alcohol and Cigarette License",
+        "body": "A store manager appeared via Zoom and alleged that Sunny's Express Holdings LLC took over stores from Fuel On starting September 23, 2026, and continued selling tobacco and alcohol without proper licenses. He estimated about $206,000 in sales across roughly 21 stores and said 7 of 13 stores he visited were still selling tobacco. Village Attorney advised keeping the existing provisional license in place and taking no action on the permanent license while state agencies investigate. Clerk Kolden said the provisional license needed to be reissued to run through January 5, 2027. Trustee Schaefer moved and Trustee Newton seconded. The motion carried."
+      }
+    ],
+    "publicComment": "Two residents spoke during public comment. One resident spoke about the November 5 meeting minutes and alleged that a board member made unprofessional and possibly inaccurate statements about a business owner, a sheriff's deputy, and a resident at prior meetings. She asked the Village to record all board, committee, and commission meetings by video and post them online, unedited, for a disclosed period. She described a 2022 incident where a recording helped correct a media error. A second speaker, a store manager appearing via Zoom, commented on the alcohol and tobacco license item. He described a chain of store transfers beginning September 23, 2026, alleged continued illegal sales of tobacco and alcohol without proper licenses, estimated about $206,000 in sales across roughly 21 stores, and said he had reported the matter to the Department of Revenue and local police.",
+    "actionItems": [
+      "Tax levy set at $4,031,357 for 2026, payable in 2027",
+      "Resolution 26-12 adopting the village tax levy approved",
+      "FY 2027 budget and 2027–2031 capital improvement plan approved",
+      "Resolution 26-14 setting water public fire protection charge at $92,887 for 2027 approved",
+      "Marathon County Humane Society Non-Dog Stray Impoundment 2027 Agreement approved",
+      "E-Plan Exam agreement amended to increase Village share of plan exam fees from 5% to 10%",
+      "Resolution 26-13 approving the 2027 fee schedule adopted",
+      "League Mutual approved for general liability, auto, and workers' compensation insurance for 2027",
+      "APS at Morning Glory Lane approved; funded with $8,000 from general fund balance and $4,335 from FY 2026 pavement maintenance surplus",
+      "MSA traffic study contract approved for Rib Mountain Drive",
+      "Operator license approved for agent of SEH II Wisconsin",
+      "No action taken on Class A combination alcohol and tobacco license; provisional license continued through January 5, 2027",
+      "Staff directed to research what other communities do about recording meetings, code of ethics, and complaint processes for trustees",
+      "Parks Committee to meet December 14 at 4:30 p.m. at Liberty Park to discuss Rib Mountain Market changes and vendor recruitment",
+      "Tourism Commission meeting scheduled December 1 at 5:00 p.m. to consider grant applications and Visitors Bureau agreement renewal",
+      "Trustee Schaefer's Utility Commission seat to be filled after the April election; President Opall to appoint replacement",
+      "Fire department recruiting for open firefighter position; expected to be filled late December or around January 1"
+    ],
+    "topics": [
+      "Budget",
+      "Tax Levy",
+      "Rib Mountain Drive Traffic Study",
+      "Fees and Insurance",
+      "Alcohol and Tobacco Licensing"
+    ],
+    "votes": [
+      {
+        "item": "Minutes of the 10/20/26 Special Budget #4 Meeting and 11/5/26 Rescheduled Regular Meeting",
+        "motion": "Approve the minutes as presented",
+        "mover": "Barb Newton",
+        "second": "Cory Sillars",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "2026 General and Debt Levy Payable in 2027",
+        "motion": "Approve the 2026 tax levy, including the debt levy payable in 2027",
+        "mover": "Fred Schaefer",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Amendment to 2026 General and Debt Levy to correct total to $4,031,357",
+        "motion": "Amend the previous motion to include the corrected levy total of $4,031,357",
+        "mover": "Fred Schaefer",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Resolution 26-12 Adoption of the Village Tax Levy",
+        "motion": "Adopt Resolution 26-12, Adoption of the Village Tax Levy",
+        "mover": "Fred Schaefer",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "FY 2027 Budget and 2027–2031 Capital Improvement Plan",
+        "motion": "Approve the fiscal year 2027 budget and the 2027–2031 capital improvement plan as presented",
+        "mover": "Barb Newton",
+        "second": "Fred Schaefer",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [
+          "Cory Sillars"
+        ],
+        "abstain": []
+      },
+      {
+        "item": "Resolution 26-14 Establishing Water Property Tax Equivalent for Water Utility",
+        "motion": "Approve Resolution 26-14",
+        "mover": "Fred Schaefer",
+        "second": "Cory Sillars",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Marathon County Humane Society Non-Dog Stray Impoundment 2027 Agreement",
+        "motion": "Approve the Marathon County Humane Society Non-Dog Stray Impoundment 2027 Agreement",
+        "mover": "Barb Newton",
+        "second": "Cory Sillars",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Amendment to E-Plan Exam Agreement",
+        "motion": "Approve the amendment to the E-Plan Exam agreement as presented",
+        "mover": "Fred Schaefer",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Resolution 26-13 2027 Fee Schedule",
+        "motion": "Approve Resolution 26-13, the 2027 Fee Schedule",
+        "mover": "Fred Schaefer",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "League Mutual Insurance Services for 2027",
+        "motion": "Approve League Mutual for general liability, auto, and workers' compensation insurance for 2027",
+        "mover": "Cory Sillars",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "APS at Morning Glory Lane",
+        "motion": "Approve the APS at Morning Glory Lane, funded with $8,000 carried forward from general fund balance and the remaining $4,335 from the fiscal year 2026 pavement maintenance surplus",
+        "mover": "Barb Newton",
+        "second": "Fred Schaefer",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Contract with MSA for Traffic Study",
+        "motion": "Approve the contract with MSA for the traffic study",
+        "mover": "Cory Sillars",
+        "second": "Fred Schaefer",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Operator License for agent of SEH II Wisconsin",
+        "motion": "Approve the operator license as recommended by the Clerk",
+        "mover": "Cory Sillars",
+        "second": "Fred Schaefer",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Class A Combination Alcohol and Tobacco License — no action on permanent license; provisional license continued through January 5, 2027",
+        "motion": "Take no action on the Class A combination license and continue the provisional license until January 5, 2027, for both the alcohol and tobacco licenses, based on the recommendation of the Village Attorney",
+        "mover": "Fred Schaefer",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjournment",
+        "motion": "Adjourn the meeting at 6:55 PM",
+        "mover": "Barb Newton",
+        "second": "Fred Schaefer",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "issues": [
+      "taxes_fees",
+      "budgets_spending",
+      "roads_transportation"
+    ],
+    "attendance": {
+      "present": [
+        "Allen Opall",
+        "Barb Newton",
+        "Cory Sillars",
+        "Fred Schaefer"
+      ],
+      "absent": [
+        "Gerry Klein"
+      ]
+    }
   },
   {
     "id": "dg_492",
@@ -12483,6 +13900,171 @@
       "environment_energy",
       "roads_transportation"
     ]
+  },
+  {
+    "id": "rv_936964",
+    "source": "rib_mountain",
+    "title": "Plan Commission Regular Meeting",
+    "date": "November 11, 2026",
+    "shortDate": "NOV 11",
+    "committee": "Plan Commission",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Plan%20Commission/2026/Agendas/00%20Mtg_PC_261111_Agenda.pdf#rz964",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Plan%20Commission/2026/Agendas/00%20Mtg_PC_261111_Agenda.pdf#rz964",
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Rib Mountain Plan Commission held its November 11, 2026 meeting and acted on three requests to modify approved planned developments. It tabled two of them — a proposed conversion of a Boulder Ridge Circle lodging property to long-term residential use, and a facade and interior remodel for Jim Kryshak Jewelers on Rib Mountain Drive — sending both to the December meeting for more information. It approved a request by Rocky Rococo's to replace hailstorm-damaged canopies and add signage at 226408 Rib Mountain Drive. All votes were 6-0. Residents near Boulder Ridge Circle and properties along Rib Mountain Drive will want to watch the December 9 meeting, where the two tabled items are expected to return.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on the Minutes of the 9/9/2026 Regular Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Docket #2026-013: Modification of an approved Precise Implementation Plan at 227305, 227280, & 227290 Boulder Ridge Cir."
+      },
+      {
+        "time": "N/A",
+        "item": "Docket #2026-014: Modification of an approved Precise Implementation Plan at 226500 Rib Mountain Dr."
+      },
+      {
+        "time": "N/A",
+        "item": "Docket #2026-015: Modification of an approved Precise Implementation Plan at 226408 Rib Mountain Dr."
+      },
+      {
+        "time": "N/A",
+        "item": "Docket #2026-016: Preapplication on a proposed recreational pond at 223961 Dogwood Rd."
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Chapter 18 Subdivision Ordinance and potential comprehensive update"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Chapter 17 Zoning Ordinance changes, modifications, or amendments"
+      },
+      {
+        "time": "N/A",
+        "item": "Community Development Department Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Update from Commissioners"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Docket #2026-013: Modification of Precise Implementation Plan at 227305, 227280, & 227290 Boulder Ridge Cir.",
+        "body": "Owen Jones, representing owner MCP 340 LLC, asked to convert a lodging property to long-term residential use — either rentals or condominiums. Community Development Director Jared Grande said unresolved building code questions and an unknown utility connection justified postponement. A full commercial building code review, likely including sprinklers, would be triggered by the change of use. The Commission asked that the next submittal include a narrative on intended use, ownership type, any condominium plat changes, and a site plan showing existing conditions. Cory Sillars moved and Thomas Kipp seconded to postpone to the December meeting. The motion carried 6-0."
+      },
+      {
+        "item": "Docket #2026-014: Modification of Precise Implementation Plan at 226500 Rib Mountain Dr.",
+        "body": "The request covered an interior remodel, new facade, trash enclosure relocation, and possible added parking for Jim Kryshak Jewelers, which would occupy the full building previously split between two tenants. Chair Edmondson raised concerns about proposed 10-inch champagne-colored metal panels, noting the Rib Mountain Drive corridor expects about 50 percent natural materials. The applicant's representative said metal was chosen for cost and that alternatives such as EIFS could be considered. Commissioners supported the project overall but wanted physical material samples and a materials board before deciding. Chair Edmondson moved and Tyler Tate seconded to postpone to the December meeting. The motion carried 6-0."
+      },
+      {
+        "item": "Docket #2026-015: Modification of Precise Implementation Plan at 226408 Rib Mountain Dr.",
+        "body": "Rocky Rococo's requested to replace hailstorm-damaged canopies and add signage to a rear canopy facing the private drive between Barnes & Noble and Walmart. Director Grande said only Rib Mountain Drive is a public frontage road, so the Code gives no credit for private access drives. He found that even counting all three sides, the 275-square-foot allowable signage limit would not be exceeded, and he called the request not substantial. Jeanine Knapp moved and Cory Sillars seconded to approve as presented. The motion carried 6-0."
+      },
+      {
+        "item": "Docket #2026-016: Preapplication on a proposed recreational pond at 223961 Dogwood Rd.",
+        "body": "No action was taken; this was a non-binding preapplication discussion. Property owner Ryan Burnett proposed digging a two-to-three-acre pond of roughly 90,000 cubic yards, with most excavated material leaving the site. Director Grande said the Code allows ponds only as accessory uses to a principal structure, and that large-scale material removal could qualify as mineral extraction, which is permitted only in industrial zoning. Chair Edmondson said she would not support an industrial rezone or use of a planned development overlay to advance the request. Director Grande noted that if Burnett secured building and sanitary permits for a home first, a pond could be approved as an accessory use."
+      },
+      {
+        "item": "Discussion on Chapter 18 Subdivision Ordinance and potential comprehensive update",
+        "body": "Director Grande said Chapter 18 has not been updated in a long time and needs refreshing, particularly as the Village recodifies its entire code with Civic Plus. He suggested examining a 'ghost plat' concept — showing future building pads on large lots near the utility service boundary so they could be subdivided more efficiently if sewer and water arrive later. Any update would require a public hearing and review by the Center for Land Use Education at UW-Stevens Point. Chair Edmondson offered to review Chapter 18 in advance. Director Grande agreed to carry it as an ongoing old business item alongside Chapter 17."
+      }
+    ],
+    "publicComment": "No public comments were received at any point during the meeting.",
+    "actionItems": [
+      "Docket #2026-013 postponed to December 9 meeting; applicant must submit a narrative on intended use and ownership type, any condominium plat amendment, and a site plan showing existing conditions and residential-standard improvements.",
+      "Docket #2026-014 postponed to December 9 meeting; applicant must provide physical material samples and a materials board.",
+      "Docket #2026-015 approved as presented — Rocky Rococo's canopy replacement and rear signage at 226408 Rib Mountain Dr.",
+      "Director Grande to carry Chapter 18 Subdivision Ordinance update as an ongoing old business item alongside Chapter 17.",
+      "Director Grande to refresh outdated dates in the Community Development Department report on the Rib Mountain Drive corridor study and former Olson Carpet redevelopment.",
+      "Commissioners invited to email Director Grande with items to add to Chapter 17 discussion.",
+      "Liberty Park grand opening expected December 14, 2026; rentals begin January 1."
+    ],
+    "topics": [
+      "Zoning",
+      "Planned Development Modifications",
+      "Boulder Ridge Circle Lodging Conversion",
+      "Rib Mountain Drive Commercial Corridor",
+      "Subdivision Ordinance Update"
+    ],
+    "votes": [
+      {
+        "item": "Approve minutes of the 9/9/2026 Regular Meeting",
+        "motion": "Approve the minutes as presented",
+        "mover": "Scott Pagenkopf",
+        "second": "Thomas Kipp",
+        "outcome": "Approved",
+        "tally": "6-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Docket #2026-013: Postpone Boulder Ridge Cir. PIP modification to December meeting",
+        "motion": "Postpone to the December Planning Commission meeting",
+        "mover": "Cory Sillars",
+        "second": "Thomas Kipp",
+        "outcome": "Approved",
+        "tally": "6-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Docket #2026-014: Postpone 226500 Rib Mountain Dr. PIP modification to December meeting",
+        "motion": "Postpone to the December Planning Commission meeting to review the material board",
+        "mover": "Carrie Edmondson",
+        "second": "Tyler Tate",
+        "outcome": "Approved",
+        "tally": "6-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Docket #2026-015: Approve Rocky Rococo's canopy replacement and rear signage at 226408 Rib Mountain Dr.",
+        "motion": "Approve as presented",
+        "mover": "Jeanine Knapp",
+        "second": "Cory Sillars",
+        "outcome": "Approved",
+        "tally": "6-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn",
+        "motion": "Adjourn at 6:32 pm",
+        "mover": "Scott Pagenkopf",
+        "second": "Carrie Edmondson",
+        "outcome": "Approved",
+        "tally": "6-0",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "zoning_land_use",
+      "growth_development"
+    ],
+    "attendance": {
+      "present": [
+        "Carrie Edmondson",
+        "Cory Sillars",
+        "Scott Pagenkopf",
+        "Tyler Tate",
+        "Thomas Kipp",
+        "Jeanine Knapp"
+      ],
+      "absent": [
+        "Tonia Westphal"
+      ]
+    }
   },
   {
     "id": "VQysP2OBjfI",
@@ -16906,6 +18488,113 @@
     ]
   },
   {
+    "id": "rv_936963",
+    "source": "rib_mountain",
+    "title": "Park Commission Regular Meeting",
+    "date": "November 9, 2026",
+    "shortDate": "NOV 9",
+    "committee": "Park Commission",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Park%20Commission/2026/Agendas/261109%20Park%20Agenda.pdf#rz963",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Park%20Commission/2026/Agendas/261109%20Park%20Agenda.pdf#rz963",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Rib Mountain Park Commission was scheduled to meet to discuss updates to the outdoor recreation plan, consider a fix-it station location at Doepke Park, and plan an open house for Liberty Park Shelter. The meeting was also set to hear reports from the park director and review park expenses and projects.",
+    "agenda": [
+      {
+        "time": "5:00 P.M.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Minutes of the October 12, 2026 Park Commission Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Report Street/Park Director"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion of Outdoor Recreation Plan Update"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Recommendation of Fix-it station location at Doepke Park"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Open House for Liberty Park Shelter – December 8 Park Commission Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Old Business"
+      },
+      {
+        "time": "N/A",
+        "item": "Report: Park Expense"
+      },
+      {
+        "time": "N/A",
+        "item": "Report: Park Project List"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from Commission Members"
+      },
+      {
+        "time": "N/A",
+        "item": "Future Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Comment"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Discussion of Outdoor Recreation Plan Update",
+        "body": "The commission was set to discuss an update to the village's outdoor recreation plan. This plan guides how the community develops and manages parks and recreation facilities."
+      },
+      {
+        "item": "Discussion and Recommendation of Fix-it station location at Doepke Park",
+        "body": "The commission was scheduled to discuss and make a recommendation on where to place a fix-it station at Doepke Park. A fix-it station typically offers tools and supplies for residents to repair bicycles and other equipment."
+      },
+      {
+        "item": "Discussion on Open House for Liberty Park Shelter – December 8 Park Commission Meeting",
+        "body": "The commission was set to discuss planning an open house for the Liberty Park Shelter. The open house was scheduled to take place at the December 8 park commission meeting."
+      }
+    ],
+    "publicComment": "Public comment on agenda items was indicated on the agenda. General public comment was also listed as a separate agenda item.",
+    "actionItems": [
+      "Expected to hear a report from the Street/Park Director",
+      "Expected to consider a recommendation on fix-it station location at Doepke Park",
+      "Expected to plan details for Liberty Park Shelter open house at December 8 meeting",
+      "Expected to review park expense reports and project list"
+    ],
+    "topics": [
+      "Parks and Recreation",
+      "Outdoor Recreation Plan",
+      "Doepke Park",
+      "Liberty Park Shelter"
+    ],
+    "votes": [],
+    "issues": [
+      "parks_recreation"
+    ]
+  },
+  {
     "id": "iq_3507",
     "source": "mosinee",
     "title": "Common Council - Regular Meeting",
@@ -18064,6 +19753,235 @@
       "budgets_spending",
       "growth_development"
     ]
+  },
+  {
+    "id": "rv_936962",
+    "source": "rib_mountain",
+    "title": "Village Board Re-scheduled Regular Meeting",
+    "date": "November 5, 2026",
+    "shortDate": "NOV 5",
+    "committee": "Village Board",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261105%20VB%20Agenda.pdf#rz962",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/01%20261105%20VB%20Agenda.pdf#rz962",
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Rib Mountain Village Board approved a 2027 budget fix on November 5, 2026, restoring $12,000 for sand that had been left out of the Public Works budget by a spreadsheet error. The board also approved buying a 2026 Toyota Tacoma for $36,633.50 for the Street and Park Director. It hired a full-time Public Works operator at $24.50 per hour and approved winter seasonal staff. Two residents raised concerns about board conduct and a right-of-way decision from the October 20 meeting, but the board took no formal action on those matters.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Minutes of the 10/20/26 Regular Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Public Works Truck Bid"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Recommendation for FY 2027 Budget Finalization"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on 2027 Health Insurance"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on New Hire – Fulltime Public Works Operator"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on New Hires and Returning – Winter Seasonal"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Operators License"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Provisional Alcohol License"
+      },
+      {
+        "time": "N/A",
+        "item": "Acknowledgement of Direct Seller Permit"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports by Board Members, Outside Agencies, Attorney, and Staff"
+      },
+      {
+        "time": "N/A",
+        "item": "Commission and Committee Reports"
+      },
+      {
+        "time": "N/A",
+        "item": "General Comments"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Minutes of the 10/20/26 Regular Meeting",
+        "body": "Trustee Newton moved to reconsider Resolution No. 26-11, the board's earlier approval to discontinue part of the public right-of-way at the northwest corner of South Mountain Road. President Opall ruled the motion out of order under Robert's Rules of Order. He said a motion to reconsider must come from a member who voted on the prevailing side, and he acknowledged giving a resident incorrect procedural information earlier. The board then approved the October 20 meeting minutes. Trustees Klein and Sillars abstained because they were not present at that meeting. The motion was made by Trustee Newton and seconded by Trustee Sillars and carried 2-0-2."
+      },
+      {
+        "item": "Public Works Truck Bid",
+        "body": "Administrator Gaylene Rhoden presented one bid for a 2026 Toyota Tacoma SR Crew Cab from Lead Car Toyota of Wausau at $38,365.20 including taxes. The Village's actual cost, excluding taxes, is $36,633.50. The truck is for the Street and Park Director. The older truck it replaces will be sold. Trustee Klein asked that the question of where to apply the sale proceeds be placed on a future agenda. Trustee Newton moved approval and Trustee Klein seconded. The motion carried 4-0."
+      },
+      {
+        "item": "FY 2027 Budget Finalization",
+        "body": "Staff found that a hidden row in a combined spreadsheet had left out $12,000 for sand from the Public Works budget after the board set a 2.92 tax rate. Finance Director Benjamin Krenke presented two options. Option A, recommended by staff, adds the $12,000 back and offsets it with savings from health insurance coming in at about 14 percent instead of the 15 percent budgeted, plus a new employee choosing single rather than family coverage. That keeps the budget within the 2.92 range. Trustee Klein moved approval of Option A and Trustee Newton seconded. The motion carried 4-0."
+      },
+      {
+        "item": "2027 Health Insurance",
+        "body": "Finance Director Krenke reported the health insurance renewal came in at roughly 14 percent, just under the 15 percent budgeted, saving about $1,400. The plan, deductibles, and coverage are unchanged. The board agreed no formal vote was needed."
+      },
+      {
+        "item": "New Hire – Fulltime Public Works Operator",
+        "body": "Administrator Rhoden recommended hiring Isaac Wolfgram at $24.50 per hour. The position had been vacant since the end of July. The hire is contingent on a successful background check, drug screen, and physical. Trustee Newton moved approval and Trustee Klein seconded. The motion carried 4-0."
+      },
+      {
+        "item": "New Hires and Returning – Winter Seasonal",
+        "body": "Administrator Rhoden presented a list of winter seasonal staff. Two new CDL drivers will help with snow plowing. Four returning operators and four returning trail maintenance staff were also approved. Operators are paid $22.19 per hour and trail maintenance staff $19.28 per hour. Trustee Klein moved approval and Trustee Newton seconded. The motion carried 4-0."
+      },
+      {
+        "item": "Operators License",
+        "body": "Clerk Lynnae Kolden reported that the Clerk's department recommended approval of three operator's licenses. Trustee Sillars moved approval and Trustee Newton seconded. The motion carried 4-0."
+      },
+      {
+        "item": "Provisional Alcohol License",
+        "body": "Clerk Kolden reported an application from the new owner of the gas station on County Road NN, formerly operating as Fuel On. A provisional Class A combination license and tobacco license were requested. Trustee Sillars noted a typographical error in the motion regarding the applicant's name and asked it be corrected to match the packet. Trustee Sillars moved approval of the corrected provisional licenses and Trustee Newton seconded. The motion carried 4-0. The full license will come to the board at the next meeting."
+      },
+      {
+        "item": "General Comments – Conduct and Transparency Requests",
+        "body": "A resident asked the board to direct staff to bring back proposals on three items: a code of ethics for trustees, a process for residents to submit complaints or commendations about elected officials, and recording of board meetings. The board took no action on those requests. President Opall again addressed the South Mountain Road right-of-way matter, took responsibility for giving a resident incorrect procedural information, and stated he was not changing his vote and believed Trustee Schaefer would not either, so a motion to reconsider could not proceed."
+      }
+    ],
+    "publicComment": "Two residents spoke during public comment. One described remarks she said Trustee Schaefer made at the October 20 meeting toward a franchise business owner and a sheriff's deputy, calling them inflammatory. She asked the board to reaffirm professional standards, requested a public apology from Trustee Schaefer, and asked that the October minutes more fully reflect the exchange. She also asked for access to an audio recording of that meeting. A second resident presented a timeline about the board's October 20 vote to discontinue a public right-of-way at the South Mountain Road intersection. She said she raised traffic and drainage concerns that went unanswered, and that the Village filed the approval with Marathon County while she was pursuing a reconsideration process she said President Opall had directed her to follow. She asked President Opall to bring a motion to reconsider.",
+    "actionItems": [
+      "Purchase a 2026 Toyota Tacoma SR Crew Cab from Lead Car Toyota of Wausau for $36,633.50, funded from 2024 borrowing and general fund balance.",
+      "Sell the existing older Public Works truck; Trustee Klein asked the question of where to apply proceeds be placed on a future agenda.",
+      "Approve FY 2027 budget modification under Option A, restoring $12,000 for sand offset by health insurance and benefit savings, keeping the tax rate at 2.92.",
+      "Hire Isaac Wolfgram as full-time Public Works Operator at $24.50 per hour, contingent on background check, drug screen, and physical.",
+      "Hire two new CDL seasonal drivers and rehire four returning operators and four returning trail maintenance staff for winter.",
+      "Approve three operator's licenses.",
+      "Issue a provisional Class A combination license and tobacco license for the new owner of the former Fuel On gas station on County Road NN; bring full license to the next meeting.",
+      "Park Commission to discuss tennis court plan at its next meeting in connection with the outdoor recreation plan; board agreed a plan should be set by March.",
+      "Community Development Director to present a full Liberty Park Shelter project report, including budget items, at a future meeting.",
+      "Liberty Park open house proposed for December 8, subject to Park Commission approval.",
+      "Public Works Committee to receive the final special assessment resolution for the Lilac Avenue project.",
+      "Public Safety Committee meeting to be scheduled to address pending items including a special email request and an ordinance matter."
+    ],
+    "topics": [
+      "Budget",
+      "Staffing",
+      "Public Works Equipment",
+      "Board Conduct",
+      "Alcohol Licensing"
+    ],
+    "votes": [
+      {
+        "item": "Approve minutes of the 10/20/26 Regular Meeting",
+        "motion": "Motion to approve the minutes of the 10/20/26 Regular Meeting",
+        "mover": "Barb Newton",
+        "second": "Cory Sillars",
+        "outcome": "Approved",
+        "tally": "2-0-2",
+        "no": [],
+        "abstain": [
+          "Gerry Klein",
+          "Cory Sillars"
+        ]
+      },
+      {
+        "item": "Purchase 2026 Toyota Tacoma for $36,633.50",
+        "motion": "Motion to approve the purchase of the 2026 Toyota Tacoma for $36,633.50, consisting of $35,000 from the 2024 borrowing and $1,633.50 from applied credit general fund balance",
+        "mover": "Barb Newton",
+        "second": "Gerry Klein",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "FY 2027 budget modification – Option A",
+        "motion": "Motion to approve the budget modification consistent with Option A",
+        "mover": "Gerry Klein",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Hire Isaac Wolfgram as full-time Public Works Operator at $24.50 per hour",
+        "motion": "Motion to hire Isaac Wolfgram at $24.50 per hour, contingent upon successful completion of a background check, drug screen, and physical as required",
+        "mover": "Barb Newton",
+        "second": "Gerry Klein",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Hire and rehire winter seasonal staff",
+        "motion": "Motion to approve the hiring and rehiring of seasonal staff at $22.19 per hour for operators and $19.28 per hour for trail maintenance staff, as presented on page 15 of the packet",
+        "mover": "Gerry Klein",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve three operator's licenses",
+        "motion": "Motion to approve the three operator's licenses as presented",
+        "mover": "Cory Sillars",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Provisional Class A combination license and tobacco license for new gas station owner on County Road NN",
+        "motion": "Motion to approve the provisional Class A combination license and tobacco license, with the applicant's name corrected as noted and subject to collection of fees",
+        "mover": "Cory Sillars",
+        "second": "Barb Newton",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn",
+        "motion": "Motion to adjourn the meeting at 5:44 PM",
+        "mover": "Barb Newton",
+        "second": "Gerry Klein",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "issues": [
+      "budgets_spending",
+      "staffing_pay",
+      "government_elections"
+    ],
+    "attendance": {
+      "present": [
+        "Allen Opall",
+        "Barb Newton",
+        "Cory Sillars",
+        "Gerry Klein"
+      ],
+      "absent": [
+        "Fred Schaefer"
+      ]
+    }
   },
   {
     "id": "rv_220998",

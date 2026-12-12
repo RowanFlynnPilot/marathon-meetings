@@ -1,0 +1,262 @@
+{
+  "event_id": 2446,
+  "agenda_id": 2753,
+  "items": [
+    {
+      "number": "1",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "November 12, 2026 Regular Infrastructure & Facilities Committee Minutes",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": false,
+              "initiator": "Kristin Slonski",
+              "seconder": "Andrew Wiskowski",
+              "yes": [
+                "Bruce Trueblood",
+                "Matt Hoenecke",
+                "Michael  Martens",
+                "Andrew Wiskowski",
+                "Kristin Slonski"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Infrastructures&Facilities_DRAFT_11122026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12753)",
+              "type": "application/pdf",
+              "size": 1301814
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Public hearing",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Public hearing to vacate a portion of Right Of Way near 15 Fulton St",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Proposed_Fulton_ROW_Vac",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10045)",
+              "type": "application/pdf",
+              "size": 884010
+            },
+            {
+              "name": "Fulton RW Vacation Legal Description",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10046)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 14854
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Discussion and possible action on vacating a portion of Right Of Way near 15 Fulton St",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "Kristin Slonski",
+              "seconder": "Michael  Martens",
+              "yes": [
+                "Bruce Trueblood",
+                "Matt Hoenecke",
+                "Michael  Martens",
+                "Andrew Wiskowski",
+                "Kristin Slonski"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Fulton RW Vacation Legal Description ",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12847)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 14854
+            },
+            {
+              "name": "Proposed_Fulton_ROW_Vac ",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12848)",
+              "type": "application/pdf",
+              "size": 884010
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "State Municipal Agreement Project ID 6999-18-15/85, South 17th Avenue, Pardee Street to Stewart Avenue",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": " ",
+              "seconder": " ",
+              "yes": [
+                "Bruce Trueblood",
+                "Matt Hoenecke",
+                "Michael  Martens",
+                "Andrew Wiskowski",
+                "Kristin Slonski"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "SMA S 17th Ave Project ID 699-18-15/85",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12740)",
+              "type": "application/pdf",
+              "size": 213373
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Approving First Amendment and Restatement of Easement and Access Agreement with Wausau Cemetery Association",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": " ",
+              "seconder": " ",
+              "yes": [
+                "Bruce Trueblood",
+                "Matt Hoenecke",
+                "Michael  Martens",
+                "Andrew Wiskowski",
+                "Kristin Slonski"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "wausau cemetery first amendment and restatment of easement and access agreement",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12814)",
+              "type": "application/pdf",
+              "size": 1465331
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Assist the committee with information on the disposition of vacant city properties, focusing on policy",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "3.12.020___Various_departments_to_be_notified_Recommendations.",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12749)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 20708
+            },
+            {
+              "name": "20251007 Property Disposition Policy Update",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12756)",
+              "type": "application/pdf",
+              "size": 293184
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "E-bike issue",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Future agenda items",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve [AGENDA_ITEM_NAME]",
+          "passed": true,
+          "initiator": "Michael  Martens",
+          "seconder": "Matt Hoenecke",
+          "yes": [
+            "Bruce Trueblood",
+            "Matt Hoenecke",
+            "Michael  Martens",
+            "Andrew Wiskowski",
+            "Kristin Slonski"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}
