@@ -10058,5 +10058,45 @@
     "input_tokens": 2170,
     "output_tokens": 455,
     "usd": 0.004445
+  },
+  {
+    "ts": "2026-12-12T02:33:25.172575+00:00",
+    "meeting_id": "kw_a15686fcffb44d87ab5e33514c946665",
+    "jurisdiction": "kronenwetter",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1984,
+    "output_tokens": 1008,
+    "usd": 0.007024
+  },
+  {
+    "ts": "2026-12-12T02:33:32.474367+00:00",
+    "meeting_id": "kw_ada45dacadaa4727aedb616731dedd98",
+    "jurisdiction": "kronenwetter",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1925,
+    "output_tokens": 747,
+    "usd": 0.00566
+  },
+  {
+    "ts": "2026-12-12T02:33:43.938583+00:00",
+    "meeting_id": "kw_cc3fe96c950e4e2eaed6305e7f8ee244",
+    "jurisdiction": "kronenwetter",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2152,
+    "output_tokens": 1722,
+    "usd": 0.010762
+  },
+  {
+    "ts": "2026-12-12T02:34:11.662413+00:00",
+    "meeting_id": "341aea124c711e682460",
+    "jurisdiction": "kronenwetter",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2380,
+    "output_tokens": 342,
+    "usd": 0.00409
   }
 ]

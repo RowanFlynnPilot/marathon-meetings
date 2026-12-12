@@ -119,6 +119,49 @@
     "prompt": "5",
     "source": "rothschild"
   },
+  "341aea124c711e682460": {
+    "checked": "2026-12-12T02:34:07+00:00",
+    "date": "2026-12-14",
+    "generations": 1,
+    "hash": "1e638f3d4441da232e77e13096eec60f5eaabb36",
+    "name": "Village Board Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-12T02:34:07+00:00",
+      "hearings": [],
+      "issues": [
+        "budgets_spending",
+        "staffing_pay",
+        "water_utilities"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Fire Department Replacement Rescue Truck",
+          "why": "The board will vote on whether to purchase a replacement rescue truck for the Fire Department."
+        },
+        {
+          "action": "vote",
+          "item": "Union Contract 2027-2029",
+          "why": "The board will vote on a new union contract that covers employees from 2027 through 2029."
+        },
+        {
+          "action": "vote",
+          "item": "Utility Committee Citizen Member Appointment",
+          "why": "The board will vote on appointing a citizen member to serve on the Utility Committee."
+        },
+        {
+          "action": "vote",
+          "item": "Kennel Permit Renewals",
+          "why": "The board will vote on renewing kennel permits for four pet care facilities in Kronenwetter."
+        }
+      ],
+      "overview": "The Village Board is scheduled to vote on a new fire department rescue truck and a union contract covering 2027 through 2029. The board will also appoint a citizen member to the Utility Committee.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "kronenwetter"
+  },
   "368ad7b822f141b8279e": {
     "checked": "2026-12-11T22:02:32+00:00",
     "date": "2026-12-14",

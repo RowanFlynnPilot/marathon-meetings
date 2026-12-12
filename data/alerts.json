@@ -1,6 +1,43 @@
 {
   "entries": [
     {
+      "id": "a_341aea124c711e682460",
+      "kind": "agenda",
+      "source": "kronenwetter",
+      "board": "Village of Kronenwetter",
+      "meeting": "Village Board Meeting",
+      "date": "2026-12-14",
+      "time": "6:00 PM",
+      "issues": [
+        "budgets_spending",
+        "staffing_pay",
+        "water_utilities"
+      ],
+      "text": "The Village Board is scheduled to vote on a new fire department rescue truck and a union contract covering 2027 through 2029. The board will also appoint a citizen member to the Utility Committee.",
+      "items": [
+        {
+          "item": "Fire Department Replacement Rescue Truck",
+          "action": "vote"
+        },
+        {
+          "item": "Union Contract 2027-2029",
+          "action": "vote"
+        },
+        {
+          "item": "Utility Committee Citizen Member Appointment",
+          "action": "vote"
+        },
+        {
+          "item": "Kennel Permit Renewals",
+          "action": "vote"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://kronenwetter-wi.municodemeetings.com/bc-vb/page/village-board-meeting-70",
+      "first_seen": "2026-12-12T02:39:43+00:00"
+    },
+    {
       "id": "a_66d060e64238d3058f96",
       "kind": "agenda",
       "source": "school_board",
@@ -2994,6 +3031,7 @@
     "a_158b12686fb1c1ad040a": "2026-12-04T14:13:10+00:00",
     "a_1840f1f9e200f1ed5335": "2026-11-24T01:39:19+00:00",
     "a_1f2b5a6ff7bea0f5b8a4": "2026-12-09T18:05:54+00:00",
+    "a_341aea124c711e682460": "2026-12-12T02:39:43+00:00",
     "a_368ad7b822f141b8279e": "2026-12-10T02:59:26+00:00",
     "a_3a44246273eee2e25e4c": "2026-11-26T14:05:40+00:00",
     "a_3aead98e105c3d8b0c7a": "2026-12-04T14:13:10+00:00",
