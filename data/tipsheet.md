@@ -4,11 +4,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Decisions coming up
 
-- [Monday, Dec 14: Town of Stettin, Town Board Meeting (residents can speak; closed session)](https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w)
-  - VOTE: Planning commission member reappointments for 2027-2028. The board will discuss and vote on reappointing Robert Voigt, Ed Schmidt, Kris Schumacher, Perry Nikolai, Bruce Jaecks, Roger Lang and Bill Buttke to the planning commission for the two-year term beginning January 1, 2027.
-  - VOTE: Dog license fee changes. The board will discuss and vote on Resolution No. 1-2027, which sets dog license fees for town residents.
-  - VOTE: Attorney rate increase. The board will discuss and vote on a proposed rate increase for the town attorney's services.
-  - VOTE: Employee review. The board will hold a closed session to review an employee, then reconvene in open session to discuss and vote on personnel matters.
 - [Monday, Dec 14: Village of Rothschild, Water Utility Commission](https://www.rothschildwi.com/12-14-2026%20Water%20Utility%20Agenda.pdf#rz1011)
   - VOTE: Resolution 2026-09: Direct charging for public fire protection. The commission will vote on whether the Rothschild Waterworks should bill residents directly for public fire protection costs.
 - [Monday, Dec 14, 10:00 AM: Village of Maine, Municipal Projects & Public Property](https://villageofmaine.org/?post_type=twd_repository&p=1947)
@@ -43,6 +38,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Salary Resolution 2026-10. The board will discuss and vote on employee salary changes.
   - VOTE: Intergovernmental Agreement with Villages of Kronenwetter and Rothschild. The board will discuss and vote on an agreement between the two villages.
   - VOTE: Intergovernmental Agreement with Villages of Weston and Rothschild and City of Schofield. The board will discuss and vote on an agreement between the three municipalities.
+- [Monday, Dec 14, 7:00 PM: Town of Stettin, Town Board Meeting (residents can speak; closed session)](https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w)
+  - VOTE: Planning commission member reappointments for 2027-2028. The board will discuss and vote on reappointing Robert Voigt, Ed Schmidt, Kris Schumacher, Perry Nikolai, Bruce Jaecks, Roger Lang and Bill Buttke to the planning commission for the two-year term beginning January 1, 2027.
+  - VOTE: Dog license fee changes. The board will discuss and vote on Resolution No. 1-2027, which sets dog license fees for town residents.
+  - VOTE: Attorney rate increase. The board will discuss and vote on a proposed rate increase for the town attorney's services.
+  - VOTE: Employee review. The board will hold a closed session to review an employee, then reconvene in open session to discuss and vote on personnel matters.
 - [Monday, Dec 14, 7:30 PM: City of Mosinee, Common Council - Regular Meeting (residents can speak; closed session)](https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3520)
   - VOTE: 2027 Utility Budget. The Public Works Committee is asking the council to discuss and vote on the city's utility budget for next year.
   - VOTE: 2027 Salary Compensation for city employees. The Personnel and Finance Committee is asking the council to discuss and vote on pay for non-represented full-time and part-time city staff.
@@ -152,10 +152,10 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
   - PAST WEEK: Village of Rib Mountain, Plan Commission Regular Meeting (December 9, 2026)
 - Government Staffing & Pay: 6 ahead, 1 in the past week
-  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
   - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
   - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
   - AHEAD: Monday, Dec 14: Village of Rothschild, Village Board
+  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
   - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
 - Roads & Transportation: 4 ahead, 1 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
@@ -197,9 +197,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Instructional Programs Committee Meeting
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Regular School Board Meeting
 - Taxes & Fees: 3 ahead
-  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
   - AHEAD: Monday, Dec 14: Village of Rothschild, Water Utility Commission
   - AHEAD: Monday, Dec 14: Village of Rothschild, Village Board
+  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
 
 ## Crowded public comment, past week
 
