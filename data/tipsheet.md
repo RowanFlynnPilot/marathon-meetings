@@ -256,4 +256,3 @@ Every decision the past week's summaries state has a vote listed for it.
 
 - DC Everest School Board: 1 meeting with no agenda read yet
 - Marathon County: 2 meetings with no agenda read yet
-- Village of Weston: 1 meeting with no agenda read yet
