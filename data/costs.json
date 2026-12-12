@@ -10108,5 +10108,25 @@
     "input_tokens": 17657,
     "output_tokens": 3580,
     "usd": 0.106671
+  },
+  {
+    "ts": "2026-12-12T03:35:18.283540+00:00",
+    "meeting_id": "rv_2201009",
+    "jurisdiction": "rothschild",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2431,
+    "output_tokens": 1586,
+    "usd": 0.010361
+  },
+  {
+    "ts": "2026-12-12T03:35:24.281791+00:00",
+    "meeting_id": "rv_2201004",
+    "jurisdiction": "rothschild",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1812,
+    "output_tokens": 490,
+    "usd": 0.004262
   }
 ]

@@ -4104,6 +4104,28 @@
       "video_url": "https://kronenwetter-wi.municodemeetings.com/bc-vb/page/revised-village-board-meeting-7",
       "processed_at": "2026-12-12T02:33:43.944222+00:00",
       "summary_file": "summaries/kronenwetter-revised-village-board-meeting-2026-11-23-kw-cc3fe96c950e4e2eaed6305e7f8ee244.md"
+    },
+    "rv_2201009": {
+      "title": "Village Board - 2026-11-23",
+      "source": "rothschild",
+      "doc_url": "https://www.rothschildwi.com/11-23-2026%20-%20Joint%20Village%20Board%20&%20Water%20Utility%20Agenda.pdf#rz1009",
+      "upload_date": "20261123",
+      "meeting_date": "20261123",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T03:35:18.291987+00:00",
+      "summary_file": "summaries/rothschild-village-board-2026-11-23-rv-2201009.md"
+    },
+    "rv_2201004": {
+      "title": "Planning and Zoning Commission - 2026-11-23",
+      "source": "rothschild",
+      "doc_url": "https://www.rothschildwi.com/11-23-2026%20Planning%20&%20Zoning%20Agenda.pdf#rz1004",
+      "upload_date": "20261123",
+      "meeting_date": "20261123",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-12T03:35:24.289435+00:00",
+      "summary_file": "summaries/rothschild-planning-and-zoning-commission-2026-11-23-rv-2201004.md"
     }
   }
 }
