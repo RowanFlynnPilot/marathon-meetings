@@ -1,5 +1,111 @@
 [
   {
+    "id": "ac_2820261210",
+    "source": "weston",
+    "title": "Mountain Bay Metropolitan Police Oversight Board",
+    "date": "December 10, 2026",
+    "shortDate": "DEC 10",
+    "committee": "Mountain Bay Metro Police",
+    "duration": null,
+    "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12102026-1999",
+    "docUrl": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12102026-1999",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Mountain Bay Metropolitan Police Oversight Board was scheduled to meet to consider construction change orders for the police department building project, discuss staffing and compensation for 2027, and address municipal court business in closed sessions. The board was also set to review budget-to-actual reports for the ongoing police facility.",
+    "agenda": [
+      {
+        "time": "3:30 p.m.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Announcements and Statements from the Audience"
+      },
+      {
+        "time": "N/A",
+        "item": "Minutes of Previous Meeting - November 23, 2026"
+      },
+      {
+        "time": "N/A",
+        "item": "Budget to Actual"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Regarding Prime Contract Potential Change Order #1: Construction Memo #2 with 8Pine, Inc."
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Regarding Change Order #1: MBMPD Plans Changes - Engineering with Vreeland Enterprises, Inc."
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Adjourn to Closed Session - Employment, Promotion, Compensation or Performance Evaluation Data of Public Employees - Non-Union Police Department Staff for 2027"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Reconvene into Open Session and Take Action Regarding Items Discussed in Closed Session"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Adjourn to Closed Session - Deliberating or Negotiating the Purchasing of Public Properties - Rothschild Area Municipal Court"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Reconvene into Open Session and Take Action Regarding Items Discussed in Closed Session"
+      },
+      {
+        "time": "N/A",
+        "item": "Announcements and Statements from the Oversight Board"
+      },
+      {
+        "time": "N/A",
+        "item": "Set Date, Time, and Agenda Items to Discuss at Next Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Discussion and Possible Action Regarding Prime Contract Potential Change Order #1: Construction Memo #2 with 8Pine, Inc.",
+        "body": "The board was scheduled to consider a potential change order from construction contractor 8Pine, Inc. related to the ongoing police department building project. This item involved review and possible action on modifications to the construction contract. The agenda indicated the board would be expected to vote on whether to approve the change order."
+      },
+      {
+        "item": "Discussion and Possible Action Regarding Change Order #1: MBMPD Plans Changes - Engineering with Vreeland Enterprises, Inc.",
+        "body": "The board was set to discuss a change order from engineering firm Vreeland Enterprises for modifications to the police department building plans. The item was scheduled for possible action, indicating the board was expected to consider approving changes to the design or engineering scope. This relates to ongoing construction of the Mountain Bay Metropolitan Police Department facility."
+      },
+      {
+        "item": "Non-Union Police Department Staff Compensation and Performance Evaluation for 2027",
+        "body": "The board was scheduled to adjourn to a closed session to discuss employment, promotion, compensation, and performance evaluation data for non-union police department staff. This closed session was set to address staffing matters for the coming year. The board was then expected to reconvene in open session and take action on items discussed."
+      },
+      {
+        "item": "Rothschild Area Municipal Court Public Business",
+        "body": "The board was scheduled to adjourn to a closed session to discuss matters related to the Rothschild Area Municipal Court. The closed session was set to address specific public business requiring confidentiality for competitive or bargaining reasons. The board was expected to reconvene in open session and take action following the closed discussion."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda. The board indicated comments would be limited to 3 minutes per person and stated that no action would be taken during public comments. The board also noted it would not be able to have a dialog with speakers due to open meeting laws.",
+    "actionItems": [
+      "Scheduled to consider and vote on Prime Contract Potential Change Order #1 from 8Pine, Inc.",
+      "Scheduled to consider and vote on Change Order #1 for engineering plans changes from Vreeland Enterprises, Inc.",
+      "Scheduled to discuss non-union police department staff compensation and performance evaluation for 2027 in closed session and take action upon reconvening.",
+      "Scheduled to discuss Rothschild Area Municipal Court business in closed session and take action upon reconvening."
+    ],
+    "topics": [
+      "Police Building Construction",
+      "Change Orders",
+      "Budget Review",
+      "Police Department Staffing",
+      "Municipal Court"
+    ],
+    "votes": [],
+    "scanned": true,
+    "issues": [
+      "budgets_spending",
+      "staffing_pay"
+    ]
+  },
+  {
     "id": "H2L9MztpQeQ",
     "source": "wausau",
     "title": "City Infrastructure and Facilities Meeting",
@@ -392,6 +498,118 @@
     ]
   },
   {
+    "id": "ac_720261209",
+    "source": "weston",
+    "title": "S.A.F.E.R. Board of Directors",
+    "date": "December 9, 2026",
+    "shortDate": "DEC 9",
+    "committee": "S.A.F.E.R. Board",
+    "duration": null,
+    "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12092026-1998",
+    "docUrl": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12092026-1998",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the S.A.F.E.R. Board of Directors met to elect new leadership, consider a radio purchase through a bid opening process, and revisit decisions on equipment and service contracts. The meeting addressed governance and operational spending for the South Area Fire & Emergency Response District.",
+    "agenda": [
+      {
+        "time": "19:00",
+        "item": "Meeting called to order by Chairman Maloney"
+      },
+      {
+        "time": "N/A",
+        "item": "Pledge of Allegiance"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll call and attendance"
+      },
+      {
+        "time": "N/A",
+        "item": "Public comments on SAFER Board matters"
+      },
+      {
+        "time": "N/A",
+        "item": "Election of Board of Directors Chair and Vice Chair"
+      },
+      {
+        "time": "N/A",
+        "item": "Election of At-Large Board of Director"
+      },
+      {
+        "time": "N/A",
+        "item": "Reconsideration and possible action on SCBA Purchase"
+      },
+      {
+        "time": "N/A",
+        "item": "Bid Opening with discussion and possible action on Radio Purchase"
+      },
+      {
+        "time": "N/A",
+        "item": "Reconsideration and possible action on Town of Marathon Fire Contract"
+      },
+      {
+        "time": "N/A",
+        "item": "Attorney Referral"
+      },
+      {
+        "time": "N/A",
+        "item": "Board remarks and next meeting agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Election of Board of Directors Chair and Vice Chair",
+        "body": "The board was scheduled to elect a new chair and vice chair. No candidates or details were listed on the agenda."
+      },
+      {
+        "item": "Election of At-Large Board of Director",
+        "body": "The board was scheduled to elect an at-large director. No candidates or details were provided."
+      },
+      {
+        "item": "Reconsideration and possible action on SCBA Purchase",
+        "body": "The board was set to revisit and possibly approve a purchase of self-contained breathing apparatus (SCBA) equipment. The agenda did not specify costs or specifications."
+      },
+      {
+        "item": "Bid Opening with discussion and possible action on Radio Purchase",
+        "body": "The board was scheduled to open bids for a radio purchase. The board expected to discuss the bids and possibly vote on selecting a vendor or approving the purchase."
+      },
+      {
+        "item": "Reconsideration and possible action on Town of Marathon Fire Contract",
+        "body": "The board was set to reconsider and possibly approve a fire service contract with the Town of Marathon. The agenda did not specify contract terms or costs."
+      },
+      {
+        "item": "Attorney Referral",
+        "body": "The board was scheduled to address an attorney referral. No details on the topic or nature of the referral were provided."
+      }
+    ],
+    "publicComment": "Public comments on issues or matters within SAFER Board oversight were scheduled on the agenda.",
+    "actionItems": [
+      "Scheduled to elect Board of Directors Chair and Vice Chair",
+      "Scheduled to elect At-Large Board of Director",
+      "Expected to reconsider and vote on SCBA Purchase",
+      "Scheduled to open bids and vote on Radio Purchase",
+      "Expected to reconsider and vote on Town of Marathon Fire Contract",
+      "Set to address Attorney Referral"
+    ],
+    "topics": [
+      "Fire District Leadership",
+      "Equipment Purchases",
+      "Radio System",
+      "Fire Service Contracts",
+      "Public Safety"
+    ],
+    "votes": [],
+    "issues": [
+      "budgets_spending",
+      "public_safety",
+      "government_elections"
+    ]
+  },
+  {
     "id": "MopQLp6-CMM",
     "source": "marathon",
     "title": "Human Resources, Finance, & Property Committee Meeting Pt.2",
@@ -781,6 +999,94 @@
     "issues": [
       "zoning_land_use",
       "growth_development"
+    ]
+  },
+  {
+    "id": "ac_720261208",
+    "source": "weston",
+    "title": "S.A.F.E.R. Board of Directors",
+    "date": "December 8, 2026",
+    "shortDate": "DEC 8",
+    "committee": "South Area Fire & Emergency Response District Board of Directors",
+    "duration": null,
+    "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12082026-1996",
+    "docUrl": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12082026-1996",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the S.A.F.E.R. Board of Directors was scheduled to meet on December 8, 2026, to review the district's five-year strategic plan, consider a radio equipment purchase through competitive bidding, and conduct routine budget and financial reviews. The meeting covered operational matters for this regional fire and emergency response service serving the Wausau area.",
+    "agenda": [
+      {
+        "time": "17:30",
+        "item": "Meeting called to order; pledge of allegiance; attendance and roll call"
+      },
+      {
+        "time": "N/A",
+        "item": "Public correspondence and comments on SAFER Board matters"
+      },
+      {
+        "time": "N/A",
+        "item": "Consent items: approval of November 10, 2026 meeting minutes and November 2026 expenditures and receipts"
+      },
+      {
+        "time": "N/A",
+        "item": "Presentation of 5 Year Strategic Plan"
+      },
+      {
+        "time": "N/A",
+        "item": "Bid opening with discussion and possible action on Radio Purchase"
+      },
+      {
+        "time": "N/A",
+        "item": "End of Month Budget review"
+      },
+      {
+        "time": "N/A",
+        "item": "Attorney Referral"
+      },
+      {
+        "time": "N/A",
+        "item": "Report from Fire Chief"
+      },
+      {
+        "time": "N/A",
+        "item": "Report from Deputy Fire Chief"
+      },
+      {
+        "time": "N/A",
+        "item": "Board remarks, next meeting date, and agenda items"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "5 Year Strategic Plan",
+        "body": "The board was scheduled to review the district's five-year strategic plan. Deputy Chief Lang was expected to present the plan and invite questions and comments from board members."
+      },
+      {
+        "item": "Bid Opening with discussion and possible action on Radio Purchase",
+        "body": "The board was set to open sealed bids and consider purchasing radio equipment. This agenda item was scheduled for discussion and possible board action on the winning bid."
+      },
+      {
+        "item": "End of Month Budget review",
+        "body": "The board was scheduled to review the district's end-of-month financial status. This routine monthly budget review was set for board consideration."
+      }
+    ],
+    "publicComment": "Public correspondence and comments on SAFER Board matters were listed on the agenda as an opportunity for interested persons to address the board.",
+    "actionItems": [
+      "Board scheduled to consider and vote on radio equipment purchase following bid opening",
+      "Board expected to review and possibly act on November 2026 expenditures and receipts as part of consent agenda",
+      "Board set to review five-year strategic plan and hear any board member comments or questions"
+    ],
+    "topics": [
+      "Budget Review",
+      "Equipment Purchases",
+      "Public Safety",
+      "Strategic Planning",
+      "Radio Communications"
+    ],
+    "votes": [],
+    "issues": [
+      "budgets_spending",
+      "public_safety"
     ]
   },
   {
@@ -24748,321 +25054,6 @@
       "zoning_land_use",
       "growth_development",
       "government_elections"
-    ]
-  },
-  {
-    "id": "bb_773225",
-    "source": "school_board",
-    "title": "Committee of the Whole Meeting",
-    "date": "October 26, 2026",
-    "shortDate": "OCT 26",
-    "committee": "Committee of the Whole",
-    "duration": "1h 22m",
-    "url": "https://www.youtube.com/watch?v=aLS2rm132CE",
-    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=773225",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau School Board held a Committee of the Whole meeting on October 26, 2026, covering a range of topics including a charter school update, facilities fee changes, secondary education programming, and a special meeting to adopt the 2026-27 budget and set the tax levy. The board approved a final tax levy of $44,385,271—the same as the prior year—with a mill rate of $6.26 per thousand, 28 cents less than projected at the annual meeting. Key decisions included approving modifications to facility usage fees, tech education course restructuring, and the district's Academic Career Plan.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order and Approval of Minutes (September 28, 2026)"
-      },
-      {
-        "time": "N/A",
-        "item": "Red Granite Charter School Principal Presentation"
-      },
-      {
-        "time": "N/A",
-        "item": "Public and Student Comment (skipped - none offered)"
-      },
-      {
-        "time": "N/A",
-        "item": "Audit of the Bills Approval"
-      },
-      {
-        "time": "N/A",
-        "item": "Facilities Usage Fee Schedule - Phase One Modifications"
-      },
-      {
-        "time": "N/A",
-        "item": "Legal Counsel Expenses - First Quarter 2026-27 Report (informational)"
-      },
-      {
-        "time": "N/A",
-        "item": "Hmong Language Offering - Board Input on Next Steps"
-      },
-      {
-        "time": "N/A",
-        "item": "Tech Ed Course Approvals - Digital Design and Manufacturing"
-      },
-      {
-        "time": "N/A",
-        "item": "Academic Career Plan (ACP) 2026-27 Update and Approval"
-      },
-      {
-        "time": "N/A",
-        "item": "Annual Student Fees 2027-28 Approval"
-      },
-      {
-        "time": "N/A",
-        "item": "Special Meeting: Consent Agenda, Final 2026-27 Budget Adoption, and Tax Levy Setting"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of Minutes",
-        "body": "Board President James Bouché sought a motion to approve minutes from September 28, 2026. The motion carried with two members voting in opposition; exact names of those opposed were not stated."
-      },
-      {
-        "item": "Red Granite Charter School Principal Presentation",
-        "body": "Principal Ma Mangan presented on the school's third year of operation as a public Waldorf school, reporting approximately 65 students including 24 new 4K students, 100% teacher retention, and expansion to a second early childhood classroom. Board members, including one identified as Pat McKee, praised word-of-mouth marketing and noted the school's no-screen and outdoor-focused approach as enrollment drivers. The board asked questions about space and what drove the enrollment increase but took no formal action."
-      },
-      {
-        "item": "Audit of the Bills",
-        "body": "Bouché sought a motion to approve the audit of bills as presented in board books. The motion carried with opposition noted but not counted by name."
-      },
-      {
-        "item": "Facilities Usage Fee Schedule - Phase One Modifications",
-        "body": "Assistant Superintendent Dr. Elizabeth Channel and Buildings and Grounds Director Ryan Ormansky presented a first phase of modifications allowing 501(c)(3) organizations, Title 36 youth groups (such as scouts), and governmental agencies to request fee waivers for facility use during normal operating hours (6:30 a.m. to 10:00 p.m.). A board member noted the importance of stewardship of taxpayer-funded buildings while supporting community partnerships. The motion to recommend the first phase to the full board carried."
-      },
-      {
-        "item": "Legal Counsel Expenses Q1 2026-27 (Informational)",
-        "body": "Dr. Channel confirmed no additional information beyond what was in board books; no action was taken on this written informational report."
-      },
-      {
-        "item": "Hmong Language Offering",
-        "body": "Director of Secondary Education Dr. John Tossky and Dr. Cwell presented findings on potentially offering Hmong as a language course, noting highlights such as community engagement, college credit potential, and innovative positioning, as well as challenges including declining enrollment in existing global languages, difficulty finding and retaining a licensed Hmong teacher (no licensure programs exist in Wisconsin for the DPI 1389 license), and curriculum development costs. Board members Charles Burger and others asked about Wave virtual delivery, summer program pilots, and demand measurement. Lance Trollop and Pat McKee cautioned that adding a language amid declining enrollment and budget constraints could come at the expense of existing language offerings. Board President Bouché noted Act 31 obligations regarding Southeast Asian heritage language instruction. The board directed staff to gauge student interest before the next presentation on this topic; no vote was taken."
-      },
-      {
-        "item": "Tech Ed Course Approvals - Digital Design and Manufacturing",
-        "body": "CTE Coordinator John Wy presented a restructuring of the graphics and Fab Lab pathways, combining Graphics 1 and Fab Lab into a new 'Digital Design and Manufacturing' course, renaming Graphics 2 to 'Graphic Design and Software,' and reducing Graphics 3 (Warrior/Lumberjack Graphics) from a double block to a single block while retaining NTC dual credit. Teachers and administration were reported to be fully supportive. The motion to recommend approval to the full board carried."
-      },
-      {
-        "item": "Academic Career Plan (ACP) 2026-27",
-        "body": "CTE Coordinator John Wy presented the district's ACP in alignment with PI26, highlighting student success stories, innovative pathways including aviation, robotics, auto collision, and math and construction, and two goals: expanding work-based learning participation by 10% and reducing undecided seniors from 11-15% to under 8%. Board members praised the presentation and noted the importance of ACP for community awareness. The motion to recommend approval to the full board carried."
-      },
-      {
-        "item": "Annual Student Fees 2027-28",
-        "body": "Dr. Kempky reported no increases to student fees for 2027-28, noting ongoing monthly collaboration with Dr. Channel and athletic directors on athletics funding. The motion to recommend approval to the full board carried with opposition noted."
-      },
-      {
-        "item": "Special Meeting: Final 2026-27 Budget Adoption and Tax Levy",
-        "body": "Dr. Channel presented the finalized 2026-27 budget, reporting a mill rate of $6.26 per thousand—28 cents less than projected at the annual meeting—driven by increased equalization aid and increased property values. Enrollment declined by 215 students from fall 2025 to fall 2026, with a three-year rolling average down 133 students. The district is approximately $13 million behind inflationary pace, representing a cumulative $71 million deficit since 2011. The private school voucher aid deduction totals $4,629,595, adding about $65 per $100,000 home. The board approved the final budget and set the tax levy at $44,385,271—the same as the prior year—while defeasing approximately $11 million in debt. A board member requested additional data on equalized value trends, transportation reimbursements, and special education enrollment for use in legislative discussions."
-      }
-    ],
-    "publicComment": "No public comment was offered. Bouché noted agenda item four for public and student comment and skipped it, stating nothing was submitted.",
-    "actionItems": [
-      "Staff to gauge student interest in Hmong language offering before next presentation to the board",
-      "Dr. Channel to provide board member with data on equalized value trends and state aid formula history, transportation reimbursement trends, and special education enrollment and reimbursement data",
-      "Full board to consider recommendation on Phase One facility usage fee schedule modifications",
-      "Full board to consider recommendation on Tech Ed course restructuring (Digital Design and Manufacturing)",
-      "Full board to consider recommendation on 2027-28 student fees (no increases)",
-      "Full board to consider recommendation on 2026-27 ACP plan approval",
-      "Final 2026-27 budget adopted at $44,385,271 tax levy; defeasance of approximately $11 million to proceed"
-    ],
-    "topics": [
-      "Budget",
-      "Staffing",
-      "Curriculum Development",
-      "Hmong Language Education",
-      "Red Granite Charter School",
-      "Career and Technical Education",
-      "Facility Usage Fees"
-    ],
-    "votes": [
-      {
-        "item": "Approval of September 28, 2026 minutes",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Audit of the bills as presented in board books",
-        "motion": "So move",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Phase One modifications to facility usage fee schedule",
-        "motion": "Motion to recommend to the full board the first phase of modifications to the facility usage fee schedule",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Tech Ed course adjustments (Digital Design and Manufacturing)",
-        "motion": "Motion to recommend to the full board the approval of the adjustment to the teched programming as presented",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "2026-27 Academic Career Plan (ACP)",
-        "motion": "Motion to recommend to the full board the approval of the district 2026 Education for Employment and Academic Career Plan",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "2027-28 annual student fees (no increases)",
-        "motion": "Motion to recommend to the full board the approval of the 2027-2028 annual student fee as presented",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Committee of the Whole adjournment",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Special Meeting consent agenda (appointments, staffing actions)",
-        "motion": "So move",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Final 2026-27 budget adoption",
-        "motion": "Motion to approve the final 2026-27 budgets as presented across all funds",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Final tax levy of $44,385,271 for 2026-27",
-        "motion": "Motion to adopt a final tax levy of $44,385,271",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Special Meeting adjournment",
-        "motion": "So move",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "schools_learning",
-      "budgets_spending",
-      "taxes_fees"
-    ]
-  },
-  {
-    "id": "bb_771084",
-    "source": "school_board",
-    "title": "Closed Meeting",
-    "date": "October 21, 2026",
-    "shortDate": "OCT 21",
-    "committee": "Closed Meeting",
-    "duration": null,
-    "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=771084",
-    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=771084",
-    "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Wausau School District Board of Education was scheduled to convene in closed session on October 21, 2026, to hold a pupil expulsion hearing pursuant to Wisconsin Statutes. The Board was expected to hear evidence and arguments related to a student expulsion matter and may have deliberated and taken action in closed session as necessary.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Motion to convene in closed session pursuant to s. 19.85(1)(a), (f), and (g), as well as s. 118.125 of the Wisconsin Statutes to hold a pupil expulsion hearing; Board may deliberate privately and take action if necessary; motion to reconvene into open session; motion to adjourn"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Pupil Expulsion Hearing",
-        "body": "The Board was scheduled to convene in closed session to hold a pupil expulsion hearing in accordance with Wisconsin Statutes sections 19.85(1)(a), (f), and (g), and section 118.125. Following the hearing, the Board was expected to deliberate privately and may have taken action on the expulsion matter if deemed necessary and appropriate."
-      }
-    ],
-    "publicComment": "No public comment period was included on this agenda.",
-    "actionItems": [
-      "Board was expected to vote on a motion to convene in closed session for the expulsion hearing",
-      "Board may have voted on expulsion determination and related actions in closed session",
-      "Board was expected to vote on a motion to reconvene in open session",
-      "Board was expected to vote on adjournment"
-    ],
-    "topics": [
-      "Student Discipline",
-      "Expulsion Hearing",
-      "Policy"
-    ],
-    "votes": [],
-    "issues": [
-      "schools_learning"
-    ]
-  },
-  {
-    "id": "bb_771083",
-    "source": "school_board",
-    "title": "Closed Meeting",
-    "date": "October 21, 2026",
-    "shortDate": "OCT 21",
-    "committee": "Closed Meeting",
-    "duration": null,
-    "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=771083",
-    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=771083",
-    "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Wausau School District Board of Education was scheduled to convene in closed session on October 21, 2026, to hold a pupil expulsion hearing pursuant to Wisconsin Statutes. The Board was expected to deliberate privately following the hearing and take action if necessary before reconvening in open session.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call To Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Motion to convene in closed session pursuant to s. 19.85(1)(a), (f), and (g), as well as s. 118.125 of the Wisconsin Statutes to hold a pupil expulsion hearing"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Pupil Expulsion Hearing",
-        "body": "The Board was scheduled to convene in closed session to hold a pupil expulsion hearing as authorized by Wisconsin Statutes s. 19.85(1)(a), (f), and (g), and s. 118.125. Following the hearing, the Board was expected to deliberate privately and take action in closed session if necessary and/or appropriate before reconvening in open session."
-      }
-    ],
-    "publicComment": "No public comment period was included on this agenda.",
-    "actionItems": [
-      "Board was expected to vote on convening in closed session for the expulsion hearing",
-      "Board was expected to consider action on expulsion proceedings if necessary and/or appropriate",
-      "Board was expected to vote on reconvening in open session"
-    ],
-    "topics": [
-      "Student Discipline",
-      "Policy",
-      "Legal Proceedings"
-    ],
-    "votes": [],
-    "issues": [
-      "schools_learning"
     ]
   }
 ]
