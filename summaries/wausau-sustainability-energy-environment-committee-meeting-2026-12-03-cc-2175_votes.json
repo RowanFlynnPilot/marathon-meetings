@@ -1,0 +1,151 @@
+{
+  "event_id": 2175,
+  "agenda_id": 2771,
+  "items": [
+    {
+      "number": "1",
+      "name": "Call to order by the presiding officer.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "3",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Approving November 5, 2026, meeting minutes.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "SustainabilityEnergyandEnvironment_Regular_112026_Minutes_DRAFT",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11609)",
+              "type": "application/pdf",
+              "size": 200399
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Approving title for Five-Year Sustainability Plan",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Staff Memo - Sustainability Plan Titles",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12687)",
+              "type": "application/pdf",
+              "size": 85409
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Update on Earth Week Community Pollinator Garden Public Art Proposal",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Update on Wausau Sustainabilty Award",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Discussion on Community Sustainability Survey and Business Sustainability Survey results",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Community Sustainability Survey Summary",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11610)",
+              "type": "application/pdf",
+              "size": 507971
+            },
+            {
+              "name": "Business Sustainability Survey Summary",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11611)",
+              "type": "application/pdf",
+              "size": 287825
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "d",
+          "name": "Discussion on draft Five-Year Sustainability Plan and Five-Year Work Plan Strategy",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Plan Development Timeline",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11624)",
+              "type": "application/pdf",
+              "size": 46003
+            },
+            {
+              "name": "City of Wausau Climate Action Work Plan DRAFT",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11625)",
+              "type": "application/pdf",
+              "size": 1480436
+            },
+            {
+              "name": "Climate Plan Action Items 11-18-26",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11626)",
+              "type": "application/pdf",
+              "size": 61747
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

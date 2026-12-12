@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "id": "r_cc_2505",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Historic Preservation Commission Meeting",
+      "date": "2026-12-02",
+      "time": "",
+      "issues": [
+        "growth_development",
+        "government_elections"
+      ],
+      "text": "The Historic Preservation Commission approved minutes from two prior meetings and voted to move forward with historic district signs, including quantity, cost, and coordination with the Department of Public Works. The commission also discussed enforcement of property maintenance rules and future landmarks to protect. A webpage for the commission within the city website was discussed but no vote outcome is recorded.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/cc_2505/",
+      "first_seen": "2026-12-12T21:02:50+00:00"
+    },
+    {
       "id": "r_kw_cc3fe96c950e4e2eaed6305e7f8ee244",
       "kind": "result",
       "source": "kronenwetter",
@@ -3137,6 +3154,7 @@
     "r_bb_778459": "2026-12-10T02:59:26+00:00",
     "r_bb_778498": "2026-12-10T02:59:26+00:00",
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
+    "r_cc_2505": "2026-12-12T21:02:50+00:00",
     "r_cw6DqUF_9vk": "2026-11-24T01:39:19+00:00",
     "r_d4d1DWUqlLs": "2026-11-24T01:39:19+00:00",
     "r_dMCrmhwkPkY": "2026-12-09T00:31:32+00:00",

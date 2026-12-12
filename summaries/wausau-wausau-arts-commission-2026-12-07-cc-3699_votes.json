@@ -1,0 +1,87 @@
+{
+  "event_id": 3699,
+  "agenda_id": 2782,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Approving November 9, 2026 meeting minutes",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Arts Meeting Minutes November 2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12751)",
+              "type": "application/pdf",
+              "size": 100524
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Review purpose of the commission (WMC 2.60.280(a)) and potential ordinance changes",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2.60.280___Wausau_Arts_Commission.",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12750)",
+              "type": "application/pdf",
+              "size": 124070
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Outside funding and collaboration opportunities",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Establish regular meeting time",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

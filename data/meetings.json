@@ -498,6 +498,130 @@
     ]
   },
   {
+    "id": "cc_3670",
+    "source": "wausau",
+    "title": "Building Advisory Board",
+    "date": "December 9, 2026",
+    "shortDate": "DEC 9",
+    "committee": "Building Advisory Board",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3670/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3670/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Building Advisory Board was scheduled to hold a public hearing on an appeal by Gary and Tonia Dziak regarding a 960 square foot detached garage at 3727 N 14th Street. The proposed garage would bring total garage space on the property to more than 1,800 square feet, requiring board consideration and possible action.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Consideration of the minutes of the September 9, 2026 meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Hearing: The appeal of Gary and Tonia Dziak, owner of 3727 N 14th Street, seeking approval of a 960 square foot detached garage for a total garage space of more than 1,800 square feet"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and possible action regarding the detached garage at 3727 N 14th Street"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Public Hearing and Appeal: 3727 N 14th Street Detached Garage",
+        "body": "The board was scheduled to hold a public hearing on Gary and Tonia Dziak's appeal seeking approval of a 960 square foot detached garage. The addition would bring total garage space on the property to more than 1,800 square feet. The board was set to discuss and take possible action on the appeal following the public hearing."
+      }
+    ],
+    "publicComment": "Public hearing was scheduled on the agenda for the Dziak garage appeal.",
+    "actionItems": [
+      "Scheduled to hold a public hearing on the Dziak appeal for the 960 square foot detached garage",
+      "Expected to vote on approval or denial of the detached garage at 3727 N 14th Street"
+    ],
+    "topics": [
+      "Zoning",
+      "Property Appeals",
+      "Detached Garage",
+      "3727 N 14th Street"
+    ],
+    "votes": [],
+    "issues": [
+      "zoning_land_use"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Consideration of the minutes of the September 9, 2026, meeting.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Minutes of the September 9, 2026, meeting.",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "BLDG_20260909_Minutes",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12757)",
+                "type": "application/pdf",
+                "size": 113630
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Public Hearing",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "The appeal of Gary and Tonia Dziak, owner of 3727 N 14th St, seeking approval of a 960 square foot detached garage. For a total garage space of more than 1800 square feet.",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "BuildingAdvisory_120926_Packet",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12783)",
+                "type": "application/pdf",
+                "size": 4202483
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Regarding the detached garage at 3727 N 14th St.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
+    ]
+  },
+  {
     "id": "ac_720261209",
     "source": "weston",
     "title": "S.A.F.E.R. Board of Directors",
@@ -3624,6 +3748,152 @@
     ]
   },
   {
+    "id": "cc_3699",
+    "source": "wausau",
+    "title": "Arts Commission",
+    "date": "December 7, 2026",
+    "shortDate": "DEC 7",
+    "committee": "Wausau Arts Commission",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3699/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3699/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Wausau Arts Commission was scheduled to meet on December 7, 2026, to review its purpose and consider potential changes to city rules governing the commission. The meeting also planned to explore outside funding opportunities and establish a regular meeting time.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Approval of November 9, 2026 meeting minutes"
+      },
+      {
+        "time": "N/A",
+        "item": "Review purpose of the commission (WMC 2.60.280(a)) and potential ordinance changes"
+      },
+      {
+        "time": "N/A",
+        "item": "Outside funding and collaboration opportunities"
+      },
+      {
+        "time": "N/A",
+        "item": "Establish regular meeting time"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Review purpose of the commission (WMC 2.60.280(a)) and potential ordinance changes",
+        "body": "The commission was scheduled to review its official purpose as outlined in city rules. The group was expected to consider potential changes to those rules. This may affect how the Arts Commission operates going forward."
+      },
+      {
+        "item": "Outside funding and collaboration opportunities",
+        "body": "The commission was set to discuss potential sources of funding outside city government. The group was expected to explore ways to collaborate with other organizations or entities to support arts initiatives."
+      },
+      {
+        "item": "Establish regular meeting time",
+        "body": "The commission was scheduled to determine when it will hold regular meetings. This item suggests the group needed to set a consistent schedule for future gatherings."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Expected to approve November 9, 2026 meeting minutes",
+      "Scheduled to discuss and take possible action on commission purpose and potential ordinance changes",
+      "Set to discuss outside funding and collaboration opportunities",
+      "Set to establish a regular meeting time"
+    ],
+    "topics": [
+      "Arts Commission Governance",
+      "Commission Rules",
+      "Meeting Schedule",
+      "Funding Opportunities"
+    ],
+    "votes": [],
+    "issues": [
+      "government_elections"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Approving November 9, 2026 meeting minutes",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Arts Meeting Minutes November 2026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12751)",
+                "type": "application/pdf",
+                "size": 100524
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Review purpose of the commission (WMC 2.60.280(a)) and potential ordinance changes",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "2.60.280___Wausau_Arts_Commission.",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12750)",
+                "type": "application/pdf",
+                "size": 124070
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Discussion.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Outside funding and collaboration opportunities",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Establish regular meeting time",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
+    ]
+  },
+  {
     "id": "kw_a15686fcffb44d87ab5e33514c946665",
     "source": "kronenwetter",
     "title": "Community Life, Infrastructure and Public Property (CLIPP) Committee Meeting",
@@ -4616,6 +4886,242 @@
     "votes": []
   },
   {
+    "id": "cc_2175",
+    "source": "wausau",
+    "title": "Sustainability, Energy & Environment Committee Meeting",
+    "date": "December 3, 2026",
+    "shortDate": "DEC 3",
+    "committee": "Sustainability, Energy & Environment Committee",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/2175/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/2175/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Sustainability, Energy & Environment Committee was scheduled to approve a title for Wausau's Five-Year Sustainability Plan and discuss updates on community initiatives including a pollinator garden art project, a sustainability award program, and results from community and business sustainability surveys.",
+    "agenda": [
+      {
+        "time": "5:00 PM",
+        "item": "Call to order"
+      },
+      {
+        "time": "N/A",
+        "item": "Public comment on agenda items"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of November 5, 2026 meeting minutes"
+      },
+      {
+        "time": "N/A",
+        "item": "Approving title for Five-Year Sustainability Plan"
+      },
+      {
+        "time": "N/A",
+        "item": "Update on Earth Week Community Pollinator Garden Public Art Proposal"
+      },
+      {
+        "time": "N/A",
+        "item": "Update on Wausau Sustainability Award"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Community Sustainability Survey and Business Sustainability Survey results"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on draft Five-Year Sustainability Plan and Five-Year Work Plan Strategy"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Approving title for Five-Year Sustainability Plan",
+        "body": "The committee was scheduled to vote on and approve an official title for the city's Five-Year Sustainability Plan. This plan is intended to guide Wausau's environmental and sustainability efforts over the next five years."
+      },
+      {
+        "item": "Update on Earth Week Community Pollinator Garden Public Art Proposal",
+        "body": "The committee was set to hear an update on a community pollinator garden project tied to Earth Week. This project involves public art and aims to support pollinator species in Wausau."
+      },
+      {
+        "item": "Update on Wausau Sustainability Award",
+        "body": "The committee was scheduled to receive an update on a Wausau Sustainability Award program. Details on the award's status and progress were expected to be presented."
+      },
+      {
+        "item": "Discussion on Community Sustainability Survey and Business Sustainability Survey results",
+        "body": "The committee was set to discuss results from two surveys. These surveys were expected to gather input from both residents and local businesses on sustainability topics and priorities."
+      },
+      {
+        "item": "Discussion on draft Five-Year Sustainability Plan and Five-Year Work Plan Strategy",
+        "body": "The committee was scheduled to discuss a draft version of the Five-Year Sustainability Plan along with a companion Five-Year Work Plan Strategy. These documents are expected to outline specific actions and goals for the city's sustainability efforts."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda for items listed on the meeting notice.",
+    "actionItems": [
+      "Scheduled to vote on approval of a title for the Five-Year Sustainability Plan"
+    ],
+    "topics": [
+      "Sustainability Planning",
+      "Five-Year Sustainability Plan",
+      "Community Pollinator Garden",
+      "Sustainability Surveys",
+      "Environmental Initiatives"
+    ],
+    "votes": [],
+    "issues": [
+      "environment_energy"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Call to order by the presiding officer.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "3",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Approving November 5, 2026, meeting minutes.",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "SustainabilityEnergyandEnvironment_Regular_112026_Minutes_DRAFT",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11609)",
+                "type": "application/pdf",
+                "size": 200399
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Approving title for Five-Year Sustainability Plan",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Staff Memo - Sustainability Plan Titles",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12687)",
+                "type": "application/pdf",
+                "size": 85409
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "name": "Discussion.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Update on Earth Week Community Pollinator Garden Public Art Proposal",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Update on Wausau Sustainabilty Award",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Discussion on Community Sustainability Survey and Business Sustainability Survey results",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Community Sustainability Survey Summary",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11610)",
+                "type": "application/pdf",
+                "size": 507971
+              },
+              {
+                "name": "Business Sustainability Survey Summary",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11611)",
+                "type": "application/pdf",
+                "size": 287825
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "d",
+            "name": "Discussion on draft Five-Year Sustainability Plan and Five-Year Work Plan Strategy",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Plan Development Timeline",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11624)",
+                "type": "application/pdf",
+                "size": 46003
+              },
+              {
+                "name": "City of Wausau Climate Action Work Plan DRAFT",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11625)",
+                "type": "application/pdf",
+                "size": 1480436
+              },
+              {
+                "name": "Climate Plan Action Items 11-18-26",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11626)",
+                "type": "application/pdf",
+                "size": 61747
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
+    ]
+  },
+  {
     "id": "y9ActBkcTx0",
     "source": "marathon",
     "title": "Infrastructure Committee Meeting",
@@ -4899,6 +5405,322 @@
       "Staff Meeting"
     ],
     "votes": []
+  },
+  {
+    "id": "cc_3696",
+    "source": "wausau",
+    "title": "Business Improvement District Board Meeting",
+    "date": "December 2, 2026",
+    "shortDate": "DEC 2",
+    "committee": "Business Improvement District Board",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3696/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3696/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Business Improvement District Board was scheduled to meet on December 2, 2026, to consider approval of prior meeting minutes and hear an Executive Director's Report. The agenda provided no details on specific topics the report would cover.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Consideration of the minutes of the preceding meeting(s) — August 26, 2026 Regular Business Improvement District Board"
+      },
+      {
+        "time": "N/A",
+        "item": "Executive Director's Report — Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Executive Director's Report",
+        "body": "The board was scheduled to hear and possibly act on the Executive Director's Report. The agenda did not specify what topics or actions the report would address."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Expected to approve or discuss the minutes from the August 26, 2026 meeting",
+      "Scheduled to hear the Executive Director's Report and take possible action"
+    ],
+    "topics": [
+      "Business Improvement District",
+      "Board Meeting",
+      "Executive Director Report"
+    ],
+    "votes": [],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "August 26, 2026 Regular Business Improvement District Board",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "BusinessImprovementDistrict_Regular_08262026_Minutes",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12728)",
+                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": 16517
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Executive Director’s Report",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "BID Executive Director Report - 12.2026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12729)",
+                "type": "application/pdf",
+                "size": 104307
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": "cc_2505",
+    "source": "wausau",
+    "title": "Historic Preservation Commission Meeting",
+    "date": "December 2, 2026",
+    "shortDate": "DEC 2",
+    "committee": "Historic Preservation Commission",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/2505/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/2505/files",
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Historic Preservation Commission approved minutes from two prior meetings and voted to move forward with historic district signs, including quantity, cost, and coordination with the Department of Public Works. The commission also discussed enforcement of property maintenance rules and future landmarks to protect. A webpage for the commission within the city website was discussed but no vote outcome is recorded.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Consideration of minutes from September 23, 2026 and October 12, 2026 meetings"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on enforcement of historic property maintenance requirements"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion regarding future landmarks for consideration"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and possible action regarding historic district signs, including sign quantity, cost estimates, coordination with DPW, and potential funding sources"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and possible action to establish the purpose, intended audience, and initial scope of a Historic Preservation Commission webpage within the City of Wausau website"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Minutes approval",
+        "body": "The commission approved meeting minutes from September 23, 2026 and October 12, 2026. The vote passed with no recorded opposition."
+      },
+      {
+        "item": "Enforcement of historic property maintenance requirements",
+        "body": "The commission discussed how to enforce rules that require owners of historic properties to maintain them properly. No vote was recorded on this discussion item."
+      },
+      {
+        "item": "Future landmarks for consideration",
+        "body": "The commission discussed which future buildings or sites might deserve historic landmark protection. No vote was recorded on this discussion item."
+      },
+      {
+        "item": "Historic district signs",
+        "body": "The commission approved moving forward with historic district signs. The vote addressed quantity, cost estimates, and coordination with the Department of Public Works, as well as potential funding sources. The vote passed with no recorded opposition."
+      },
+      {
+        "item": "Historic Preservation Commission webpage",
+        "body": "The commission discussed creating a webpage on the City of Wausau website. The purpose, intended audience, scope, and information for residents and historic property owners were discussed. No vote outcome is recorded."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Historic district signs project approved; commission to coordinate with Department of Public Works on quantity, cost, and funding sources",
+      "Commission to pursue purpose, audience, and scope of Historic Preservation Commission webpage on city website"
+    ],
+    "topics": [
+      "Historic Preservation",
+      "District Signs",
+      "Property Maintenance",
+      "Landmarks",
+      "City Website"
+    ],
+    "votes": [],
+    "issues": [
+      "growth_development",
+      "government_elections"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "September 23, 2026, Regular Historic Preservation Commission Meeting Minutes and October 12, 2026 , Ad Hoc Historic Preservation Commission Meeting Minutes.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": true,
+                "initiator": "Bruce Trueblood",
+                "seconder": "Christine Martens",
+                "yes": [
+                  "Blake Opal-Wahoske",
+                  "Christine Martens",
+                  "Dave Oberbeck",
+                  "Bruce Trueblood",
+                  "Aaron Griner"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [
+              {
+                "name": "Regular_92326_DRAFT",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12758)",
+                "type": "application/pdf",
+                "size": 855735
+              },
+              {
+                "name": "AdHoc_101226_DRAFT",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12690)",
+                "type": "application/pdf",
+                "size": 795825
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Discussion.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Discussion on Enforcement of Historic Property Maintenance Requirements.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Discussion regarding future landmarks for consideration.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Discussion and possible action regarding of historic district signs, including sign quantity, cost estimates, coordination with DPW, and potential funding sources.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": true,
+                "initiator": "Dave Oberbeck",
+                "seconder": "Christine Martens",
+                "yes": [
+                  "Blake Opal-Wahoske",
+                  "Christine Martens",
+                  "Dave Oberbeck",
+                  "Bruce Trueblood",
+                  "Aaron Griner"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Discussion and possible action to establish the purpose, intended audience, and initial scope of a Historic Preservation Commission webpage within the City of Wausau website, including identification of information to be provided to residents and historic property owners.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [
+          {
+            "motion": "approve [AGENDA_ITEM_NAME]",
+            "passed": true,
+            "initiator": "Christine Martens",
+            "seconder": "Bruce Trueblood",
+            "yes": [
+              "Blake Opal-Wahoske",
+              "Christine Martens",
+              "Dave Oberbeck",
+              "Bruce Trueblood",
+              "Aaron Griner"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
+        "docs": [],
+        "children": []
+      }
+    ]
   },
   {
     "id": "eTAz1r0DbJI",
@@ -22968,55 +23790,6 @@
     ]
   },
   {
-    "id": "bb_772792",
-    "source": "school_board",
-    "title": "Closed Meeting",
-    "date": "November 2, 2026",
-    "shortDate": "NOV 2",
-    "committee": "Closed Meeting",
-    "duration": null,
-    "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=772792",
-    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=772792",
-    "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Wausau School District Board of Education was scheduled to convene in closed session on November 2, 2026, to hold a pupil expulsion hearing pursuant to Wisconsin Statutes sections 19.85 and 118.125. The Board was expected to hear evidence and deliberate on the expulsion matter, with possible action to be taken in closed session.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call To Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Motion to convene in closed session pursuant to s. 19.85(1)(a), (f), and (g), and s. 118.125 of the Wisconsin Statutes to hold a pupil expulsion hearing"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Pupil Expulsion Hearing",
-        "body": "The Board was scheduled to convene in closed session to hold a pupil expulsion hearing under Wisconsin Statutes sections 19.85(1)(a), (f), and (g), and section 118.125. Following the hearing, the Board was expected to deliberate privately and potentially take action in closed session as necessary and appropriate before reconvening in open session."
-      }
-    ],
-    "publicComment": "No public comment period was included on this agenda.",
-    "actionItems": [
-      "Board was expected to vote on a motion to convene in closed session for the pupil expulsion hearing",
-      "Board was expected to consider action on the expulsion matter in closed session",
-      "Board was expected to vote on a motion to reconvene in open session following the closed session"
-    ],
-    "topics": [
-      "Student Discipline",
-      "Expulsion Hearing",
-      "Policy"
-    ],
-    "votes": [],
-    "issues": [
-      "schools_learning"
-    ]
-  },
-  {
     "id": "iq_3517",
     "source": "mosinee",
     "title": "Common Council - Budget Meeting",
@@ -23130,1803 +23903,5 @@
         "Doug Mielke"
       ]
     }
-  },
-  {
-    "id": "bb_763081",
-    "source": "dc_everest",
-    "title": "Annual Meeting/Budget Hearing",
-    "date": "October 28, 2026",
-    "shortDate": "OCT 28",
-    "committee": "Annual Meeting",
-    "duration": "1h 58m",
-    "url": "https://www.youtube.com/watch?v=Bkjz6PEaaK0",
-    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1315?meeting=763081",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The DC Everest School Board met on Wednesday, October 28, 2026, for its annual meeting and budget hearing. The board approved a total district tax levy of $27,467,348 and a school budget of $109,811,123 for the 2026-27 school year. The board also voted unanimously to join a nationwide lawsuit against major social media companies including Meta, TikTok, Snap, and Google, alleging their products harm students' mental and physical health. Board members debated student activity eligibility grades and records fee schedules in a first reading of policies, pulling two items for reconsideration next month. The meeting also featured presentations on inclusion programs at Riverside Elementary, WIAA middle school athletics membership, and student device usage across the district.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order and Roll Call"
-      },
-      {
-        "time": "N/A",
-        "item": "Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Approve Agenda"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Consent Agenda"
-      },
-      {
-        "time": "N/A",
-        "item": "Superintendent Report - Dr. Knight"
-      },
-      {
-        "time": "N/A",
-        "item": "Connections, Belonging, and Inclusion - Riverside Elementary Presentation"
-      },
-      {
-        "time": "N/A",
-        "item": "Approval of Budget and Tax Levy"
-      },
-      {
-        "time": "N/A",
-        "item": "Administrator Continuous Improvement Plans (Informational)"
-      },
-      {
-        "time": "N/A",
-        "item": "WIAA Membership (Informational)"
-      },
-      {
-        "time": "N/A",
-        "item": "Student Device Usage Report (Informational)"
-      },
-      {
-        "time": "N/A",
-        "item": "First Reading of Policies"
-      },
-      {
-        "time": "N/A",
-        "item": "Move to Closed Session and Social Media Litigation Vote"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Public Comment",
-        "body": "One speaker addressed the board. Paul Froom, president of the DC Everest Teachers Association, thanked board members for their service and dedication. He said board decisions affect students, staff, and families. He presented each board member with a small gift on behalf of the association."
-      },
-      {
-        "item": "Consent Agenda",
-        "body": "The board approved the consent agenda with item K removed by roll call vote. Item K was then voted on separately. Board member Katie Felch abstained on item K. All other voting members approved both votes."
-      },
-      {
-        "item": "Superintendent Report",
-        "body": "Superintendent Dr. Knight reported district enrollment stands at 5,717 students, only 13 fewer than last year, though he noted the actual decline is closer to the projected 100 when accounting for students in the district's online school RVA. He said the IDEA program moved from a standalone school to a program within secondary buildings, adding 54 students across three buildings. He also previewed a certified staff compensation plan process underway, with $150,000 in ongoing annual funds and a one-time $250,000 available. A facilities study survey closed October 9th, with results to be shared at a November 9th workshop. A board member noted a community member with sales experience praised the district's informational mailer about the facility study."
-      },
-      {
-        "item": "Connections, Belonging, and Inclusion - Riverside Elementary",
-        "body": "Principal Kevin Campman and staff members Mariah Wallace and Tara Lensel presented on the Blue Jay Unified program at Riverside Elementary. The program pairs fourth and fifth grade mentors with students with disabilities for weekly 30-minute meetings, community outings, and activities built around empathy and inclusion. Staff shared a parent letter describing how the program was life-changing for a child with disabilities. The school was recognized as one of three schools in Wisconsin and the first elementary school in state history to receive national Unified Champion School recognition from Special Olympics. The principal announced plans to replace tornado-damaged playground equipment with fully inclusive equipment, to be installed next summer."
-      },
-      {
-        "item": "Approval of Budget and Tax Levy",
-        "body": "The board voted unanimously to adopt the district budget and tax levy for July 1, 2026 through June 30, 2027. The total budget covers net expenses of $109,811,123 across all funds. The total tax levy is $27,467,348, which includes $17,247,189 for general school operations, $2,4375 for energy efficiency debt payments, $7,765,784 for voter-approved facility improvement referendum debt, and $450,000 for community programs at the Green Hector Turner Community Center. No board discussion preceded the vote."
-      },
-      {
-        "item": "WIAA Membership (Informational)",
-        "body": "Athletic Director Corey Heckle presented on the district's 30-year membership in the Wisconsin Interscholastic Athletic Association (WIAA), which sets eligibility and safety rules for school sports. He noted that most conference schools have left WIAA affiliation to use a separate school funding mechanism called Fund 80. A coach survey showed 93% of coaches believe WIAA membership provides value, and 94% said consistent WIAA guidelines protect the educational nature of middle school athletics. Discussion touched on the WIAA rule limiting students to two non-school competition events during a seven-to-eight-week season. Board members thanked the presenter and expressed support for continued affiliation."
-      },
-      {
-        "item": "Student Device Usage Report (Informational)",
-        "body": "Technology Director Brady presented data on how students use district-issued devices. At the elementary level, YouTube was disabled at the start of the school year based on teacher feedback, and the response from staff has been very positive. The district processes 30 to 40 million web filter transactions per month. A third-party program called Gaggle flags potential student safety issues on off-site devices. Board members raised concerns about overuse of technology replacing handwriting and paper-based learning, especially at elementary grades. Members also asked about artificial intelligence in classrooms; staff said AI tools are off for elementary and middle school students but available at the high school level, with two staff inservices on AI planned this year. The board asked for a future dedicated AI presentation. A board member asked what looming technology expenses could hit the budget; the director flagged potential loss of federal E-rate funding, a program that covers half of the district's network costs and amounts to over one million dollars in a five-year cycle."
-      },
-      {
-        "item": "First Reading of Policies",
-        "body": "Board member Larry Schaefer raised concerns about three policies. On policy 2430 covering student activities, he objected that students could have all D's and one failing grade and still be eligible to participate in sports. Staff and other board members said participation in activities keeps at-risk students engaged. The board voted to pull policy 2430 and policy 8310 (public records fees) from the first reading for reconsideration at a future meeting, after board member Yee Leng Xiong amended the motion to postpone both to next month so staff could bring suggestions. The remaining policies on the first reading list passed by voice vote. On policy 8310, Schaefer noted a referenced fee schedule was not attached to the document; staff agreed to include it next time. Policy 2623 on grading drew discussion about standards-based grading versus percentage-based grades; no action was taken beyond the general first-reading vote."
-      },
-      {
-        "item": "Social Media Litigation Vote",
-        "body": "The board voted unanimously to authorize joining a nationwide lawsuit against major social media companies. The resolution names Meta, Instagram, Snap, TikTok parent ByteDance, Google, and YouTube as defendants. The board cited US Surgeon General findings that up to 95% of teens use social media and research linking excessive use to anxiety, depression, eating disorders, and sleep deprivation. Over 1,300 school districts nationwide have already filed similar suits. The district will be represented on a contingency fee basis, meaning no attorney fees are owed unless the district recovers damages. The superintendent is authorized to sign all necessary documents. This vote occurred after the board moved to closed session for a student expulsion matter; the resolution was read and voted on as part of the closed session proceedings."
-      }
-    ],
-    "publicComment": "One speaker addressed the board during public comment. Paul Froom, president of the DC Everest Teachers Association, thanked board members for their time, dedication, and willingness to make difficult financial decisions. He said board service requires thoughtful consideration and keeping students and staff first. He presented each board member with a small gift on behalf of the association.",
-    "actionItems": [
-      "Adopt the 2026-27 district budget of $109,811,123 in net expenses across all funds",
-      "Collect a total tax levy of $27,467,348 for the 2026-27 school year",
-      "Authorize filing of lawsuit against Meta, Snap, TikTok/ByteDance, Google/YouTube on a contingency fee basis",
-      "Authorize superintendent to execute retainer agreement with named law firms for social media litigation",
-      "Return policies 2430 (student activity eligibility) and 8310 (public records fees, with fee schedule attached) to next month's agenda for reconsideration",
-      "Approve remaining first-reading policies excluding 2430 and 8310",
-      "Share facility study survey results at November 9th board workshop",
-      "Survey families and staff on school calendar preferences, with calendar committee to meet in December and board recommendation expected in January",
-      "Plan AI-focused presentation for a future board meeting",
-      "Replace tornado-damaged Riverside Elementary playground equipment with inclusive equipment, targeting summer installation",
-      "Register board members for state education convention January 19-22"
-    ],
-    "topics": [
-      "Budget",
-      "Tax Levy",
-      "Social Media Litigation",
-      "Student Device Usage",
-      "Inclusion Programs"
-    ],
-    "votes": [
-      {
-        "item": "Approve agenda",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null,
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Approve consent agenda with item K removed",
-        "motion": "Motion to approve the consent agenda with item K removed",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "5-0",
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Approve consent agenda item K separately",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null,
-        "no": [],
-        "abstain": [
-          "Katie Felch"
-        ]
-      },
-      {
-        "item": "Adopt 2026-27 school budget and authorize tax levy totaling $27,467,348",
-        "motion": "Resolution to adopt school budget of $109,811,123 net expenses and authorize collection of total tax levy of $27,467,348",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "5-0",
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Pull policies 2430 and 8310 from first reading and postpone to next meeting",
-        "motion": "Motion to pull policies 2430 and 8310 from the list for separate consideration, amended to postpone to next meeting",
-        "mover": "Larry Schaefer",
-        "second": "Yee Leng Xiong",
-        "outcome": "Approved",
-        "tally": null,
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "First reading of remaining policies excluding 2430 and 8310",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null,
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Move to closed session for student expulsion and social media litigation legal strategy",
-        "motion": "Move to adjourn to closed session pursuant to Wisconsin State Statute 19.85(1)(a) and (g) for student expulsion deliberation and legal strategy on social media MDL",
-        "mover": "Shannon Grabko",
-        "second": null,
-        "outcome": "Approved",
-        "tally": "5-0",
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Authorize social media litigation against Meta, Snap, TikTok/ByteDance, Google/YouTube",
-        "motion": "Resolution authorizing initiation of litigation against social media defendants and execution of contingency-fee retainer agreement with named law firms",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "5-0",
-        "no": [],
-        "abstain": []
-      }
-    ],
-    "issues": [
-      "budgets_spending",
-      "taxes_fees",
-      "schools_learning"
-    ],
-    "attendance": {
-      "present": [
-        "Shannon Grabko",
-        "Katie Felch",
-        "Yee Leng Xiong",
-        "Jennifer Douck",
-        "Larry Schaefer"
-      ],
-      "absent": [
-        "Ben Bliven",
-        "Lindsey Lewitzke"
-      ]
-    }
-  },
-  {
-    "id": "nOAYeu-mA2g",
-    "source": "wausau",
-    "title": "Common Council Meeting",
-    "date": "October 27, 2026",
-    "shortDate": "OCT 27",
-    "committee": "City Council",
-    "duration": "1h 58m",
-    "url": "https://www.youtube.com/watch?v=nOAYeu-mA2g",
-    "docUrl": "https://wausauwi.portal.civicclerk.com/event/1983/files",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Common Council met on Tuesday, October 27, 2026, taking several significant actions including approving a new full-time human resources coordinator position, passing a data center zoning ordinance, and directing the city to cease use of Flock license plate reader cameras and physically cover them within two business weeks. The Flock camera vote was the most debated item of the evening, with extensive discussion about contract obligations, civil liberties, and the police department's operational role, ultimately passing 9-1 as amended.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order and Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Proclamations: Domestic Violence Awareness Month and Crash Responder Safety Week"
-      },
-      {
-        "time": "N/A",
-        "item": "Presentation: Wausau Waterworks Stormwater Utility Study Report and Stormwater Regulations"
-      },
-      {
-        "time": "N/A",
-        "item": "Consideration of Minutes of October 13, 2026 Regular Common Council Meeting"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Consent Agenda (with two items pulled)"
-      },
-      {
-        "time": "N/A",
-        "item": "File 26-0707: Resolution Approving Creation of Full-Time Human Resources Coordinator Position"
-      },
-      {
-        "time": "N/A",
-        "item": "File 26-1013: Resolution Creating Terrace Beautification Special Committee of Infrastructure and Facilities Committee"
-      },
-      {
-        "time": "N/A",
-        "item": "File 26-0706: Reconsideration of Ordinance Amending Municipal Code for Data Centers and Zoning"
-      },
-      {
-        "time": "N/A",
-        "item": "File 26-1014: Resolution Declaring Official Intent to Reimburse Expenditures from Safe Drinking Water Revolving Loan Program for Lead Service Line Replacement"
-      },
-      {
-        "time": "N/A",
-        "item": "Suspension of Rules and File 23-1012: Resolution Directing Wausau Police Department to Cease Use of Flock Data and Cover Flock Cameras"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Stormwater Utility Study and Stormwater Quality Management Plan Presentation",
-        "body": "Justin Gataski of Strand Associates presented a two-part report covering a DNR-approved stormwater quality management plan update and a stormwater utility feasibility study, both funded in part by a $170,000 WDNR grant (50% city, 50% grant). He explained that Wausau currently meets total suspended solids removal requirements but falls far short of the 68.6% total phosphorus reduction required under the Wisconsin River TMDL, achieving only 20.3%. The presentation recommended Alternative 2—a mix of constructing wet detention ponds and water quality trading with neighboring communities—as the best path to compliance. Gataski also outlined a potential stormwater utility charging residents roughly $100–$175 per ERU annually as a more equitable, user-based alternative to tax funding; Alderperson Lukens asked about schools and artificial turf fields under such a system, and Alderperson Hoenecke asked about the top public concerns with implementation, which Gataski identified as resident education about equitable cost reallocation."
-      },
-      {
-        "item": "Consent Agenda",
-        "body": "Two items were pulled from the consent agenda before the vote: File 26-0707 (full-time HR coordinator) and File 26-1013 (Terrace Beautification Special Committee). The remaining consent agenda items were moved by Watson, seconded by Neal, and approved 10-0 without discussion."
-      },
-      {
-        "item": "File 26-0707: Creation of Full-Time Human Resources Coordinator Position",
-        "body": "Alderperson Watson raised concerns about hiring a permanent position before a planned organizational audit, suggesting contracted services as a temporary alternative. Council President Kilian and Alderperson Martens countered that the HR department is severely understaffed and that the position had been discussed and supported by the HR committee unanimously over many months; Martens also noted that the city's annual financial audit flagged the need to capture institutional knowledge. Police Chief (responding to a question about the $10,000 professional development allocation) explained it was drawn from savings generated by bringing crossing guard services in-house. The motion passed 9-1."
-      },
-      {
-        "item": "File 26-1013: Terrace Beautification Special Committee",
-        "body": "Alderperson Larson pulled the item, expressing concern about adding more government committees and raising questions about public health, tree maintenance conflicts, and tall grass. Alderperson Trueblood, whose committee originated the resolution, explained that the current boulevard planting ordinance dates to the 1970s and is vague; the special committee would be temporary, include city staff and citizen members, and use Madison's ordinance as a template. Alderperson Lukens confirmed that the sustainability committee had been consulted and that the committee's role was investigative, not action-oriented. The item passed unanimously on a voice vote."
-      },
-      {
-        "item": "File 26-0706: Reconsideration and Approval of Data Center Zoning Ordinance",
-        "body": "The council first voted 8-2 to reconsider the previously passed ordinance, then debated the main motion. Alderperson Lukens asked whether the ordinance required confirmation of adequate utility capacity; Planning Director Edmonson confirmed the ordinance requires applicants to submit energy service, water consumption, wastewater, and sound reports, allowing the city to deny a conditional use permit if capacity is insufficient. Alderperson Hoenecke raised concerns about industry-funded reports being biased; Edmonson said the city can contract for independent studies at the applicant's expense. Alderperson Martens raised concerns about NDAs, and Edmonson stated she generally opposes NDAs for transparency reasons but deferred to the city attorney on specifics. The ordinance passed 9-1."
-      },
-      {
-        "item": "File 26-1014: Safe Drinking Water Revolving Loan Program Resolution for Lead Service Line Replacement",
-        "body": "The resolution declaring official intent to reimburse expenditures from the Safe Drinking Water Revolving Loan Program for the fiscal year 2027-28 lead service line replacement program was moved by Watson and seconded by Slonski. No discussion was recorded and it passed 10-0."
-      },
-      {
-        "item": "File 23-1012: Resolution to Cease Use of Flock Cameras (via Suspension of Rules)",
-        "body": "The council first suspended the rules 8-2 to bring the item to the floor. Extended debate followed on contract obligations, civil liberties, and operational logistics. Police Chief explained that access to the Flock system could be turned off internally but that cameras—owned by Flock—would continue capturing images stored for 30 days unless physically covered, and that Flock's contract prohibits customers from tampering with hardware. City Attorney Ann confirmed the council has authority to direct the mayor to cease use, but noted the specific wording directing the police department to cover cameras was procedurally awkward. Alderperson Watson successfully moved an amendment directing the appropriate city department, by order of the chief executive officer, to physically cover the cameras within two business weeks; the amendment passed 9-1. On the main motion as amended, Alderpersons Lukens, Tierney, and Martens all cited changed circumstances since the original approval—including documented misuse by law enforcement officers in other Wisconsin cities, Flock selling anonymized data to third parties, and AI-enhanced image processing beyond original assurances—as reasons to act now rather than wait for the contract to expire December 31st. Alderperson Trueblood expressed concern about abandoning the contract and setting a precedent of overriding prior council decisions. The main motion as amended passed 9-1."
-      }
-    ],
-    "publicComment": "Five residents spoke during public comment. A resident who identified herself as executive director of a domestic violence agency and chair of the Wisconsin Domestic Violence Fatality Review Initiative urged the council to vote yes on Item 9 to end Flock camera use, citing documented misuse by officers in Milwaukee and Menasha, noting that 42 Wisconsin agencies have ended or decided to end Flock contracts, and requesting written termination notice to Flock by November 15th under Section 11.16. A resident spoke in favor of allowing boulevard planting, describing residents who do so as investing in their neighborhoods, and identifying themselves as a master gardener. A resident urged the council to cover Flock cameras immediately and remove them from the budget, also commenting favorably on the stormwater presentation. A resident urged the council to discontinue Flock camera use immediately and not fund any similar technology in future budgets, calling it a bipartisan issue. A resident urged the council to cover the Flock cameras and remove them from future budgets, citing many things the city needs to spend money on and noting broad public opposition to Flock.",
-    "actionItems": [
-      "Consent agenda items (excluding two pulled items) approved 10-0",
-      "Full-time Human Resources Coordinator position created and approved 9-1",
-      "Terrace Beautification Special Committee of the Infrastructure and Facilities Committee created unanimously",
-      "Data center zoning ordinance (File 26-0706) approved as amended 9-1",
-      "Safe Drinking Water Revolving Loan Program reimbursement resolution for lead service line replacement approved 10-0",
-      "Rules suspended 8-2 to bring Flock camera resolution to the floor",
-      "Resolution directing cessation of Flock data use and physical covering of Flock cameras approved 9-1 as amended; appropriate city department to cover cameras within two business weeks on direction of the chief executive officer",
-      "City to send Flock written notice of termination and non-renewal; city attorney to provide written opinion on litigation risk",
-      "Council President Slonski asked to place 'calling the question' procedure on the rules committee agenda for review",
-      "Sustainability survey deadline reminder: October 31st"
-    ],
-    "topics": [
-      "Public Safety",
-      "Budget",
-      "Flock Cameras",
-      "Stormwater Utility",
-      "Lead Service Line Replacement",
-      "Data Centers",
-      "Staffing"
-    ],
-    "votes": [
-      {
-        "item": "Consent agenda (minus two pulled items)",
-        "motion": null,
-        "mover": "Sarah Watson",
-        "second": "Tom Neal",
-        "outcome": "Approved",
-        "tally": "10-0"
-      },
-      {
-        "item": "File 26-0707: Creation of full-time Human Resources Coordinator position",
-        "motion": null,
-        "mover": "Lou Larson",
-        "second": "Kristin Slonski",
-        "outcome": "Approved",
-        "tally": "9-1"
-      },
-      {
-        "item": "File 26-1013: Creating Terrace Beautification Special Committee",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Reconsideration of File 26-0706: Data center zoning ordinance",
-        "motion": null,
-        "mover": "Carol Lukens",
-        "second": "Sarah Watson",
-        "outcome": "Approved",
-        "tally": "8-2"
-      },
-      {
-        "item": "File 26-0706: Data center zoning ordinance (main motion after reconsideration)",
-        "motion": null,
-        "mover": "Bruce Trueblood",
-        "second": "Sarah Watson",
-        "outcome": "Approved",
-        "tally": "9-1"
-      },
-      {
-        "item": "File 26-1014: Resolution declaring official intent to reimburse from Safe Drinking Water Revolving Loan Program for lead service line replacement",
-        "motion": null,
-        "mover": "Sarah Watson",
-        "second": "Kristin Slonski",
-        "outcome": "Approved",
-        "tally": "10-0"
-      },
-      {
-        "item": "Suspension of rules to bring File 23-1012 (Flock camera resolution) to the floor",
-        "motion": null,
-        "mover": "Tom Neal",
-        "second": "Sarah Watson",
-        "outcome": "Approved",
-        "tally": "8-2"
-      },
-      {
-        "item": "Amendment to File 23-1012: Directing appropriate city department, by order of the chief executive officer, to physically cover Flock cameras within two business weeks",
-        "motion": null,
-        "mover": "Sarah Watson",
-        "second": "Tom Neal",
-        "outcome": "Approved",
-        "tally": "9-1"
-      },
-      {
-        "item": "File 23-1012 as amended: Resolution directing Wausau Police Department to cease use of Flock data and directing appropriate city department to cover all Flock cameras within two business weeks",
-        "motion": null,
-        "mover": "Tom Neal",
-        "second": "Lou Larson",
-        "outcome": "Approved",
-        "tally": "9-1"
-      }
-    ],
-    "publicCommentSpeakers": 5,
-    "civicItems": [
-      {
-        "number": "1",
-        "name": "Call to order by the presiding officer.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "2",
-        "name": "Pledge of Allegiance, and Roll Call and Proclamations.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "",
-            "name": "Domestic Violence Awareness Month Proclamation",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Domestic Violence Awareness Month Proclamation ",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10162)",
-                "type": "application/pdf",
-                "size": 154807
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Extra Mile Proclamation",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Extra Mile Proclamation ",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10163)",
-                "type": "application/pdf",
-                "size": 143937
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "3",
-        "name": "Presentations.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "",
-            "name": "Wausau Water Works Stormwater Utility Study Report, and Stormwater Regulations and Options for Consideration Moving Forward.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "4",
-        "name": "Consideration of the minutes of the preceding meeting, approval of the minutes if correct, and correction of mistakes if any.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "Approve",
-            "passed": true,
-            "initiator": "Carol Lukens",
-            "seconder": "Matt Hoenecke",
-            "yes": [],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": [
-          {
-            "number": "",
-            "name": "Regular Common Council Minutes",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "CommonCouncil_Regular_10132026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10269)",
-                "type": "application/pdf",
-                "size": 302099
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "5",
-        "name": "Reading of the City of Wausau Public Comment Statement.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "6",
-        "name": "Comments and suggestions from preregistered citizens.",
-        "desc": "(Any person wishing to offer public comment on items unrelated to items appearing on the agenda must pre-register by providing a name and address in writing to the City Clerk’s Office or chair of a standing committee. Public comments must be limited to items on the agenda if not pre-registered.)",
-        "votes": [],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "7",
-        "name": "Consent agenda.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "Approve",
-            "passed": true,
-            "initiator": "Sarah Watson",
-            "seconder": "Tom Neal",
-            "yes": [
-              "Carol Lukens",
-              "Michael  Martens",
-              "Terry Kilian",
-              "Tom Neal",
-              "Kristin Slonski",
-              "Matt Hoenecke",
-              "Sarah Watson",
-              "Vicki Tierney",
-              "Lou Larson",
-              "Bruce Trueblood"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": [
-          {
-            "number": "",
-            "name": "Resolution from the Finance Committee Approving Second Amendment, HUD Lead Grant Agreement between the City of Wausau and Marathon County Health Department for Implementation of the Lead Hazard Reduction Capacity Building Grant.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Staff Memo",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10134)",
-                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": 41718
-              },
-              {
-                "name": "Amendment No. 2 to the 2025 HUD Lead Capacity Building Grant Agreement between the City of Wausau and Marathon County Health Department",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10135)",
-                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": 20585
-              },
-              {
-                "name": "Amendment No. 1 to the 2025 HUD Lead Capacity Building Grant Agreement between the City of Wausau and Marathon County Health Department",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10138)",
-                "type": "application/pdf",
-                "size": 116782
-              },
-              {
-                "name": "Memorandum of Understanding (MoU) with Marathon County",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10137)",
-                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": 42174
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Human Resources Committee Approving the Creation of a Full-Time Human Resources Coordinator Position.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "Approve",
-                "passed": true,
-                "initiator": "Lou Larson",
-                "seconder": "Kristin Slonski",
-                "yes": [
-                  "Carol Lukens",
-                  "Michael  Martens",
-                  "Terry Kilian",
-                  "Tom Neal",
-                  "Kristin Slonski",
-                  "Matt Hoenecke",
-                  "Vicki Tierney",
-                  "Lou Larson",
-                  "Bruce Trueblood"
-                ],
-                "no": [
-                  "Sarah Watson"
-                ],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Staff Memo",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10115)",
-                "type": "application/pdf",
-                "size": 120488
-              },
-              {
-                "name": "Human Resources Coordinator Position Analysis & Draft Job Description",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10113)",
-                "type": "application/pdf",
-                "size": 1242497
-              },
-              {
-                "name": "Human Resources Department Adjustments",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10114)",
-                "type": "application/pdf",
-                "size": 126004
-              },
-              {
-                "name": "Human Resources Department Responsibilities, Workload, and Operational Complexity",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10116)",
-                "type": "application/pdf",
-                "size": 210956
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Economic Development Committee Approving the Development Proposal and Sale of City Owned Property at 424 Burns Street to Habitat for Humanity.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Staff Memo",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10018)",
-                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": 37829
-              },
-              {
-                "name": "424 Burns Street Property Disposition Application",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10015)",
-                "type": "application/pdf",
-                "size": 151975
-              },
-              {
-                "name": "424 Burns Street Map",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10017)",
-                "type": "application/pdf",
-                "size": 3232791
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Infrastructure & Facilities Committee Authorizing Downtown Snow/Ice Removal 2026-2027.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Staff Memo",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10089)",
-                "type": "application/msword",
-                "size": 303104
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution of the Infrastructure and Facilities Committee Establishing Assessment Rates for 2027 New Street Construction Projects.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Finance Committee Authorizing the Modification of Fees to the City of Wausau Fees and Licenses Schedule Adopted Pursuant to Wausau Municipal Code §3.40.010(a) (2025 Comprehensive Fee Schedule).",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Finance_DRAFT_10132026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10183)",
-                "type": "application/pdf",
-                "size": 227055
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Finance Committee Approving the 3rd Amendment to the Community Infrastructure Partners (CIP) Master Partnership Agreement for the 2027-2028 Lead Service Line Replacement Project.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "CIP - Third Amendment to Master Partnership Agreement",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10161)",
-                "type": "application/pdf",
-                "size": 147906
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Finance Committee Approving Nominal Payment Parcel for a Temporary Limited Easement at 1300 Grand Avenue, Parcel 3, Transportation Project Plat 3700-40-40.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Nominal Payment Parcel - Waiver of Appraisal Recommendation and Approval for 1300 Grand Avenue Parcel 3",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10172)",
-                "type": "application/pdf",
-                "size": 334679
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Finance Committee Approving Nominal Payment Parcel for a Temporary Limited Easement at 1320 Grand Avenue, Parcel 2, Transportation Project Plat 3700-40-40.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Nominal Payment Parcel - Waiver of Appraisal Recommendation and Approval for 1320 Grand Avenue Parcel 2",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10173)",
-                "type": "application/pdf",
-                "size": 333203
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Finance Committee Approving Nominal Payment Parcel for a Temporary Limited Easement at 1225 Grand Avenue, Parcel 4, Transportation Project Plat 3700-40-40.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Nominal Payment Parcel - Waiver of Appraisal Recommendation and Approval for 1225 Grand Avenue Parcel 4",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10174)",
-                "type": "application/pdf",
-                "size": 308817
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Infrastructure & Facilities Committee Creating a Special Committee of the Infrastructure & Facilities Committee.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "Approve",
-                "passed": true,
-                "initiator": "Kristin Slonski",
-                "seconder": "Carol Lukens",
-                "yes": [
-                  "Carol Lukens",
-                  "Michael  Martens",
-                  "Terry Kilian",
-                  "Tom Neal",
-                  "Kristin Slonski",
-                  "Matt Hoenecke",
-                  "Sarah Watson",
-                  "Vicki Tierney",
-                  "Lou Larson",
-                  "Bruce Trueblood"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Infrastructure and Facilities_DRAFT_08132026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10175)",
-                "type": "application/pdf",
-                "size": 830752
-              },
-              {
-                "name": "Infrastructure and Facilities_Regular_ 09102026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10176)",
-                "type": "application/pdf",
-                "size": 1409071
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "8",
-        "name": "Ordinances and resolutions.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "",
-            "name": "Reconsideration of the Ordinance from the Plan Commission Amending Municipal Code Title 23 Zoning Sections 23.03.05 Table of Land Uses, 23.03.14 Industrial Land Uses, and 23.06.06 Off-Street Parking and Traffic Circulation to Define and Create Regulations for Data Centers in the Zoning Ordinance as amended.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "Reconsideration",
-                "passed": true,
-                "initiator": "Carol Lukens",
-                "seconder": "Sarah Watson",
-                "yes": [
-                  "Carol Lukens",
-                  "Michael  Martens",
-                  "Terry Kilian",
-                  "Matt Hoenecke",
-                  "Sarah Watson",
-                  "Vicki Tierney",
-                  "Lou Larson",
-                  "Bruce Trueblood"
-                ],
-                "no": [
-                  "Tom Neal",
-                  "Kristin Slonski"
-                ],
-                "abstain": []
-              },
-              {
-                "motion": "Approve",
-                "passed": true,
-                "initiator": "Bruce Trueblood",
-                "seconder": "Sarah Watson",
-                "yes": [
-                  "Carol Lukens",
-                  "Michael  Martens",
-                  "Terry Kilian",
-                  "Tom Neal",
-                  "Matt Hoenecke",
-                  "Sarah Watson",
-                  "Vicki Tierney",
-                  "Lou Larson",
-                  "Bruce Trueblood"
-                ],
-                "no": [
-                  "Kristin Slonski"
-                ],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Staff Memo",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9915)",
-                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": 40037
-              },
-              {
-                "name": "Staff Memo Sept Council - Data Centers - Adopted Zoning Ordinance Amendment",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9911)",
-                "type": "application/pdf",
-                "size": 86176
-              },
-              {
-                "name": "Staff Memo - Data Centers - Adopted Zoning Ordinance Amendment",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9914)",
-                "type": "application/pdf",
-                "size": 85334
-              },
-              {
-                "name": "PlanCommission_Regular_06162026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9917)",
-                "type": "application/pdf",
-                "size": 729599
-              },
-              {
-                "name": "PlanCommission_Regular_08182026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9916)",
-                "type": "application/pdf",
-                "size": 263775
-              },
-              {
-                "name": "Data Center - Adopted Ordinance",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9912)",
-                "type": "application/pdf",
-                "size": 1895632
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "",
-            "name": "Resolution from the Finance Committee Declaring Official Intent to Reimburse Expenditures from the Safe Drinking Water Revolving Loan Program for the BIL SFY27-28 Lead Service Line Replacement Program in Years 2027-2028.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "Approve",
-                "passed": true,
-                "initiator": "Sarah Watson",
-                "seconder": "Kristin Slonski",
-                "yes": [
-                  "Carol Lukens",
-                  "Michael  Martens",
-                  "Terry Kilian",
-                  "Tom Neal",
-                  "Kristin Slonski",
-                  "Matt Hoenecke",
-                  "Sarah Watson",
-                  "Vicki Tierney",
-                  "Lou Larson",
-                  "Bruce Trueblood"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Staff Memo",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10148)",
-                "type": "application/pdf",
-                "size": 123214
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "9",
-        "name": "Suspend Rule 6(B) Filing.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "Approve",
-            "passed": true,
-            "initiator": "Tom Neal",
-            "seconder": "Sarah Watson",
-            "yes": [
-              "Carol Lukens",
-              "Michael  Martens",
-              "Terry Kilian",
-              "Tom Neal",
-              "Kristin Slonski",
-              "Sarah Watson",
-              "Vicki Tierney",
-              "Lou Larson"
-            ],
-            "no": [
-              "Matt Hoenecke",
-              "Bruce Trueblood"
-            ],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": [
-          {
-            "number": "",
-            "name": "Resolution from the Public Health & Safety Committee Directing the Wausau Police Department to Cease the Use of Flock Data and to Cover all Flock Cameras Located within the City.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "Approve as amended",
-                "passed": true,
-                "initiator": "Tom Neal",
-                "seconder": "Lou Larson",
-                "yes": [
-                  "Carol Lukens",
-                  "Michael  Martens",
-                  "Terry Kilian",
-                  "Tom Neal",
-                  "Kristin Slonski",
-                  "Matt Hoenecke",
-                  "Sarah Watson",
-                  "Vicki Tierney",
-                  "Lou Larson"
-                ],
-                "no": [
-                  "Bruce Trueblood"
-                ],
-                "abstain": []
-              },
-              {
-                "motion": "Amend",
-                "passed": true,
-                "initiator": "Sarah Watson",
-                "seconder": "Tom Neal",
-                "yes": [
-                  "Carol Lukens",
-                  "Michael  Martens",
-                  "Terry Kilian",
-                  "Tom Neal",
-                  "Kristin Slonski",
-                  "Matt Hoenecke",
-                  "Sarah Watson",
-                  "Vicki Tierney",
-                  "Lou Larson"
-                ],
-                "no": [
-                  "Bruce Trueblood"
-                ],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Flock Cameras In Wisconsin: A Review for Wausau",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10190)",
-                "type": "application/pdf",
-                "size": 1390662
-              },
-              {
-                "name": "ALPR Policy",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10191)",
-                "type": "application/pdf",
-                "size": 17692
-              },
-              {
-                "name": "Flock Contract",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10192)",
-                "type": "application/pdf",
-                "size": 2465723
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "10",
-        "name": "Announcement from Mayor and Alderpersons.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "11",
-        "name": "Comments and suggestions from citizens present during Public Comment occurring both before and after the business meeting.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "12",
-        "name": "Adjournment.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "Approve",
-            "passed": true,
-            "initiator": "Kristin Slonski",
-            "seconder": "Terry Kilian",
-            "yes": [],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      }
-    ],
-    "issues": [
-      "public_safety",
-      "water_utilities",
-      "zoning_land_use"
-    ]
-  },
-  {
-    "id": "UpcAT4xAvZc",
-    "source": "wausau",
-    "title": "Finance Committee Meeting",
-    "date": "October 27, 2026",
-    "shortDate": "OCT 27",
-    "committee": "Finance",
-    "duration": "56m",
-    "url": "https://www.youtube.com/watch?v=UpcAT4xAvZc",
-    "docUrl": "https://wausauwi.portal.civicclerk.com/event/2432/files",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Finance Committee met on October 27, 2026, receiving a clean audit opinion from new auditing firm Maldin Jenkins CPAs for fiscal year 2025, with one minor single audit finding related to suspension and debarment recordkeeping. The committee approved several items including a federal justice grant, a TIF development payment, airport hangar lease increases, and a fire department apprentice program budget amendment, while tabling the Wausau Cemetery Association agreement pending cost estimates and additional information.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment on Agenda Items"
-      },
-      {
-        "time": "N/A",
-        "item": "Consideration of Minutes – October 5, 6, 7, and 13, 2026"
-      },
-      {
-        "time": "N/A",
-        "item": "Presentation of 2025 Financial and Single Audit by Maldin Jenkins CPAs"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving Fiscal Year 2026 Edward Byrne Memorial Justice Assistance Grant and Interlocal Agreement with Marathon County"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving Budget Amendment for 415 South 1st Avenue Development Agreement with Gorman Company"
-      },
-      {
-        "time": "N/A",
-        "item": "Authorizing Staff to Prepare Project Plan Amendment for Tax Increment District 8"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving Sole Source Request for ZO Monitors and Ventilators for Fire Department (PULLED)"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving Agreement Between City of Wausau and Wausau Cemetery Association"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving Budget Amendment for 2026 Budget Modifications Based on Year-End Projections (PULLED)"
-      },
-      {
-        "time": "N/A",
-        "item": "Reviewing General Fund Reserves Policy Regarding One-Time Uses (PULLED)"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving 3% Increase to Hangar Lease Agreements at Wausau Downtown Airport Beginning 2027"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving Multi-Year Budget Amendment for Wausau Fire Department Apprentice Program Paid by Federal Grant"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Presentation of 2025 Financial and Single Audit by Maldin Jenkins CPAs",
-        "body": "Lucas Hand, CPA and director at Maldin Jenkins, presented the city's fiscal year 2025 audit results, reporting a clean, unmodified opinion on both the financial statements and the single audit compliance report. The city ended the year with total net position of $300.3 million, general fund revenues of $46.3 million versus expenditures of $47 million, and an overall net position increase of $12.7 million. One single audit finding was noted — a significant deficiency for suspension and debarment recordkeeping, which Hand described as a common checklist issue with no impact on federal funds. Hand also issued a management point (not an audit finding) recommending cross-training and documentation of key processes, noting that finance department knowledge is concentrated in a limited number of individuals. Alderperson Hincki asked Hand to expand on succession planning concerns, and the chair asked about upcoming GASB standards 103 and 104, with Hand expressing confidence the city is prepared."
-      },
-      {
-        "item": "Approving Fiscal Year 2026 Edward Byrne Memorial Justice Assistance Grant and Interlocal Agreement with Marathon County",
-        "body": "Captain Graham presented the annual formula-based federal grant of $15,920, awarded jointly to the City of Wausau and Marathon County, requiring an interlocal agreement for Marathon County to receive funds. The grant is historically used to fund equipment in the regional forensic lab, such as GrayKey or Cellebrite technology. No significant debate occurred and the item was approved unanimously."
-      },
-      {
-        "item": "Approving Budget Amendment for 415 South 1st Avenue Development Agreement with Gorman Company (Westside Commons)",
-        "body": "Patrick from economic development explained that Gorman Company had met all milestones under their development agreement, including minimum spend, project completion, and obtaining 90% occupancy for three or more months, as well as securing permanent financing. The committee approved a $650,000 Tax Increment Grant (TIG) payment to Gorman Company, which will come before the full council as a budget modification. The vote carried without notable debate."
-      },
-      {
-        "item": "Authorizing Staff to Prepare Project Plan Amendment for Tax Increment District 8",
-        "body": "The chair described this item as moving private-side lead service line replacement costs to TID 8 where appropriate, along with 17th Avenue reconstruction and asphalt overlay within the district — topics previously discussed during budget sessions. The motion passed without discussion."
-      },
-      {
-        "item": "Approving Agreement Between City of Wausau and Wausau Cemetery Association",
-        "body": "Staff presented a revised, consolidated cemetery agreement reflecting a current annual payment of $76,721.44 and new language giving the public works director authority to offer surplus vehicles to the cemetery at no cost on a right-of-first-refusal basis. Parks Director Jamie raised significant concerns about a new, large tree removal and stump grinding request from the cemetery — nine trees and 23 total stumps — which would take city urban forestry crews approximately two weeks, raising questions about liability for headstone damage, worker safety on non-city property, and cost. Alder Watson moved to table the agreement until the next finance committee meeting pending cost estimates, a map of the requested work, copies of the prior agreements, and potential cemetery board attendance; Alder Hincki seconded. The motion passed with one nay and the chair abstaining, citing his wife's service on the cemetery board. Items G and H were also pulled to the next meeting."
-      },
-      {
-        "item": "Approving 3% Increase to Hangar Lease Agreements at Wausau Downtown Airport Beginning 2027",
-        "body": "The committee discussed a 3% rate increase for T-hangar leases at Wausau Downtown Airport, with current monthly rates ranging from approximately $3 to $6 depending on hangar size. Staff noted the airport is below market compared to peer facilities. Alder Hincki asked for more detail on how rates are set and how far behind market the city is. Alder Neil moved to approve; Alder Hincki seconded. The item passed unanimously."
-      },
-      {
-        "item": "Approving Multi-Year Budget Amendment for Wausau Fire Department Apprentice Program Paid by Federal Grant",
-        "body": "Fire Chief Jeremy explained this was a bookkeeping amendment to create a budget line matching the previously approved federal apprenticeship grant, enabling staff to track spending across the three-year grant period. He confirmed all costs — including gear, equipment, and collaboration with Northcentral Technical College — are covered within the grant for two cohorts of nine apprentices each. Alder Hincki asked whether apprentices would have a direct path to city employment; the chief clarified they would need to apply for open positions through the standard process. The motion from Hincki with a second from Tyranny passed unanimously."
-      }
-    ],
-    "publicComment": "No public comment was offered. The chair noted only staff were present when public comment was called.",
-    "actionItems": [
-      "Staff to execute interlocal agreement with Marathon County for $15,920 Edward Byrne Memorial Justice Assistance Grant",
-      "Budget modification for $650,000 TIG payment to Gorman Company to be brought to full council",
-      "Staff to prepare project plan amendment for Tax Increment District 8 covering lead service lines, 17th Avenue reconstruction, and asphalt overlay",
-      "Sole source request for fire department ZO monitors and ventilators to be brought to next finance committee meeting",
-      "Cemetery agreement tabled: parks staff to prepare cost estimates for tree removal and stump grinding (9 trees, 23 stumps), provide map, compile prior agreements and trust agreement, and invite cemetery board to attend next finance committee meeting",
-      "2026 general fund budget modifications based on year-end projections deferred to next finance committee meeting",
-      "General fund reserves policy one-time uses review deferred to next finance committee meeting",
-      "3% hangar lease rate increase to take effect January 1, 2027 at Wausau Downtown Airport",
-      "Multi-year budget amendment entered for fire department apprentice program to track federal grant spending"
-    ],
-    "topics": [
-      "Budget",
-      "Audit",
-      "Economic Development",
-      "Tax Increment Financing",
-      "Public Safety",
-      "Wausau Cemetery Association",
-      "Wausau Downtown Airport",
-      "Fire Department Apprentice Program"
-    ],
-    "votes": [
-      {
-        "item": "Approval of minutes from October 5, 6, 7, and 13, 2026 finance committee meetings",
-        "motion": null,
-        "mover": "Watson",
-        "second": "Neil",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Approving FY2026 Edward Byrne Memorial Justice Assistance Grant and interlocal agreement with Marathon County",
-        "motion": null,
-        "mover": "Watson",
-        "second": "Hincki",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Approving budget amendment for 415 South 1st Avenue development agreement with Gorman Company – $650,000 TIG payment",
-        "motion": null,
-        "mover": "Neil",
-        "second": "Watson",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Authorizing staff to prepare project plan amendment for Tax Increment District 8",
-        "motion": null,
-        "mover": "Tyranny",
-        "second": "Watson",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Tabling the Wausau Cemetery Association agreement to the next finance committee meeting",
-        "motion": null,
-        "mover": "Watson",
-        "second": "Hincki",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Approving 3% increase to hangar lease agreements at Wausau Downtown Airport beginning 2027",
-        "motion": null,
-        "mover": "Neil",
-        "second": "Hincki",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Approving multi-year budget amendment for Wausau Fire Department apprentice program",
-        "motion": null,
-        "mover": "Hincki",
-        "second": "Tyranny",
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "civicItems": [
-      {
-        "number": "1",
-        "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "2",
-        "name": "Consideration of the minutes of the preceding meeting(s).",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "approve [AGENDA_ITEM_NAME]",
-            "passed": true,
-            "initiator": "Sarah Watson",
-            "seconder": "Tom Neal",
-            "yes": [
-              "Sarah Watson",
-              "Tom Neal",
-              "Michael  Martens",
-              "Vicki Tierney",
-              "Matt Hoenecke"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Budget Session Finance Committee Minutes",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Finance_BudgetSession_10052026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10168)",
-                "type": "application/pdf",
-                "size": 208285
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "b",
-            "name": "Budget Session Finance Committee Minutes",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Finance_BudgetSession_10062026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10169)",
-                "type": "application/pdf",
-                "size": 209811
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "c",
-            "name": "Budget Session Finance Committee Minutes",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Finance_BudgetSession_10072026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10170)",
-                "type": "application/pdf",
-                "size": 210026
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "d",
-            "name": "Regular Finance Committee Minutes",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Finance_Regular_10132026_Minutes",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10171)",
-                "type": "application/pdf",
-                "size": 365712
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "3",
-        "name": "Discussion and possible action.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Presentation of the 2025 financial and single audit by Maudlin & Jenkins CPAs.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "City of Wausau Annual Comprehensive Financial Report 2025",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10212)",
-                "type": "application/pdf",
-                "size": 12275296
-              },
-              {
-                "name": "Auditors Discussion and Analysis",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10220)",
-                "type": "application/pdf",
-                "size": 493258
-              },
-              {
-                "name": "2025 Single Audit Report",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10227)",
-                "type": "application/pdf",
-                "size": 1855513
-              },
-              {
-                "name": "Management Letter",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10219)",
-                "type": "application/pdf",
-                "size": 291450
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "b",
-            "name": "Approving Fiscal Year 2026 Edward Byrne Memorial Justice Assistance Grant funding and Interlocal Agreement with Marathon County.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "accept the grant",
-                "passed": true,
-                "initiator": "Sarah Watson",
-                "seconder": "Matt Hoenecke",
-                "yes": [
-                  "Sarah Watson",
-                  "Tom Neal",
-                  "Michael  Martens",
-                  "Vicki Tierney",
-                  "Matt Hoenecke"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "JAG Grant - Interlocal Agreement",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10043)",
-                "type": "application/pdf",
-                "size": 202881
-              },
-              {
-                "name": "JAG Fact Sheet",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10042)",
-                "type": "application/pdf",
-                "size": 190608
-              },
-              {
-                "name": "2026 JAG Grant Allocations",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10041)",
-                "type": "application/pdf",
-                "size": 275431
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "c",
-            "name": "Approving budget amendment for 415 S. First Avenue Development Agreement with Gorman and Company.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve",
-                "passed": true,
-                "initiator": "Tom Neal",
-                "seconder": "Sarah Watson",
-                "yes": [
-                  "Sarah Watson",
-                  "Tom Neal",
-                  "Michael  Martens",
-                  "Vicki Tierney",
-                  "Matt Hoenecke"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Staff Memo",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10140)",
-                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                "size": 49273
-              },
-              {
-                "name": "Westside Commons Development Agreement",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10108)",
-                "type": "application/pdf",
-                "size": 19981235
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "d",
-            "name": "Authorizing staff to prepare a project plan amendment for Tax Increment District Eight to add infrastructure project costs within the district and the 1/2 mile boundary of the district.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve",
-                "passed": true,
-                "initiator": "Vicki Tierney",
-                "seconder": "Sarah Watson",
-                "yes": [
-                  "Sarah Watson",
-                  "Tom Neal",
-                  "Michael  Martens",
-                  "Vicki Tierney",
-                  "Matt Hoenecke"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "TID 8 Cash Flow Projections",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10204)",
-                "type": "application/pdf",
-                "size": 142435
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "e",
-            "name": "Approving Sole Source Request for the purchase of Zoll Monitors and Ventilators for the Fire Department.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "Sole Source Request",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10184)",
-                "type": "application/pdf",
-                "size": 313528
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "f",
-            "name": "Approving agreement between City of Wausau and the Wausau Cemetery Association.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "postpone consideration of this item to the next meeting",
-                "passed": true,
-                "initiator": "Sarah Watson",
-                "seconder": "Matt Hoenecke",
-                "yes": [
-                  "Sarah Watson",
-                  "Tom Neal",
-                  "Vicki Tierney",
-                  "Matt Hoenecke"
-                ],
-                "no": [],
-                "abstain": [
-                  "Michael  Martens"
-                ]
-              }
-            ],
-            "docs": [
-              {
-                "name": "Wausau Cemetery Association Agreement",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10250)",
-                "type": "application/pdf",
-                "size": 60981
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "g",
-            "name": "Approving budget amendment for 2026 budget modifications based upon year-end projections.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "h",
-            "name": "Reviewing General Fund Reserves Policy regarding one-time uses.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "i",
-            "name": "Approving a 3% increase to hangar lease agreements at the Wausau Downtown Airport beginning 1/1/2027.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve [AGENDA_ITEM_NAME]",
-                "passed": true,
-                "initiator": "Tom Neal",
-                "seconder": "Matt Hoenecke",
-                "yes": [
-                  "Sarah Watson",
-                  "Tom Neal",
-                  "Michael  Martens",
-                  "Vicki Tierney",
-                  "Matt Hoenecke"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "j",
-            "name": "Approving multi-year budget amendment for the Wausau Fire Department Apprentice Program paid by federal grant.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve [AGENDA_ITEM_NAME]",
-                "passed": true,
-                "initiator": "Matt Hoenecke",
-                "seconder": "Vicki Tierney",
-                "yes": [
-                  "Sarah Watson",
-                  "Tom Neal",
-                  "Michael  Martens",
-                  "Vicki Tierney",
-                  "Matt Hoenecke"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Apprentice Grant Budget Amendment",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10248)",
-                "type": "application/pdf",
-                "size": 93735
-              },
-              {
-                "name": "NTC_WFD_Firefighter_Paramedic_Apprenticeship_Agreement--final 9.18.2026",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10249)",
-                "type": "application/pdf",
-                "size": 250055
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "4",
-        "name": "Adjournment.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "adjourn",
-            "passed": true,
-            "initiator": "Matt Hoenecke",
-            "seconder": "Vicki Tierney",
-            "yes": [
-              "Sarah Watson",
-              "Tom Neal",
-              "Michael  Martens",
-              "Vicki Tierney",
-              "Matt Hoenecke"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      }
-    ],
-    "issues": [
-      "budgets_spending",
-      "growth_development",
-      "public_safety"
-    ]
-  },
-  {
-    "id": "bb_773231",
-    "source": "school_board",
-    "title": "Special Meeting",
-    "date": "October 26, 2026",
-    "shortDate": "OCT 26",
-    "committee": "Special Meeting",
-    "duration": null,
-    "url": "https://www.youtube.com/watch?v=aLS2rm132CE",
-    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=773231",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau School Board held a special meeting on Monday, October 26, 2026 to adopt the final 2026-27 budget and set the tax levy. The board approved a total budget with a general fund of about $118.6 million in expenses. The board set the final tax levy at $44,385,271, the same as last year. The gross mill rate — the tax rate per $1,000 of property value — will be $6.26, which is 28 cents less than what was presented at the annual meeting. The district noted it will defease, or retire early, about $11 million in debt this year, continuing a strategy that has saved taxpayers $28.5 million in interest over the past decade.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Approval of Consent Agenda — appointments, staff changes, leaves, retirements"
-      },
-      {
-        "time": "N/A",
-        "item": "Adopt the Final 2026-27 Budget"
-      },
-      {
-        "time": "N/A",
-        "item": "Budget presentation by Dr. Chan — mill rate, enrollment trends, open enrollment, voucher impact"
-      },
-      {
-        "time": "N/A",
-        "item": "Board questions on equalized value trends, transportation reimbursement, and special education data"
-      },
-      {
-        "time": "N/A",
-        "item": "Motion to approve final 2026-27 budget figures by fund"
-      },
-      {
-        "time": "N/A",
-        "item": "Set the final 2026-27 tax levy"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of Consent Agenda",
-        "body": "The board approved the consent agenda without discussion. It covered staff appointments, replacements, contract changes, separations, resignations, leaves of absence, and retirements. No debate was recorded."
-      },
-      {
-        "item": "Adopt the Final 2026-27 Budget",
-        "body": "Dr. Chan presented the finalized budget and mill rate. The projected mill rate dropped from $6.54 to $6.26 per $1,000 of equalized property value. General state aid increased by about $2.24 million since the annual meeting, which allowed the district to lower the levy while defeasing about $11 million in debt early. District enrollment fell by 215 students from fall 2025 to fall 2026, and the three-year rolling average is down 133 students. Private school vouchers cost the district $4,629,595 this year, adding about $65 in taxes for a $100,000 home. One board member asked Dr. Chan to gather trend data on equalized values, transportation reimbursement, and special education student counts to use in conversations with state lawmakers. The board then approved the final budget unanimously."
-      },
-      {
-        "item": "Set the Final 2026-27 Tax Levy",
-        "body": "Administration recommended a final tax levy of $44,385,271, the same as last year. That is $1,463,422 less than what was presented at the annual meeting. The resulting gross mill rate of $6.26 per $1,000 of equalized value is 28 cents lower than the annual meeting projection. The levy is split among the general fund ($24,759,713), debt service funds ($18,533,558), and community service fund ($1,092,000). The board approved the levy unanimously."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Final 2026-27 budget adopted with general fund expenses of approximately $118.6 million",
-      "Final 2026-27 tax levy set at $44,385,271 — same as last year",
-      "Gross mill rate set at $6.26 per $1,000 of equalized property value",
-      "District will defease approximately $11 million in debt early this year",
-      "Dr. Chan to prepare trend data on equalized values and state aid formula, transportation reimbursement trends, and total special education student counts for board use with lawmakers"
-    ],
-    "topics": [
-      "Budget Adoption",
-      "Tax Levy",
-      "Mill Rate",
-      "Debt Defeasance",
-      "Enrollment Decline"
-    ],
-    "votes": [
-      {
-        "item": "Approve consent agenda",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null,
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Approve final 2026-27 budget by fund",
-        "motion": "Approve the final 2026-27 budgets as presented",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null,
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Adopt final 2026-27 tax levy of $44,385,271",
-        "motion": "Adopt a final tax levy of $44,385,271 representing $24,759,713 for the general fund, $18,533,558 for the debt service funds, and $1,092,000 for the community service fund",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null,
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Adjourn",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null,
-        "no": [],
-        "abstain": []
-      }
-    ],
-    "publicCommentSpeakers": 0,
-    "issues": [
-      "budgets_spending",
-      "taxes_fees",
-      "borrowing_debt"
-    ]
   }
 ]

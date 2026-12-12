@@ -147,15 +147,15 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Village of Weston, S.A.F.E.R. Board of Directors (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
-- Zoning & Land Use: 4 ahead, 6 in the past week
+- Zoning & Land Use: 4 ahead, 7 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
   - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
   - AHEAD: Tuesday, Dec 15: City of Wausau, Plan Commission Meeting
   - AHEAD: Tuesday, Dec 15: Village of Rib Mountain, Village Board Regular Meeting
   - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
+  - PAST WEEK: City of Wausau, Building Advisory Board (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
-  - PAST WEEK: Village of Rib Mountain, Plan Commission Regular Meeting (December 9, 2026)
 - Government Staffing & Pay: 7 ahead, 2 in the past week
   - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
   - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
@@ -176,6 +176,12 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - AHEAD: Monday, Dec 14: City of Mosinee, Common Council - Regular Meeting
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
+- Elections & Open Government: 1 ahead, 4 in the past week
+  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
+  - PAST WEEK: Village of Weston, S.A.F.E.R. Board of Directors (December 9, 2026)
+  - PAST WEEK: City of Wausau, Arts Commission (December 7, 2026)
+  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
+  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
 - Public Building Projects: 2 ahead, 3 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Finance & Building Committee Meeting
@@ -188,11 +194,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
   - AHEAD: Tuesday, Dec 15: City of Wausau, Board of Public Works Meeting
   - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
-- Elections & Open Government: 1 ahead, 3 in the past week
-  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
-  - PAST WEEK: Village of Weston, S.A.F.E.R. Board of Directors (December 9, 2026)
-  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
-  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
 - Growth & Development: 3 ahead, 1 in the past week
   - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
   - AHEAD: Tuesday, Dec 15: City of Wausau, Community Development Authority Board Meeting

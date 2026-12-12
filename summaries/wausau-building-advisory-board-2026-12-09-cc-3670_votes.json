@@ -1,0 +1,79 @@
+{
+  "event_id": 3670,
+  "agenda_id": 2777,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the September 9, 2026, meeting.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Minutes of the September 9, 2026, meeting.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "BLDG_20260909_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12757)",
+              "type": "application/pdf",
+              "size": 113630
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Public Hearing",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "The appeal of Gary and Tonia Dziak, owner of 3727 N 14th St, seeking approval of a 960 square foot detached garage. For a total garage space of more than 1800 square feet.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "BuildingAdvisory_120926_Packet",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12783)",
+              "type": "application/pdf",
+              "size": 4202483
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Regarding the detached garage at 3727 N 14th St.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

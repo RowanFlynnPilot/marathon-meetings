@@ -1,0 +1,62 @@
+{
+  "event_id": 3696,
+  "agenda_id": 2780,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "August 26, 2026 Regular Business Improvement District Board",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "BusinessImprovementDistrict_Regular_08262026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12728)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 16517
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Executive Director\u2019s Report",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "BID Executive Director Report - 12.2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12729)",
+              "type": "application/pdf",
+              "size": 104307
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

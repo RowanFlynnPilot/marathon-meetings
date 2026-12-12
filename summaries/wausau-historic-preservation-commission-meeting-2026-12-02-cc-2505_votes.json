@@ -1,0 +1,142 @@
+{
+  "event_id": 2505,
+  "agenda_id": 2778,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "September 23, 2026, Regular Historic Preservation Commission Meeting Minutes and October 12, 2026 , Ad Hoc Historic Preservation Commission Meeting Minutes.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "Bruce Trueblood",
+              "seconder": "Christine Martens",
+              "yes": [
+                "Blake Opal-Wahoske",
+                "Christine Martens",
+                "Dave Oberbeck",
+                "Bruce Trueblood",
+                "Aaron Griner"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Regular_92326_DRAFT",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12758)",
+              "type": "application/pdf",
+              "size": 855735
+            },
+            {
+              "name": "AdHoc_101226_DRAFT",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12690)",
+              "type": "application/pdf",
+              "size": 795825
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Discussion on Enforcement of Historic Property Maintenance Requirements.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Discussion regarding future landmarks for consideration.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Discussion and possible action regarding of historic district signs, including sign quantity, cost estimates, coordination with DPW, and potential funding sources.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "Dave Oberbeck",
+              "seconder": "Christine Martens",
+              "yes": [
+                "Blake Opal-Wahoske",
+                "Christine Martens",
+                "Dave Oberbeck",
+                "Bruce Trueblood",
+                "Aaron Griner"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Discussion and possible action to establish the purpose, intended audience, and initial scope of a Historic Preservation Commission webpage within the City of Wausau website, including identification of information to be provided to residents and historic property owners.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve [AGENDA_ITEM_NAME]",
+          "passed": true,
+          "initiator": "Christine Martens",
+          "seconder": "Bruce Trueblood",
+          "yes": [
+            "Blake Opal-Wahoske",
+            "Christine Martens",
+            "Dave Oberbeck",
+            "Bruce Trueblood",
+            "Aaron Griner"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}
