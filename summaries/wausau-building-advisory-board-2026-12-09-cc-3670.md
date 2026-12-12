@@ -8,15 +8,15 @@
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Building Advisory Board was scheduled to hold a public hearing on an appeal by Gary and Tonia Dziak regarding a 960 square foot detached garage at 3727 N 14th Street. The proposed garage would bring total garage space on the property to more than 1,800 square feet, requiring board consideration and possible action.
+Based on the published agenda, the Building Advisory Board was scheduled to hold a public hearing on an appeal by the property owners regarding a 960 square foot detached garage at 3727 N 14th Street. The proposed garage would bring total garage space on the property to more than 1,800 square feet, requiring board consideration and possible action.
 
 ## Key Discussions
 ### Public Hearing and Appeal: 3727 N 14th Street Detached Garage
-The board was scheduled to hold a public hearing on Gary and Tonia Dziak's appeal seeking approval of a 960 square foot detached garage. The addition would bring total garage space on the property to more than 1,800 square feet. The board was set to discuss and take possible action on the appeal following the public hearing.
+The board was scheduled to hold a public hearing on the property owners' appeal seeking approval of a 960 square foot detached garage. The addition would bring total garage space on the property to more than 1,800 square feet. The board was set to discuss and take possible action on the appeal following the public hearing.
 
 ## Public Comment
-Public hearing was scheduled on the agenda for the Dziak garage appeal.
+Public hearing was scheduled on the agenda for the garage appeal.
 
 ## Action Items
-- Scheduled to hold a public hearing on the Dziak appeal for the 960 square foot detached garage
+- Scheduled to hold a public hearing on the appeal for the 960 square foot detached garage
 - Expected to vote on approval or denial of the detached garage at 3727 N 14th Street
