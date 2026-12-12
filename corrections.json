@@ -246,5 +246,37 @@
     "date": "2026-12-09",
     "kind": "correction",
     "note": "The statute numbers were garbled by the recording's captions."
+  },
+  {
+    "id": "cc_3670",
+    "find": "n appeal by Gary and Tonia Dziak regarding a",
+    "replace": "n appeal by the property owners regarding a",
+    "date": "2026-12-12",
+    "kind": "privacy",
+    "note": "A property owner was named beside the address of the property; the name is withheld."
+  },
+  {
+    "id": "cc_3670",
+    "find": "nda for the Dziak garage appe",
+    "replace": "nda for the garage appe",
+    "date": "2026-12-12",
+    "kind": "privacy",
+    "note": "A property owner was named beside the address of the property; the name is withheld."
+  },
+  {
+    "id": "cc_3670",
+    "find": " hearing on Gary and Tonia Dziak's appeal seek",
+    "replace": " hearing on the property owners' appeal seek",
+    "date": "2026-12-12",
+    "kind": "privacy",
+    "note": "A property owner was named beside the address of the property; the name is withheld."
+  },
+  {
+    "id": "cc_3670",
+    "find": "ring on the Dziak appeal for ",
+    "replace": "ring on the appeal for ",
+    "date": "2026-12-12",
+    "kind": "privacy",
+    "note": "A property owner was named beside the address of the property; the name is withheld."
   }
 ]
