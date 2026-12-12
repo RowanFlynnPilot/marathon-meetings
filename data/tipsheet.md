@@ -145,8 +145,8 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - AHEAD: Monday, Dec 14: Village of Kronenwetter, Village Board Meeting
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
+  - PAST WEEK: City of Wausau, Finance Committee Meeting Pt.1 (December 8, 2026)
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
-  - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
 - Zoning & Land Use: 4 ahead, 6 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
   - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
@@ -161,7 +161,7 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
   - AHEAD: Monday, Dec 14: Village of Kronenwetter, Village Board Meeting
   - AHEAD: Monday, Dec 14: Village of Rothschild, Village Board
-  - PAST WEEK: City of Wausau, Finance Committee Meeting (December 8, 2026)
+  - PAST WEEK: City of Wausau, Finance Committee Meeting Pt.1 (December 8, 2026)
 - Water & Utilities: 4 ahead, 2 in the past week
   - AHEAD: Monday, Dec 14: Village of Rothschild, Water Utility Commission
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
