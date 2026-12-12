@@ -220,16 +220,15 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - Mosinee School Board, Student Expulsion Hearing (December 1, 2026)
   - Village of Maine, Board of Trustees Meeting (November 30, 2026)
   - Wausau School Board, Special Meeting (November 23, 2026)
-- Stormwater Management: 3 meetings (Village of Kronenwetter, Village of Rib Mountain)
-  - Village of Rib Mountain, Village Board Regular Meeting (December 1, 2026)
-  - Village of Kronenwetter, Revised Village Board Meeting (November 23, 2026)
-  - Village of Kronenwetter, Plan Commission Meeting (November 16, 2026)
 - Fire Department Equipment: 2 meetings (City of Wausau, Village of Kronenwetter)
   - Village of Kronenwetter, Community Life, Infrastructure and Public Property (CLIPP) Committee Meeting (December 7, 2026)
   - City of Wausau, City Council Finance Committee Meeting (November 24, 2026)
 - Liquor Licensing: 2 meetings (City of Wausau, Village of Weston)
   - Village of Weston, Community Life & Public Safety (December 7, 2026)
   - City of Wausau, City Council Public Health & Safety Committee Meeting (November 16, 2026)
+- Stormwater Management: 2 meetings (Village of Kronenwetter, Village of Rib Mountain)
+  - Village of Rib Mountain, Village Board Regular Meeting (December 1, 2026)
+  - Village of Kronenwetter, Plan Commission Meeting (November 16, 2026)
 - Traffic Safety: 2 meetings (Village of Kronenwetter, Village of Rib Mountain)
   - Village of Rib Mountain, Village Board Regular Meeting (December 1, 2026)
   - Village of Kronenwetter, Plan Commission Meeting (November 16, 2026)
@@ -251,7 +250,6 @@ Every decision the past week's summaries state has a vote listed for it.
 
 - [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 33 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
 - [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 32 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
-- [Village of Kronenwetter, Revised Village Board Meeting (November 23, 2026): agenda only, 19 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_cc3fe96c950e4e2eaed6305e7f8ee244/)
 - [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 11 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
 
 ## Next week's meetings without a preview

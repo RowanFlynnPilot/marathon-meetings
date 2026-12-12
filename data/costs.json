@@ -10098,5 +10098,15 @@
     "input_tokens": 2380,
     "output_tokens": 342,
     "usd": 0.00409
+  },
+  {
+    "ts": "2026-12-12T03:20:28.029447+00:00",
+    "meeting_id": "kw_cc3fe96c950e4e2eaed6305e7f8ee244",
+    "jurisdiction": "kronenwetter",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 17657,
+    "output_tokens": 3580,
+    "usd": 0.106671
   }
 ]

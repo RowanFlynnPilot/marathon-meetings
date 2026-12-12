@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "id": "r_kw_cc3fe96c950e4e2eaed6305e7f8ee244",
+      "kind": "result",
+      "source": "kronenwetter",
+      "board": "Village of Kronenwetter",
+      "meeting": "Revised Village Board Meeting",
+      "date": "2026-11-23",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "staffing_pay",
+        "government_elections"
+      ],
+      "text": "The Kronenwetter Village Board met on Monday, November 23, 2026 and acted on a full slate of year-end items in just over an hour. The board approved two budget amendments totaling thousands of dollars in adjustments, including one that drew out the cost of a past investigation in legal fees.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_cc3fe96c950e4e2eaed6305e7f8ee244/",
+      "first_seen": "2026-12-12T03:22:00+00:00"
+    },
+    {
       "id": "a_341aea124c711e682460",
       "kind": "agenda",
       "source": "kronenwetter",
@@ -3135,6 +3153,7 @@
     "r_kw_781b3450287040eaac31f72144fa1b7d": "2026-11-24T01:39:19+00:00",
     "r_kw_bc64bc1cee794958999a4d624864a28e": "2026-11-24T01:39:19+00:00",
     "r_kw_bdf4cc06c02749e6864bd0e30592f00b": "2026-11-24T01:39:19+00:00",
+    "r_kw_cc3fe96c950e4e2eaed6305e7f8ee244": "2026-12-12T03:22:00+00:00",
     "r_kw_ce13270669aa4a64b57622505ca5c6a6": "2026-11-24T01:39:19+00:00",
     "r_kw_d0f58e7cc36042c8a67098eda7feab03": "2026-11-24T01:39:19+00:00",
     "r_kw_d474242dcfbd49508eb066a59cb8f3da": "2026-11-24T01:39:19+00:00",
