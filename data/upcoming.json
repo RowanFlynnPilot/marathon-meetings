@@ -132,6 +132,13 @@
       "name": "Human Resources, Finance, and Property Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
+    },
+    {
+      "date": "2027-02-11",
+      "time": "3:00 PM",
+      "name": "Executive Committee",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
     }
   ],
   "wausau": [
@@ -450,6 +457,13 @@
       "time": "6:30 PM",
       "name": "Common Council Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/1986/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "4:30 PM",
+      "name": "Historic Preservation Commission Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/3726/overview",
       "source": "wausau"
     }
   ],
