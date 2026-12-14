@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "id": "r_kw_a15686fcffb44d87ab5e33514c946665",
+      "kind": "result",
+      "source": "kronenwetter",
+      "board": "Village of Kronenwetter",
+      "meeting": "Community Life, Infrastructure and Public Property (CLIPP) Committee Meeting",
+      "date": "2026-12-07",
+      "time": "",
+      "issues": [
+        "parks_recreation",
+        "public_safety",
+        "water_utilities"
+      ],
+      "text": "The Village of Kronenwetter CLIPP Committee met Monday, December 7, 2026 and took action on three items. The committee approved placing accessible porta-potties at three village parks in 2027. It voted to recommend two village board meetings per month with committees assigned to specific meetings and a unified 5:30 start time.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_a15686fcffb44d87ab5e33514c946665/",
+      "first_seen": "2026-12-14T16:38:20+00:00"
+    },
+    {
       "id": "r_cc_3652",
       "kind": "result",
       "source": "wausau",
@@ -3230,6 +3248,7 @@
     "r_kw_590ae932796b451bb27e6e444f98e22a": "2026-11-24T01:39:19+00:00",
     "r_kw_72cd279271474fd5bb5d5a83fb451c72": "2026-12-09T06:48:21+00:00",
     "r_kw_781b3450287040eaac31f72144fa1b7d": "2026-11-24T01:39:19+00:00",
+    "r_kw_a15686fcffb44d87ab5e33514c946665": "2026-12-14T16:38:20+00:00",
     "r_kw_bc64bc1cee794958999a4d624864a28e": "2026-11-24T01:39:19+00:00",
     "r_kw_bdf4cc06c02749e6864bd0e30592f00b": "2026-11-24T01:39:19+00:00",
     "r_kw_cc3fe96c950e4e2eaed6305e7f8ee244": "2026-12-12T03:22:00+00:00",
