@@ -82,6 +82,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 - [City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/H2L9MztpQeQ/)
   - FAILED 5-0: November 12, 2026 Regular Infrastructure & Facilities Committee Minutes [approve [AGENDA_ITEM_NAME]] (yes: Bruce Trueblood, Matt Hoenecke, Michael  Martens, Andrew Wiskowski, Kristin Slonski)
+- [Village of Weston, S.A.F.E.R. Board of Directors (December 9, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/ac_720261209/)
+  - SPLIT 3-1: Election of Lisa Beck as Vice Chair
+  - SPLIT 3-1: Election of Keith Lanahan as At-Large Board Director
 - [City of Wausau, City Council Meeting (December 8, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/OnATUaljZjw/)
   - SPLIT 9-1: Consent agenda. [Approve] (no: Matt Hoenecke)
   - SPLIT 5-5: Reconsideration of the Resolution from the Finance Committee Establishing the 2026 Property Tax Equivalent for Wausau Water Works. [Postpone to January meeting] (no: Andrew Wiskowski, Kristin Slonski, Matt Hoenecke, Sarah Watson, Vicki Tierney)
@@ -150,6 +153,14 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Village of Weston, S.A.F.E.R. Board of Directors (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
+- Government Staffing & Pay: 8 ahead, 3 in the past week
+  - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
+  - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
+  - AHEAD: Monday, Dec 14: Village of Kronenwetter, Village Board Meeting
+  - AHEAD: Monday, Dec 14: Village of Rothschild, Village Board
+  - PAST WEEK: Village of Weston, Mountain Bay Metropolitan Police Oversight Board (December 10, 2026)
+  - PAST WEEK: Village of Weston, S.A.F.E.R. Board of Directors (December 8, 2026)
+  - PAST WEEK: City of Wausau, Finance Committee Meeting Pt.1 (December 8, 2026)
 - Zoning & Land Use: 4 ahead, 7 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
   - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
@@ -159,13 +170,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: City of Wausau, Building Advisory Board (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.1 (December 9, 2026)
-- Government Staffing & Pay: 8 ahead, 2 in the past week
-  - AHEAD: Monday, Dec 14: City of Wausau, Human Resources Committee Meeting
-  - AHEAD: Monday, Dec 14: Wausau School Board, Regular Meeting
-  - AHEAD: Monday, Dec 14: Village of Kronenwetter, Village Board Meeting
-  - AHEAD: Monday, Dec 14: Village of Rothschild, Village Board
-  - PAST WEEK: Village of Weston, Mountain Bay Metropolitan Police Oversight Board (December 10, 2026)
-  - PAST WEEK: City of Wausau, Finance Committee Meeting Pt.1 (December 8, 2026)
 - Public Safety: 1 ahead, 6 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
   - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
@@ -180,18 +184,17 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: City of Wausau, City Council Meeting (December 8, 2026)
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 8, 2026)
   - PAST WEEK: Village of Kronenwetter, Community Life, Infrastructure and Public Property (CLIPP) Committee Meeting (December 7, 2026)
-- Elections & Open Government: 1 ahead, 4 in the past week
-  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
-  - PAST WEEK: Village of Weston, S.A.F.E.R. Board of Directors (December 9, 2026)
-  - PAST WEEK: City of Wausau, Arts Commission (December 7, 2026)
-  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
-  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
 - Roads & Transportation: 4 ahead, 1 in the past week
   - AHEAD: Monday, Dec 14: Village of Maine, Municipal Projects & Public Property
   - AHEAD: Monday, Dec 14: Village of Maine, Board of Trustees Meeting
   - AHEAD: Monday, Dec 14: Village of Weston, Public Works Committee
   - AHEAD: Tuesday, Dec 15: City of Wausau, Board of Public Works Meeting
   - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
+- Elections & Open Government: 1 ahead, 3 in the past week
+  - AHEAD: Monday, Dec 14: Town of Stettin, Town Board Meeting
+  - PAST WEEK: City of Wausau, Arts Commission (December 7, 2026)
+  - PAST WEEK: City of Wausau, Executive Committee Meeting (December 7, 2026)
+  - PAST WEEK: Village of Weston, Community Life & Public Safety (December 7, 2026)
 - Growth & Development: 3 ahead, 1 in the past week
   - AHEAD: Monday, Dec 14: Village of Weston, Plan Commission
   - AHEAD: Tuesday, Dec 15: City of Wausau, Community Development Authority Board Meeting
@@ -258,7 +261,6 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 35 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
 - [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 13 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
 
 ## Next week's meetings without a preview

@@ -1,6 +1,85 @@
 {
   "entries": [
     {
+      "id": "r_ac_720261209",
+      "kind": "result",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "S.A.F.E.R. Board of Directors",
+      "date": "2026-12-09",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "budgets_spending"
+      ],
+      "text": "The S.A.F.E.R. Board of Directors held a special meeting on Wednesday, December 9, 2026 to handle three items that had stalled at the prior meeting due to a quorum issue. The board elected its officers for the coming year. It approved purchasing 28 self-contained breathing apparatuses — the air packs firefighters wear — from Jefferson Fire Equipment for $237,223.50, the low bid.",
+      "contested": [
+        {
+          "item": "Election of Lisa Beck as Vice Chair",
+          "why": "split 3-1"
+        },
+        {
+          "item": "Election of Keith Lanahan as At-Large Board Director",
+          "why": "split 3-1"
+        }
+      ],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/ac_720261209/",
+      "first_seen": "2026-12-14T20:55:55+00:00"
+    },
+    {
+      "id": "r_ac_720261208",
+      "kind": "result",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "S.A.F.E.R. Board of Directors",
+      "date": "2026-12-08",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "staffing_pay",
+        "budgets_spending"
+      ],
+      "text": "The S.A.F.E.R. Board of Directors met on Tuesday, December 8, 2026 and accepted the department's five-year strategic plan covering 2027 to 2031. The board heard fire and EMS reports including two recent structure fires that highlighted staffing shortages. Members voted to table a bid opening for a radio purchase until a special meeting.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/ac_720261208/",
+      "first_seen": "2026-12-14T20:55:55+00:00"
+    },
+    {
+      "id": "r_ac_720261110",
+      "kind": "result",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "S.A.F.E.R. Board of Directors",
+      "date": "2026-11-10",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "taxes_fees",
+        "budgets_spending"
+      ],
+      "text": "The S.A.F.E.R. Board of Directors met on Tuesday, November 10, 2026, and approved three significant purchases and policy changes. The board voted to buy new Scott brand self-contained breathing apparatus (SCBA) air packs from Jefferson Fire for $237,223.52, coming in under the $260,000 budget estimate.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/ac_720261110/",
+      "first_seen": "2026-12-14T20:55:55+00:00"
+    },
+    {
+      "id": "r_ac_220261109",
+      "kind": "result",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Plan Commission",
+      "date": "2026-11-09",
+      "time": "",
+      "issues": [
+        "zoning_land_use",
+        "growth_development"
+      ],
+      "text": "The Plan Commission deferred action on a conditional use permit (CUP — a permit allowing a specific use in a zoning district) for Ganster Construction until December 14, 2026. Staff flagged safety and environmental concerns after a surprise site inspection.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/ac_220261109/",
+      "first_seen": "2026-12-14T20:55:55+00:00"
+    },
+    {
       "id": "r_kw_a15686fcffb44d87ab5e33514c946665",
       "kind": "result",
       "source": "kronenwetter",
@@ -3222,6 +3301,10 @@
     "r__TTqHhdr3jQ": "2026-11-24T01:39:19+00:00",
     "r___NyxW1Sepo": "2026-12-04T14:13:10+00:00",
     "r_aCUSzDZG3ZE": "2026-11-24T01:39:19+00:00",
+    "r_ac_220261109": "2026-12-14T20:55:55+00:00",
+    "r_ac_720261110": "2026-12-14T20:55:55+00:00",
+    "r_ac_720261208": "2026-12-14T20:55:55+00:00",
+    "r_ac_720261209": "2026-12-14T20:55:55+00:00",
     "r_auNi3i3H8YE": "2026-11-24T01:39:19+00:00",
     "r_bb_763081": "2026-12-05T16:22:31+00:00",
     "r_bb_769562": "2026-11-24T01:39:19+00:00",

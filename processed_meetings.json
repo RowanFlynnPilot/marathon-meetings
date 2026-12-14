@@ -4133,8 +4133,8 @@
       "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12082026-1996",
       "upload_date": "20261208",
       "meeting_date": "20261208",
-      "duration": null,
-      "video_url": null,
+      "duration": 2849,
+      "video_url": "https://www.youtube.com/watch?v=7PtlyQ7jlUc",
       "processed_at": "2026-12-12T19:03:53.440905+00:00",
       "summary_file": "summaries/weston-safer-board-of-directors-2026-12-08-ac-720261208.md"
     },
@@ -4144,8 +4144,8 @@
       "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12092026-1998",
       "upload_date": "20261209",
       "meeting_date": "20261209",
-      "duration": null,
-      "video_url": null,
+      "duration": 4395,
+      "video_url": "https://www.youtube.com/watch?v=NQ31_L-qEQ0",
       "processed_at": "2026-12-12T19:04:01.435778+00:00",
       "summary_file": "summaries/weston-safer-board-of-directors-2026-12-09-ac-720261209.md"
     },
@@ -4177,8 +4177,8 @@
       "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11102026-1989",
       "upload_date": "20261110",
       "meeting_date": "20261110",
-      "duration": null,
-      "video_url": null,
+      "duration": 2443,
+      "video_url": "https://www.youtube.com/watch?v=rqPyvkmMaG0",
       "processed_at": "2026-12-12T19:32:45.605063+00:00",
       "summary_file": "summaries/weston-safer-board-of-directors-2026-11-10-ac-720261110.md"
     },
@@ -4544,6 +4544,28 @@
       "video_url": null,
       "processed_at": "2026-12-14T18:19:43.617978+00:00",
       "summary_file": "summaries/wausau-board-of-public-works-meeting-2026-10-20-cc-3607.md"
+    },
+    "ac_320261005": {
+      "title": "Board of Trustees Joint Budget Workshop - 2026-10-05",
+      "source": "weston",
+      "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_10052026-1976",
+      "upload_date": "20261005",
+      "meeting_date": "20261005",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-14T20:49:41.099235+00:00",
+      "summary_file": "summaries/weston-board-of-trustees-joint-budget-workshop-2026-10-05-ac-320261005.md"
+    },
+    "ac_220261109": {
+      "title": "Plan Commission - 2026-11-09",
+      "source": "weston",
+      "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11092026-1987",
+      "upload_date": "20261109",
+      "meeting_date": "20261109",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-14T20:50:23.317643+00:00",
+      "summary_file": "summaries/weston-plan-commission-2026-11-09-ac-220261109.md"
     }
   }
 }

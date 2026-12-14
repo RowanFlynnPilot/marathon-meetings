@@ -1,119 +1,192 @@
 {
-  "overview": "Based on the published agenda, the S.A.F.E.R. Board of Directors was scheduled to meet on November 10, 2026, to consider equipment purchases, fee and payment policy updates, and service agreements. Key items included a bid opening for breathing apparatus equipment, updates to the fee schedule, and discussions about accepting credit card payments for ambulance billing.",
-  "committee": "South Area Fire & Emergency Response District (S.A.F.E.R.) Board of Directors",
-  "presiding": "Chairman Mark Maloney",
+  "overview": "The S.A.F.E.R. Board of Directors met on Tuesday, November 10, 2026, and approved three significant purchases and policy changes. The board voted to buy new Scott brand self-contained breathing apparatus (SCBA) air packs from Jefferson Fire for $237,223.52, coming in under the $260,000 budget estimate. The board also voted to raise all ambulance and fire inspection fees by 10% across the board, the first increase in roughly three years. Two changes to mutual aid agreements were approved: the board voted to cancel the automatic ambulance aid agreement with Mosinee Fire District and replace it with a Wausau ambulance response, and to reduce the Town of Marathon fire service contract by about 65%, cutting roughly $24,970 in annual revenue.",
+  "committee": "S.A.F.E.R. Board of Directors",
+  "presiding": "Maloney, Board Chair (name used by members during the meeting)",
   "agenda": [
     {
-      "time": "17:30",
-      "item": "Meeting called to order by Chairman Maloney"
+      "time": "0:02",
+      "item": "Call to Order and Pledge of Allegiance"
     },
     {
-      "time": "N/A",
-      "item": "Public correspondence and comments"
+      "time": "0:02",
+      "item": "Roll Call"
     },
     {
-      "time": "N/A",
-      "item": "Approval of October 13, 2026 meeting minutes"
+      "time": "0:02",
+      "item": "Correspondence and Public Comment"
     },
     {
-      "time": "N/A",
-      "item": "Approval of October 2026 expenditures and receipts"
+      "time": "0:02",
+      "item": "Consent Agenda: Approval of October 13, 2026 meeting minutes and expenditures/receipts"
     },
     {
-      "time": "N/A",
-      "item": "Presentation of 5-Year Strategic Plan"
+      "time": "1:00",
+      "item": "Presentation: Five-Year Strategic Plan"
     },
     {
-      "time": "N/A",
-      "item": "Bid opening and discussion on SCBA (self-contained breathing apparatus) purchase"
+      "time": "5:02",
+      "item": "Business Item 7: Bid opening, discussion, and action on SCBA air pack purchase"
     },
     {
-      "time": "N/A",
-      "item": "Discussion and possible action on fee schedule update"
+      "time": "17:00",
+      "item": "Business Item 8: Discussion and action on fee schedule update"
     },
     {
-      "time": "N/A",
-      "item": "Discussion and possible action on accepting credit card payment for EMS billing"
+      "time": "20:01",
+      "item": "Business Item 9: Discussion and action on credit card payments for EMS billing"
     },
     {
-      "time": "N/A",
-      "item": "Discussion and possible action on auto aid agreements"
+      "time": "23:00",
+      "item": "Business Item 11: Discussion and action on Town of Marathon fire contract"
     },
     {
-      "time": "N/A",
-      "item": "Discussion and possible action on Town of Marathon fire contract"
+      "time": "35:00",
+      "item": "Business Item 10: Discussion and action on auto aid agreements"
     },
     {
-      "time": "N/A",
-      "item": "End of month budget review"
-    },
-    {
-      "time": "N/A",
-      "item": "Attorney referral"
-    },
-    {
-      "time": "N/A",
-      "item": "Report from Fire Chief"
-    },
-    {
-      "time": "N/A",
-      "item": "Report from Deputy Fire Chief"
-    },
-    {
-      "time": "N/A",
-      "item": "Board remarks and next meeting agenda items"
+      "time": "37:00",
+      "item": "End-of-month budget review and staff reports"
     }
   ],
   "discussions": [
     {
-      "item": "Bid Opening with discussion and possible action on SCBA Purchase",
-      "body": "The board was scheduled to open bids and consider action on purchasing self-contained breathing apparatus equipment. This equipment is essential for firefighter safety during rescue operations. The board was expected to review bids and vote on the purchase."
+      "item": "Five-Year Strategic Plan",
+      "body": "The fire district's administrator presented a five-year strategic plan starting on page 10 of the packet. The plan was developed since April by a committee including staff from administration, EMS, engineering, and firefighting. It includes an employee satisfaction survey showing mostly positive trends, a SWOT analysis, and seven goals described as ambitious. The board asked no questions at this meeting but agreed to place the plan on the December agenda for follow-up discussion after members had time to read it."
     },
     {
-      "item": "Discussion and possible action on Fee Schedule Update",
-      "body": "The board was set to discuss and possibly update the district's fee schedule. This could affect what residents and patients pay for emergency services. The specific fee changes were not detailed in the agenda."
+      "item": "SCBA Air Pack Purchase - Bid Opening",
+      "body": "Three sealed bids were opened for new self-contained breathing apparatus (SCBA) air packs, required because the current packs are reaching their 15-year NFPA-mandated lifespan. Two bids were for Scott brand packs: Pomasol Fire at $307,870 and Jefferson Fire at $237,223.52. A third bid from McQueen Safety Equipment for MSA brand packs came in at $273,760 and included chargers. Captain Lapecki, attending online, reported that firefighters who demoed both brands preferred the Scott wire-frame pack for being lighter and lower profile. The board noted the Jefferson bid was under the $260,000 budget estimate and voted to approve the purchase from Jefferson Fire."
     },
     {
-      "item": "Discussion and possible action on Accepting Credit Card Payment for EMS Billing",
-      "body": "The board was scheduled to consider allowing patients to pay ambulance bills with credit cards. A previous meeting had deferred this item. The setup would include a $20 monthly fee and a 2.9 percent convenience charge on each transaction."
+      "item": "Fee Schedule Update",
+      "body": "Staff reported that ambulance rates have not been raised in roughly three years and that Wausau's rates are higher than the district's on every service. For example, the district's basic life support (BLS) transport rate is $1,300 versus Wausau's $1,600, and mileage is $24 versus Wausau's $28. A board member noted that only about half of ambulance billing is actually collected. The board discussed a 10% increase as enough to stay competitive while covering rising costs, and voted to raise all fees — including ambulance and fire inspection rates — by 10% across the board."
     },
     {
-      "item": "5-Year Strategic Plan Presentation",
-      "body": "The board was set to hear a presentation of the district's strategic plan covering the next five years. This addresses long-term goals and direction for the fire and emergency response service."
+      "item": "Credit Card Payments for EMS Billing",
+      "body": "Staff brought forward a proposal to begin accepting credit card payments for ambulance billing. Setup cost is a one-time $99 fee that the billing company agreed to cover. The district would pay $20 per month ongoing, plus a 2.9% processing fee to Wind River that cannot be passed on to the customer. Staff argued the change would lead to faster and higher overall payment collection. The board voted to approve the new credit card payment option."
     },
     {
-      "item": "Discussion and possible action on Auto Aid Agreements",
-      "body": "The board was scheduled to discuss and possibly take action on auto aid agreements. These agreements typically govern how fire departments respond to emergencies outside their normal service areas."
+      "item": "Town of Marathon Fire Contract Reduction",
+      "body": "A Town of Marathon board member attended and explained that residents are paying higher insurance premiums because parts of the town are farther from the SAFER station than from other coverage areas. Staff reported the contract change would split coverage at Highway O, with SAFER keeping roughly 35% of the town and losing about $24,970 in annual revenue. The administrator said the revenue loss could be absorbed because EMS revenue can swing by that amount in a normal year and health insurance came in under budget. The board voted to reduce the contract effective January 1, 2027, releasing about 65% of the town."
     },
     {
-      "item": "Discussion and possible action on Town of Marathon Fire Contract",
-      "body": "The board was set to discuss and possibly act on a fire service contract with the Town of Marathon. The agenda did not specify the contract terms or changes being considered."
+      "item": "Auto Aid Agreement Changes",
+      "body": "Staff reported that Mosinee Fire District had repeatedly declined to respond to SAFER structure fires since June under the existing automatic aid agreement, which provided SAFER with an ambulance in exchange for fire apparatus. The district contacted Wausau, which agreed to automatically send an ambulance to SAFER fires instead. Staff noted only 30 days' notice is needed to cancel the Mosinee agreement. The board voted to cancel the auto aid ambulance agreement with Mosinee and shift that coverage to Wausau. Staff noted this means losing four automatic firefighter responders from Mosinee and replacing them with two paramedics on a Wausau ambulance."
     }
   ],
-  "publicComment": "Public correspondence and comments section listed on agenda.",
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "Expected to open bids and vote on SCBA equipment purchase",
-    "Scheduled to discuss and possibly vote on fee schedule updates",
-    "Set to consider and possibly vote on accepting credit card payments for EMS billing",
-    "Scheduled to consider and possibly vote on auto aid agreements",
-    "Set to discuss and possibly vote on Town of Marathon fire contract",
-    "Expected to review monthly budget reports"
+    "Purchase Scott brand SCBA air packs from Jefferson Fire for $237,223.52",
+    "Raise all fees — including ambulance transport rates, on-scene rates, mileage, and fire inspection fees — by 10% effective for 2027",
+    "Begin accepting credit card payments for ambulance billing through Wind River at a $20/month fee plus 2.9% processing cost",
+    "Amend the Town of Marathon fire contract effective January 1, 2027, reducing covered area to roughly 35% of the town (up to Highway O) and cutting annual revenue by approximately $24,970",
+    "Cancel the auto aid ambulance agreement with Mosinee Fire District with 30-day notice and shift automatic ambulance response to Wausau",
+    "Place the five-year strategic plan on the December 8, 2026 agenda for board questions and discussion",
+    "Next meeting: December 8, 2026 at 5:30"
   ],
   "issues": [
-    "budgets_spending",
-    "public_safety"
+    "public_safety",
+    "taxes_fees",
+    "budgets_spending"
   ],
   "topics": [
-    "Equipment Purchases",
-    "Fee Schedules",
-    "Emergency Services",
-    "Budget Review",
-    "Strategic Planning"
+    "Public Safety",
+    "EMS Billing",
+    "SCBA Air Packs",
+    "Ambulance Fee Increase",
+    "Town of Marathon Fire Contract",
+    "Auto Aid Agreements"
   ],
-  "_source": "agenda",
+  "attendance": {
+    "present": [
+      "Maloney",
+      "Kolden",
+      "Lanahan"
+    ],
+    "absent": [
+      "LaPech",
+      "Opal"
+    ]
+  },
+  "votes": [
+    {
+      "item": "Approval of October 13, 2026 meeting minutes and October expenditures/receipts",
+      "motion": "Motion to approve items four and five",
+      "mover": "Kolden",
+      "second": "Lanahan",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Purchase of Scott brand SCBA air packs from Jefferson Fire for $237,223.52",
+      "motion": "Motion to approve the purchase of the Scott packs from Jefferson",
+      "mover": "Kolden",
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "10% increase across the board on all fees in the fee schedule",
+      "motion": "Motion to increase the rates by 10%",
+      "mover": "Lanahan",
+      "second": "Kolden",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Accept credit card payments for EMS ambulance billing",
+      "motion": "Motion to start accepting credit card payments for EMS billing",
+      "mover": null,
+      "second": "Kolden",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Reduce Town of Marathon fire contract by approximately 65%, effective January 1, 2027",
+      "motion": "Motion to change the contract for 2027 to new number, reducing coverage up to Highway O",
+      "mover": "Maloney",
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Cancel auto aid ambulance agreement with Mosinee Fire District and shift to Wausau ambulance response",
+      "motion": "Motion to change the auto aid agreement",
+      "mover": null,
+      "second": "Lanahan",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjournment",
+      "motion": "Motion to adjourn",
+      "mover": "Kolden",
+      "second": "Lanahan",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 34491,
+  "_transcript_hash": "39682000556d5be9",
   "title": "S.A.F.E.R. Board of Directors - 2026-11-10",
-  "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11102026-1989",
+  "url": "https://www.youtube.com/watch?v=rqPyvkmMaG0",
   "source": "weston",
   "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11102026-1989",
-  "processed_at": "2026-12-12T19:32:45.604828+00:00"
+  "processed_at": "2026-12-14T20:51:56.717562+00:00"
 }
