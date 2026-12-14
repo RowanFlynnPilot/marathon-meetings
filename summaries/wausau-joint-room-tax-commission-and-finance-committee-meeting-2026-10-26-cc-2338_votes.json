@@ -1,0 +1,616 @@
+{
+  "event_id": 2338,
+  "agenda_id": 2748,
+  "items": [
+    {
+      "number": "1",
+      "name": "Joint Room Tax Commission and Finance Committee",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "3",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Approving Renewal of Tourism Entity Agreement Between the City of Wausau, Room Tax Commission and the Wausau Central Wisconsin Convention & Visitors Bureau, Inc.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve for the Finance Committee the contract with a 40% rate retroactive to 2026, 42% rate for 2027, 44% rate for 2028 for a 3 year contract starting January 2026",
+              "passed": false,
+              "initiator": "Sarah Watson",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Michael  Martens",
+                "Sarah Watson",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            },
+            {
+              "motion": "approve for the Room Tax Commission the contract with a 40% rate retroactive to 2026, 42% rate for 2027, 44% rate for 2028 for a 3 year contract starting January 2026",
+              "passed": false,
+              "initiator": "Tom Neal",
+              "seconder": "Michael  Martens",
+              "yes": [
+                "Michael  Martens",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            },
+            {
+              "motion": "adjourn finacne",
+              "passed": true,
+              "initiator": "Sarah Watson",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Michael  Martens",
+                "Sarah Watson",
+                "Tom Neal"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Tourism Entity Agreement 2026-2028 (REDLINED)",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10088)",
+              "type": "application/pdf",
+              "size": 175767
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Room Tax Commission",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "5",
+      "name": "Election of a Vice Chair.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "6",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve",
+          "passed": true,
+          "initiator": "Tom Neal",
+          "seconder": "Carol Lukens",
+          "yes": [
+            "Michael  Martens",
+            "Tom Neal",
+            "Carol Lukens"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Regular Room Tax Commission Minutes",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "RoomTax_Regular_07272026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9968)",
+              "type": "application/pdf",
+              "size": 230601
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Tourism Grant request from Wausau Area Youth Hockey for the Wausau Area Hockey Youth Tournaments.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the grant allocation for $10,000",
+              "passed": true,
+              "initiator": "Tom Neal",
+              "seconder": "Carol Lukens",
+              "yes": [
+                "Michael  Martens",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Tourism Grant Application",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10185)",
+              "type": "application/pdf",
+              "size": 221577
+            },
+            {
+              "name": "Wausau Area Youth Hockey Budget",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10186)",
+              "type": "application/pdf",
+              "size": 66859
+            },
+            {
+              "name": "Wausau Area Youth Hockey Profit and Loss 2025-2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10187)",
+              "type": "application/pdf",
+              "size": 35587
+            },
+            {
+              "name": "Wasuau Area Youth Hockey Board",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10188)",
+              "type": "application/pdf",
+              "size": 43933
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Tourism Grant request from Wausau Events for Big Bull Falls Blues Fest.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the grant allocation for $25,000",
+              "passed": true,
+              "initiator": "Tom Neal",
+              "seconder": "Carol Lukens",
+              "yes": [
+                "Michael  Martens",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Tourism Grant Application",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10197)",
+              "type": "application/pdf",
+              "size": 247935
+            },
+            {
+              "name": "Big Bull Falls Blues  Fest Marketing Plan",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10198)",
+              "type": "application/pdf",
+              "size": 92555
+            },
+            {
+              "name": "Big Bull Falls Blues Fest Budget",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10199)",
+              "type": "application/pdf",
+              "size": 211144
+            },
+            {
+              "name": "Wausau Events Board of Directors",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10200)",
+              "type": "application/pdf",
+              "size": 185709
+            },
+            {
+              "name": "Wausau Events Budget 2027",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10201)",
+              "type": "application/pdf",
+              "size": 329421
+            },
+            {
+              "name": "Income Statement by Program December - Wausau Events Year End Financials",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10202)",
+              "type": "application/pdf",
+              "size": 114311
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Tourism Grant request from Wausau Events for Wings \u200bOver Wausau.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the grant allocation for $25,000",
+              "passed": true,
+              "initiator": "Carol Lukens",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Michael  Martens",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Tourism Grant Application ",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10205)",
+              "type": "application/pdf",
+              "size": 248860
+            },
+            {
+              "name": "Wings over Wausau Marketing Plan",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10206)",
+              "type": "application/pdf",
+              "size": 191473
+            },
+            {
+              "name": "Wings Over Wausau Budget",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10207)",
+              "type": "application/pdf",
+              "size": 267489
+            },
+            {
+              "name": "Wausau Events Board Of Directors",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10208)",
+              "type": "application/pdf",
+              "size": 185709
+            },
+            {
+              "name": "Wausau Events Budget 2027",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10209)",
+              "type": "application/pdf",
+              "size": 329421
+            },
+            {
+              "name": "Income Statement by Program December - Wausau Events Year End Financials",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10210)",
+              "type": "application/pdf",
+              "size": 114311
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "d",
+          "name": "Tourism Grant request from Wausau Events for 4th of July Fireworks Fest.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the grant allocation for $10,000",
+              "passed": true,
+              "initiator": "Carol Lukens",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Michael  Martens",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Tourism Grant Application",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10213)",
+              "type": "application/pdf",
+              "size": 227253
+            },
+            {
+              "name": "4th of July Fireworks Fest Budget",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10214)",
+              "type": "application/pdf",
+              "size": 209061
+            },
+            {
+              "name": "Wausau Events Board of Directors",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10215)",
+              "type": "application/pdf",
+              "size": 185709
+            },
+            {
+              "name": "Wausau Events Budget 2027",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10216)",
+              "type": "application/pdf",
+              "size": 329421
+            },
+            {
+              "name": "Income Statement by Program December - Wausau Events Year End Financials",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10217)",
+              "type": "application/pdf",
+              "size": 114311
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "e",
+          "name": "Tourism Grant request from Wausau Events for Concernts on the Square.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the grant allocation for $12,000",
+              "passed": true,
+              "initiator": "Tom Neal",
+              "seconder": "Carol Lukens",
+              "yes": [
+                "Michael  Martens",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Tourism Grant Application",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10221)",
+              "type": "application/pdf",
+              "size": 240602
+            },
+            {
+              "name": "Concerts on the Square Marketing Plan",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10222)",
+              "type": "application/pdf",
+              "size": 57970
+            },
+            {
+              "name": "Concerts on the Square Budget",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10223)",
+              "type": "application/pdf",
+              "size": 209449
+            },
+            {
+              "name": "Wausau Events Board of Directors",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10224)",
+              "type": "application/pdf",
+              "size": 185709
+            },
+            {
+              "name": "Wausau Events Budget 2027",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10225)",
+              "type": "application/pdf",
+              "size": 329421
+            },
+            {
+              "name": "Income Statement by Program December - Wausau Events Year End Financials",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10226)",
+              "type": "application/pdf",
+              "size": 114311
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "f",
+          "name": "Tourism Grant request from Wausau Events for Chalkfest.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the grant allocation for $2,500",
+              "passed": true,
+              "initiator": "Carol Lukens",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Michael  Martens",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Tourism Grant Application",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10229)",
+              "type": "application/pdf",
+              "size": 226323
+            },
+            {
+              "name": "Chalkfest Budget",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10230)",
+              "type": "application/pdf",
+              "size": 212076
+            },
+            {
+              "name": "Wausau Events Board of Directors",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10231)",
+              "type": "application/pdf",
+              "size": 185709
+            },
+            {
+              "name": "Wausau Events Budget 2027",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10232)",
+              "type": "application/pdf",
+              "size": 329421
+            },
+            {
+              "name": "Income Statement by Program December - Wausau Events Year End Financials",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10233)",
+              "type": "application/pdf",
+              "size": 114311
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "g",
+          "name": "Tourism Grant request from Wausau Events for Winter Fest.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the grant allocation for $1,500",
+              "passed": true,
+              "initiator": "Tom Neal",
+              "seconder": "Carol Lukens",
+              "yes": [
+                "Michael  Martens",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Tourism Grant Application",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10235)",
+              "type": "application/pdf",
+              "size": 234394
+            },
+            {
+              "name": "Winter Fest Budget",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10236)",
+              "type": "application/pdf",
+              "size": 208591
+            },
+            {
+              "name": "Wausau Events Board of Directors",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10237)",
+              "type": "application/pdf",
+              "size": 185709
+            },
+            {
+              "name": "Wausau Events Budget 2027",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10238)",
+              "type": "application/pdf",
+              "size": 329448
+            },
+            {
+              "name": "Income Statement by Program December - Wausau Events Year End Financials",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10239)",
+              "type": "application/pdf",
+              "size": 114311
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "h",
+          "name": "Consider Room Tax allocation funding request for Sylvan Park parking lot reconstruction.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the allocation funding request for the Sylvan Park parking lot reconstruction",
+              "passed": true,
+              "initiator": "Carol Lukens",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Michael  Martens",
+                "Tom Neal",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "i",
+          "name": "Financials",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2026 Financial Projection",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10251)",
+              "type": "application/pdf",
+              "size": 51715
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "8",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Annual update on $50,000 bicycle and pedestrian projects allocation.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Staff Memo",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9967)",
+              "type": "application/pdf",
+              "size": 88810
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "9",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "adjourn",
+          "passed": true,
+          "initiator": "Carol Lukens",
+          "seconder": "Tom Neal",
+          "yes": [
+            "Michael  Martens",
+            "Tom Neal",
+            "Carol Lukens"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

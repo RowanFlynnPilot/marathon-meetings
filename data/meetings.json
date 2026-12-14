@@ -6489,6 +6489,128 @@
     "votes": []
   },
   {
+    "id": "cc_3667",
+    "source": "wausau",
+    "title": "Police & Fire Commission Special Meeting",
+    "date": "December 2, 2026",
+    "shortDate": "DEC 2",
+    "committee": "Police & Fire Commission",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3667/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3667/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Police & Fire Commission scheduled a special meeting to interview two candidates for Deputy Chief with the Wausau Police Department. The commission was set to meet in closed session for the interviews and then reconvene in open session for potential action.",
+    "agenda": [
+      {
+        "time": "7:30 AM",
+        "item": "Call to order and roll call"
+      },
+      {
+        "time": "N/A",
+        "item": "Closed Session pursuant to Wisconsin State Statutes Section 19.85(1)(c) to interview two candidates for Deputy Chief with the Wausau Police Department"
+      },
+      {
+        "time": "N/A",
+        "item": "Open Session to reconvene for potential action on closed session items"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Closed Session - Deputy Chief Candidate Interviews",
+        "body": "The commission was scheduled to meet in closed session to interview two candidates for the Deputy Chief position with the Wausau Police Department. The closed session was set to follow Wisconsin's open meetings law exemption for employment matters. The commission was then expected to reconvene in open session for potential action based on the interviews."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Expected to interview two candidates for Deputy Chief with the Wausau Police Department in closed session",
+      "Scheduled to consider potential action on the closed session items upon reconvening in open session"
+    ],
+    "topics": [
+      "Police Department",
+      "Deputy Chief Hiring",
+      "Staffing"
+    ],
+    "votes": [],
+    "issues": [
+      "staffing_pay"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Call to order by the presiding officer.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Roll Call",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Closed Session.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Closed Session Pursuant to Section 19.85(1)(c) of the Wisconsin State Statutes considering employment of any public employee over which the governmental body has jurisdiction or exercises responsibility for the purpose of interviewing two candidates for Deputy Chief with the Wausau Police Department.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Open Session.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Reconvene meeting into Open Session for purpose of potential action upon consideration of Closed Session Items.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Next Meeting: December 28, 2026 Wausau City Hall- Council Chambers",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "cc_3696",
     "source": "wausau",
     "title": "Business Improvement District Board Meeting",
@@ -10725,6 +10847,298 @@
     ]
   },
   {
+    "id": "cc_2488",
+    "source": "wausau",
+    "title": "Police & Fire Commission Meeting",
+    "date": "November 23, 2026",
+    "shortDate": "NOV 23",
+    "committee": "Police & Fire Commission",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/2488/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/2488/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Police & Fire Commission was scheduled to review third-quarter fire operations and general police updates. The meeting included closed sessions to interview five police officer candidates and one fire lieutenant promotion candidate, plus discussion of a citizen complaint reconsideration and a listening session on the Deputy Chief hiring process.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Call to order and roll call"
+      },
+      {
+        "time": "N/A",
+        "item": "Public comment and reading of City of Wausau's Public Comment Statement"
+      },
+      {
+        "time": "N/A",
+        "item": "Consideration of minutes from October 19, 2026; November 5, 2026; and November 17, 2026 meetings"
+      },
+      {
+        "time": "N/A",
+        "item": "Monthly Fire Department Operations Update: 3rd Quarter Fire Department Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Monthly Police Department Operations Update: General updates"
+      },
+      {
+        "time": "N/A",
+        "item": "Closed session to interview five candidates for Police Officer and one candidate for promotion to Lieutenant with Wausau Fire Department"
+      },
+      {
+        "time": "N/A",
+        "item": "Closed session to consider reconsideration request of dismissal of citizen complaint"
+      },
+      {
+        "time": "N/A",
+        "item": "Open session for potential action on closed session items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "Closed session for listening session among Police Department employees regarding hiring process for Deputy Chief position"
+      },
+      {
+        "time": "N/A",
+        "item": "Open session to take action on closed session items if necessary"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Monthly Fire Department Operations Update: 3rd Quarter Fire Department Report",
+        "body": "The commission was scheduled to receive a presentation on third-quarter fire department operations. This report provides an overview of fire service activity and performance during the third quarter of 2026."
+      },
+      {
+        "item": "Monthly Police Department Operations Update: General updates",
+        "body": "The commission was set to hear general updates on police department operations. The agenda does not specify which topics would be covered in the update."
+      },
+      {
+        "item": "Police Officer and Fire Lieutenant Candidate Interviews",
+        "body": "The commission was scheduled to interview five candidates for Police Officer positions with the Wausau Police Department and one candidate for promotion to Lieutenant with the Wausau Fire Department. These interviews were set to occur in closed session to protect candidate privacy."
+      },
+      {
+        "item": "Citizen Complaint Reconsideration",
+        "body": "The commission was scheduled to consider a reconsideration request regarding the dismissal of a citizen complaint. This matter was set for closed session discussion due to privacy concerns."
+      },
+      {
+        "item": "Deputy Chief Hiring Process Listening Session",
+        "body": "The commission was set to hold a listening session with Police Department employees regarding the hiring process for the Deputy Chief position. This closed session was intended to gather employee input on the recruitment process."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda.",
+    "actionItems": [
+      "Expected to approve minutes from three prior meetings",
+      "Scheduled to receive fire and police department operational updates",
+      "Set to interview five police officer candidates and one fire lieutenant promotion candidate in closed session",
+      "Expected to consider action on a citizen complaint reconsideration request",
+      "Scheduled to hold a listening session on the Deputy Chief hiring process"
+    ],
+    "topics": [
+      "Police Staffing",
+      "Fire Department Operations",
+      "Deputy Chief Hiring",
+      "Citizen Complaints",
+      "Public Safety"
+    ],
+    "votes": [],
+    "issues": [
+      "public_safety",
+      "staffing_pay"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Call to order by the presiding officer.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Roll call",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Public Comment and the reading of the City of Wausau's Public Comment Statement",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "3",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Regular Police and Fire Commission",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Special Police and Fire Commission",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Regular Police and Fire Commission",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Presentations.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Monthly Fire Department Operations Update: 3rd Quarter Fire Department Report",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Monthly Police Department Operations Update: General updates",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "name": "Closed Session.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Closed Session Pursuant to Section 19.85(1)(c) of the Wisconsin State Statutes to consider the employment of any public employee over which the governmental body has jurisdiction or exercises responsibility for the purpose of interviewing five candidates for Police Officer with the Wausau Police Department and one candidate for promotion to Lieutenant with the Wausau Fire Department.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Closed Session pursuant to Wis. Stat. Sec. 19.85(1)(f) for the investigation of charges against specific persons, which, if discussed in public, would be likely to have a substantial adverse effect upon the reputation of any person referred to in such complaint, for the purpose of considering a reconsideration request of dismissal of citizen complaint of A.T.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "name": "Open Session.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Reconvene the meeting into Open Session for the purpose of potential action upon consideration of Closed Session Items.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "7",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "8",
+        "name": "Closed Session.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Closed Session pursuant to Wisconsin State Statute § 19.85(1)(c) for the consideration of employment, promotion, compensation, or performance evaluation data of a public employee over which the governmental body has jurisdiction or exercises responsibility, for the purpose of holding a listening session among employees of the Police Department regarding the hiring process for the position of Deputy Chief of the Wausau Police Department.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "9",
+        "name": "Open Session.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Reconvene into Open Session, If necessary, to take action on Closed Session items.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "10",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Next Meeting: December 28, 2026 Wausau City hall- Council Chambers",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "cc_2128",
     "source": "wausau",
     "title": "Bicycle & Pedestrian Advisory Committee Meeting",
@@ -13250,6 +13664,129 @@
     "issues": [
       "public_safety",
       "staffing_pay"
+    ]
+  },
+  {
+    "id": "cc_3651",
+    "source": "wausau",
+    "title": "Police and Fire Commission Listening Session",
+    "date": "November 17, 2026",
+    "shortDate": "NOV 17",
+    "committee": "Police and Fire Commission",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3651/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3651/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Police and Fire Commission was scheduled to hold a listening session with police department employees regarding the hiring process for the Deputy Chief position. The meeting included a closed session to discuss employment and performance matters, with potential action to follow in open session.",
+    "agenda": [
+      {
+        "time": "3:00 PM",
+        "item": "Call to order and roll call"
+      },
+      {
+        "time": "N/A",
+        "item": "Closed Session Pursuant to Wisconsin State Statute § 19.85(1)(c) for consideration of employment, promotion, compensation or performance evaluation data of public employees, for the purpose of holding a listening session among employees of the Police Department regarding the hiring process for the position of Deputy Chief of the Wausau Police Department"
+      },
+      {
+        "time": "N/A",
+        "item": "Reconvene into Open Session, if necessary, to take action on Closed Session items"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Listening session on Deputy Chief hiring process",
+        "body": "The Commission was scheduled to hold a closed session with Police Department employees to discuss the hiring process for the Deputy Chief position. The closed session was set to address employment, promotion, compensation, and performance evaluation matters. The Commission was expected to reconvene in open session to take any necessary action based on the closed session discussion."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Expected to reconvene in open session and consider action on matters discussed in closed session regarding Deputy Chief hiring process"
+    ],
+    "topics": [
+      "Public Safety",
+      "Police Department",
+      "Staffing",
+      "Deputy Chief Hiring"
+    ],
+    "votes": [],
+    "issues": [
+      "public_safety",
+      "staffing_pay"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Call to order by the presiding officer.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Roll Call",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Closed Session.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Closed Session Pursuant to Wisconsin State Statute § 19.85(1)(c) for consideration of employment, promotion, compensation or performance evaluation data of any public employee over which the governmental body has jurisdiction or exercises responsibility, for the purpose of holding a listening session among employees of the Police Department regarding the hiring process the position of Deputy Chief of the Wausau Police Department.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Open Session.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Reconvene into Open Session, if necessary, to take action on Closed Session items",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Next Meeting: November 23, 2026, Wausau Public Safety Building—Community Room",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      }
     ]
   },
   {
@@ -23537,70 +24074,30 @@
     ]
   },
   {
-    "id": "cc_2174",
+    "id": "cc_3656",
     "source": "wausau",
-    "title": "Sustainability, Energy & Environment Committee Meeting",
-    "date": "November 5, 2026",
-    "shortDate": "NOV 5",
-    "committee": "Sustainability, Energy & Environment Committee",
+    "title": "Municipal Board of Canvassers Meeting",
+    "date": "November 6, 2026",
+    "shortDate": "NOV 6",
+    "committee": "Municipal Board of Canvassers",
     "duration": null,
-    "url": "https://wausauwi.portal.civicclerk.com/event/2174/files",
-    "docUrl": "https://wausauwi.portal.civicclerk.com/event/2174/files",
+    "url": "https://wausauwi.portal.civicclerk.com/event/3656/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3656/files",
     "isAgendaOnly": true,
     "badge": "new",
-    "overview": "Based on the published agenda, the Sustainability, Energy & Environment Committee was scheduled to consider several sustainability initiatives for Wausau. These include approval of a 2027 sustainability award application, review of greenhouse gas data for city vehicles and waste, and discussion of a pollinator garden public art project. The committee was also set to discuss survey results and long-term sustainability planning strategies.",
+    "overview": "Based on the published agenda, this Municipal Board of Canvassers meeting was scheduled to review materials from reporting units and certify the results of the November 3, 2026 general election. The board was expected to complete and approve a Canvass Statement documenting the official election outcome.",
     "agenda": [
       {
-        "time": "5:00 PM",
+        "time": "4:00 PM",
         "item": "Call to order"
       },
       {
         "time": "N/A",
-        "item": "Public comment on agenda items"
+        "item": "Review materials from each reporting unit"
       },
       {
         "time": "N/A",
-        "item": "Presentation from Hsu Growing Supply"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving October 1, 2026, meeting minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving 2027 Wausau Sustainability Award Application and Timeline"
-      },
-      {
-        "time": "N/A",
-        "item": "Identifying lead for preparing and presenting Sustainability Plan title options"
-      },
-      {
-        "time": "N/A",
-        "item": "Review and approval of the Municipal Greenhouse Gas Data - Fleet/Waste Section of the Sustainability Plan"
-      },
-      {
-        "time": "N/A",
-        "item": "Approving Earth Week Community Pollinator Garden Public Art Proposal"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion on November SEEC Common Council Update"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion on Earth Day initiatives"
-      },
-      {
-        "time": "N/A",
-        "item": "Distribute Community Sustainability Survey and Business Sustainability Survey Results"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion on Community Resiliency, Health, and Summary for the City of Wausau Sustainability Plan"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion on Five-Year Work Plan Strategies for the City of Wausau Sustainability Plan"
+        "item": "Complete the Canvass Statement and certify results from the November 3, 2026 general election"
       },
       {
         "time": "N/A",
@@ -23609,51 +24106,27 @@
     ],
     "discussions": [
       {
-        "item": "Approving 2027 Wausau Sustainability Award Application and Timeline",
-        "body": "The committee was scheduled to vote on approval of the city's 2027 sustainability award application. The agenda included setting a timeline for the application process."
+        "item": "Review the Materials from Each Reporting Unit",
+        "body": "The Municipal Board of Canvassers was scheduled to review materials submitted by each reporting unit. These materials document vote totals and election procedures from across the city."
       },
       {
-        "item": "Review and approval of the Municipal Greenhouse Gas Data - Fleet/Waste Section of the Sustainability Plan",
-        "body": "The committee was set to review greenhouse gas emissions data for the city's vehicle fleet and waste operations. The panel was expected to approve this section as part of the broader Sustainability Plan."
-      },
-      {
-        "item": "Approving Earth Week Community Pollinator Garden Public Art Proposal",
-        "body": "The committee was scheduled to consider and vote on a public art proposal for a community pollinator garden. This project was set to be part of Earth Week activities."
-      },
-      {
-        "item": "Identifying lead for preparing and presenting Sustainability Plan title options",
-        "body": "The committee was set to designate a committee member to lead preparation and presentation of title options for the city's Sustainability Plan."
-      },
-      {
-        "item": "Discussion on Community Sustainability Survey and Business Sustainability Survey Results",
-        "body": "The committee was scheduled to receive and discuss results from two community surveys on sustainability. Summary data was set to be distributed and reviewed."
-      },
-      {
-        "item": "Discussion on Community Resiliency, Health, and Summary for the City of Wausau Sustainability Plan",
-        "body": "The committee was set to discuss community resiliency and health components of the city's Sustainability Plan. This covered topics expected to inform the overall plan direction."
-      },
-      {
-        "item": "Discussion on Five-Year Work Plan Strategies for the City of Wausau Sustainability Plan",
-        "body": "The committee was scheduled to discuss strategies for a five-year work plan as part of the city's Sustainability Plan. This was set to guide future sustainability initiatives."
+        "item": "Complete the Canvass Statement and Certify Results from the November 3, 2026 General Election",
+        "body": "The board was set to complete and approve an official Canvass Statement certifying the results of the November 3, 2026 general election. This action finalizes the city's official election results."
       }
     ],
-    "publicComment": "Public comment on agenda items was indicated on the agenda.",
+    "publicComment": "Not indicated on agenda",
     "actionItems": [
-      "Scheduled to vote on the 2027 Wausau Sustainability Award Application and Timeline",
-      "Expected to identify a committee member to lead preparation and presentation of Sustainability Plan title options",
-      "Scheduled to review and vote on approval of the Municipal Greenhouse Gas Data - Fleet/Waste Section",
-      "Scheduled to vote on the Earth Week Community Pollinator Garden Public Art Proposal"
+      "Scheduled to complete and approve the Canvass Statement",
+      "Scheduled to certify the November 3, 2026 general election results"
     ],
     "topics": [
-      "Sustainability Plan",
-      "Greenhouse Gas Emissions",
-      "Earth Week",
-      "Pollinator Garden",
-      "Community Resiliency"
+      "Elections",
+      "Election Canvass",
+      "November 2026 General Election"
     ],
     "votes": [],
     "issues": [
-      "environment_energy"
+      "government_elections"
     ],
     "civicItems": [
       {
@@ -23666,62 +24139,6 @@
       },
       {
         "number": "2",
-        "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "3",
-        "name": "Presentations",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Presentation from Hsu Growing Supply",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "CITYOFWAUSAUFINAL (1)",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10343)",
-                "type": "application/pdf",
-                "size": 10239806
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "4",
-        "name": "Consideration of the minutes of the preceding meeting(s).",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Approving October 1, 2026, meeting minutes.",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "SustainabilityEnergyandEnvironment_Regular_10012026_Minutes_DRAFT",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9962)",
-                "type": "application/pdf",
-                "size": 262936
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "5",
         "name": "Discussion and possible action.",
         "desc": "",
         "votes": [],
@@ -23729,7 +24146,7 @@
         "children": [
           {
             "number": "a",
-            "name": "Approving 2027 Wausau Sustainability Award Application and Timeline",
+            "name": "Review the Materials from Each Reporting Unit.",
             "desc": "",
             "votes": [],
             "docs": [],
@@ -23737,551 +24154,22 @@
           },
           {
             "number": "b",
-            "name": "Identifying lead for preparing and presenting Sustainability Plan title options",
+            "name": "Complete the Canvass Statement and Certify Results from the November 3, 2026 General Election.",
             "desc": "",
             "votes": [],
             "docs": [],
-            "children": []
-          },
-          {
-            "number": "c",
-            "name": "Review and approval of the Municipal Greenhouse Gas Data - Fleet/Waste Section of the Sustainability Plan",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "City of Wausau Climate Action Work Plan Fleet_Waste Sections DRAFT",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10280)",
-                "type": "application/pdf",
-                "size": 121699
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "d",
-            "name": "Approving Earth Week Community Pollinator Garden Public Art Proposal",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "DRAFT - MCHS-SEEC MOU - Oct 2026",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10328)",
-                "type": "application/pdf",
-                "size": 134026
-              }
-            ],
             "children": []
           }
         ]
       },
       {
-        "number": "6",
-        "name": "Discussion.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Discussion on November SEEC Common Council Update",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "DRAFT November SEEC Common Council Presentation",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10281)",
-                "type": "application/pdf",
-                "size": 66996
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "b",
-            "name": "Discussion on Earth Day initiatives",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "SEEC Action Plan 2026-2027 ced edits",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10317)",
-                "type": "application/pdf",
-                "size": 135952
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "c",
-            "name": "Distribute Community Sustainability Survey and Business Sustainability Survey Results, with summary and discussion to follow",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "d",
-            "name": "Discussion on Community Resiliency, Health, and Summary for the City of Wausau Sustainability Plan",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "City of Wausau Climate Action Work Plan Green Infrastructure_Summary DRAFT",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10282)",
-                "type": "application/pdf",
-                "size": 144982
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "e",
-            "name": "Discussion on Five-Year Work Plan Strategies for the City of Wausau Sustainability Plan",
-            "desc": "",
-            "votes": [],
-            "docs": [
-              {
-                "name": "City of Wausau Climate Action Work Plan Strategies DRAFT",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10283)",
-                "type": "application/pdf",
-                "size": 135426
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "7",
+        "number": "3",
         "name": "Adjournment.",
         "desc": "",
         "votes": [],
         "docs": [],
         "children": []
       }
-    ]
-  },
-  {
-    "id": "Y4xzT50_kRY",
-    "source": "marathon",
-    "title": "Infrastructure Committee Meeting",
-    "date": "November 5, 2026",
-    "shortDate": "NOV 5",
-    "committee": "Infrastructure",
-    "duration": "1h 14m",
-    "url": "https://www.youtube.com/watch?v=Y4xzT50_kRY",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Marathon County Infrastructure Committee met on November 5th, 2026 and took several significant actions, most notably approving an ordinance to allow ATV/UTV access on State Highway 34 and separately voting to request the state DOT approve flashing warning signs for that segment. The committee also received updates on the 2027 budget, the routine state highway maintenance agreement, the Wausau MPO long-range transportation plan, and IT department projects, though no votes were taken on those informational items.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order and Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 4: Approval of October 1, 2026 Infrastructure Committee Meeting Minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 5A1: Overview of 2027 Annual Budget Highlights"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 5B1: Consideration of Support for ATV/UTV Access on State Highway 34"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 6A: Safe Routes to School Program Overview and Cronin Area Request"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 6B: Routine Maintenance Agreement Update"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 6C: November Highway Department Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 6D: Draft Metropolitan Planning Organization Long Range Transportation Plan Update"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 6E: CCIT Projects Update"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 7: Next Meeting, Announcements, and Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of October 1, 2026 Minutes",
-        "body": "The minutes were approved without discussion. A motion was made by Watson and seconded by Coyle. The motion carried on a voice vote."
-      },
-      {
-        "item": "2027 Annual Budget Overview",
-        "body": "County Administrator Leonard and HR/Finance/Property Committee Chair Robinson presented a brief overview, noting the deadline for proposed budget amendments was 8:00 a.m. the following morning for Finance Committee review before county board adoption. Robinson highlighted that one driver of budget growth is funding for the highway facility. No amendments were proposed and no votes were taken."
-      },
-      {
-        "item": "ATV/UTV Access on State Highway 34",
-        "body": "Supervisor Gal raised safety concerns about ATV/UTV traffic mixing with high-volume truck traffic on State Highway 34, citing approximately 6,000 vehicles per day compared to the county's 1,500-vehicle threshold for county trunk highways, and noting that ATVs traveling at 35 mph would share the road with trucks doing 60 mph. Jeff Gates, a member of the public, stated that hundreds of riders would use the route and that the current detour adds roughly 25 minutes of travel time. DOT representative Mike Crutchmer confirmed the DOT reviewed the draft ordinance but noted he deferred to access engineer Rich Hendrick on specifics. Vice Chair Gal moved to approve the ordinance with a condition requiring flashing warning lights; Supervisor Dickinson argued the signage question was separate and moved to divide the question into two parts. After procedural discussion involving corporation counsel, the motion was split: the original ordinance was approved unanimously on a voice vote, and a separate motion requesting the state DOT approve flashing warning signage for the ATV route on State Highway 34 passed 5-2."
-      },
-      {
-        "item": "Safe Routes to School Program and Cronin Area Request",
-        "body": "Commissioner Lang explained that Marathon County's historical practice is to co-sign Safe Routes to School applications rather than serve as the primary sponsor, as the primary benefit is local. He noted the next application window is fall 2027, and that North Central Regional Planning assists communities with applications. No action was taken."
-      },
-      {
-        "item": "Routine Maintenance Agreement Update",
-        "body": "Commissioner Lang and DOT Operations Manager Mike Crutchmer reviewed the annual routine maintenance agreement under which Marathon County maintains state roads. Discussion focused on cost reimbursement concerns, particularly the dramatic increase in plow blade costs — from roughly $300 to $750 for a 3-foot blade — and the inadequacy of the 5-year rolling average reimbursement rate to keep pace. Supervisors Gal and Sybert asked for data on the county's overall financial partnership with the state. No vote was taken; staff was directed to gather reimbursement and cost-sharing figures."
-      },
-      {
-        "item": "MPO Long Range Transportation Plan Update",
-        "body": "Staff member Lori presented the update, noting four roadway segments identified as Level of Service D: State Highway 153/Main Street between 4th and Old Highway 51, Bridge Street over the Wisconsin River, West Thomas Street between South 3rd and Cleveland Avenue, and Grand Avenue between Townline Road and Thomas Street. The draft plan will be released for public review later in November through December. No vote was taken."
-      },
-      {
-        "item": "CCIT Projects Update",
-        "body": "CCIT Director Greg Klein highlighted open enrollment IT support for the city and county, an upgrade to NetMotion VPN software across 128 squad cars to meet new criminal justice encryption requirements, and ongoing transition of network support for the UWSP campus on River Drive ahead of a January 1st handoff. A question arose about the status of the former Marathon County Credit Union building on Thomas Street, with the administrator confirming the occupant has not yet vacated. No vote was taken."
-      }
-    ],
-    "publicComment": "No public comment was offered. The chair asked if anyone wished to speak and seeing none, moved on.",
-    "actionItems": [
-      "Marathon County ordinance allowing ATV/UTV access on State Highway 34 approved and forwarded to county board for adoption",
-      "Staff directed to consult with Wisconsin DOT regarding approval of flashing warning signage for the ATV/UTV route on State Highway 34 and report back to committee",
-      "Any proposed 2027 budget amendments to be submitted by 8:00 a.m. the following morning to Administrator Leonard, Finance Director Fensky, or corporation counsel",
-      "Commissioner Lang to provide data on county cost-sharing and reimbursement rates with the state under the routine maintenance agreement",
-      "Draft MPO long range transportation plan to be distributed to Infrastructure Committee members for review and comment in late November through December",
-      "Next Infrastructure Committee meeting set for Thursday, December 3, 2026 at 9:00 a.m."
-    ],
-    "topics": [
-      "Roads",
-      "ATV UTV Access",
-      "Budget",
-      "Routine Maintenance Agreement",
-      "Transportation Planning"
-    ],
-    "votes": [
-      {
-        "item": "Approval of October 1, 2026 Infrastructure Committee meeting minutes",
-        "motion": null,
-        "mover": "Watson",
-        "second": "Coyle",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Division of ATV/UTV motion into two separate questions: (1) ordinance approval and (2) flashing signage request",
-        "motion": "Motion to divide the question into the original ordinance and a separate request to DOT regarding flashing signs",
-        "mover": "Supervisor Dickinson",
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Ordinance allowing ATV/UTV access on State Highway 34",
-        "motion": "Motion to approve the ordinance as presented",
-        "mover": "Supervisor Sybert",
-        "second": "Supervisor Dickinson",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Request to DOT to approve flashing warning signage for ATV/UTV route on State Highway 34",
-        "motion": "Motion that Marathon County formally request the state approve flashing warning signage for the ATV/UTV section on State Highway 34",
-        "mover": "Vice Chair Gal",
-        "second": null,
-        "outcome": "Approved",
-        "tally": "5-2"
-      },
-      {
-        "item": "Adjournment",
-        "motion": null,
-        "mover": "Supervisor Sybert",
-        "second": "Supervisor Dickinson",
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "roads_transportation",
-      "budgets_spending"
-    ]
-  },
-  {
-    "id": "IF_YvRGk-64",
-    "source": "marathon",
-    "title": "Joint Ext, Edu, Econ. Dev. and HR, Fin, Property Committee Meeting",
-    "date": "November 5, 2026",
-    "shortDate": "NOV 5",
-    "committee": "Marathon County Joint Extension, Education, Economic Development and Human Resources, Finance, and Property Committee",
-    "duration": "1h 5m",
-    "url": "https://www.youtube.com/watch?v=IF_YvRGk-64",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Marathon County Joint Extension, Education, Economic Development and Human Resources, Finance, and Property Committees met to consider a one-year operating lease for the former UWSP campus theater building with the Marathon Center for Arts and Culture (MCAC), and to review two new proposals for the River Drive properties. The committees approved the MCAC lease with a modification requiring the tenant to cover approximately $7,428 in annual building insurance costs, then voted to enter closed session to discuss negotiation strategy on the River Drive RFP responses.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to order and Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Public comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Approval of September 9, 2026 joint HRFC and Triple-ED meeting minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Update on continued efforts to redevelop and transfer the UWSP campus property"
-      },
-      {
-        "time": "N/A",
-        "item": "One-year operating lease with Marathon Center for Arts and Culture (MCAC) for theater building"
-      },
-      {
-        "time": "N/A",
-        "item": "Consideration of RFP proposals received for River Drive parcels"
-      },
-      {
-        "time": "N/A",
-        "item": "Presentation by Justin and Elena Oswald – Raise and Roast Cafe proposal for 210 River Drive"
-      },
-      {
-        "time": "N/A",
-        "item": "Presentation by Tamara Sillers, VFW Post 388 – Veterans and Community Campus proposal for 210, 212, and 326 River Drive"
-      },
-      {
-        "time": "N/A",
-        "item": "Motion and vote to enter closed session regarding River Drive RFP negotiation strategy"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Public Comment",
-        "body": "Two speakers offered public comment. Jim Davo, Village Administrator of Kronenwetter, thanked county staff in the clerk's office, highway shop, and sheriff's department for their professionalism and cooperative work with the village. Gail Marshall, speaking by phone, urged the committees to reject the current RFP proposals for the River Drive properties, arguing the process had failed to produce meaningful results and recommending the county instead hire a commercial real estate broker — estimating a 3% commission would still yield 97% of sale proceeds to taxpayers. She also asked what the county currently insures the River Drive properties for."
-      },
-      {
-        "item": "Approval of September 9, 2026 Joint Meeting Minutes",
-        "body": "Minutes were approved by both committees in separate motions. For the Extension, Education, and Economic Development (Triple-ED) committee, Supervisor Hagen moved and the motion was seconded; it passed. For the HR, Finance, and Property (HRFC) committee, Vice Chair Pool moved and Supervisor Watson seconded; it passed."
-      },
-      {
-        "item": "UWSP Campus Redevelopment Update and MCAC One-Year Lease",
-        "body": "Administrator Chris Holman reported that a city feasibility study agreement is in place, building systems are being inventoried and winterized, and staff are working with the UW exit committee. The proposed one-year operating lease with the Marathon Center for Arts and Culture (MCAC) was presented to bridge the gap while MCAC finalizes its 501c3 property tax exemption with the state. Tim Parker, CEO of the Community Foundation of North Central Wisconsin and MCAC fiscal agent, told committees that 95% of office spaces are leased and theater bookings are at 60% through June, with January and February already full. Kurt Gibbs raised the issue of insurance costs, noting the building is insured for approximately $13 million and the annual premium is roughly $7,428; he argued that cost should be borne by the tenant. Vice Chair Pool moved to approve the lease with a modification directing staff to negotiate inclusion of the $7,428 insurance cost spread over monthly payments; the motion was seconded and passed."
-      },
-      {
-        "item": "River Drive RFP Proposals – Raise and Roast Cafe (Oswald)",
-        "body": "Justin and Elena Oswald presented their proposal to purchase 210 River Drive for $1 to develop 'Raise and Roast Cafe,' envisioning an affordable community cafe on the ground floor and a fundraising event venue on the second floor, with free recreational activities and partnerships with downtown institutions. Holman noted the proposal has strong alignment with criteria for activating unused property, community benefit, and local ownership, with moderate alignment on job creation and tax base reactivation. No formal vote or counter-offer was made in open session."
-      },
-      {
-        "item": "River Drive RFP Proposals – VFW Post 388 Veterans and Community Campus",
-        "body": "Tamara Sillers, VFW Post 388 events coordinator, presented the VFW's proposal to acquire all three River Drive buildings (210, 212, and 326) to create a veterans and community campus, with 210 as an event venue, 212 as a community lounge with mental health counseling space and bingo, and 326 as garage and storage. She noted the VFW vacated River Drive around 2017 and the move was a mistake for community connectivity. Supervisors questioned how the new model differs from the bar-and-restaurant model that led to the prior departure, the organization's current revenue sources, and its nonprofit status (501c19). Holman disclosed the appraised market value of the River Drive parcel at $2,268,000 (land $87,000, improvements $1,261,000 as of November 2025) and insurance values: 210 at $2,635,700, 212 at $3,734,400, and 326 at $1,271,100. The presiding chair expressed disappointment at dollar-sale proposals given significant county investment, stating an obligation to taxpayers to maximize return."
-      },
-      {
-        "item": "Motion to Enter Closed Session on River Drive RFP",
-        "body": "Corp Counsel explained that closed session was appropriate to discuss negotiation strategy and potential counter-proposals without revealing the county's position to the proposing parties. Both committees voted separately by roll call to enter closed session pursuant to Wisconsin Statute 19.85(1)(e) for competitive or bargaining reasons, specifically consideration of RFP responses for River Drive property. Both roll call votes passed unanimously."
-      }
-    ],
-    "publicComment": "Two speakers offered public comment. Jim Davo, Village Administrator of Kronenwetter, thanked county clerk's office, highway shop team, and sheriff's department staff for their professionalism. Gail Marshall, speaking by phone after initial audio difficulties, urged committees to reject current RFP proposals for River Drive and instead hire a commercial real estate broker, arguing a 3% commission structure would still return 97% of proceeds to taxpayers; she also asked what the county currently insures the River Drive properties for.",
-    "actionItems": [
-      "Execute one-year operating lease with Marathon Center for Arts and Culture (MCAC) for the theater building, with administration directed to negotiate inclusion of approximately $7,428 annual building insurance cost spread over monthly payments",
-      "Staff to confirm exact 2027 insurance premium with the county's insurance carrier for inclusion in the MCAC lease",
-      "Consider adjusting MCAC lease term end date to December 31 rather than carrying into the following year",
-      "Plan to bring formal MCAC building acquisition/sale to full county board for approval prior to January 2028",
-      "Both committees to continue closed session discussion of negotiation strategy and potential counter-proposals for River Drive RFP responses",
-      "Committees encouraged to consider payment in lieu of taxes (PILOT) agreements for any nonprofit property transfers on River Drive"
-    ],
-    "topics": [
-      "Economic Development",
-      "Property Disposition",
-      "Veterans Services",
-      "Arts and Culture",
-      "River Drive Parcels",
-      "UWSP Campus Redevelopment"
-    ],
-    "votes": [
-      {
-        "item": "Approval of September 9, 2026 joint meeting minutes – Triple-ED committee",
-        "motion": "Motion to approve minutes",
-        "mover": "Supervisor Hagen",
-        "second": "Foot",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Approval of September 9, 2026 joint meeting minutes – HRFC committee",
-        "motion": "Motion to approve minutes",
-        "mover": "Vice Chair Pool",
-        "second": "Supervisor Watson",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "One-year operating lease with Marathon Center for Arts and Culture, with modification to include insurance cost recovery",
-        "motion": "Motion to approve the lease with direction to administration to negotiate inclusion of the $7,428 building insurance carrying cost over the one-year term",
-        "mover": "Vice Chair Pool (Roger Pool)",
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Enter closed session – HRFC committee – River Drive RFP negotiation strategy",
-        "motion": "Motion to go into closed session pursuant to Wisconsin Statute 19.85(1)(e) for competitive or bargaining reasons, specifically consideration of RFP responses for River Drive property",
-        "mover": "Supervisor Nice (Nisth)",
-        "second": "Kurt Gibbs",
-        "outcome": "Approved",
-        "tally": "Unanimous (Robinson, Pool, Gibbs, Hart, Nice, Watson all Aye)"
-      },
-      {
-        "item": "Enter closed session – Triple-ED committee – River Drive RFP negotiation strategy",
-        "motion": "Motion to go into closed session via roll call vote pursuant to Wisconsin Statute 19.85(1)(e) for competitive or bargaining reasons, specifically consideration of RFP responses for River Drive property",
-        "mover": "Supervisor Kremes",
-        "second": "Foot",
-        "outcome": "Approved",
-        "tally": "Unanimous (Morash, Cavelli, Foot, Hagen, KS, Leur, Sefeld all Aye)"
-      }
-    ],
-    "issues": [
-      "growth_development",
-      "zoning_land_use",
-      "buildings_facilities"
-    ]
-  },
-  {
-    "id": "FbHVlv1qUyI",
-    "source": "marathon",
-    "title": "Joint Ext, Edu, Econ. Dev. and HR, Fin, Property Committee Meeting",
-    "date": "November 5, 2026",
-    "shortDate": "NOV 5",
-    "committee": "HR, Finance & Property",
-    "duration": "9m",
-    "url": "https://www.youtube.com/watch?v=FbHVlv1qUyI",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "This joint Marathon County committee meeting covered the sale of a building (likely the former UWSP-Wausau campus), UW Extension and UWSP-Wausau updates, and a 2027 budget overview. The most significant action was a motion directing staff to seek a real estate broker for sale of a county building, rejecting all current proposals on the table, with any future sale requiring committee approval.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Closed session follow-up: Motion regarding building sale and real estate broker"
-      },
-      {
-        "time": "N/A",
-        "item": "5B: Motion to adjourn HR, Finance and Property Committee"
-      },
-      {
-        "time": "N/A",
-        "item": "6: Approval of September 3rd, 2026 Extension Education and Economic Development Committee meeting minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "6A: Overview of highlights of the 2027 annual budget for departments under committee jurisdiction"
-      },
-      {
-        "time": "N/A",
-        "item": "7A: McDubco monthly report (skipped - presenter absent)"
-      },
-      {
-        "time": "N/A",
-        "item": "7B: UW Extension monthly report and contract update"
-      },
-      {
-        "time": "N/A",
-        "item": "7C: UWSP-Wausau monthly report"
-      },
-      {
-        "time": "N/A",
-        "item": "8: Next meeting date, time announcements, and future agenda items"
-      },
-      {
-        "time": "N/A",
-        "item": "Motion to adjourn Extension, Education and Economic Development Committee"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Building Sale and Real Estate Broker Direction",
-        "body": "Following a closed session, a supervisor made a motion to direct staff to obtain a real estate broker for purposes of selling a county building, with the condition that any sale must return to the committee for approval and that all current proposals be rejected as submitted. The motion was seconded by Supervisor Leur and passed. It was noted this was a joint motion of both committees meeting together."
-      },
-      {
-        "item": "2027 Annual Budget Overview",
-        "body": "County Administrator Leonard briefly addressed the budget, noting an upcoming HR, Finance and Property meeting on Monday to review potential budget amendments. He reminded members that the county is statutorily required to deliver a balanced budget and offered to meet with any supervisor considering amendments before the Friday morning deadline."
-      },
-      {
-        "item": "UW Extension Monthly Report and Contract Update",
-        "body": "Jen McN (last name partially inaudible) reported that 4-H enrollment is nearly back to prior-year levels, highlighted a 4-H art gallery exhibit at the UW Center for Civic Engagement during National 4-H Month, and noted that two 4-H educators led 40 young adults on a civic engagement trip to Washington DC. She also presented the annual contract for services between Marathon County and UW-Madison Division of Extension for 2027 for informational purposes, noting the contract language is unchanged from prior years with updated service rates already reflected in the proposed budget."
-      },
-      {
-        "item": "UWSP-Wausau Monthly Report",
-        "body": "The UWSP-Wausau representative reported that the university is on track to be fully out of its former campus by end of next month, with surplus items going to nonprofits and community members. She noted students are settled in at their new NTC space and that starting fall 2027, students will enroll in bachelor's degree programs rather than associate degrees, with applications already open and positive early feedback. A committee member relayed a request from a local historical society member for photographs of the former campus facility to be preserved; the UWSP representative confirmed they have exterior photos and historical interior photos they can share."
-      },
-      {
-        "item": "September 3rd, 2026 EED Committee Meeting Minutes Approval",
-        "body": "A motion was made by Foot and seconded by Hagen to approve the September 3rd, 2026 meeting minutes. No discussion was held and the motion passed on a voice vote."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Staff directed to obtain a real estate broker for purposes of sale of the building; all current proposals rejected as submitted; any future sale must return to committee for approval",
-      "Budget amendment deadline set for Friday morning; Administrator Leonard available to meet with supervisors considering amendments",
-      "HR, Finance and Property Committee to meet Monday, November 9th at 3 PM to review budget amendments",
-      "UWSP-Wausau to provide historical photographs of former campus to committee member for the local historical society",
-      "Next EED Committee meeting scheduled for Thursday, December 3rd at 3 PM"
-    ],
-    "topics": [
-      "Budget",
-      "Economic Development",
-      "UWSP-Wausau Campus Sale",
-      "UW Extension",
-      "4-H Youth Programs"
-    ],
-    "votes": [
-      {
-        "item": "Direct staff to obtain real estate broker for building sale; reject all current proposals; require committee approval of any sale",
-        "motion": "Motion to direct staff to proceed with obtaining a real estate broker for purposes of sale of the building and bring forth any responsive proposals as they come in; direction that any sale must come back to the committee for approval; all proposals currently on the table will be rejected as submitted",
-        "mover": null,
-        "second": "Supervisor Leur",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Adjourn HR, Finance and Property Committee",
-        "motion": "Motion to adjourn the HR, Finance and Property Committee",
-        "mover": "Pool",
-        "second": "Hart",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Approval of September 3rd, 2026 EED Committee meeting minutes",
-        "motion": null,
-        "mover": "Foot",
-        "second": "Hagen",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Adjourn Extension, Education and Economic Development Committee",
-        "motion": null,
-        "mover": "Creme",
-        "second": "Sefelt",
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "zoning_land_use",
-      "budgets_spending",
-      "growth_development"
     ]
   },
   {

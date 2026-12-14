@@ -1,0 +1,74 @@
+{
+  "event_id": 3651,
+  "agenda_id": 2752,
+  "items": [
+    {
+      "number": "1",
+      "name": "Call to order by the presiding officer.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Roll Call",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Closed Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Closed Session Pursuant to Wisconsin State Statute \u00a7 19.85(1)(c) for consideration of employment, promotion, compensation or performance evaluation data of any public employee over which the governmental body has jurisdiction or exercises responsibility, for the purpose of holding a listening session among employees of the Police Department regarding the hiring process the position of Deputy Chief of the Wausau Police Department.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Open Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Reconvene into Open Session, if necessary, to take action on Closed Session items",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Next Meeting: November 23, 2026, Wausau Public Safety Building\u2014Community Room",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

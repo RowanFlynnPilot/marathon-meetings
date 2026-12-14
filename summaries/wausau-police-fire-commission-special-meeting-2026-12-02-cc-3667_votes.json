@@ -1,0 +1,74 @@
+{
+  "event_id": 3667,
+  "agenda_id": 2774,
+  "items": [
+    {
+      "number": "1",
+      "name": "Call to order by the presiding officer.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Roll Call",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Closed Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Closed Session Pursuant to Section 19.85(1)(c) of the Wisconsin State Statutes considering employment of any public employee over which the governmental body has jurisdiction or exercises responsibility for the purpose of interviewing two candidates for Deputy Chief with the Wausau Police Department.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Open Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Reconvene meeting into Open Session for purpose of potential action upon consideration of Closed Session Items.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Next Meeting: December 28, 2026 Wausau City Hall- Council Chambers",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

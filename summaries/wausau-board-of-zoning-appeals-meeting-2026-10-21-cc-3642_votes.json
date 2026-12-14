@@ -1,0 +1,70 @@
+{
+  "event_id": 3642,
+  "agenda_id": 2742,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the 06/24/2026 meeting",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Minutes of the 06/24/2026 meeting",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "BOZA_20260624_Minutesdraft",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10119)",
+              "type": "application/pdf",
+              "size": 142133
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Public hearing : Debra Woller, 820 S 11th Ave, requesting a variance of the side yard setback for an attached garage.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "820 S 11th Ave variance request",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "BOZA_10212026_Packet",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10143)",
+              "type": "application/pdf",
+              "size": 3667121
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion and possible action regarding the variance at 820 S 11th Ave.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "4",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "event_id": 2488,
+  "agenda_id": 2747,
+  "items": [
+    {
+      "number": "1",
+      "name": "Call to order by the presiding officer.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Roll call",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Public Comment and the reading of the City of Wausau's Public Comment Statement",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "3",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Regular Police and Fire Commission",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Special Police and Fire Commission",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Regular Police and Fire Commission",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Presentations.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Monthly Fire Department Operations Update: 3rd Quarter Fire Department Report",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Monthly Police Department Operations Update: General updates",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Closed Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Closed Session Pursuant to Section 19.85(1)(c) of the Wisconsin State Statutes to consider the employment of any public employee over which the governmental body has jurisdiction or exercises responsibility for the purpose of interviewing five candidates for Police Officer with the Wausau Police Department and one candidate for promotion to Lieutenant with the Wausau Fire Department.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Closed Session pursuant to Wis. Stat. Sec. 19.85(1)(f) for the investigation of charges against specific persons, which, if discussed in public, would be likely to have a substantial adverse effect upon the reputation of any person referred to in such complaint, for the purpose of considering a reconsideration request of dismissal of citizen complaint of A.T.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Open Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Reconvene the meeting into Open Session for the purpose of potential action upon consideration of Closed Session Items.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "8",
+      "name": "Closed Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Closed Session pursuant to Wisconsin State Statute \u00a7 19.85(1)(c) for the consideration of employment, promotion, compensation, or performance evaluation data of a public employee over which the governmental body has jurisdiction or exercises responsibility, for the purpose of holding a listening session among employees of the Police Department regarding the hiring process for the position of Deputy Chief of the Wausau Police Department.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "9",
+      "name": "Open Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Reconvene into Open Session, If necessary, to take action on Closed Session items.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Next Meeting: December 28, 2026 Wausau City hall- Council Chambers",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

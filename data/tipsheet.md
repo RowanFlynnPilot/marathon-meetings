@@ -249,9 +249,10 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Traffic Safety: 2 meetings (Village of Kronenwetter, Village of Rib Mountain)
   - Village of Rib Mountain, Village Board Regular Meeting (December 1, 2026)
   - Village of Kronenwetter, Plan Commission Meeting (November 16, 2026)
-- Budget Review: 2 meetings (Village of Weston)
-  - Village of Weston, Mountain Bay Metropolitan Police Oversight Board (December 10, 2026)
-  - Village of Weston, S.A.F.E.R. Board of Directors (December 8, 2026)
+- Deputy Chief Hiring: 3 meetings (City of Wausau)
+  - City of Wausau, Police & Fire Commission Special Meeting (December 2, 2026)
+  - City of Wausau, Police & Fire Commission Meeting (November 23, 2026)
+  - City of Wausau, Police and Fire Commission Listening Session (November 17, 2026)
 
 ## Check before quoting, past week
 

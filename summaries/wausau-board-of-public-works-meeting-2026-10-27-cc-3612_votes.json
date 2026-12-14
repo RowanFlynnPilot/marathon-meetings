@@ -1,0 +1,207 @@
+{
+  "event_id": 3612,
+  "agenda_id": 2731,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "October 20, 2026 Regular Board of Public Works Minutes.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "Anne Jacobson",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "BoardofPublicWorks_Regular_DRAFTMinutes_10202026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10256)",
+              "type": "application/pdf",
+              "size": 952316
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Pay Estimate #35 with Community Infrastructure Partners for replacement of lead service lines.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "CIP Year 3 LSL Disbursement Request Form 8700-366-CIP Request35",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10253)",
+              "type": "application/pdf",
+              "size": 1258778
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Pay Estimate with Community Infrastructure Partners for the Outreach Grant Program for work completed in September.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "September Outreach Wausau Disbursement Request Form - Supporting Worksheet Package",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10254)",
+              "type": "application/pdf",
+              "size": 1061883
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Wausau Wastewater Treatment Facility Screening Improvements: J.F. Ahern Co., Pay Estimate #18.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Pay Estimate #18 in the amount of $67,827.00",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "JF Ahern WWTF Screening Imp Pay Est 18",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10258)",
+              "type": "application/pdf",
+              "size": 3705370
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Closed Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Closed Session pursuant to Wisconsin State Statute \u00a719.85(1)(e) for the purpose of considering and deliberating on pre-qualification statements for 6999-18-81 Business Campus Trail E/W Connector 84th Avenue to 72nd Avenue.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve convene into closed session",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "Anne Jacobson",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Plan Holders Bus Campus Trail EW Connector",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10257)",
+              "type": "application/pdf",
+              "size": 660328
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Reconvene into Open Session, if necessary, to take action on Closed Session items.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve the following bidders for 6999-18-81 Business Campus Trail E/W Connector 84th Avenue to 72nd Avenue",
+          "passed": true,
+          "initiator": "Eric Lindman",
+          "seconder": "Anne Jacobson",
+          "yes": [
+            "Eric Lindman",
+            "MaryAnne Groat",
+            "Anne Jacobson"
+          ],
+          "no": [],
+          "abstain": []
+        },
+        {
+          "motion": "reconvene into open session",
+          "passed": true,
+          "initiator": "Anne Jacobson",
+          "seconder": "MaryAnne Groat",
+          "yes": [
+            "Eric Lindman",
+            "MaryAnne Groat",
+            "Anne Jacobson"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "5",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve [AGENDA_ITEM_NAME]",
+          "passed": true,
+          "initiator": "Anne Jacobson",
+          "seconder": "Eric Lindman",
+          "yes": [
+            "Eric Lindman",
+            "MaryAnne Groat",
+            "Anne Jacobson"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

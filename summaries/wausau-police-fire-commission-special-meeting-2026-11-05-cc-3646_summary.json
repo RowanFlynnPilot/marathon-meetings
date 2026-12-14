@@ -1,0 +1,73 @@
+{
+  "overview": "Based on the published agenda, the Police & Fire Commission scheduled a special meeting to interview candidates for open positions in the police and fire departments. The commission was also set to hold a listening session with police employees regarding the hiring process for Deputy Chief.",
+  "committee": "Police & Fire Commission",
+  "presiding": "Kathy Stasser",
+  "agenda": [
+    {
+      "time": "7:30 AM",
+      "item": "Call to order and roll call"
+    },
+    {
+      "time": "N/A",
+      "item": "Public comment"
+    },
+    {
+      "time": "N/A",
+      "item": "Closed session to interview three candidates for Patrol Officer and one candidate for Firefighter/Paramedic"
+    },
+    {
+      "time": "N/A",
+      "item": "Open session for potential action on closed session items"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and possible action"
+    },
+    {
+      "time": "N/A",
+      "item": "Closed session for listening session with police employees regarding Deputy Chief hiring process"
+    },
+    {
+      "time": "N/A",
+      "item": "Open session to take action on closed session items if necessary"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Interview of patrol officer and firefighter/paramedic candidates",
+      "body": "The commission was scheduled to hold a closed session to interview three candidates for Patrol Officer with the Wausau Police Department. The commission was also set to interview one candidate for Firefighter/Paramedic with the Wausau Fire Department. The commission was expected to reconvene in open session for potential action on these interviews."
+    },
+    {
+      "item": "Police Department Deputy Chief hiring process listening session",
+      "body": "The commission was scheduled to hold a closed listening session with employees of the Police Department regarding the hiring process for Deputy Chief. The purpose was to gather employee input on the hiring process. The commission was set to reconvene in open session if necessary to take action on items discussed."
+    }
+  ],
+  "publicComment": "Public comment was on the agenda",
+  "actionItems": [
+    "Scheduled to interview three patrol officer candidates and one firefighter/paramedic candidate in closed session",
+    "Expected to consider action on candidate interviews in open session",
+    "Scheduled to hold listening session with police employees regarding Deputy Chief hiring process",
+    "Expected to take action on Deputy Chief hiring process items if necessary"
+  ],
+  "issues": [
+    "staffing_pay",
+    "public_safety"
+  ],
+  "topics": [
+    "Police Staffing",
+    "Fire Staffing",
+    "Deputy Chief Hiring",
+    "Recruitment",
+    "Public Safety"
+  ],
+  "_source": "agenda",
+  "title": "Police & Fire Commission Special Meeting - 2026-11-05",
+  "url": "https://wausauwi.portal.civicclerk.com/event/3646/files",
+  "source": "wausau",
+  "doc_url": "https://wausauwi.portal.civicclerk.com/event/3646/files",
+  "processed_at": "2026-12-14T14:55:18.509553+00:00"
+}
