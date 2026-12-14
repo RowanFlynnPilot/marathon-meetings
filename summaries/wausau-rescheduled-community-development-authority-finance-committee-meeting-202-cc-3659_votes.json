@@ -1,0 +1,202 @@
+{
+  "event_id": 3659,
+  "agenda_id": 2762,
+  "items": [
+    {
+      "number": "1",
+      "name": "Call the Meeting to Order",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Approval of Minutes from the August 12, 2026 Meeting",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Minutes 08/12/26",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Minutes 08-12-26",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10492)",
+              "type": "application/pdf",
+              "size": 129454
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Review of CDA Accounts & Capital Funds",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "CFP 2026 Grant Detail Sept 2026",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "CFP 2026 Grant Detail Sept 2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10493)",
+              "type": "application/pdf",
+              "size": 253745
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Presentation and Review of 2026 Third Quarter Financials",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Third Quarter Financials",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "CDA Income Stmt Summary 09-30-26",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10494)",
+              "type": "application/pdf",
+              "size": 73290
+            },
+            {
+              "name": "Financials 3rd Qtr 2026 Income Statement",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10495)",
+              "type": "application/pdf",
+              "size": 79130
+            },
+            {
+              "name": "Financials 3rd Qtr 2026 Balance Sheet",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10496)",
+              "type": "application/pdf",
+              "size": 76158
+            },
+            {
+              "name": "RVT Income Stmt Summary 09-30-26",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10497)",
+              "type": "application/pdf",
+              "size": 73636
+            },
+            {
+              "name": "RVT LLC Financials",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10498)",
+              "type": "application/pdf",
+              "size": 298260
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Presentation and Discussion of 2027 Program Budgets",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "2027 CDA Program Budgets",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2027 HCV",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10499)",
+              "type": "application/pdf",
+              "size": 95931
+            },
+            {
+              "name": "2027 PH",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10500)",
+              "type": "application/pdf",
+              "size": 122307
+            },
+            {
+              "name": "2027 TER",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10501)",
+              "type": "application/pdf",
+              "size": 120761
+            },
+            {
+              "name": "2027 RVT LLC",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10502)",
+              "type": "application/pdf",
+              "size": 126269
+            },
+            {
+              "name": "2027 Fulton",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10503)",
+              "type": "application/pdf",
+              "size": 112976
+            },
+            {
+              "name": "2027 8th Avenue",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10504)",
+              "type": "application/pdf",
+              "size": 97378
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Discussion and Approval of Interest Payment Due to the Department of Health and Human Services for FYE 2025",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "WCDA Interest Income Due - HUD",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "HCV Interest",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10505)",
+              "type": "application/pdf",
+              "size": 1167874
+            },
+            {
+              "name": "WCDA Interest Income payback to HUD calculation",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10506)",
+              "type": "application/pdf",
+              "size": 39624
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "name": "Review of Bank Account for 405 S 8th Avenue, Wausau, WI",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

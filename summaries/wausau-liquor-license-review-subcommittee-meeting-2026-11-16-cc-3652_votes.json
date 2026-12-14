@@ -1,0 +1,72 @@
+{
+  "event_id": 3652,
+  "agenda_id": 2754,
+  "items": [
+    {
+      "number": "1",
+      "name": "Review of application for Class A Beer & Liquor License.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Fuel On, 308 Stewart Avenue, license applicant SEH III WI -23 LLC, owners Sanaullah Abbasi and Kamran Sheikh, agent Antonio Tumarello.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": false,
+              "initiator": "Vincent Bonino",
+              "seconder": " ",
+              "yes": [],
+              "no": [],
+              "abstain": []
+            },
+            {
+              "motion": "approve provisional license",
+              "passed": true,
+              "initiator": "Carol Lukens",
+              "seconder": "Vincent Bonino",
+              "yes": [
+                "Melinda Pauls",
+                "Justin Pluess",
+                "Vincent Bonino",
+                "Lou Larson",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve [AGENDA_ITEM_NAME]",
+          "passed": true,
+          "initiator": "Vincent Bonino",
+          "seconder": "Carol Lukens",
+          "yes": [
+            "Melinda Pauls",
+            "Justin Pluess",
+            "Vincent Bonino",
+            "Lou Larson",
+            "Carol Lukens"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

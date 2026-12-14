@@ -1,0 +1,68 @@
+{
+  "event_id": 3671,
+  "agenda_id": 2761,
+  "items": [
+    {
+      "number": "1",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Discussion and possible action on approving the Certificate of Appropriateness for 809 McIndoe Street, Wausau (Erie Construction Mid-West, LLC)",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "COA App",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10481)",
+              "type": "application/pdf",
+              "size": 163215
+            },
+            {
+              "name": "Pictures of Home",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10487)",
+              "type": "application/pdf",
+              "size": 1988562
+            },
+            {
+              "name": "Historical Info",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10488)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 14526
+            },
+            {
+              "name": "Current Photo of Home",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10480)",
+              "type": "application/pdf",
+              "size": 147126
+            },
+            {
+              "name": "Proposed Shingles",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10479)",
+              "type": "application/pdf",
+              "size": 265297
+            },
+            {
+              "name": "Building Plans",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10482)",
+              "type": "application/pdf",
+              "size": 319348
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

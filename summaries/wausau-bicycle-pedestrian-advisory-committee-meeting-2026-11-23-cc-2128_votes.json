@@ -1,0 +1,166 @@
+{
+  "event_id": 2128,
+  "agenda_id": 2764,
+  "items": [
+    {
+      "number": "1",
+      "name": "Call to order by the presiding officer.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "3",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Approving minutes from the September 28, 2026, meeting",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "BicycleandPedestrianAdvisoryCommittee_Regular_09282026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10508)",
+              "type": "application/pdf",
+              "size": 300453
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "5",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Discussion on City of Wausau bikeshare program including ridership data and spring promotion",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Bikeshare Usage Summary",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10530)",
+              "type": "application/pdf",
+              "size": 336507
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Review of Community Sustainability Survey results",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Community Sustainability Survey Summary",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10528)",
+              "type": "application/pdf",
+              "size": 507971
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "\u200bMPO Bike/Ped Subcommittee update and bike counter summary",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Wausau_Bike Counter Summary",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10527)",
+              "type": "application/pdf",
+              "size": 82602
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Update on City Projects",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "\u200bAdoph Street and River Edge Parkway pavement conditions",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Update on enabling language and City of Wausau Police Department attendance",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "RRFB Thomas Street and the River Edge Parkway",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "name": "Items for future agendas.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "\u200bNext meeting will be Monday, January 25, \u200bat 5:00 p.m.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "8",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

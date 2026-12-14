@@ -10424,6 +10424,272 @@
     ]
   },
   {
+    "id": "cc_2128",
+    "source": "wausau",
+    "title": "Bicycle & Pedestrian Advisory Committee Meeting",
+    "date": "November 23, 2026",
+    "shortDate": "NOV 23",
+    "committee": "Bicycle & Pedestrian Advisory Committee",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/2128/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/2128/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Bicycle & Pedestrian Advisory Committee was scheduled to review the city's bikeshare program performance, examine community sustainability survey results, and receive updates on bike and pedestrian infrastructure projects including street conditions and traffic safety devices.",
+    "agenda": [
+      {
+        "time": "5:00 PM",
+        "item": "Call to order"
+      },
+      {
+        "time": "N/A",
+        "item": "Public comment on agenda items"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of minutes from September 28, 2026 meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on City of Wausau bikeshare program including ridership data and spring promotion"
+      },
+      {
+        "time": "N/A",
+        "item": "Review of Community Sustainability Survey results"
+      },
+      {
+        "time": "N/A",
+        "item": "MPO Bike/Ped Subcommittee update and bike counter summary"
+      },
+      {
+        "time": "N/A",
+        "item": "Update on Adolph Street and River Edge Parkway pavement conditions"
+      },
+      {
+        "time": "N/A",
+        "item": "Update on enabling language and City of Wausau Police Department attendance"
+      },
+      {
+        "time": "N/A",
+        "item": "RRFB Thomas Street and the River Edge Parkway"
+      },
+      {
+        "time": "N/A",
+        "item": "Items for future agendas"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "City of Wausau bikeshare program",
+        "body": "The committee was set to review ridership data from the city's bikeshare program. A spring promotion strategy was scheduled for discussion. This agenda item addresses how the city is supporting bicycle transportation in the community."
+      },
+      {
+        "item": "Community Sustainability Survey results",
+        "body": "The committee was scheduled to review results from a Community Sustainability Survey. The survey gathers resident input on sustainability priorities. Results are expected to inform the committee's recommendations on bike and pedestrian initiatives."
+      },
+      {
+        "item": "MPO Bike/Ped Subcommittee update and bike counter summary",
+        "body": "An update on the Metropolitan Planning Organization's Bike/Pedestrian Subcommittee activities was set for discussion. A summary of bike counter data was scheduled for review. These items track bicycle and pedestrian usage patterns across the city."
+      },
+      {
+        "item": "Adolph Street and River Edge Parkway pavement conditions",
+        "body": "The committee was scheduled to receive an update on pavement conditions on Adolph Street and River Edge Parkway. These streets appear to be key routes for bike and pedestrian traffic. The status of maintenance or repairs was expected to be discussed."
+      },
+      {
+        "item": "Update on enabling language and Police Department attendance",
+        "body": "An update on enabling language was set for discussion. City of Wausau Police Department attendance at committee meetings was scheduled for review. The agenda does not specify details on these items."
+      },
+      {
+        "item": "RRFB Thomas Street and the River Edge Parkway",
+        "body": "The committee was scheduled to discuss a Rectangular Rapid Flashing Beacon (RRFB), a pedestrian safety device that uses bright flashing lights to alert drivers. The device is planned for Thomas Street and River Edge Parkway. This aims to improve crossing safety for pedestrians and cyclists."
+      }
+    ],
+    "publicComment": "Public comment on agenda items was indicated on the agenda.",
+    "actionItems": [
+      "Expected to approve minutes from the September 28, 2026 meeting",
+      "Scheduled to discuss bikeshare program ridership data and spring promotion strategy",
+      "Set to review Community Sustainability Survey results",
+      "Expected to receive MPO Bike/Ped Subcommittee update and bike counter summary",
+      "Scheduled to receive update on Adolph Street and River Edge Parkway pavement conditions",
+      "Set to discuss enabling language and Police Department attendance",
+      "Expected to review RRFB installation plans for Thomas Street and River Edge Parkway"
+    ],
+    "topics": [
+      "Bike Infrastructure",
+      "Bikeshare Program",
+      "Pedestrian Safety",
+      "River Edge Parkway",
+      "Community Sustainability"
+    ],
+    "votes": [],
+    "issues": [
+      "roads_transportation",
+      "parks_recreation"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Call to order by the presiding officer.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "3",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Approving minutes from the September 28, 2026, meeting",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "BicycleandPedestrianAdvisoryCommittee_Regular_09282026_Minutes",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10508)",
+                "type": "application/pdf",
+                "size": 300453
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "5",
+        "name": "Discussion.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Discussion on City of Wausau bikeshare program including ridership data and spring promotion",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Bikeshare Usage Summary",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10530)",
+                "type": "application/pdf",
+                "size": 336507
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Review of Community Sustainability Survey results",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Community Sustainability Survey Summary",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10528)",
+                "type": "application/pdf",
+                "size": 507971
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "​MPO Bike/Ped Subcommittee update and bike counter summary",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Wausau_Bike Counter Summary",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10527)",
+                "type": "application/pdf",
+                "size": 82602
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "name": "Update on City Projects",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "​Adoph Street and River Edge Parkway pavement conditions",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Update on enabling language and City of Wausau Police Department attendance",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "RRFB Thomas Street and the River Edge Parkway",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "7",
+        "name": "Items for future agendas.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "​Next meeting will be Monday, January 25, ​at 5:00 p.m.",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "8",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
+    ]
+  },
+  {
     "id": "ac_2820261123",
     "source": "weston",
     "title": "Mountain Bay Metropolitan Police Oversight Board",
@@ -11770,6 +12036,499 @@
     "issues": [
       "roads_transportation",
       "parks_recreation"
+    ]
+  },
+  {
+    "id": "cc_3659",
+    "source": "wausau",
+    "title": "Rescheduled - Community Development Authority Finance Committee Meeting",
+    "date": "November 18, 2026",
+    "shortDate": "NOV 18",
+    "committee": "Community Development Authority Finance Committee",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3659/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3659/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Community Development Authority Finance Committee was scheduled to review the authority's financial accounts, capital funds, and third-quarter 2026 results. The committee was set to discuss 2027 program budgets and approve an interest payment to the state Department of Health and Human Services.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Call the Meeting to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Minutes from the August 12, 2026 Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Review of CDA Accounts & Capital Funds"
+      },
+      {
+        "time": "N/A",
+        "item": "Presentation and Review of 2026 Third Quarter Financials"
+      },
+      {
+        "time": "N/A",
+        "item": "Presentation and Discussion of 2027 Program Budgets"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Approval of Interest Payment Due to the Department of Health and Human Services for FYE 2025"
+      },
+      {
+        "time": "N/A",
+        "item": "Review of Bank Account for 405 S 8th Avenue, Wausau, WI"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Review of CDA Accounts & Capital Funds",
+        "body": "The committee was set to review the Community Development Authority's accounts and capital funds. No details on specific accounts or amounts were provided in the agenda."
+      },
+      {
+        "item": "Presentation and Review of 2026 Third Quarter Financials",
+        "body": "The committee was scheduled to hear a presentation on the authority's financial results through the third quarter of 2026. The agenda did not specify what results or concerns would be covered."
+      },
+      {
+        "item": "Presentation and Discussion of 2027 Program Budgets",
+        "body": "The committee was set to discuss the authority's program budgets for 2027. The agenda did not detail what programs or budget amounts would be presented."
+      },
+      {
+        "item": "Discussion and Approval of Interest Payment Due to the Department of Health and Human Services for FYE 2025",
+        "body": "The committee was scheduled to approve an interest payment owed to the state Department of Health and Human Services. The agenda did not specify the amount or reason for the interest payment."
+      },
+      {
+        "item": "Review of Bank Account for 405 S 8th Avenue, Wausau, WI",
+        "body": "The committee was set to review a bank account associated with 405 S 8th Avenue in Wausau. The agenda provided no details on the purpose or status of this account."
+      }
+    ],
+    "publicComment": "Public comment was available by email to juli.birkenmeier@wausauwi.gov with subject line 'Community Development Authority Finance Meeting Public Comment' at least two hours before the 8:00 am start time. Comment was limited to items on the agenda.",
+    "actionItems": [
+      "Expected to approve minutes from the August 12, 2026 meeting",
+      "Scheduled to approve interest payment to the Department of Health and Human Services for FYE 2025"
+    ],
+    "topics": [
+      "Budget",
+      "Finances",
+      "Capital Funds",
+      "Interest Payment",
+      "Bank Account Review"
+    ],
+    "votes": [],
+    "issues": [
+      "budgets_spending",
+      "borrowing_debt"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Call the Meeting to Order",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "name": "Approval of Minutes from the August 12, 2026 Meeting",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Minutes 08/12/26",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Minutes 08-12-26",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10492)",
+                "type": "application/pdf",
+                "size": 129454
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Review of CDA Accounts & Capital Funds",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "CFP 2026 Grant Detail Sept 2026",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "CFP 2026 Grant Detail Sept 2026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10493)",
+                "type": "application/pdf",
+                "size": 253745
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Presentation and Review of 2026 Third Quarter Financials",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Third Quarter Financials",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "CDA Income Stmt Summary 09-30-26",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10494)",
+                "type": "application/pdf",
+                "size": 73290
+              },
+              {
+                "name": "Financials 3rd Qtr 2026 Income Statement",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10495)",
+                "type": "application/pdf",
+                "size": 79130
+              },
+              {
+                "name": "Financials 3rd Qtr 2026 Balance Sheet",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10496)",
+                "type": "application/pdf",
+                "size": 76158
+              },
+              {
+                "name": "RVT Income Stmt Summary 09-30-26",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10497)",
+                "type": "application/pdf",
+                "size": 73636
+              },
+              {
+                "name": "RVT LLC Financials",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10498)",
+                "type": "application/pdf",
+                "size": 298260
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "name": "Presentation and Discussion of 2027 Program Budgets",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "2027 CDA Program Budgets",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "2027 HCV",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10499)",
+                "type": "application/pdf",
+                "size": 95931
+              },
+              {
+                "name": "2027 PH",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10500)",
+                "type": "application/pdf",
+                "size": 122307
+              },
+              {
+                "name": "2027 TER",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10501)",
+                "type": "application/pdf",
+                "size": 120761
+              },
+              {
+                "name": "2027 RVT LLC",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10502)",
+                "type": "application/pdf",
+                "size": 126269
+              },
+              {
+                "name": "2027 Fulton",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10503)",
+                "type": "application/pdf",
+                "size": 112976
+              },
+              {
+                "name": "2027 8th Avenue",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10504)",
+                "type": "application/pdf",
+                "size": 97378
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "name": "Discussion and Approval of Interest Payment Due to the Department of Health and Human Services for FYE 2025",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "WCDA Interest Income Due - HUD",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "HCV Interest",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10505)",
+                "type": "application/pdf",
+                "size": 1167874
+              },
+              {
+                "name": "WCDA Interest Income payback to HUD calculation",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10506)",
+                "type": "application/pdf",
+                "size": 39624
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "7",
+        "name": "Review of Bank Account for 405 S 8th Avenue, Wausau, WI",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": "cc_678",
+    "source": "wausau",
+    "title": "Citizen Advisory Committee Meeting",
+    "date": "November 18, 2026",
+    "shortDate": "NOV 18",
+    "committee": "Citizen Advisory Committee",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/678/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/678/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Citizen Advisory Committee was scheduled to review updates to community development programs funded by federal grants. The meeting focused on potential changes to housing assistance programs and planning for the city's federal funding priorities in 2027.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Approval of Minutes from January 6, September 30, October 7 and October 21, 2026"
+      },
+      {
+        "time": "N/A",
+        "item": "Update on current Community Development Block Grant (CDBG) activities"
+      },
+      {
+        "time": "N/A",
+        "item": "Proposed updates to the Housing Rehabilitation Program"
+      },
+      {
+        "time": "N/A",
+        "item": "Proposed updates to the Down Payment Assistance Program"
+      },
+      {
+        "time": "N/A",
+        "item": "Development of a proposed statement of objectives and use of funds in connection with the City of Wausau Consolidated Plan for the 2027 CDBG Program"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Update on current Community Development Block Grant (CDBG) activities",
+        "body": "The committee was set to hear an update on how the city is using Community Development Block Grants, which are federal funds for community development projects. This is an ongoing federal program that helps cities fund housing, infrastructure and social service projects."
+      },
+      {
+        "item": "Proposed updates to the Housing Rehabilitation Program",
+        "body": "The committee was scheduled to discuss changes to how the city helps homeowners repair and improve their homes. The Housing Rehabilitation Program uses federal grant money to assist residents with home repairs."
+      },
+      {
+        "item": "Proposed updates to the Down Payment Assistance Program",
+        "body": "The committee was set to review updates to a program that helps residents buy homes by providing money toward down payments. The program is funded through federal community development grants."
+      },
+      {
+        "item": "Development of a proposed statement of objectives and use of funds in connection with the City of Wausau Consolidated Plan for the 2027 CDBG Program",
+        "body": "The committee was expected to work on a plan outlining how Wausau will spend its 2027 federal community development funds. This plan describes the city's priorities for housing, economic development and community services using the grant money."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Expected to approve minutes from prior meetings",
+      "Scheduled to discuss and possibly take action on proposed updates to the Housing Rehabilitation Program",
+      "Scheduled to discuss and possibly take action on proposed updates to the Down Payment Assistance Program",
+      "Expected to develop and possibly approve a proposed statement of objectives and use of funds for the 2027 CDBG Program"
+    ],
+    "topics": [
+      "Community Development Grants",
+      "Housing Assistance Programs",
+      "Federal Funding",
+      "Home Rehabilitation",
+      "Down Payment Assistance"
+    ],
+    "votes": [],
+    "issues": [
+      "growth_development"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "",
+            "name": "1. Approval of Minutes from January 6, September 30, October 7 and October 21, 2026",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "CAC_Meeting_Minutes_10212026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11571)",
+                "type": "application/pdf",
+                "size": 234416
+              },
+              {
+                "name": "CAC_Meeting_Minutes_10122026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11572)",
+                "type": "application/pdf",
+                "size": 236010
+              },
+              {
+                "name": "CAC_Meeting_Minutes_09302026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11573)",
+                "type": "application/pdf",
+                "size": 224549
+              },
+              {
+                "name": "CAC_Meeting_Minutes_01062026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11574)",
+                "type": "application/pdf",
+                "size": 254015
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Discussion.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "",
+            "name": "1. Update on current Community Development Block Grant (CDBG) activities.",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "CDBG_Grant_Balances",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11570)",
+                "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": 14384
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "",
+            "name": "1. Proposed updates to the Housing Rehabilitation Program.",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "RHB_Guidelines current",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10439)",
+                "type": "application/pdf",
+                "size": 75486
+              },
+              {
+                "name": "RHB_Guidelines proposed",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10440)",
+                "type": "application/pdf",
+                "size": 76160
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "",
+            "name": "2. Proposed updates to the Down Payment Assistance Program",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "DPA_HOME_HCRI_Guidelines_REV_11162026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11569)",
+                "type": "application/pdf",
+                "size": 199688
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "",
+            "name": "3. Development of a proposed statement of objectives and use of funds in connection with the City of Wausau Consolidated Plan for the 2027 CDBG Program.",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "CDBG_2027_Allocations",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10442)",
+                "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                "size": 16497
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
     ]
   },
   {
@@ -14420,6 +15179,110 @@
     ]
   },
   {
+    "id": "cc_3652",
+    "source": "wausau",
+    "title": "Liquor License Review Subcommittee Meeting",
+    "date": "November 16, 2026",
+    "shortDate": "NOV 16",
+    "committee": "Liquor License Review Subcommittee",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3652/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3652/files",
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Liquor License Review Subcommittee voted on an application for a Class A Beer & Liquor License at Fuel On The full license application failed, but the subcommittee approved a provisional license instead. The vote to approve the provisional license passed.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Review of application for Class A Beer & Liquor License — Fuel On, 308 Stewart Avenue, license applicant SEH III WI -23 LLC, owners Sanaullah Abbasi and Kamran Sheikh, agent Antonio Tumarello"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Review of application for Class A Beer & Liquor License — Fuel On, 308 Stewart Avenue",
+        "body": "The subcommittee reviewed the application for a full Class A Beer & Liquor License at Fuel On. The vote to approve the full license failed. The subcommittee then voted to approve a provisional license instead, and that vote passed."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Fuel On's provisional Class A Beer & Liquor License was approved.",
+      "The full Class A Beer & Liquor License application was denied."
+    ],
+    "topics": [
+      "Liquor License",
+      "Fuel On"
+    ],
+    "votes": [],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Review of application for Class A Beer & Liquor License.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Fuel On license applicant SEH III WI -23 LLC, owners Sanaullah Abbasi and Kamran Sheikh, agent Antonio Tumarello.",
+            "desc": "",
+            "votes": [
+              {
+                "motion": "approve [AGENDA_ITEM_NAME]",
+                "passed": false,
+                "initiator": "Vincent Bonino",
+                "seconder": " ",
+                "yes": [],
+                "no": [],
+                "abstain": []
+              },
+              {
+                "motion": "approve provisional license",
+                "passed": true,
+                "initiator": "Carol Lukens",
+                "seconder": "Vincent Bonino",
+                "yes": [
+                  "Melinda Pauls",
+                  "Justin Pluess",
+                  "Vincent Bonino",
+                  "Lou Larson",
+                  "Carol Lukens"
+                ],
+                "no": [],
+                "abstain": []
+              }
+            ],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [
+          {
+            "motion": "approve [AGENDA_ITEM_NAME]",
+            "passed": true,
+            "initiator": "Vincent Bonino",
+            "seconder": "Carol Lukens",
+            "yes": [
+              "Melinda Pauls",
+              "Justin Pluess",
+              "Vincent Bonino",
+              "Lou Larson",
+              "Carol Lukens"
+            ],
+            "no": [],
+            "abstain": []
+          }
+        ],
+        "docs": [],
+        "children": []
+      }
+    ]
+  },
+  {
     "id": "Mi_lKQH22Zo",
     "source": "wausau",
     "title": "City Council Public Health & Safety Committee Meeting",
@@ -16720,6 +17583,110 @@
         "Tonia Westphal"
       ]
     }
+  },
+  {
+    "id": "cc_3671",
+    "source": "wausau",
+    "title": "Historic Preservation Commission Ad Hoc Meeting",
+    "date": "November 10, 2026",
+    "shortDate": "NOV 10",
+    "committee": "Historic Preservation Commission",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3671/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3671/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Historic Preservation Commission was scheduled to meet to discuss and possibly approve a Certificate of Appropriateness for a property at 809 McIndoe Street in Wausau. A Certificate of Appropriateness is a city approval required when changes are proposed to historic buildings or in historic districts.",
+    "agenda": [
+      {
+        "time": "4:00 PM",
+        "item": "Discussion and possible action on approving the Certificate of Appropriateness for 809 McIndoe Street, Wausau (Erie Construction Mid-West, LLC)"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Certificate of Appropriateness for 809 McIndoe Street",
+        "body": "The commission was scheduled to discuss and possibly approve a Certificate of Appropriateness for work by Erie Construction Mid-West, LLC at 809 McIndoe Street. The commission reviews such requests to ensure proposed changes to historic properties meet preservation standards. The agenda does not detail what changes were proposed for this property."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "scheduled to vote on approving the Certificate of Appropriateness for 809 McIndoe Street"
+    ],
+    "topics": [
+      "Historic Preservation",
+      "Certificate of Appropriateness",
+      "809 McIndoe Street",
+      "Property Review"
+    ],
+    "votes": [],
+    "issues": [
+      "growth_development"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Discussion and possible action on approving the Certificate of Appropriateness for 809 McIndoe Street, Wausau (Erie Construction Mid-West, LLC)",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "COA App",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10481)",
+                "type": "application/pdf",
+                "size": 163215
+              },
+              {
+                "name": "Pictures of Home",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10487)",
+                "type": "application/pdf",
+                "size": 1988562
+              },
+              {
+                "name": "Historical Info",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10488)",
+                "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                "size": 14526
+              },
+              {
+                "name": "Current Photo of Home",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10480)",
+                "type": "application/pdf",
+                "size": 147126
+              },
+              {
+                "name": "Proposed Shingles",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10479)",
+                "type": "application/pdf",
+                "size": 265297
+              },
+              {
+                "name": "Building Plans",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10482)",
+                "type": "application/pdf",
+                "size": 319348
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "2",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
+    ]
   },
   {
     "id": "ac_720261110",
@@ -20241,6 +21208,164 @@
     ]
   },
   {
+    "id": "cc_3654",
+    "source": "wausau",
+    "title": "Arts Commission Meeting",
+    "date": "November 9, 2026",
+    "shortDate": "NOV 9",
+    "committee": "Wausau Arts Commission",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3654/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3654/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Wausau Arts Commission was scheduled to approve minutes from a prior meeting, select winners of a city photo contest, and discuss the commission's purpose, meeting schedule, and potential outside funding sources.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Approval of July 7, 2026 meeting minutes"
+      },
+      {
+        "time": "N/A",
+        "item": "Select City of Wausau Photo Contest winners"
+      },
+      {
+        "time": "N/A",
+        "item": "Review purpose of the commission under WMC 2.60.280(a) and recent efforts"
+      },
+      {
+        "time": "N/A",
+        "item": "Establish regular meeting time"
+      },
+      {
+        "time": "N/A",
+        "item": "Explore outside funding opportunities"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Select City of Wausau Photo Contest winners",
+        "body": "The commission was scheduled to select and announce winners of a city photo contest. The agenda did not specify the contest's theme, submission deadline, or prize details."
+      },
+      {
+        "item": "Review purpose of the commission and recent efforts",
+        "body": "The commission was set to review its official purpose under city code section WMC 2.60.280(a) and discuss recent work. The agenda did not indicate what changes or evaluations were proposed."
+      },
+      {
+        "item": "Establish regular meeting time",
+        "body": "The commission was scheduled to discuss and set a regular meeting schedule. The agenda did not indicate what day or frequency was under consideration."
+      },
+      {
+        "item": "Explore outside funding opportunities",
+        "body": "The commission was set to discuss potential outside funding sources for its operations or programming. The agenda did not specify what types of funding or projects were in focus."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Expected to approve July 7, 2026 meeting minutes",
+      "Scheduled to select City of Wausau Photo Contest winners",
+      "Expected to establish a regular meeting time"
+    ],
+    "topics": [
+      "Arts Commission",
+      "Photo Contest",
+      "Commission Governance",
+      "Funding"
+    ],
+    "votes": [],
+    "issues": [
+      "parks_recreation"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Select City of Wausau Photo Contest winners",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "photo contest guidelines",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10401)",
+                "type": "application/pdf",
+                "size": 71751
+              },
+              {
+                "name": "TERMS AND CONDITIONSphoto submittal",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10402)",
+                "type": "application/pdf",
+                "size": 73700
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Discussion.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Review purpose of the commission (WMC 2.60.280(a)) and recent efforts",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "2.60.280___Wausau_Arts_Commission.",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10403)",
+                "type": "application/pdf",
+                "size": 124070
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Establish regular meeting time",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Explore outside funding opportunities",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
+    ]
+  },
+  {
     "id": "bb_774423",
     "source": "school_board",
     "title": "Regular Meeting",
@@ -22111,6 +23236,332 @@
     ]
   },
   {
+    "id": "cc_2174",
+    "source": "wausau",
+    "title": "Sustainability, Energy & Environment Committee Meeting",
+    "date": "November 5, 2026",
+    "shortDate": "NOV 5",
+    "committee": "Sustainability, Energy & Environment Committee",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/2174/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/2174/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Sustainability, Energy & Environment Committee was scheduled to consider several sustainability initiatives for Wausau. These include approval of a 2027 sustainability award application, review of greenhouse gas data for city vehicles and waste, and discussion of a pollinator garden public art project. The committee was also set to discuss survey results and long-term sustainability planning strategies.",
+    "agenda": [
+      {
+        "time": "5:00 PM",
+        "item": "Call to order"
+      },
+      {
+        "time": "N/A",
+        "item": "Public comment on agenda items"
+      },
+      {
+        "time": "N/A",
+        "item": "Presentation from Hsu Growing Supply"
+      },
+      {
+        "time": "N/A",
+        "item": "Approving October 1, 2026, meeting minutes"
+      },
+      {
+        "time": "N/A",
+        "item": "Approving 2027 Wausau Sustainability Award Application and Timeline"
+      },
+      {
+        "time": "N/A",
+        "item": "Identifying lead for preparing and presenting Sustainability Plan title options"
+      },
+      {
+        "time": "N/A",
+        "item": "Review and approval of the Municipal Greenhouse Gas Data - Fleet/Waste Section of the Sustainability Plan"
+      },
+      {
+        "time": "N/A",
+        "item": "Approving Earth Week Community Pollinator Garden Public Art Proposal"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on November SEEC Common Council Update"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Earth Day initiatives"
+      },
+      {
+        "time": "N/A",
+        "item": "Distribute Community Sustainability Survey and Business Sustainability Survey Results"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Community Resiliency, Health, and Summary for the City of Wausau Sustainability Plan"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Five-Year Work Plan Strategies for the City of Wausau Sustainability Plan"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Approving 2027 Wausau Sustainability Award Application and Timeline",
+        "body": "The committee was scheduled to vote on approval of the city's 2027 sustainability award application. The agenda included setting a timeline for the application process."
+      },
+      {
+        "item": "Review and approval of the Municipal Greenhouse Gas Data - Fleet/Waste Section of the Sustainability Plan",
+        "body": "The committee was set to review greenhouse gas emissions data for the city's vehicle fleet and waste operations. The panel was expected to approve this section as part of the broader Sustainability Plan."
+      },
+      {
+        "item": "Approving Earth Week Community Pollinator Garden Public Art Proposal",
+        "body": "The committee was scheduled to consider and vote on a public art proposal for a community pollinator garden. This project was set to be part of Earth Week activities."
+      },
+      {
+        "item": "Identifying lead for preparing and presenting Sustainability Plan title options",
+        "body": "The committee was set to designate a committee member to lead preparation and presentation of title options for the city's Sustainability Plan."
+      },
+      {
+        "item": "Discussion on Community Sustainability Survey and Business Sustainability Survey Results",
+        "body": "The committee was scheduled to receive and discuss results from two community surveys on sustainability. Summary data was set to be distributed and reviewed."
+      },
+      {
+        "item": "Discussion on Community Resiliency, Health, and Summary for the City of Wausau Sustainability Plan",
+        "body": "The committee was set to discuss community resiliency and health components of the city's Sustainability Plan. This covered topics expected to inform the overall plan direction."
+      },
+      {
+        "item": "Discussion on Five-Year Work Plan Strategies for the City of Wausau Sustainability Plan",
+        "body": "The committee was scheduled to discuss strategies for a five-year work plan as part of the city's Sustainability Plan. This was set to guide future sustainability initiatives."
+      }
+    ],
+    "publicComment": "Public comment on agenda items was indicated on the agenda.",
+    "actionItems": [
+      "Scheduled to vote on the 2027 Wausau Sustainability Award Application and Timeline",
+      "Expected to identify a committee member to lead preparation and presentation of Sustainability Plan title options",
+      "Scheduled to review and vote on approval of the Municipal Greenhouse Gas Data - Fleet/Waste Section",
+      "Scheduled to vote on the Earth Week Community Pollinator Garden Public Art Proposal"
+    ],
+    "topics": [
+      "Sustainability Plan",
+      "Greenhouse Gas Emissions",
+      "Earth Week",
+      "Pollinator Garden",
+      "Community Resiliency"
+    ],
+    "votes": [],
+    "issues": [
+      "environment_energy"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Call to order by the presiding officer.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "3",
+        "name": "Presentations",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Presentation from Hsu Growing Supply",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "CITYOFWAUSAUFINAL (1)",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10343)",
+                "type": "application/pdf",
+                "size": 10239806
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Consideration of the minutes of the preceding meeting(s).",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Approving October 1, 2026, meeting minutes.",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "SustainabilityEnergyandEnvironment_Regular_10012026_Minutes_DRAFT",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=9962)",
+                "type": "application/pdf",
+                "size": 262936
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "name": "Discussion and possible action.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Approving 2027 Wausau Sustainability Award Application and Timeline",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Identifying lead for preparing and presenting Sustainability Plan title options",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Review and approval of the Municipal Greenhouse Gas Data - Fleet/Waste Section of the Sustainability Plan",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "City of Wausau Climate Action Work Plan Fleet_Waste Sections DRAFT",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10280)",
+                "type": "application/pdf",
+                "size": 121699
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "d",
+            "name": "Approving Earth Week Community Pollinator Garden Public Art Proposal",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "DRAFT - MCHS-SEEC MOU - Oct 2026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10328)",
+                "type": "application/pdf",
+                "size": 134026
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "name": "Discussion.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Discussion on November SEEC Common Council Update",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "DRAFT November SEEC Common Council Presentation",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10281)",
+                "type": "application/pdf",
+                "size": 66996
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Discussion on Earth Day initiatives",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "SEEC Action Plan 2026-2027 ced edits",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10317)",
+                "type": "application/pdf",
+                "size": 135952
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Distribute Community Sustainability Survey and Business Sustainability Survey Results, with summary and discussion to follow",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "d",
+            "name": "Discussion on Community Resiliency, Health, and Summary for the City of Wausau Sustainability Plan",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "City of Wausau Climate Action Work Plan Green Infrastructure_Summary DRAFT",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10282)",
+                "type": "application/pdf",
+                "size": 144982
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "e",
+            "name": "Discussion on Five-Year Work Plan Strategies for the City of Wausau Sustainability Plan",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "City of Wausau Climate Action Work Plan Strategies DRAFT",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10283)",
+                "type": "application/pdf",
+                "size": 135426
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "7",
+        "name": "Adjournment.",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      }
+    ]
+  },
+  {
     "id": "Y4xzT50_kRY",
     "source": "marathon",
     "title": "Infrastructure Committee Meeting",
@@ -22826,1239 +24277,6 @@
     ]
   },
   {
-    "id": "1XBXalxLhkw",
-    "source": "wausau",
-    "title": "Board of Public Works Meeting",
-    "date": "November 4, 2026",
-    "shortDate": "NOV 4",
-    "committee": "Board of Public Works",
-    "duration": "0m",
-    "url": "https://www.youtube.com/watch?v=1XBXalxLhkw",
-    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3613/files",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Board of Public Works held a brief meeting in which two claims were acted upon: a claim from Wayne Becker for $262.50 was denied, and a claim from Vicky Swanson for $1,290.83 was approved. The meeting was very short, with no extended discussion or public comment recorded in the transcript.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Claim of Wayne Becker — $262.50"
-      },
-      {
-        "time": "N/A",
-        "item": "Claim of Vicky Swanson — $1,290.83"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Claim of Wayne Becker — $262.50",
-        "body": "A motion was made to deny the claim submitted by Wayne Becker in the amount of $262.50. The motion was seconded and approved by the board. No discussion or debate was recorded in the transcript prior to the vote."
-      },
-      {
-        "item": "Claim of Vicky Swanson — $1,290.83",
-        "body": "A motion was made to approve the claim submitted by Vicky Swanson in the amount of $1,290.83. The motion was seconded and approved by the board. No discussion or debate was recorded in the transcript prior to the vote."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Deny claim of Wayne Becker in the amount of $262.50",
-      "Approve claim of Vicky Swanson in the amount of $1,290.83"
-    ],
-    "topics": [
-      "Claims",
-      "Public Works"
-    ],
-    "votes": [
-      {
-        "item": "Claim of Wayne Becker — $262.50",
-        "motion": "Move to deny the claim of Wayne Becker in the amount of $262.50",
-        "mover": null,
-        "second": null,
-        "outcome": "Failed",
-        "tally": null
-      },
-      {
-        "item": "Claim of Vicky Swanson — $1,290.83",
-        "motion": "Move to approve the claim of Vicky Swanson in the amount of $1,290.83",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Adjournment",
-        "motion": "Move to adjourn",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "civicItems": [
-      {
-        "number": "1",
-        "name": "Consideration of the minutes of the preceding meeting(s).",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "October 27, 2026 Regular Board of Public Works Minutes.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve [AGENDA_ITEM_NAME]",
-                "passed": true,
-                "initiator": "Anne Jacobson",
-                "seconder": "MaryAnne Groat",
-                "yes": [
-                  "Eric Lindman",
-                  "MaryAnne Groat",
-                  "Anne Jacobson"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "BoardofPublicWorks_Regular_DRAFTMinutes_10272026",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10320)",
-                "type": "application/pdf",
-                "size": 870089
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "2",
-        "name": "Discussion and possible action.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Open bids for 6999-18-81 Business Campus Trail E/W Connector 84th Avenue to 72nd Avenue.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "b",
-            "name": "Open Request for Proposals for Construction Administration for the Business Campus Trail E/W Connector.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "c",
-            "name": "Open Request for Proposals for 2026 Public Safety Roof Replacement #1.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "d",
-            "name": "2026 Asphalt Patching Project: Zilisch Asphalt LLC, Change Order #1.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Change Order #1 in the amount of $6,040.00",
-                "passed": false,
-                "initiator": "Eric Lindman",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat"
-                ],
-                "no": [
-                  "Eric Lindman",
-                  "Anne Jacobson"
-                ],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Zilisch 2026 Asphalt Patching CO 1",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10321)",
-                "type": "application/pdf",
-                "size": 665043
-              },
-              {
-                "name": "Zilisch 2026 Asphalt Patching CO 1 Zilisch Exhibit",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10322)",
-                "type": "application/pdf",
-                "size": 889862
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "e",
-            "name": "Pay Estimate #35 with Community Infrastructure Partners for replacement of lead service lines.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Pay Estimate #35 in the amount of $1,731,994.59",
-                "passed": true,
-                "initiator": "Eric Lindman",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "Eric Lindman",
-                  "MaryAnne Groat",
-                  "Anne Jacobson"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "CIP Year 3 LSL Disbursement Request Form 8700-366-CIP Request35",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10318)",
-                "type": "application/pdf",
-                "size": 1258778
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "f",
-            "name": "Pay Estimate with Community Infrastructure Partners for the Outreach Grant Program for work completed in September.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve the pay estimate in the amount of $18,941.29 for Outreach Grant Program work completed in September",
-                "passed": true,
-                "initiator": "Eric Lindman",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "Eric Lindman",
-                  "MaryAnne Groat",
-                  "Anne Jacobson"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "September Outreach Wausau Disbursement Request Form - Supporting Worksheet Package",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10319)",
-                "type": "application/pdf",
-                "size": 1061883
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "3",
-        "name": "Closed Session.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Closed Session pursuant to Wisconsin State Statute §19.85(1)(g) for the purpose of deliberating on claims.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "convene into closed session",
-                "passed": true,
-                "initiator": "Eric Lindman",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "Eric Lindman",
-                  "MaryAnne Groat",
-                  "Anne Jacobson"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Claims 110426",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10339)",
-                "type": "application/pdf",
-                "size": 122919
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "4",
-        "name": "Reconvene into Open Session, if necessary, to take action on Closed Session items.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "reconvene into open session",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "Eric Lindman",
-            "yes": [
-              "Eric Lindman",
-              "MaryAnne Groat",
-              "Anne Jacobson"
-            ],
-            "no": [],
-            "abstain": []
-          },
-          {
-            "motion": "deny claim of Wayne Becher in the amount of $2062.50",
-            "passed": false,
-            "initiator": "Anne Jacobson",
-            "seconder": "Eric Lindman",
-            "yes": [],
-            "no": [],
-            "abstain": []
-          },
-          {
-            "motion": "approve the claim of Vicki Swanson in the amount of $1290.83",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "Eric Lindman",
-            "yes": [
-              "Eric Lindman",
-              "MaryAnne Groat",
-              "Anne Jacobson"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "5",
-        "name": "Adjournment.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "approve [AGENDA_ITEM_NAME]",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "Eric Lindman",
-            "yes": [
-              "Eric Lindman",
-              "MaryAnne Groat",
-              "Anne Jacobson"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      }
-    ]
-  },
-  {
-    "id": "1MuGCAijiwY",
-    "source": "wausau",
-    "title": "Board of Public Works Meeting",
-    "date": "November 4, 2026",
-    "shortDate": "NOV 4",
-    "committee": "Board of Public Works",
-    "duration": "12m",
-    "url": "https://www.youtube.com/watch?v=1MuGCAijiwY",
-    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3613/files",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Board of Public Works held a regular meeting covering bid openings for a business campus trail connector project, a public safety building roof replacement proposal, and several contractor payment matters. The board rejected a change order from Zillich Asphalt for additional asphalt depth on a Stewart Avenue water patch, approved two payments to Community Infrastructure Partners related to lead service line replacement, and ended by moving into closed session to deliberate on claims.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Consideration of October 27 regular Board of Public Works minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Open bids: Business Campus Trail East-West Connector (84th Avenue to 72nd Avenue)"
-      },
-      {
-        "time": "N/A",
-        "item": "Open RFPs: Construction administration for Business Campus Trail East-West Connector"
-      },
-      {
-        "time": "N/A",
-        "item": "Open RFPs: 2026 Public Safety building roof replacement"
-      },
-      {
-        "time": "N/A",
-        "item": "2026 Asphalt Patching Project — Zillich Asphalt Change Order No. 1"
-      },
-      {
-        "time": "N/A",
-        "item": "Pay estimate No. 35 — Community Infrastructure Partners, lead service line replacement"
-      },
-      {
-        "time": "N/A",
-        "item": "Pay estimate — Community Infrastructure Partners, outreach grant program (September work)"
-      },
-      {
-        "time": "N/A",
-        "item": "Motion to convene in closed session pursuant to Wisconsin Statute 19.85(1)(g) to deliberate on claims"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "October 27 Regular Board of Public Works Minutes",
-        "body": "The minutes were moved and seconded without discussion. The board approved them unanimously on a voice vote."
-      },
-      {
-        "item": "Open Bids: Business Campus Trail East-West Connector (84th Ave to 72nd Ave)",
-        "body": "Six bids were received, ranging from a low of $967,946.90 (PJ Incorporated) to a high of $1,393,224. Because the project is partially funded by the Wisconsin DOT, staff indicated they must seek DOT approval before awarding the bid. The board agreed to table award and bring the item back the following week after DOT discussions."
-      },
-      {
-        "item": "Open RFPs: Construction Administration for Business Campus Trail East-West Connector",
-        "body": "Two proposals were received — one from MSA Professional Services and one from Becker Hoppy. Engineering staff said they would review and score the proposals over the following week and return with a recommendation at the next board meeting. No action was taken."
-      },
-      {
-        "item": "Open RFPs: 2026 Public Safety Building Roof Replacement",
-        "body": "One proposal was received from Quality Roofing at a total cost of approximately $52,700, described as slightly over budget by about $2,000, with a 25-year warranty option at $100. The board indicated it wanted to review the capital costs and tabled the item to the following week."
-      },
-      {
-        "item": "2026 Asphalt Patching Project — Zillich Asphalt Change Order No. 1",
-        "body": "Staff presented a proposed $6,400 change order for 2.5 additional inches of asphalt placed on a Stewart Avenue water patch that turned out to be 8 inches thick instead of the anticipated maximum 5.5 inches. Staff explained that a city inspector had directed the contractor to match the existing 8-inch depth, but noted the contract specification pays by the square yard regardless of depth and that the contractor had already been paid the bid unit price. After discussion about whether the city was obligated to pay additional compensation, the board moved and seconded a motion to approve the change order, then voted it down on a voice vote with multiple 'no' votes, effectively rejecting the change order."
-      },
-      {
-        "item": "Pay Estimate No. 35 — Community Infrastructure Partners, Lead Service Line Replacement",
-        "body": "Staff reported that FiveStar has submitted all documentation to the DNR and that reviewed documents have been accepted, with only a couple of clarifications still pending. Staff expressed comfort proceeding with payment and moved to approve the amount of $1,731,945.90. The motion was seconded and approved unanimously on a voice vote."
-      },
-      {
-        "item": "Pay Estimate — Community Infrastructure Partners, Outreach Grant Program (September)",
-        "body": "A pay estimate of $18,941.29 total contract value was presented for September work under the outreach grant program, funded through the grant rather than the loan. Invoices from multiple vendors including Ola and DAR Engineering were referenced. The board moved, seconded, and approved the payment unanimously on a voice vote."
-      },
-      {
-        "item": "Closed Session — Deliberation on Claims",
-        "body": "The board moved into closed session pursuant to Wisconsin Statute 19.85(1)(g) to deliberate on claims. Staff noted there were two claims to discuss. The motion was seconded and approved unanimously on a voice vote."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Staff to seek DOT approval for Business Campus Trail East-West Connector bid award; item to return next week",
-      "Engineering to review and score construction administration RFPs for Business Campus Trail; item to return next week",
-      "Staff to review capital costs for Public Safety building roof replacement proposal; item to return next week",
-      "Change Order No. 1 from Zillich Asphalt rejected — no additional payment authorized beyond original contract unit price",
-      "Payment of $1,731,945.90 to Community Infrastructure Partners for lead service line replacement approved",
-      "Payment of $18,941.29 to Community Infrastructure Partners for outreach grant program September work approved",
-      "Board to convene in closed session to deliberate on two claims"
-    ],
-    "topics": [
-      "Roads",
-      "Utilities",
-      "Development",
-      "Business Campus Trail Connector",
-      "Lead Service Line Replacement"
-    ],
-    "votes": [
-      {
-        "item": "Approval of October 27 Board of Public Works minutes",
-        "motion": "Move to approve",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Zillich Asphalt Change Order No. 1 — $6,400 for additional asphalt depth on Stewart Avenue patch",
-        "motion": "Motion to approve change order one from Zillich Asphalt",
-        "mover": null,
-        "second": null,
-        "outcome": "Failed",
-        "tally": null
-      },
-      {
-        "item": "Pay estimate No. 35 to Community Infrastructure Partners for lead service line replacement — $1,731,945.90",
-        "motion": "Motion to approve payment to CIP in the amount of $1,731,945.90",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Pay estimate to Community Infrastructure Partners for outreach grant program September work — $18,941.29",
-        "motion": "Motion to approve",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Convene in closed session pursuant to Wisconsin Statute 19.85(1)(g) to deliberate on claims",
-        "motion": "Motion to go into closed session pursuant to Wisconsin Statute 19.85(1)(g)",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      }
-    ],
-    "civicItems": [
-      {
-        "number": "1",
-        "name": "Consideration of the minutes of the preceding meeting(s).",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "October 27, 2026 Regular Board of Public Works Minutes.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve [AGENDA_ITEM_NAME]",
-                "passed": true,
-                "initiator": "Anne Jacobson",
-                "seconder": "MaryAnne Groat",
-                "yes": [
-                  "Eric Lindman",
-                  "MaryAnne Groat",
-                  "Anne Jacobson"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "BoardofPublicWorks_Regular_DRAFTMinutes_10272026",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10320)",
-                "type": "application/pdf",
-                "size": 870089
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "2",
-        "name": "Discussion and possible action.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Open bids for 6999-18-81 Business Campus Trail E/W Connector 84th Avenue to 72nd Avenue.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "b",
-            "name": "Open Request for Proposals for Construction Administration for the Business Campus Trail E/W Connector.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "c",
-            "name": "Open Request for Proposals for 2026 Public Safety Roof Replacement #1.",
-            "desc": "",
-            "votes": [],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "d",
-            "name": "2026 Asphalt Patching Project: Zilisch Asphalt LLC, Change Order #1.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Change Order #1 in the amount of $6,040.00",
-                "passed": false,
-                "initiator": "Eric Lindman",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat"
-                ],
-                "no": [
-                  "Eric Lindman",
-                  "Anne Jacobson"
-                ],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Zilisch 2026 Asphalt Patching CO 1",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10321)",
-                "type": "application/pdf",
-                "size": 665043
-              },
-              {
-                "name": "Zilisch 2026 Asphalt Patching CO 1 Zilisch Exhibit",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10322)",
-                "type": "application/pdf",
-                "size": 889862
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "e",
-            "name": "Pay Estimate #35 with Community Infrastructure Partners for replacement of lead service lines.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Pay Estimate #35 in the amount of $1,731,994.59",
-                "passed": true,
-                "initiator": "Eric Lindman",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "Eric Lindman",
-                  "MaryAnne Groat",
-                  "Anne Jacobson"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "CIP Year 3 LSL Disbursement Request Form 8700-366-CIP Request35",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10318)",
-                "type": "application/pdf",
-                "size": 1258778
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "f",
-            "name": "Pay Estimate with Community Infrastructure Partners for the Outreach Grant Program for work completed in September.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve the pay estimate in the amount of $18,941.29 for Outreach Grant Program work completed in September",
-                "passed": true,
-                "initiator": "Eric Lindman",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "Eric Lindman",
-                  "MaryAnne Groat",
-                  "Anne Jacobson"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "September Outreach Wausau Disbursement Request Form - Supporting Worksheet Package",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10319)",
-                "type": "application/pdf",
-                "size": 1061883
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "3",
-        "name": "Closed Session.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Closed Session pursuant to Wisconsin State Statute §19.85(1)(g) for the purpose of deliberating on claims.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "convene into closed session",
-                "passed": true,
-                "initiator": "Eric Lindman",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "Eric Lindman",
-                  "MaryAnne Groat",
-                  "Anne Jacobson"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Claims 110426",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10339)",
-                "type": "application/pdf",
-                "size": 122919
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "4",
-        "name": "Reconvene into Open Session, if necessary, to take action on Closed Session items.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "reconvene into open session",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "Eric Lindman",
-            "yes": [
-              "Eric Lindman",
-              "MaryAnne Groat",
-              "Anne Jacobson"
-            ],
-            "no": [],
-            "abstain": []
-          },
-          {
-            "motion": "deny claim of Wayne Becher in the amount of $2062.50",
-            "passed": false,
-            "initiator": "Anne Jacobson",
-            "seconder": "Eric Lindman",
-            "yes": [],
-            "no": [],
-            "abstain": []
-          },
-          {
-            "motion": "approve the claim of Vicki Swanson in the amount of $1290.83",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "Eric Lindman",
-            "yes": [
-              "Eric Lindman",
-              "MaryAnne Groat",
-              "Anne Jacobson"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "5",
-        "name": "Adjournment.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "approve [AGENDA_ITEM_NAME]",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "Eric Lindman",
-            "yes": [
-              "Eric Lindman",
-              "MaryAnne Groat",
-              "Anne Jacobson"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      }
-    ],
-    "issues": [
-      "roads_transportation",
-      "water_utilities",
-      "buildings_facilities"
-    ]
-  },
-  {
-    "id": "x5ndfhfruMg",
-    "source": "marathon",
-    "title": "Health & Human Services Committee Meeting",
-    "date": "November 4, 2026",
-    "shortDate": "NOV 4",
-    "committee": "Health & Human Services",
-    "duration": "10m",
-    "url": "https://www.youtube.com/watch?v=x5ndfhfruMg",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Marathon County Health & Human Services Committee held a brief meeting covering the upcoming 2027 county budget and an elderly and disabled transportation grant application. The committee approved forwarding the 8521 elderly and disabled transportation grant application to the full county board, and received updates on CART/mobile crisis service expansion discussions. No major budget amendments were proposed by the committee.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Approval of September 30th, 2026 Health and Human Services Committee Meeting Minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "5A: Overview of Highlights of the 2027 Annual Budget — Discussion and Possible Action"
-      },
-      {
-        "time": "N/A",
-        "item": "5B: Discussion and Possible Action — 2027 8521 Elderly and Disabled Transportation Grant Application for County Board Consideration"
-      },
-      {
-        "time": "N/A",
-        "item": "Educational Presentations and Committee Discussion"
-      },
-      {
-        "time": "N/A",
-        "item": "Next Meeting Date, Time, Announcements, and Future Agenda Items"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of September 30th, 2026 Meeting Minutes",
-        "body": "A motion to approve the previous meeting minutes was made by Supervisor Cavlli and seconded by Supervisor Kremes. The chair nearly skipped the vote before catching himself. The motion carried on a voice vote."
-      },
-      {
-        "item": "2027 Annual Budget Overview",
-        "body": "Supervisor Robinson presented the budget overview, noting the approximately $235 million budget represents a significant increase over the prior year largely due to inclusion of the highway facility. He described it as a 'status quo budget' and highlighted that net new construction growth of only 1.5% necessitated fee increases. Robinson also flagged a newly announced DNR PFAS community sampling grant with a 20% match requirement that the health department is considering, with the village of Maine identified as an area of particular concern due to impacted wells. Lance, the county administrator, asked committee members to contact his office before Friday at 8:00 a.m. if they wished to propose amendments for the finance committee's Monday meeting. No amendments were proposed by Health and Human Services."
-      },
-      {
-        "item": "CART and Mobile Crisis Services Expansion",
-        "body": "Committee member Katie raised questions about the status of discussions to expand CART (Crisis Assessment Response Team). Lance reported that North Central Healthcare executive director Jason Hake had inquired about CART expansion but that it was not built into the published budget. He noted modifications are being made to increase availability of North Central Healthcare crisis professionals for community response when law enforcement requests assistance. Supervisor John added that discussions with the sheriff's and police departments have shifted focus from CART expansion specifically toward broader mobile crisis service expansion, with a grant funding evaluation ongoing."
-      },
-      {
-        "item": "2027 8521 Elderly and Disabled Transportation Grant Application",
-        "body": "Staff presented the annual application for 8521 funds supporting elderly and disabled transit services in the county. The county is eligible to receive $366,060 from the state, requiring a local match of $73,201 covered through a partnership with Metroride, North Central Healthcare, and CPZ. Supervisor Ron asked where the local match funds were budgeted, and staff confirmed they are in CPZ's budget included in the 2027 budget before the board. The Transportation Coordinating Committee held a public hearing on October 21st with no public comments received and forwarded the application to this committee. Supervisor Rosenberg moved to approve forwarding the grant application to the county board; Supervisor Foot seconded, and the motion carried unanimously on a voice vote."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Forward the 2027 8521 Elderly and Disabled Transportation Grant application to the full county board for approval; application due to the state in December.",
-      "Committee members wishing to propose budget amendments should contact the county administrator's office by 8:00 a.m. Friday for finance committee consideration; amendments may also be introduced through final budget adoption.",
-      "Health department to continue evaluating the DNR PFAS community sampling grant opportunity, particularly for the village of Maine.",
-      "Law enforcement and health partners to continue evaluation of grant funding for expanded mobile crisis services.",
-      "Next committee meeting: Wednesday, December 2nd, 2026 at 3:00 p.m."
-    ],
-    "topics": [
-      "Budget",
-      "Public Health",
-      "Transportation",
-      "Mental Health Crisis Services",
-      "PFAS Contamination"
-    ],
-    "votes": [
-      {
-        "item": "Approval of September 30th, 2026 meeting minutes",
-        "motion": "Motion to approve",
-        "mover": "Supervisor Cavlli",
-        "second": "Supervisor Kremes",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "2027 8521 Elderly and Disabled Transportation Grant Application — recommend to county board",
-        "motion": "Motion to accept the application for this grant",
-        "mover": "Supervisor Rosenberg",
-        "second": "Supervisor Foot",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Adjournment",
-        "motion": "Motion to adjourn",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "budgets_spending",
-      "health_human_services",
-      "roads_transportation"
-    ]
-  },
-  {
-    "id": "QfKwZ4nvAjc",
-    "source": "wausau",
-    "title": "Waterworks Works Meeting",
-    "date": "November 4, 2026",
-    "shortDate": "NOV 4",
-    "committee": "Wausau Waterworks Commission",
-    "duration": "11m",
-    "url": "https://www.youtube.com/watch?v=QfKwZ4nvAjc",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Waterworks Commission met on November 4, 2026 and addressed a disappointing DNR lead service line funding award that came in below expectations, leaving an estimated $2 million gap that will require additional borrowing. The commission also approved three items related to a DOT transportation project involving temporary construction easements, a quit claim deed, and a non-reimbursement statement, and received updates on several ongoing wastewater infrastructure projects.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order and Quorum Confirmation"
-      },
-      {
-        "time": "N/A",
-        "item": "Approval of October 6, 2026 Regular Meeting Minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Director's Report: 2027 Lead Service Line Funding Award from DNR"
-      },
-      {
-        "time": "N/A",
-        "item": "Wastewater Project Updates: Headworks Screening, Crocker Street Lift Station, Sewer Rehab"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 3A: Approving Temporary Construction Easements for Parcels 1, 2, 3, and 6 — Transportation Project 6990024"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 3B: Quit Claim Deed for Parcel 6 — Transportation Project 6990024"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 3C: Approving Statement of Non-Reimbursement by Utility — Transportation Project 6990024"
-      },
-      {
-        "time": "N/A",
-        "item": "Future Agenda Items and Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of October 6, 2026 Meeting Minutes",
-        "body": "A motion was made by a commissioner identified as Galhar and seconded by Van Craig. The minutes were approved unanimously with no changes noted."
-      },
-      {
-        "item": "2027 Lead Service Line Funding Award from DNR",
-        "body": "Director Lynman reported that the city received less DNR funding than anticipated and budgeted for. He explained that the absence of a lead service line replacement ordinance hurt the city's score on a second project, costing approximately $2 million in principal forgiveness. That $2 million will now need to be borrowed as additional debt. Lynman noted the matter will go to the finance committee on November 10th, coinciding with the full council's budget consideration, and may result in a budget amendment for additional borrowing. The chair noted that the alternative is to 'do less with what we've got.'"
-      },
-      {
-        "item": "Wastewater Project Updates: Headworks, Crocker Street Lift Station, Sewer Rehab",
-        "body": "Staff member Ben provided updates: the Headworks project is nearing completion with a final completion date of November 15th; the Crocker Street lift station is well underway with the site closed up and asphalt repaved; the Cherry Street lift station project is nearly closed out; and the 2026 sewer rehab project was awarded to Visions, though a project kickoff meeting has not yet been scheduled. No votes were taken on these updates."
-      },
-      {
-        "item": "Item 3A: Temporary Construction Easements for Parcels 1, 2, 3, and 6",
-        "body": "Staff explained the city holds easements over utility infrastructure outside the roadway right-of-way, and the DOT is requesting a temporary construction easement over those existing easements for grading work during the road project. No utility relocation is required. A commissioner identified as Handley questioned why no reimbursement was being sought; staff clarified the city owns no property being given up and will incur no costs, so reimbursement is not applicable. The motion was made by Martins and seconded by Hadley, and the item passed unanimously."
-      },
-      {
-        "item": "Item 3B: Quit Claim Deed for Parcel 6",
-        "body": "Staff explained that on Parcel 6, the DOT is acquiring a permanent limited easement from the property owner for drainage purposes and is asking the city to relinquish any rights it may hold there via a quit claim deed. Staff confirmed the city has no utilities in that area and that the city attorney's office and city engineering have both signed off. Motion was made by Martins, seconded by Hadley, and passed unanimously."
-      },
-      {
-        "item": "Item 3C: Statement of Non-Reimbursement by Utility",
-        "body": "The commission considered a formal statement confirming the utility will not seek reimbursement from the DOT for the transportation project, consistent with the earlier discussion that no utility relocation costs will be incurred. Motion was moved by one commissioner and seconded by Galhar. The item passed unanimously with no further debate."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Director Lynman to bring the DNR lead service line funding shortfall and additional borrowing discussion to the finance committee on November 10, 2026",
-      "Staff to prepare a possible budget amendment for additional borrowing to cover the approximately $2 million gap in DNR principal forgiveness",
-      "Staff to schedule a project kickoff meeting for the 2026 sewer rehab project with contractor Visions",
-      "Staff to finalize Headworks project by November 15, 2026 target completion date",
-      "Staff to close out Cherry Street lift station project",
-      "Next Waterworks Commission meeting scheduled for Tuesday, December 1, 2026 at 11:30 a.m. in City Hall Council Chambers"
-    ],
-    "topics": [
-      "Utilities",
-      "Lead Service Line Replacement",
-      "DNR Funding",
-      "Infrastructure Projects",
-      "Transportation Easements"
-    ],
-    "votes": [
-      {
-        "item": "Approval of October 6, 2026 meeting minutes",
-        "motion": "Move to approve",
-        "mover": "Galhar",
-        "second": "Van Craig",
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Approving temporary construction easements for parcels 1, 2, 3, and 6 — Transportation Project 6990024",
-        "motion": null,
-        "mover": "Martins",
-        "second": "Hadley",
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Approving quit claim deed for parcel 6 — Transportation Project 6990024",
-        "motion": null,
-        "mover": "Martins",
-        "second": "Hadley",
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Approving statement of non-reimbursement by utility — Transportation Project 6990024",
-        "motion": "I move to approve",
-        "mover": null,
-        "second": "Galhar",
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      }
-    ],
-    "issues": [
-      "water_utilities",
-      "borrowing_debt",
-      "roads_transportation"
-    ]
-  },
-  {
-    "id": "kw_590ae932796b451bb27e6e444f98e22a",
-    "source": "kronenwetter",
-    "title": "Plan Commission Meeting",
-    "date": "November 4, 2026",
-    "shortDate": "NOV 4",
-    "committee": "Plan Commission",
-    "duration": null,
-    "url": "https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission-meeting-33",
-    "docUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-590ae932796b451bb27e6e444f98e22a.pdf",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Kronenwetter Plan Commission held its November 4, 2026 meeting primarily to deliberate and act on a conditional use permit for Eau Claire River LLC to operate an aggregate mine and pond expansion at 1320 Kowalski Road. After extensive discussion of operating conditions, noise, flood storage, and future development potential, the commission unanimously approved the CUP 7-0 with conditions. The decision is significant to residents as it sets the stage for potential industrial development of a long-stalled TIF district property by creating flood storage capacity that could unlock adjacent parcels.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Pledge of Allegiance (Item 1A)"
-      },
-      {
-        "time": "N/A",
-        "item": "Roll Call (Item 1B)"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment (Item 2)"
-      },
-      {
-        "time": "N/A",
-        "item": "Old Business - Discussion and Possible Action: Conditional Use Permit for Eau Claire River LLC, 1320 Kowalski Road (Item 3)"
-      },
-      {
-        "time": "N/A",
-        "item": "Findings of Fact Review and Condition Deliberation"
-      },
-      {
-        "time": "N/A",
-        "item": "Motion and Vote on Conditional Use Permit"
-      },
-      {
-        "time": "N/A",
-        "item": "Next Meeting and Future Agenda Items (Item 4/5)"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment (Item 6)"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Public Comment",
-        "body": "No members of the public came to the microphone to speak during the public comment period. The chair noted no speakers and moved on."
-      },
-      {
-        "item": "Conditional Use Permit - Eau Claire River LLC, 1320 Kowalski Road",
-        "body": "The commission deliberated extensively on the CUP for an approximately 35.58-acre aggregate mining and pond expansion operation. Community Development Director Nathan Sandwick (referred to as 'Nathan' throughout) guided the commission through findings of fact and proposed conditions. Applicant representatives Tom and Gary provided extensive background on the site's history, flood storage engineering, prior interchange planning discussions, the settlement agreement with the Diocese that led to dropping a lawsuit, and confirmed no blasting or asphalt batching plant would occur. After working through roughly 14 proposed condition bullet points, the commission agreed to include conditions on: permitted hours of operation (6 a.m.–7 p.m. Monday–Friday, 6 a.m.–noon Saturday, year-round); a five-year renewal review period; perimeter staking of the excavation area; requiring trucks to be covered to suppress dust and debris; implementation of a reclamation plan; compliance with Village erosion and stormwater control standards; a geotechnical analysis by a qualified engineer to confirm excavation will not compromise adjacent roadways; and compliance with all applicable laws. Conditions on road repair monitoring, specific noise monitoring by either party, and redundant buffer yard language already covered by code were not included."
-      },
-      {
-        "item": "Future Agenda Items",
-        "body": "Following the vote, commissioners discussed scheduling a future educational session on flood district regulations ('Flood District 101') before Eau Claire River LLC returns with a Certified Survey Map to subdivide the nine-acre northern parcel as part of their settlement agreement with the Diocese. Commissioner Dick raised concern that the commission understand fill and flood zone restrictions before approving any future subdivision. Nathan Sandwick also flagged the need to update the village's conditional use permit tracking spreadsheet, which had not been maintained in several years."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Conditional Use Permit approved for Eau Claire River LLC for aggregate mining at 1320 Kowalski Road with seven conditions: permitted hours (Mon–Fri 6 a.m.–7 p.m., Sat 6 a.m.–noon, 12 months/year); five-year renewal review period; perimeter of excavation area to be properly staked per site plan; trucks to be covered to suppress dust and debris; implementation of a reclamation plan in compliance with Marathon County requirements; compliance with Village erosion and stormwater control standards; geotechnical analysis and confirmation by a qualified engineer that excavation will not compromise structural integrity of adjacent roadways or structures.",
-      "Schedule a future commission meeting agenda item (targeting January or February) for a Flood District 101 educational session before Eau Claire River LLC returns with a CSM to subdivide the northern parcel.",
-      "Nathan Sandwick to update and maintain the Village's conditional use permit tracking spreadsheet.",
-      "Next Plan Commission meeting scheduled for November 16, with zoning ordinance changes carried over for discussion."
-    ],
-    "topics": [
-      "Zoning",
-      "Development",
-      "Flood Storage",
-      "Mining Operations",
-      "TIF District"
-    ],
-    "votes": [
-      {
-        "item": "Conditional Use Permit for Eau Claire River LLC, aggregate mine at 1320 Kowalski Road",
-        "motion": "Motion to approve the conditional use permit with conditions as recorded during the meeting",
-        "mover": "Tony Sting",
-        "second": "Trustee Stowell",
-        "outcome": "Approved",
-        "tally": "7-0"
-      },
-      {
-        "item": "Adjournment",
-        "motion": "Motion to adjourn",
-        "mover": "Rick Grunman",
-        "second": "Dick Guafal",
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "zoning_land_use",
-      "growth_development",
-      "water_utilities"
-    ]
-  },
-  {
-    "id": "sMlUgUewkq4",
-    "source": "wausau",
-    "title": "Economic Development Meeting",
-    "date": "November 4, 2026",
-    "shortDate": "NOV 4",
-    "committee": "Economic Development",
-    "duration": "1h 12m",
-    "url": "https://www.youtube.com/watch?v=sMlUgUewkq4",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Economic Development Committee met on November 4th and took action on three substantive items: authorizing staff to prepare a TID 8 project plan amendment for infrastructure projects, approving the $1 purchase of a tax-delinquent property at 108 Myron Street for future affordable housing, and debating a deed restriction and resolution for city-owned property at 1300 Cleveland Avenue. The Cleveland Avenue item resulted in a procedural deadlock, with a 2-2 tie on the amended resolution, sending the matter to the full city council on November 24th with section 4 removed from the deed restriction.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to order and public comment period"
-      },
-      {
-        "time": "N/A",
-        "item": "Approval of minutes from October 6th, 2026 meeting"
-      },
-      {
-        "time": "N/A",
-        "item": "3A: TID 8 project plan amendment - authorization of staff to prepare amendment"
-      },
-      {
-        "time": "N/A",
-        "item": "3B: Purchase of county-owned property at 108 Myron Street"
-      },
-      {
-        "time": "N/A",
-        "item": "3C: Deed restriction and resolution for city-owned property at 1300 Cleveland Avenue"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of October 6th Meeting Minutes",
-        "body": "A motion to approve was made by Alder Neil and seconded by Alder Killian (noted in transcript as 'Kellian'). No discussion occurred and the minutes were approved by voice vote."
-      },
-      {
-        "item": "TID 8 Project Plan Amendment",
-        "body": "Director Fifick explained the amendment would authorize staff to engage a consultant to draft a project plan amendment for Tax Increment District 8, adding infrastructure project costs including lead service line replacement, asphalt overlay, 17th Avenue reconstruction, water and sewer upgrades, and traffic signal replacement. Alder Killian expressed she was not prepared to vote without knowing whether lead line replacement funding covered private or entire replacement, but the motion carried 3-1. Staff noted the item had already been approved 5-0 at the Finance Committee and was placed on the November city council agenda."
-      },
-      {
-        "item": "Purchase of County-Owned Property at 108 Myron Street",
-        "body": "Staff member Tammy presented details on the tax-delinquent property, which has been vacant for years due to a broken pipe causing black mold, rendering it too dangerous to enter. The county approved the city's $1 offer unanimously on October 20th, with full county board consideration set for November 10th. Funding for purchase and demolition would come from Community Development Block Grant funds, not tax levy, with DPW performing the demolition. The end goal is disposition for affordable housing for income-qualifying households. Alder Killian expressed safety concerns about demolition given the black mold but said she would support the motion. Alder Lukans noted for viewers that CDBG/HUD funds, not taxpayer levy money, would be used. The motion carried unanimously by voice vote."
-      },
-      {
-        "item": "Deed Restriction and Resolution for 1300 Cleveland Avenue",
-        "body": "Director Fifick and the committee debated a draft deed restriction prohibiting industrial uses on the city-owned property at 1300 Cleveland Avenue, while preserving existing non-conforming uses including Marathon County/Wausau Parks log and wood chip storage and DPW training approved by a 2024 resolution. Alder Tierney's written comments, read into the record by Director Fifick, argued that non-conforming uses should end and the property cleaned up as promised to neighbors. Parks representative Jamie testified that relocating log storage requires council direction on an alternative site of approximately one acre, noting the ongoing Emerald Ash Borer program creates continuous need. Mayor Diny reported that fire training had already been relocated, and miscellaneous DPW equipment and a trailer had been cleaned up. Alder Killian moved an amendment to remove section 4A from the deed restriction, discontinue DPW training by February 1st, and give Parks 6 months to relocate; that amendment failed 2-2. Chair Heniki then moved a narrower amendment to remove only section 4 from the deed restriction, which passed 3-1. The main motion on the resolution as amended then failed 2-2, sending the matter to the November 24th city council meeting with section 4 removed from the deed restriction and a redrafted resolution to be prepared by staff."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Staff authorized to engage consultant to prepare TID 8 project plan amendment covering lead service line replacement, asphalt overlay, 17th Avenue reconstruction, water and sewer upgrades, and traffic signal replacement, to return for public process and council approval",
-      "City to proceed with $1 purchase of 108 Myron Street from Marathon County pending county full board approval on November 10th, with CDBG funds used for purchase and demolition, and property targeted for affordable housing disposition",
-      "Deed restriction for 1300 Cleveland Avenue (with section 4 removed) and a redrafted resolution to be forwarded to city council for consideration at the November 24th meeting",
-      "Director Fifick to forward Jamie's aerial photos and acreage calculations for the Cleveland Avenue log storage site to the committee",
-      "Staff, mayor, and department heads directed to investigate alternative storage and training sites for parks and DPW uses currently at 1300 Cleveland Avenue"
-    ],
-    "topics": [
-      "Development",
-      "Tax Increment Financing",
-      "Affordable Housing",
-      "Public Works",
-      "1300 Cleveland Avenue"
-    ],
-    "votes": [
-      {
-        "item": "Approval of October 6th meeting minutes",
-        "motion": "Motion to approve",
-        "mover": "Alder Neil",
-        "second": "Alder Killian",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Authorize staff to prepare TID 8 project plan amendment",
-        "motion": "Motion to authorize staff to prepare a project plan amendment for Tax Increment District 8 adding infrastructure project costs described in the staff memo",
-        "mover": "Alder Lukans",
-        "second": "Alder Neil",
-        "outcome": "Approved",
-        "tally": "3-1"
-      },
-      {
-        "item": "Purchase of 108 Myron Street for $1 and subsequent demolition",
-        "motion": "Motion to approve the purchase of the building and subsequent razing of the structure",
-        "mover": "Alder Neil",
-        "second": "Alder Lukans",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Amendment to deed restriction/resolution for 1300 Cleveland Avenue: remove section 4A, discontinue DPW training by February 1st, give Parks 6 months to relocate",
-        "motion": "Motion to remove language under 4A of the deed restriction, define protected non-conforming uses in resolution, discontinue training by February 1st, and give Parks 6 months to relocate",
-        "mover": "Alder Killian",
-        "second": "Chair Heniki",
-        "outcome": "Failed",
-        "tally": "2-2"
-      },
-      {
-        "item": "Amendment to remove section 4 from the deed restriction for 1300 Cleveland Avenue",
-        "motion": "Motion to amend to remove section 4 from the deed restriction",
-        "mover": "Chair Heniki",
-        "second": "Alder Lukans",
-        "outcome": "Approved",
-        "tally": "3-1"
-      },
-      {
-        "item": "Main motion: deed restriction resolution for 1300 Cleveland Avenue as amended (section 4 removed)",
-        "motion": null,
-        "mover": null,
-        "second": null,
-        "outcome": "Failed",
-        "tally": "2-2"
-      }
-    ],
-    "issues": [
-      "growth_development",
-      "zoning_land_use",
-      "water_utilities"
-    ]
-  },
-  {
     "id": "rv_220997",
     "source": "rothschild",
     "title": "Outdoor Recreation Committee",
@@ -24180,195 +24398,6 @@
     "issues": [
       "zoning_land_use",
       "growth_development"
-    ]
-  },
-  {
-    "id": "-lWYezOdlqQ",
-    "source": "marathon",
-    "title": "Board Environmental Resources Committee",
-    "date": "November 3, 2026",
-    "shortDate": "NOV 3",
-    "committee": "Environmental Resources",
-    "duration": "1h 40m",
-    "url": "https://www.youtube.com/watch?v=-lWYezOdlqQ",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Marathon County Environmental Resources Committee held its November 3, 2026 meeting, conducting four rezoning public hearings and several town zoning reviews. The most significant action was the committee's decision to postpone a contested farmland preservation-to-low-density-residential rezoning request (MK7 Enterprises LLC in the Town of Marathon) to allow the town additional time to respond, following substantial opposition from neighbors, an attorney representing adjacent landowners, and a local farmer who owns surrounding acreage. Three other rezoning petitions were approved without significant opposition.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to order and Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Public comment (deferred to respective public hearings)"
-      },
-      {
-        "time": "N/A",
-        "item": "Approval of September 29, 2026 committee minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "5A1: Public hearing - Tim Veland on behalf of Theodore and Rebecca Weissaki, General Agriculture to Rural Estate, Town of Green Valley"
-      },
-      {
-        "time": "N/A",
-        "item": "5A2: Public hearing - Tim Veland on behalf of Tommy Schultz, Rural Residential to Rural Estate, Town of McMillan"
-      },
-      {
-        "time": "N/A",
-        "item": "5A3: Public hearing - Kurt Sybert on behalf of MK7 Enterprises LLC, Farmland Preservation to Low Density Residential, Town of Marathon"
-      },
-      {
-        "time": "N/A",
-        "item": "5A4: Public hearing - Jason Flegger on behalf of Spencer Joint Revocable Trust, Farmland Preservation to General Agriculture, Town of McMillan"
-      },
-      {
-        "time": "N/A",
-        "item": "5B1 & 5B2: Town zoning changes - Town of Castle (FP to M1 Light Industrial) and Town of Weston (Bowman Dairy Farm LLC, RR5 to RR2)"
-      },
-      {
-        "time": "N/A",
-        "item": "6A1: Data center ordinance development timeline update"
-      },
-      {
-        "time": "N/A",
-        "item": "6A2: 2026 State Land and Water Conservation Board fall election"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 7: Overview of 2027 annual budget highlights, including PFAS grant opportunities"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "5A1: Weissaki Rezoning - General Agriculture to Rural Estate, Town of Green Valley",
-        "body": "Staff presenter Garrett Pogle reported that both the Town of Green Valley and county staff recommended approval. Adjacent property owner William Kaiser raised concerns about an old dump on the property, including potential groundwater contamination and who would bear responsibility. Pogle explained that any new property owner inherits responsibility for existing violations, but that the dump predates the 10-year enforcement window, limiting the county's authority to act. The committee approved the rezoning to forward to the county board."
-      },
-      {
-        "item": "5A2: Schultz Rezoning - Rural Residential to Rural Estate, Town of McMillan",
-        "body": "Pogle reported that both the Town of McMillan and county staff recommended approval of the rezoning. No public comment was offered. The committee approved the motion without notable debate, with Supervisor Drebeck moving and Supervisor Shamborn seconding."
-      },
-      {
-        "item": "5A3: MK7 Enterprises LLC Rezoning - Farmland Preservation to Low Density Residential, Town of Marathon",
-        "body": "This was the most contested item of the meeting. Attorney Anders Helquist of Weld Riley Law Firm argued on behalf of adjacent property owners that the application failed all four statutory requirements to rezone out of farmland preservation, noting that the applicant's own application admitted two of the four standards were not met, that future land use maps show the parcel as agricultural/woodland, and that there were conflicts with surrounding agricultural uses. Local farmer Tyler Sehafer, who owns surrounding acreage, warned of road infrastructure inadequacy, grain bin noise conflicts, and noted that 100% of approximately 30 residents at a prior town meeting opposed the project. Land surveyor Dan Higinbotham, associated with the project, testified that wetland delineation was underway and soil evaluations were scheduled for the following Tuesday. Additional opposition came from Town of Marathon residents Randall Walcott and Karen Milbeck, who cited misleading communications about the project's intent and concerns about road damage from log trucks. Committee members debated extensively, with Chair Ritter noting a potential inconsistency with how the committee had handled a prior Town of Green Valley case based on future land use maps. Corporation Counsel advised that if a denial motion was made, it needed substantive reasons on the record. A motion to approve by Supervisor Sefelt failed for lack of a second. A denial motion by Supervisor Bro was ruled out of order by the chair after Corporation Counsel indicated it relied on factors not properly before the board (septic suitability). The committee ultimately voted to postpone the matter to no later than the January ERC meeting to give the Town of Marathon an opportunity to respond."
-      },
-      {
-        "item": "5A4: Spencer Joint Revocable Trust Rezoning - Farmland Preservation to General Agriculture, Town of McMillan",
-        "body": "Staff reported that both the Town of McMillan and county staff recommended approval. No public comment was offered. Supervisor Shamborn moved to approve based on findings of fact, conclusions of law, and the town's recommendation; the motion carried without notable debate."
-      },
-      {
-        "item": "5B1 & 5B2: Town Zoning Changes - Town of Castle and Town of Weston",
-        "body": "Both town-initiated zoning changes were presented by staff as having met all application requirements. Town of Castle sought a partial rezone from farmland to M1 Light Industrial; Town of Weston sought a rezone of Bowman Dairy Farm LLC property from Rural Residential 5-acre to Rural Residential 2-acre. Both were approved by the committee without public comment or significant debate."
-      },
-      {
-        "item": "6A1: Data Center Ordinance Development Timeline",
-        "body": "Director Lori Mski presented a timeline for developing a data center ordinance following a moratorium put in place in August. Staff described a research and survey phase currently underway, with outreach to surrounding counties and municipalities. The timeline targets a public hearing in June, well ahead of the one-year moratorium deadline, with a committee framework check-in planned at the six-month mark. No action was taken; the update was informational only."
-      },
-      {
-        "item": "Item 7: 2027 Budget Overview and PFAS Grant Opportunities",
-        "body": "Supervisor Robinson noted the prior day's budget presentation and reminded committee members that amendment requests were due by noon Friday. Robinson also highlighted two new DNR PFAS grant opportunities: a community-wide sampling grant for private wells and an individual private well sampling program, noting a 20% match requirement that could potentially be offset by in-kind contributions or staff time. Robinson thanked the committee for ongoing work on fee structures given levy restraints."
-      }
-    ],
-    "publicComment": "Public comment was incorporated into the public hearings. For item 5A1, adjacent property owner William Kaiser raised concerns about an old dump on the Weissaki property and potential groundwater contamination. For item 5A3, attorney Anders Helquist (Weld Riley Law Firm) testified on behalf of the Marcott family and other adjacent property owners arguing denial on all four statutory grounds; local farmer Tyler Sehafer testified against the rezoning citing road infrastructure, agricultural conflicts, and near-unanimous community opposition at a prior town meeting; land surveyor Dan Higinbotham testified in a neutral/informational capacity about the project's due diligence process; Randall Walcott (Town of Marathon) opposed the rezone citing a flawed public process and asked the committee to send it back to the town; and Karen Milbeck (Town of Marathon) raised concerns about road damage from log trucks and potential tax increases.",
-    "actionItems": [
-      "Forward 5A1 Weissaki rezoning (GA to RE, Town of Green Valley) to Marathon County Board for consideration",
-      "Forward 5A2 Schultz rezoning (RR to RE, Town of McMillan) to Marathon County Board for consideration",
-      "Postpone 5A3 MK7 Enterprises LLC rezoning (FP to LDR, Town of Marathon) to no later than the January ERC meeting to allow Town of Marathon opportunity to respond",
-      "Forward 5A4 Spencer Joint Revocable Trust rezoning (FP to GA, Town of McMillan) to Marathon County Board for consideration",
-      "Approve Town of Castle rezoning (FP to M1 Light Industrial) as a town zoning change recommendation",
-      "Approve Town of Weston Bowman Dairy Farm LLC rezoning (RR5 to RR2) as a town zoning change recommendation",
-      "Item 5D1 postponed to December 1, 2026 ERC meeting",
-      "Committee members to review Land and Water Conservation Board candidates and submit input to County Conservationist Kirsty Heiden by December 2, 2026",
-      "County departments to evaluate PFAS community and private well sampling grant opportunities from DNR",
-      "Budget amendments due to Human Resources Finance and Property Committee by noon Friday",
-      "Next ERC meeting: December 1, 2026 at 3 PM"
-    ],
-    "topics": [
-      "Farmland Preservation",
-      "Rezoning",
-      "Data Center Ordinance",
-      "PFAS Groundwater",
-      "Land Use Planning"
-    ],
-    "votes": [
-      {
-        "item": "Approval of September 29, 2026 committee minutes",
-        "motion": "Motion to approve minutes",
-        "mover": "Supervisor Ensen",
-        "second": "Supervisor Shane Bourne",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "5A1: Weissaki rezoning - General Agriculture to Rural Estate, Town of Green Valley",
-        "motion": "Motion to amend Marathon County Chapter 17 zoning code to rezone land from GA General Agriculture to RE Rural Estate in the Town of Green Valley and forward to county board",
-        "mover": "Supervisor Seel",
-        "second": "Supervisor Drew",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "5A2: Schultz rezoning - Rural Residential to Rural Estate, Town of McMillan",
-        "motion": "Motion to approve the rezone of Tommy Schultz from Rural Residential to Rural Estate based on findings of fact, conclusions of law, and the town's approval",
-        "mover": "Supervisor Drebeck",
-        "second": "Supervisor Shamborn",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "5A3: MK7 Enterprises LLC rezoning - Farmland Preservation to Low Density Residential, Town of Marathon (motion to approve)",
-        "motion": "Motion to amend Marathon County Chapter 17 zoning code to rezone land from FP Farmland Preservation to LDR Low Density Residential in the Town of Marathon and forward to county board",
-        "mover": "Supervisor Sefelt",
-        "second": null,
-        "outcome": "Failed",
-        "tally": null
-      },
-      {
-        "item": "5A3: MK7 Enterprises LLC rezoning - postponement to allow Town of Marathon to respond",
-        "motion": "Motion to postpone to no later than the January ERC meeting to allow the Town of Marathon time to respond",
-        "mover": "Supervisor D [Drebeck]",
-        "second": "Supervisor Kurt",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "5A4: Spencer Joint Revocable Trust rezoning - Farmland Preservation to General Agriculture, Town of McMillan",
-        "motion": "Motion to approve the petition of Jason Flegger on behalf of Spencer Joint Revocable Trust to rezone lands from Farmland Preservation to General Agriculture based on findings of fact, conclusions of law, and the town's recommendation",
-        "mover": "Supervisor Shamborn",
-        "second": "Supervisor Debru",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "5B1: Town of Castle partial rezone - Farmland Preservation to M1 Light Industrial",
-        "motion": "Motion to approve the planning commission decision from the Town of Castle",
-        "mover": "Supervisor Drebeck",
-        "second": "Supervisor Seel",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "5B2: Town of Weston - Bowman Dairy Farm LLC, Rural Residential 5-acre to Rural Residential 2-acre",
-        "motion": "Motion to approve the Town of Weston planning commission rezone request",
-        "mover": "Supervisor Drebeck",
-        "second": "Supervisor Kurt",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Adjournment",
-        "motion": "Motion to adjourn",
-        "mover": "Supervisor Sefelt",
-        "second": "Supervisor Drebeck",
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "zoning_land_use",
-      "environment_energy"
     ]
   },
   {

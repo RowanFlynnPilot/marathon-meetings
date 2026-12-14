@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "id": "r_cc_3652",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Liquor License Review Subcommittee Meeting",
+      "date": "2026-11-16",
+      "time": "",
+      "issues": [],
+      "text": "The Liquor License Review Subcommittee voted on an application for a Class A Beer & Liquor License at Fuel On The full license application failed, but the subcommittee approved a provisional license instead. The vote to approve the provisional license passed.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/cc_3652/",
+      "first_seen": "2026-12-14T05:28:57+00:00"
+    },
+    {
       "id": "a_8ace6d8325e2e48f838b",
       "kind": "agenda",
       "source": "dc_everest",
@@ -3201,6 +3215,7 @@
     "r_bb_778498": "2026-12-10T02:59:26+00:00",
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
     "r_cc_2505": "2026-12-12T21:02:50+00:00",
+    "r_cc_3652": "2026-12-14T05:28:57+00:00",
     "r_cw6DqUF_9vk": "2026-11-24T01:39:19+00:00",
     "r_d4d1DWUqlLs": "2026-11-24T01:39:19+00:00",
     "r_dMCrmhwkPkY": "2026-12-09T00:31:32+00:00",

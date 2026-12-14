@@ -1,0 +1,140 @@
+{
+  "event_id": 678,
+  "agenda_id": 176,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "",
+          "name": "1. Approval of Minutes from January 6, September 30, October 7 and October 21, 2026",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "CAC_Meeting_Minutes_10212026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11571)",
+              "type": "application/pdf",
+              "size": 234416
+            },
+            {
+              "name": "CAC_Meeting_Minutes_10122026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11572)",
+              "type": "application/pdf",
+              "size": 236010
+            },
+            {
+              "name": "CAC_Meeting_Minutes_09302026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11573)",
+              "type": "application/pdf",
+              "size": 224549
+            },
+            {
+              "name": "CAC_Meeting_Minutes_01062026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11574)",
+              "type": "application/pdf",
+              "size": 254015
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "",
+          "name": "1. Update on current Community Development Block Grant (CDBG) activities.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "CDBG_Grant_Balances",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11570)",
+              "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+              "size": 14384
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "",
+          "name": "1. Proposed updates to the Housing Rehabilitation Program.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "RHB_Guidelines current",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10439)",
+              "type": "application/pdf",
+              "size": 75486
+            },
+            {
+              "name": "RHB_Guidelines proposed",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10440)",
+              "type": "application/pdf",
+              "size": 76160
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "",
+          "name": "2. Proposed updates to the Down Payment Assistance Program",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "DPA_HOME_HCRI_Guidelines_REV_11162026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11569)",
+              "type": "application/pdf",
+              "size": 199688
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "",
+          "name": "3. Development of a proposed statement of objectives and use of funds in connection with the City of Wausau Consolidated Plan for the 2027 CDBG Program.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "CDBG_2027_Allocations",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10442)",
+              "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+              "size": 16497
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

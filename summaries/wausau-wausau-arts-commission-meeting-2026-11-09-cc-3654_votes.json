@@ -1,0 +1,92 @@
+{
+  "event_id": 3654,
+  "agenda_id": 2756,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Select City of Wausau Photo Contest winners",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "photo contest guidelines",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10401)",
+              "type": "application/pdf",
+              "size": 71751
+            },
+            {
+              "name": "TERMS AND CONDITIONSphoto submittal",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10402)",
+              "type": "application/pdf",
+              "size": 73700
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Review purpose of the commission (WMC 2.60.280(a)) and recent efforts",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2.60.280___Wausau_Arts_Commission.",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10403)",
+              "type": "application/pdf",
+              "size": 124070
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Establish regular meeting time",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Explore outside funding opportunities",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

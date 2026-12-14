@@ -240,6 +240,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Liquor Licensing: 2 meetings (City of Wausau, Village of Weston)
   - Village of Weston, Community Life & Public Safety (December 7, 2026)
   - City of Wausau, City Council Public Health & Safety Committee Meeting (November 16, 2026)
+- Pedestrian Safety: 2 meetings (City of Wausau, Village of Rib Mountain)
+  - City of Wausau, Bicycle & Pedestrian Advisory Committee Meeting (November 23, 2026)
+  - Village of Rib Mountain, Pedestrian & Bicycle Safety Subcommittee Regular Meeting (November 19, 2026)
 - Stormwater Management: 2 meetings (Village of Kronenwetter, Village of Rib Mountain)
   - Village of Rib Mountain, Village Board Regular Meeting (December 1, 2026)
   - Village of Kronenwetter, Plan Commission Meeting (November 16, 2026)
@@ -249,9 +252,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 - Budget Review: 2 meetings (Village of Weston)
   - Village of Weston, Mountain Bay Metropolitan Police Oversight Board (December 10, 2026)
   - Village of Weston, S.A.F.E.R. Board of Directors (December 8, 2026)
-- Demolition: 2 meetings (City of Wausau)
-  - City of Wausau, Board of Public Works (December 1, 2026)
-  - City of Wausau, Board of Public Works Meeting (November 17, 2026)
 
 ## Check before quoting, past week
 
