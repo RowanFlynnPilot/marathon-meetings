@@ -797,8 +797,52 @@
       "date": "2026-12-16",
       "time": "6:30 PM",
       "name": "Regular School Board Meeting",
-      "url": "https://meetings.boardbook.org/Public/Organization/1315",
-      "source": "dc_everest"
+      "url": "https://meetings.boardbook.org/Public/Agenda/1315?meeting=778801",
+      "source": "dc_everest",
+      "preview": {
+        "closedSession": true,
+        "generated": "2026-12-14T03:04:55+00:00",
+        "hearings": [],
+        "issues": [
+          "borrowing_debt",
+          "budgets_spending",
+          "staffing_pay"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "General obligation bonds up to $94.1 million for facilities",
+            "why": "The board will vote on resolutions to authorize bonds and schedule a referendum election so voters can decide whether to approve borrowing for district facilities."
+          },
+          {
+            "action": "report",
+            "item": "Facility Study presentation and updates",
+            "why": "Superintendent Dr. Casey Nye will present findings from a facility study that likely guides the bond proposal."
+          },
+          {
+            "action": "report",
+            "item": "Certified staff compensation refresh study results",
+            "why": "The board will hear results from a teacher pay study that may lead to changes in how much teachers earn."
+          },
+          {
+            "action": "discussion",
+            "item": "School calendar start date waiver request",
+            "why": "Dr. Nye is requesting a waiver to change when the school year begins, which requires board consideration."
+          },
+          {
+            "action": "vote",
+            "item": "Second reading of four district policies",
+            "why": "The board will consider final approval of policies on disability discrimination, student clubs, public records, and wellness."
+          },
+          {
+            "action": "report",
+            "item": "Budget preparations and early learning programs",
+            "why": "Dr. Nye will present updates on how the district is preparing next year's budget and developing early learning options."
+          }
+        ],
+        "overview": "The DC Everest School Board is scheduled to vote on a $94.1 million bond referendum to fund major facility improvements. The board will also discuss teacher pay, school calendar changes, and early learning programs.",
+        "publicComment": true
+      }
     },
     {
       "date": "2027-01-20",

@@ -1,5 +1,786 @@
 [
   {
+    "id": "kw_1d35bb269cc34540bdb8864a9c5b4775",
+    "source": "kronenwetter",
+    "title": "Village Board Meeting",
+    "date": "December 14, 2026",
+    "shortDate": "DEC 14",
+    "committee": "Village Board",
+    "duration": null,
+    "url": "https://kronenwetter-wi.municodemeetings.com/bc-vb/page/village-board-meeting-70",
+    "docUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-1d35bb269cc34540bdb8864a9c5b4775.pdf",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Kronenwetter Board was scheduled to address three significant items: a union contract covering 2027 to 2029, the appointment of a citizen member to the Utility Committee, and consideration of a fire department rescue truck replacement. The meeting also included routine staff reports and consent agenda approvals.",
+    "agenda": [
+      {
+        "time": "6:00 PM",
+        "item": "Call meeting to order, pledge of allegiance, roll call"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to move agenda items"
+      },
+      {
+        "time": "N/A",
+        "item": "Chairperson comments"
+      },
+      {
+        "time": "N/A",
+        "item": "Public comment (15 minutes maximum, three minutes per person)"
+      },
+      {
+        "time": "N/A",
+        "item": "Staff reports: Administrator, Fire Chief, Police Chief, Community Development Director, Department of Public Works, Finance Director/Treasurer"
+      },
+      {
+        "time": "N/A",
+        "item": "Consent agenda: approve November 23, 2026 meeting minutes; approve kennel permit renewals for Animal House Pet Care, Focused K9 LLC, Peanuts Pet Lodge, and Barking Dogs LLC; approve November 2026 vouchers and transactions"
+      },
+      {
+        "time": "N/A",
+        "item": "Old business discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "Utility Committee citizen member appointment"
+      },
+      {
+        "time": "N/A",
+        "item": "Union contract 2027-2029"
+      },
+      {
+        "time": "N/A",
+        "item": "Fire Department replacement rescue truck"
+      },
+      {
+        "time": "N/A",
+        "item": "Consider items for future agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Next meeting: January 11, 2027"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Union Contract 2027-2029",
+        "body": "The board was scheduled to discuss and act on a union contract covering the years 2027 through 2029. The agenda does not specify which village department or union is involved."
+      },
+      {
+        "item": "Utility Committee Citizen Member Appointment",
+        "body": "The board was set to consider and vote on appointing a citizen member to the Utility Committee. No details about the appointment or candidates were provided in the agenda."
+      },
+      {
+        "item": "Fire Department Replacement Rescue Truck",
+        "body": "The board was scheduled to discuss and possibly act on replacing a fire department rescue truck. The agenda provides no cost estimate, timeline, or funding source details."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda, limited to 15 minutes total with three minutes per person, at the board chair's discretion.",
+    "actionItems": [
+      "scheduled to vote on approving kennel permit renewals for four pet care facilities",
+      "scheduled to vote on approving November 2026 vouchers and transactions",
+      "scheduled to consider appointing a citizen member to the Utility Committee",
+      "scheduled to discuss and vote on a union contract for 2027-2029",
+      "scheduled to discuss and vote on fire department rescue truck replacement"
+    ],
+    "topics": [
+      "Union Contract",
+      "Fire Department Equipment",
+      "Utility Committee",
+      "Government Operations"
+    ],
+    "votes": [],
+    "issues": [
+      "staffing_pay",
+      "public_safety",
+      "water_utilities"
+    ]
+  },
+  {
+    "id": "bb_779222",
+    "source": "school_board",
+    "title": "Regular Meeting",
+    "date": "December 14, 2026",
+    "shortDate": "DEC 14",
+    "committee": "Regular Meeting",
+    "duration": null,
+    "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222",
+    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Wausau School District Board of Education was scheduled to hold a regular meeting on December 14, 2026, to consider multiple action items including approval of a 2025–2026 audit report, a substitute staffing contract with EduStaff, and a 4K program agreement for 2027–2028. The board was also expected to review and act on numerous district policies and hear updates on staff turnover, referendum budget planning, and secondary social studies curriculum adjustments.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Pledge of Allegiance"
+      },
+      {
+        "time": "N/A",
+        "item": "Reading of the Mission Statement"
+      },
+      {
+        "time": "N/A",
+        "item": "Excellence in Action: Wausau West High School"
+      },
+      {
+        "time": "N/A",
+        "item": "Public and Student Comment"
+      },
+      {
+        "time": "N/A",
+        "item": "Approve Consent Agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Approve 2025–2026 Audit Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Referendum Budget Summary Updates"
+      },
+      {
+        "time": "N/A",
+        "item": "Substitute Contract"
+      },
+      {
+        "time": "N/A",
+        "item": "4K Program Agreement"
+      },
+      {
+        "time": "N/A",
+        "item": "Staff Turnover Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Neola Policy Update"
+      },
+      {
+        "time": "N/A",
+        "item": "2026–2027 Student Demographic Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Secondary Social Studies Update"
+      },
+      {
+        "time": "N/A",
+        "item": "Board Member Professional Growth & Development Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Legislative Liaison"
+      },
+      {
+        "time": "N/A",
+        "item": "Superintendent Commentary"
+      },
+      {
+        "time": "N/A",
+        "item": "Presiding Officer Commentary"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion Regarding Potential Litigation"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Excellence in Action: Wausau West High School",
+        "body": "The board was scheduled to hear a presentation highlighting accomplishments and initiatives at Wausau West High School."
+      },
+      {
+        "item": "Approve 2025–2026 Audit Report",
+        "body": "Amber Ebert from Hawkins Ash CPAs was expected to present the results of the district's June 30, 2026, audited financial statements. The presentation was estimated to take 15 minutes."
+      },
+      {
+        "item": "Referendum Budget Summary Updates",
+        "body": "Dr. Elizabeth Channel, Assistant Superintendent of Operations, was scheduled to provide an update on the Referendum Budget. This was estimated to take 2 minutes."
+      },
+      {
+        "item": "Substitute Contract",
+        "body": "Director of Human Resources Tabatha Gundrum was expected to present information on a recommendation to enter a contract with EduStaff for Substitute Process Administration services. The presentation was estimated to take 20 minutes."
+      },
+      {
+        "item": "4K Program Agreement",
+        "body": "Kara Rakowski, 4K Principal and Early Childhood Coordinator, and Julie Schell, Director of Elementary Education, were scheduled to present the 2027–2028 4K Program Agreement for board approval. This was estimated to take 2 minutes."
+      },
+      {
+        "item": "Staff Turnover Report",
+        "body": "Tabatha Gundrum was expected to present a turnover and retention report for each employee group in the district and discuss areas for improvement in the coming year. This was estimated to take 2 minutes."
+      },
+      {
+        "item": "Neola Update",
+        "body": "The board was scheduled to review policy updates covering curriculum development, student assessment, health services, transportation, food services, and other administrative areas under the Neola policy management system. The presentation was estimated to take 10 minutes and included both general updates and district-initiated changes."
+      },
+      {
+        "item": "2026–2027 Student Demographic Report",
+        "body": "Director of Technology Ralph Williams was scheduled to present the demographic report for the 2026–2027 school year. This was estimated to take 2 minutes."
+      },
+      {
+        "item": "Secondary Social Studies Update",
+        "body": "Dr. Tomski was expected to present adjusted scope and sequence for 6th through 12th grade secondary social studies instruction. This was estimated to take 2 minutes."
+      }
+    ],
+    "publicComment": "A public and student comment period was included on this agenda.",
+    "actionItems": [
+      "Board was expected to approve the Consent Agenda, which included staff appointments, separations, leaves of absence, retirements, and meeting minutes.",
+      "Action was requested to approve the 2025–2026 Audit Report.",
+      "Board was expected to approve the Referendum Budget Summary Updates.",
+      "Action was requested to enter a contract with EduStaff for Substitute Process Administration.",
+      "Action was requested to approve the 2027–2028 4K Program Agreement.",
+      "Action was requested to approve the Neola policy updates and district-initiated policy changes.",
+      "Action was requested to approve the Secondary Social Studies scope and sequence updates."
+    ],
+    "topics": [
+      "Staff Turnover and Retention",
+      "Substitute Staffing Contract",
+      "Curriculum and Social Studies",
+      "Early Childhood Programs",
+      "Policy Updates",
+      "Financial Audit",
+      "Wausau West High School"
+    ],
+    "votes": [],
+    "issues": [
+      "schools_learning",
+      "staffing_pay",
+      "budgets_spending"
+    ]
+  },
+  {
+    "id": "hg_2172459704508202132756230591566566556",
+    "source": "stettin",
+    "title": "Town Board Meeting",
+    "date": "December 14, 2026",
+    "shortDate": "DEC 14",
+    "committee": "Town Board",
+    "duration": null,
+    "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w",
+    "docUrl": "https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Town of Stettin Board was scheduled to meet on December 14, 2026, to handle routine business and consider several substantive matters. These included planning commission appointments, a potential attorney rate increase, dog license fees, and a water quality grant program. The board was also set to conduct a closed session employee review.",
+    "agenda": [
+      {
+        "time": "7:00 pm",
+        "item": "Meeting called to order"
+      },
+      {
+        "time": "N/A",
+        "item": "Pledge of allegiance"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of previous meeting minutes"
+      },
+      {
+        "time": "N/A",
+        "item": "Treasurer's Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Zoning Administrator's Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Clerk's Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion Period for audience (3-minute limit)"
+      },
+      {
+        "time": "N/A",
+        "item": "Planning commission member appointments for January 1, 2027 to December 31, 2028"
+      },
+      {
+        "time": "N/A",
+        "item": "Attorney rate increase"
+      },
+      {
+        "time": "N/A",
+        "item": "Resolution No 1-2027 Dog License Fees"
+      },
+      {
+        "time": "N/A",
+        "item": "Marathon County DNR PFAS Community Sampling Grant Program"
+      },
+      {
+        "time": "N/A",
+        "item": "Closed Session - Employee Review"
+      },
+      {
+        "time": "N/A",
+        "item": "Open Session - Discussion and possible action on employee review"
+      },
+      {
+        "time": "N/A",
+        "item": "Chairman's Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Supervisor's Reports"
+      },
+      {
+        "time": "N/A",
+        "item": "New Business"
+      },
+      {
+        "time": "N/A",
+        "item": "Review and approval of accounts payable"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Planning commission member appointments for January 1, 2027 to December 31, 2028",
+        "body": "The board was scheduled to discuss and possibly act on appointments for seven planning commission members. The members up for reappointment or consideration were Robert Voigt, Ed Schmidt, Kris Schumacher, Perry Nikolai, Bruce Jaecks, Roger Lang, and Bill Buttke. Their term would run from January 1, 2027, through December 31, 2028."
+      },
+      {
+        "item": "Attorney rate increase",
+        "body": "The board was set to discuss and possibly act on an increase to the town's attorney rates. The agenda did not specify the proposed new rate or the reason for the increase."
+      },
+      {
+        "item": "Resolution No 1-2027 Dog License Fees",
+        "body": "The board was scheduled to discuss and possibly act on Resolution No 1-2027 regarding dog license fees. The agenda did not specify what changes to fees were being considered."
+      },
+      {
+        "item": "Marathon County DNR PFAS Community Sampling Grant Program",
+        "body": "The board was set to discuss and possibly act on participation in a Marathon County DNR grant program for PFAS sampling. PFAS are toxic chemicals found in drinking water and other sources. The agenda did not specify the program's scope or the town's commitment required."
+      },
+      {
+        "item": "Employee review",
+        "body": "The board was scheduled to hold a closed session to review an employee's performance, employment, compensation, or other personnel matters under state privacy rules. The board was then expected to reconvene in open session to discuss and possibly act on the results."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda as a discussion period with a 3-minute limit per person.",
+    "actionItems": [
+      "Expected to consider reappointment of seven planning commission members for the 2027-2028 term",
+      "Scheduled to vote on attorney rate increase",
+      "Scheduled to vote on Resolution No 1-2027 regarding dog license fees",
+      "Expected to consider participation in Marathon County DNR PFAS Community Sampling Grant Program",
+      "Scheduled to discuss and vote on employee review results in open session"
+    ],
+    "topics": [
+      "Planning Commission Appointments",
+      "Attorney Fees",
+      "Dog License Fees",
+      "PFAS Water Quality",
+      "Employee Review"
+    ],
+    "votes": [],
+    "issues": [
+      "government_elections",
+      "staffing_pay",
+      "water_utilities"
+    ]
+  },
+  {
+    "id": "rv_936972",
+    "source": "rib_mountain",
+    "title": "Park Commission Regular Meeting",
+    "date": "December 14, 2026",
+    "shortDate": "DEC 14",
+    "committee": "Park Commission",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Park%20Commission/2026/Agendas/261214%20Park%20Agenda.pdf#rz972",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Park%20Commission/2026/Agendas/261214%20Park%20Agenda.pdf#rz972",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Rib Mountain Park Commission was scheduled to meet to consider a request from the Wausau Noon Optimists to use Rookery Park and to discuss the future of tennis courts at two elementary schools. The meeting also included routine reports from the parks director and commission members.",
+    "agenda": [
+      {
+        "time": "4:30 P.M.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Minutes of the November 9, 2026 Park Commission Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Report Street/Park Director"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Recommendation on Request for Rookery Park Use – Wausau Noon Optimists"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion on Future of Tennis Courts at Rib Mountain Elementary and South Mountain Elementary"
+      },
+      {
+        "time": "N/A",
+        "item": "Report: Park Expense"
+      },
+      {
+        "time": "N/A",
+        "item": "Report: Park Project List"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports from Commission Members"
+      },
+      {
+        "time": "N/A",
+        "item": "Update to Pedestrian and Bike Path Map"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Comment"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Discussion and Recommendation on Request for Rookery Park Use – Wausau Noon Optimists",
+        "body": "The commission was scheduled to discuss and make a recommendation on a request from the Wausau Noon Optimists to use Rookery Park. The agenda does not specify the purpose or dates of the requested use."
+      },
+      {
+        "item": "Discussion on Future of Tennis Courts at Rib Mountain Elementary and South Mountain Elementary",
+        "body": "The commission was set to discuss the future of tennis courts at Rib Mountain Elementary and South Mountain Elementary. The agenda does not detail what options or changes were under consideration."
+      }
+    ],
+    "publicComment": "Public comment related to agenda items was on the agenda at the start of the meeting. A separate public comment period was also scheduled near the end of the meeting.",
+    "actionItems": [
+      "Expected to make a recommendation on the Wausau Noon Optimists' request to use Rookery Park",
+      "Expected to discuss and potentially decide on the future of tennis courts at Rib Mountain Elementary and South Mountain Elementary"
+    ],
+    "topics": [
+      "Parks",
+      "Rookery Park",
+      "Tennis Courts",
+      "Elementary Schools",
+      "Pedestrian and Bike Paths"
+    ],
+    "votes": [],
+    "issues": [
+      "parks_recreation"
+    ]
+  },
+  {
+    "id": "rv_2201010",
+    "source": "rothschild",
+    "title": "Village Board",
+    "date": "December 14, 2026",
+    "shortDate": "DEC 14",
+    "committee": "Village Board",
+    "duration": null,
+    "url": "https://www.rothschildwi.com/12-14-2026%20Village%20Board%20Agenda.pdf#rz1010",
+    "docUrl": "https://www.rothschildwi.com/12-14-2026%20Village%20Board%20Agenda.pdf#rz1010",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Rothschild Board was scheduled to review the 2027 fee schedule and a salary resolution for staff. The board also planned to discuss intergovernmental agreements with neighboring municipalities and updates to the Cedar Creek Recreation Area.",
+    "agenda": [
+      {
+        "time": "6:30 p.m.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Pledge of Allegiance"
+      },
+      {
+        "time": "N/A",
+        "item": "Requests and Statements from the Audience"
+      },
+      {
+        "time": "N/A",
+        "item": "Announcements and Statements from the Village Board"
+      },
+      {
+        "time": "N/A",
+        "item": "Board, Committees, or Commission Referrals"
+      },
+      {
+        "time": "N/A",
+        "item": "Minutes of Previous Meeting(s): Joint Water Utility Commission and Village Board Meeting Minutes of November 23, 2026"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Regarding the 2027 Fee Schedule"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Regarding Salary Resolution 2026-10"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Regarding Intergovernmental Agreement Between the Villages of Rothschild and Kronenwetter, Marathon County"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Regarding Cedar Creek Recreation Area/Aquatics Newsletter Draft"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Regarding the Intergovernmental Agreement Between the Villages of Rothschild and Weston and City of Schofield, Marathon County"
+      },
+      {
+        "time": "N/A",
+        "item": "Consideration of Motion to Adjourn to Closed Session Pursuant to Wisconsin Statutes Section 19.85 (1)(c) to Discuss Employee Performance Evaluation Information for Full Time Personnel"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Reconvene into Open Session and take Action Regarding Items Discussed in Closed Session"
+      },
+      {
+        "time": "N/A",
+        "item": "Consideration of Motion to Adjourn to Closed Session Pursuant to Wisconsin Statutes Section 19.85 (1)(e) to Discuss the Possible Purchase of Property and Selling of Property Along Weston Avenue"
+      },
+      {
+        "time": "N/A",
+        "item": "Motion to Reconvene into Open Session and take Action Regarding Items Discussed in Closed Session"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "2027 Fee Schedule",
+        "body": "The board was scheduled to discuss and act on the village's fee schedule for 2027. This item covers fees and rates that residents and businesses pay for village services."
+      },
+      {
+        "item": "Salary Resolution 2026-10",
+        "body": "The board was set to consider a salary resolution for village staff. The specific pay changes or positions involved were not detailed on the agenda."
+      },
+      {
+        "item": "Intergovernmental Agreement Between the Villages of Rothschild and Kronenwetter, Marathon County",
+        "body": "The board was scheduled to discuss and act on an agreement with the Village of Kronenwetter. The specific terms and purpose of the agreement were not stated on the agenda."
+      },
+      {
+        "item": "Cedar Creek Recreation Area/Aquatics Newsletter Draft",
+        "body": "The board was set to review and act on a newsletter draft for Cedar Creek Recreation Area and its aquatics programs. Details about the newsletter content were not included on the agenda."
+      },
+      {
+        "item": "Intergovernmental Agreement Between the Villages of Rothschild and Weston and City of Schofield, Marathon County",
+        "body": "The board was scheduled to discuss and act on an agreement involving the Villages of Rothschild and Weston and the City of Schofield. The specific terms of this three-party agreement were not detailed on the agenda."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda. Residents could address the board during 'Requests and Statements from the Audience,' limited to 3 minutes per person. The board noted it could not engage in dialogue during public comments due to open meeting laws.",
+    "actionItems": [
+      "Board scheduled to vote on the 2027 fee schedule",
+      "Board expected to consider Salary Resolution 2026-10",
+      "Board scheduled to vote on intergovernmental agreement with Village of Kronenwetter",
+      "Board expected to act on Cedar Creek Recreation Area/Aquatics newsletter draft",
+      "Board scheduled to vote on intergovernmental agreement with Villages of Rothschild and Weston and City of Schofield",
+      "Board expected to meet in closed session to review employee performance evaluations",
+      "Board expected to meet in closed session to discuss possible property purchase and sale along Weston Avenue"
+    ],
+    "topics": [
+      "2027 Fees",
+      "Staff Salaries",
+      "Intergovernmental Agreements",
+      "Cedar Creek Recreation",
+      "Property Along Weston Avenue"
+    ],
+    "votes": [],
+    "issues": [
+      "taxes_fees",
+      "staffing_pay",
+      "parks_recreation"
+    ]
+  },
+  {
+    "id": "rv_2201011",
+    "source": "rothschild",
+    "title": "Water Utility Commission",
+    "date": "December 14, 2026",
+    "shortDate": "DEC 14",
+    "committee": "Water Utility",
+    "duration": null,
+    "url": "https://www.rothschildwi.com/12-14-2026%20Water%20Utility%20Agenda.pdf#rz1011",
+    "docUrl": "https://www.rothschildwi.com/12-14-2026%20Water%20Utility%20Agenda.pdf#rz1011",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Rothschild Water Utility Commission was scheduled to consider two substantive matters: a resolution about how the village charges for public fire protection through its waterworks, and a contract issue related to lead exceedance in the water supply. These items affect how residents' water bills are structured and water quality safeguards.",
+    "agenda": [
+      {
+        "time": "6:15 p.m.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Regarding Resolution 2026-09, A Resolution Authorizing the Rothschild Waterworks of the Village of Rothschild to Direct Charge Public Fire Protection"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action Regarding Lead Exceedance Water Quality Contract"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Resolution 2026-09: Direct Charge Public Fire Protection",
+        "body": "The commission was scheduled to discuss and possibly vote on Resolution 2026-09. This resolution would authorize the village waterworks to directly charge for public fire protection services. The change affects how the village bills for fire protection through its water utility."
+      },
+      {
+        "item": "Lead Exceedance Water Quality Contract",
+        "body": "The commission was set to discuss and possibly take action on a contract related to lead exceedance in the water supply. Lead exceedance occurs when water tests show unsafe levels of lead. The contract details are not specified in the agenda."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "scheduled to vote on Resolution 2026-09 regarding direct charging for public fire protection",
+      "expected to consider and act on a lead exceedance water quality contract"
+    ],
+    "topics": [
+      "Water Utility Rates",
+      "Fire Protection Billing",
+      "Water Quality",
+      "Lead Testing"
+    ],
+    "votes": [],
+    "issues": [
+      "water_utilities",
+      "taxes_fees"
+    ]
+  },
+  {
+    "id": "iq_3520",
+    "source": "mosinee",
+    "title": "Common Council - Regular Meeting",
+    "date": "December 14, 2026",
+    "shortDate": "DEC 14",
+    "committee": "City Council",
+    "duration": null,
+    "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3520",
+    "docUrl": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3520",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Mosinee Common Council was scheduled to hold its regular meeting to address the 2027 utility budget, water quality concerns, employee compensation, and animal services agreements. The meeting covered routine city operations and several items requiring council action.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "City of Mosinee 2027 Utility Budget - Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "Fehr Graham 2027 Safety Training Proposal - Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "City Municipal Drinking Water - East System - PFAS - Update"
+      },
+      {
+        "time": "N/A",
+        "item": "Building Permit Applications - Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "Building Inspector's Report - Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "Code Enforcement Report - Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "Staff Training Requests - Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "2027 Salary Compensation for non-represented full-time and part-time City employees - Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "Stray Cat Impoundment Services Agreement between the City of Mosinee and the Humane Society of Marathon County - Discussion and possible action"
+      },
+      {
+        "time": "N/A",
+        "item": "Animal Held For Cause Services Agreement between the City of Mosinee and the Humane Society of Marathon County - Discussion and possible action"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "City of Mosinee 2027 Utility Budget",
+        "body": "The council was scheduled to discuss and take possible action on the city's utility budget for 2027. This covers water, sewer, stormwater and other utility services the city provides to residents."
+      },
+      {
+        "item": "Fehr Graham 2027 Safety Training Proposal",
+        "body": "The council was set to discuss and possibly approve a safety training proposal from Fehr Graham for 2027. This involves employee training in workplace safety matters."
+      },
+      {
+        "item": "City Municipal Drinking Water - East System - PFAS",
+        "body": "The council was scheduled to receive an update on PFAS (a chemical contaminant) in the city's east drinking water system. PFAS are persistent chemicals found in some water supplies that may pose health risks."
+      },
+      {
+        "item": "Building Permit Applications",
+        "body": "The council was set to discuss and possibly act on building permit applications submitted to the city. Building permits authorize construction or renovation work on properties within Mosinee."
+      },
+      {
+        "item": "2027 Salary Compensation for non-represented full-time and part-time City employees",
+        "body": "The council was scheduled to discuss and possibly approve salary levels for city employees not covered by union contracts. The council may hold a closed session to discuss employee compensation details."
+      },
+      {
+        "item": "Stray Cat Impoundment Services Agreement with Humane Society of Marathon County",
+        "body": "The council was set to discuss and possibly approve an agreement with the Humane Society for handling stray cats impounded by the city."
+      },
+      {
+        "item": "Animal Held For Cause Services Agreement with Humane Society of Marathon County",
+        "body": "The council was scheduled to discuss and possibly approve an agreement with the Humane Society for caring for animals held by the city pending legal action or owner resolution."
+      }
+    ],
+    "publicComment": "Public comment was on the agenda for non-agenda items and for specific agenda items other than public hearings.",
+    "actionItems": [
+      "scheduled to vote on the 2027 utility budget",
+      "scheduled to vote on the Fehr Graham 2027 safety training proposal",
+      "scheduled to vote on building permit applications",
+      "scheduled to vote on 2027 salary compensation for non-represented city employees",
+      "scheduled to vote on stray cat impoundment services agreement with Humane Society of Marathon County",
+      "scheduled to vote on animal held for cause services agreement with Humane Society of Marathon County"
+    ],
+    "topics": [
+      "2027 Budget",
+      "Utility Rates",
+      "Water Quality",
+      "Employee Compensation",
+      "Public Safety"
+    ],
+    "votes": [],
+    "issues": [
+      "budgets_spending",
+      "water_utilities",
+      "staffing_pay"
+    ]
+  },
+  {
     "id": "ac_2820261210",
     "source": "weston",
     "title": "Mountain Bay Metropolitan Police Oversight Board",
@@ -23588,205 +24369,6 @@
     "issues": [
       "zoning_land_use",
       "environment_energy"
-    ]
-  },
-  {
-    "id": "ac_2820261102",
-    "source": "weston",
-    "title": "Mountain Bay Metropolitan Police Oversight Board",
-    "date": "November 2, 2026",
-    "shortDate": "NOV 2",
-    "committee": "Mountain Bay Metro Police",
-    "duration": null,
-    "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11022026-1986",
-    "docUrl": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11022026-1986",
-    "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Mountain Bay Metropolitan Police Oversight Board was scheduled to meet to review budget performance, discuss possible changes to a police department building site plan, and consider a proposal from Buell Consulting. The board oversees the shared police department serving the villages of Rothschild, Weston, and the town of Schofield.",
-    "agenda": [
-      {
-        "time": "3:30 p.m.",
-        "item": "Call to Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Announcements and Statements from the Audience"
-      },
-      {
-        "time": "N/A",
-        "item": "Minutes of Previous Meeting(s) - Oversight Board Meeting Minutes of October 06, 2026"
-      },
-      {
-        "time": "N/A",
-        "item": "Budget to Actual"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion and Possible Action Regarding Possible Changes on the Site Plan"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion and Possible Action Regarding a Proposal from Buell Consulting"
-      },
-      {
-        "time": "N/A",
-        "item": "Announcements and Statements from the Oversight Board"
-      },
-      {
-        "time": "N/A",
-        "item": "Set Date, Time, and Agenda Items to Discuss at Next Meeting"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjourn"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Budget to Actual",
-        "body": "The board was scheduled to review budget performance comparing actual spending and revenue through September 2026 against the approved 2026 budget. The report shows intergovernmental charges for services from member municipalities at 75 percent of budget and miscellaneous revenues significantly exceeding budget projections."
-      },
-      {
-        "item": "Discussion and Possible Action Regarding Possible Changes on the Site Plan",
-        "body": "The board was set to discuss and possibly approve changes to the police department building site plan. Based on prior meeting minutes, this involves adjustments made due to a gas line running through the property and decisions about sidewalk width, lot clearing, and site layout."
-      },
-      {
-        "item": "Discussion and Possible Action Regarding a Proposal from Buell Consulting",
-        "body": "The board was scheduled to discuss and possibly take action on a proposal from Buell Consulting. No details about the nature of this proposal appear in the agenda materials provided."
-      }
-    ],
-    "publicComment": "Public comment was on the agenda. Announcements and Statements from the Audience is listed as the only opportunity for the public to address any items of concern, including agenda items. Public comments are limited to 3 minutes per person, and no action will be taken during public comments.",
-    "actionItems": [
-      "Expected to review and approve minutes from the October 6, 2026 meeting",
-      "Scheduled to review budget performance against 2026 budget",
-      "Scheduled to discuss and vote on possible changes to the police department building site plan",
-      "Scheduled to discuss and vote on a proposal from Buell Consulting",
-      "Expected to set date, time, and agenda items for the next meeting"
-    ],
-    "topics": [
-      "Budget Review",
-      "Police Department Building Project",
-      "Site Plan Changes",
-      "Buell Consulting Proposal"
-    ],
-    "votes": [],
-    "scanned": true,
-    "issues": [
-      "budgets_spending",
-      "buildings_facilities"
-    ]
-  },
-  {
-    "id": "P2GhbpI7KkY",
-    "source": "marathon",
-    "title": "Board (Budget Hearing)",
-    "date": "November 2, 2026",
-    "shortDate": "NOV 2",
-    "committee": "County Board",
-    "duration": "2h 2m",
-    "url": "https://www.youtube.com/watch?v=P2GhbpI7KkY",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Marathon County Board held its annual budget hearing on November 2, 2026, receiving a presentation of the proposed 2027 budget from County Administrator Leonard and HR Finance Committee Chair Robinson. The budget features a property tax rate drop of 1 cent to $3.48, maintains current service levels, and is anchored by a no-new-debt funding strategy for the approximately $55 million highway facility relocation from West Street to the Highway 51/Cronin Wetter site. No budget amendments were adopted at this meeting; the board will consider amendments and adopt the final budget at a November 10, 2026 meeting.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to order, Pledge of Allegiance, moment of silence, and reading of notice"
-      },
-      {
-        "time": "N/A",
-        "item": "Roll call"
-      },
-      {
-        "time": "N/A",
-        "item": "Public comment on agenda items (none signed up)"
-      },
-      {
-        "time": "N/A",
-        "item": "Budget hearing overview by HR Finance Committee Chair Robinson"
-      },
-      {
-        "time": "N/A",
-        "item": "Administrator's presentation of proposed 2027 budget highlights"
-      },
-      {
-        "time": "N/A",
-        "item": "Overview of changes adopted by committee for publication (none)"
-      },
-      {
-        "time": "N/A",
-        "item": "Public hearing on proposed 2027 budget"
-      },
-      {
-        "time": "N/A",
-        "item": "Board discussion of proposed 2027 budget"
-      },
-      {
-        "time": "N/A",
-        "item": "Educational discussion of items to be voted on November 10, 2026 (appointments, rezones, ordinances, resolutions)"
-      },
-      {
-        "time": "N/A",
-        "item": "Announcements and adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Overview of proposed 2027 budget",
-        "body": "HR Finance Committee Chair Robinson outlined the year-long budget development process, noting no amendments had been made since the administrator's September 29 presentation. County Administrator Leonard presented key budget metrics: the property tax rate drops 1 cent to $3.48, Marathon County has the lowest per capita spending and levy rate in the region, and net new construction growth was approximately 1.545%. Leonard emphasized the cornerstone of the budget is shifting the $3.5 million North Central Healthcare payment onto the debt levy to fund the new highway facility without incurring new debt, a strategy he called unprecedented in scale among Wisconsin local governments."
-      },
-      {
-        "item": "Public hearing on proposed 2027 budget — Flock license plate reader cameras",
-        "body": "Two residents testified urging the board to defund the county's Flock Safety license plate reader system, citing mass surveillance concerns, lack of board oversight over the grant contracts, data-sharing with approximately 1,397 agencies across roughly 40 states, and a 2022 contract granting Flock a perpetual license to county citizen data. They asked the board to amend the budget to prohibit county funds — including grant funds — from going to Flock without a board vote, and to require public hearings before accepting future surveillance technology grants. Sheriff Bib subsequently addressed the board, defending the technology as a law enforcement tool with ongoing audits conducted twice monthly by a captain, stating the data belongs solely to Marathon County, that deputies must have an active case number to access the system, and that the department does not use it for immigration enforcement. Supervisor Krebs supported the sheriff's position, comparing it to other law enforcement tools. Supervisor Robinson announced he had arranged a meeting between the sheriff and one of the public commenters to explore resolution. The board agreed to take up the issue in depth at the next Public Safety Committee meeting on November 10."
-      },
-      {
-        "item": "Public hearing on proposed 2027 budget — Highway facility funding strategy",
-        "body": "A resident, a former county board member, testified raising four concerns: the long-term taxpayer implications of Scenario 2A projecting $62.9 million in additional debt levy by 2042, the full $3.5 million shift to debt levy in year one versus the phased approach described in Resolution 4926, and whether proceeds from the Thomas Street, River Drive, and 28th Avenue properties or excess reserves could reduce the $25 million funding gap. Administrator Leonard responded that placing the full amount on the debt levy promptly is necessary to limit the period during which the general fund is being drawn down, reducing the risk of needing to borrow for other capital projects; he confirmed property sale proceeds and post-audit excess reserves would be applied to shorten the interfund loan term. Supervisors Cavelli and Nisth pressed for further detail on phasing options and use of highway reserves, with Finance Director Sam Fensky clarifying the working capital calculation methodology."
-      },
-      {
-        "item": "Social services staffing — 12 new positions",
-        "body": "Supervisor Sundowski questioned the rationale and cost for 12 new positions in the Social Services department. Administrator Leonard and Social Services Director Christa explained that the Children's Long-Term Support (CLTS) social worker positions are fully federally funded through Medicaid billing based on caseload metrics required by the state, that the county is under a corrective action plan obligation to eliminate its waitlist, and that positions will be filled incrementally as caseloads grow. The quality assurance or PCR positions are funded through the state contract stemming from federal requirements and carry no direct tax levy impact; if federal or state funding ends, the positions would be eliminated."
-      },
-      {
-        "item": "User fees and equity concerns",
-        "body": "Supervisor Leur raised concerns that increasing user fees disproportionately burdens lower-income residents and asked staff to track the impact of fee changes on service utilization. Administrator Leonard acknowledged the tension between cost recovery and equity, noted that some fees — such as the marriage license fee — were not increased at the county clerk's recommendation, and stressed that fee and service-level decisions are ultimately board policy choices. He flagged solid waste tipping fees as highly consequential and noted two additional fee items — a professional services fee in the medical examiner's office and minor solid waste changes — would be brought before the board before final budget adoption."
-      },
-      {
-        "item": "Tax-deed property sale — Resolution 77-26",
-        "body": "Supervisor Jensen questioned why the county would sell a tax-delinquent property to the city for $1 when over $75,000 in back taxes and penalties were owed. Administrator Leonard explained that an appraiser valued the property at $0 due to environmental hazards requiring demolition, making cost recovery impossible, and that the city's offer — which does not meet the board's policy requiring the county to be made whole on past-due taxes — was brought to the full board precisely because it falls outside standard policy. The city intends to remediate the property and return it to the tax rolls. Supervisor Robinson noted the county has become more aggressive in earlier title-taking to prevent such situations from accumulating. Supervisor Griner asked whether a part-time position focused on delinquent property recovery would be cost-effective; Leonard suggested the county's existing process has largely caught up and that by 2028 the work would be mostly maintenance."
-      },
-      {
-        "item": "Educational discussion of November 10 action items",
-        "body": "The board previewed several items scheduled for action on November 10, including an appointment of Jennifer Marzu to the Local Emergency Planning Committee, four rezoning ordinances (Town of Green Valley, Town of Marathon, and two in the Town of McMillan), an ATV/UTV ordinance for Highway 34, and two zoning amendment resolutions. Supervisor G flagged concerns about the ATV/UTV ordinance that she planned to raise at the Infrastructure Committee. Supervisors Sandulski and Morash expressed support for the ATV/UTV ordinance based on constituent calls. Supervisor Drew noted that a letter from an attorney regarding the Town of Marathon rezone (MK7 Enterprises) would be discussed at committee the following day. Regarding UW-Stevens Point property, Leonard reported due diligence is underway with the City of Wausau on most buildings through end of Q1 of next year, while the theater building is being pursued for a one-year lease with the Marathon County Center for Arts and Culture ahead of a nonprofit transfer."
-      }
-    ],
-    "publicComment": "Three residents spoke during the public hearing on the proposed 2027 budget. The first speaker, who identified herself as the executive director of a domestic violence agency, asked the board to amend the budget to prohibit county funds from being used for Flock license plate reader cameras without a board vote, to require public hearings before accepting future surveillance technology grants, and to seek a corporate counsel opinion on the board's authority and liability. The second speaker argued the Flock system constitutes mass surveillance, cited data showing 464,000 vehicles logged in 30 days with data shared with roughly 1,500 agencies, and found no statistically significant reduction in vehicle theft or property crime attributable to the cameras; he asked for a budget provision barring Flock funding without further study and for the sheriff to implement mandatory audits, quarterly public reports, and limited data-sharing. The third speaker, a resident of Kronau, identified himself as a former county board member and expressed support for the highway facility project and the no-new-debt funding concept but raised concerns about the long-term taxpayer cost of Scenario 2A, the apparent immediate rather than phased shift of the $3.5 million NCHC payment to the debt levy in year one, and asked the board to evaluate whether property sale proceeds and excess reserves could reduce the $25 million funding gap.",
-    "actionItems": [
-      "Board members wishing to propose budget amendments must submit them to Clerk, Administrator Leonard, or HR Finance Committee Chair Robinson by Friday so the HR Finance Committee can consider them at its Monday meeting",
-      "Full county board to adopt 2027 budget and capital improvement plan at the November 10, 2026 meeting at 6 p.m.",
-      "Sheriff to present detailed Flock camera memo and full presentation at the Public Safety Committee meeting on November 10",
-      "Supervisor Robinson to facilitate a meeting between the sheriff and the resident who raised Flock concerns to explore resolution",
-      "All board members wishing to attend the Public Safety Committee Flock presentation should notify Chair Gibbs or the Public Safety Committee chair so a Baird notice can be issued",
-      "Staff to bring two fee schedule amendments (medical examiner professional services fee and minor solid waste changes) to the board before final budget adoption",
-      "Staff to bring a resolution finalizing accounting entries for Social Improvement and American Rescue Plan Act funds (Forensic Science Center project) to the board likely next month following the audit",
-      "HR Finance and Property Committee and Extension Education Economic Development Committee to meet Thursday to review second round of RFPs on River Drive properties",
-      "Staff to continue marketing Thomas Street (400 East Thomas) and 28th Avenue parcels and report proceeds for application toward the highway interfund loan",
-      "Post-audit review to assess excess highway reserve funds above working capital designation and Social Improvement rollover funds available to shorten the highway facility interfund loan term",
-      "City of Wausau due diligence period on UW-Stevens Point buildings (excluding theater) to run through end of Q1 next year; one-year lease with Marathon County Center for Arts and Culture for the theater to be presented to full board before year-end"
-    ],
-    "topics": [
-      "Budget",
-      "Public Safety",
-      "Highway Facility Funding",
-      "Surveillance Technology",
-      "Staffing"
-    ],
-    "votes": [],
-    "issues": [
-      "budgets_spending",
-      "public_safety",
-      "health_human_services"
     ]
   },
   {

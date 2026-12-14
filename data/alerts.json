@@ -1,6 +1,51 @@
 {
   "entries": [
     {
+      "id": "a_8ace6d8325e2e48f838b",
+      "kind": "agenda",
+      "source": "dc_everest",
+      "board": "DC Everest School Board",
+      "meeting": "Regular School Board Meeting",
+      "date": "2026-12-16",
+      "time": "6:30 PM",
+      "issues": [
+        "borrowing_debt",
+        "budgets_spending",
+        "staffing_pay"
+      ],
+      "text": "The DC Everest School Board is scheduled to vote on a $94.1 million bond referendum to fund major facility improvements. The board will also discuss teacher pay, school calendar changes, and early learning programs.",
+      "items": [
+        {
+          "item": "General obligation bonds up to $94.1 million for facilities",
+          "action": "vote"
+        },
+        {
+          "item": "Facility Study presentation and updates",
+          "action": "report"
+        },
+        {
+          "item": "Certified staff compensation refresh study results",
+          "action": "report"
+        },
+        {
+          "item": "School calendar start date waiver request",
+          "action": "discussion"
+        },
+        {
+          "item": "Second reading of four district policies",
+          "action": "vote"
+        },
+        {
+          "item": "Budget preparations and early learning programs",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://meetings.boardbook.org/Public/Agenda/1315?meeting=778801",
+      "first_seen": "2026-12-14T03:05:37+00:00"
+    },
+    {
       "id": "r_cc_2505",
       "kind": "result",
       "source": "wausau",
@@ -3082,6 +3127,7 @@
     "a_79b501d8ef793513b2cf": "2026-12-11T17:09:46+00:00",
     "a_7fc4b240625bbaece3a4": "2026-12-10T22:10:19+00:00",
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
+    "a_8ace6d8325e2e48f838b": "2026-12-14T03:05:37+00:00",
     "a_a18807bf8e79f3d42c92": "2026-12-11T17:09:46+00:00",
     "a_bde0eea9448c0311b6b8": "2026-12-11T17:09:46+00:00",
     "a_c0025436f0c30c706fd8": "2026-11-24T01:39:19+00:00",

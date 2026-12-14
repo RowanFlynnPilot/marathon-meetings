@@ -10238,5 +10238,95 @@
     "input_tokens": 1972,
     "output_tokens": 371,
     "usd": 0.003827
+  },
+  {
+    "ts": "2026-12-14T03:02:13.791622+00:00",
+    "meeting_id": "bb_779222",
+    "jurisdiction": "school_board",
+    "purpose": "boardbook_agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 5224,
+    "output_tokens": 1411,
+    "usd": 0.012279
+  },
+  {
+    "ts": "2026-12-14T03:02:22.381709+00:00",
+    "meeting_id": "kw_1d35bb269cc34540bdb8864a9c5b4775",
+    "jurisdiction": "kronenwetter",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2407,
+    "output_tokens": 973,
+    "usd": 0.007272
+  },
+  {
+    "ts": "2026-12-14T03:03:31.302662+00:00",
+    "meeting_id": "iq_3520",
+    "jurisdiction": "mosinee",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2367,
+    "output_tokens": 1207,
+    "usd": 0.008402
+  },
+  {
+    "ts": "2026-12-14T03:03:40.610586+00:00",
+    "meeting_id": "rv_2201011",
+    "jurisdiction": "rothschild",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2130,
+    "output_tokens": 582,
+    "usd": 0.00504
+  },
+  {
+    "ts": "2026-12-14T03:03:52.622916+00:00",
+    "meeting_id": "rv_2201010",
+    "jurisdiction": "rothschild",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2624,
+    "output_tokens": 1455,
+    "usd": 0.009899
+  },
+  {
+    "ts": "2026-12-14T03:04:03.103130+00:00",
+    "meeting_id": "rv_936972",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2266,
+    "output_tokens": 857,
+    "usd": 0.006551
+  },
+  {
+    "ts": "2026-12-14T03:04:14.896923+00:00",
+    "meeting_id": "hg_2172459704508202132756230591566566556",
+    "jurisdiction": "stettin",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2219,
+    "output_tokens": 1293,
+    "usd": 0.008684
+  },
+  {
+    "ts": "2026-12-14T03:05:01.682953+00:00",
+    "meeting_id": "8ace6d8325e2e48f838b",
+    "jurisdiction": "dc_everest",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2638,
+    "output_tokens": 464,
+    "usd": 0.004958
+  },
+  {
+    "ts": "2026-12-14T03:05:33.602151+00:00",
+    "meeting_id": "(roundup)",
+    "jurisdiction": "(all)",
+    "purpose": "roundup",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 4596,
+    "output_tokens": 469,
+    "usd": 0.020823
   }
 ]

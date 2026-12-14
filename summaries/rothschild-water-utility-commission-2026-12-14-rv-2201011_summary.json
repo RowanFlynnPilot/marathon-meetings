@@ -1,0 +1,54 @@
+{
+  "overview": "Based on the published agenda, the Rothschild Water Utility Commission was scheduled to consider two substantive matters: a resolution about how the village charges for public fire protection through its waterworks, and a contract issue related to lead exceedance in the water supply. These items affect how residents' water bills are structured and water quality safeguards.",
+  "committee": "Rothschild Water Utility Commission",
+  "presiding": "Elizabeth Felkner, Presiding Officer or Designee",
+  "agenda": [
+    {
+      "time": "6:15 p.m.",
+      "item": "Call to Order"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and Possible Action Regarding Resolution 2026-09, A Resolution Authorizing the Rothschild Waterworks of the Village of Rothschild to Direct Charge Public Fire Protection"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and Possible Action Regarding Lead Exceedance Water Quality Contract"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjourn"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Resolution 2026-09: Direct Charge Public Fire Protection",
+      "body": "The commission was scheduled to discuss and possibly vote on Resolution 2026-09. This resolution would authorize the village waterworks to directly charge for public fire protection services. The change affects how the village bills for fire protection through its water utility."
+    },
+    {
+      "item": "Lead Exceedance Water Quality Contract",
+      "body": "The commission was set to discuss and possibly take action on a contract related to lead exceedance in the water supply. Lead exceedance occurs when water tests show unsafe levels of lead. The contract details are not specified in the agenda."
+    }
+  ],
+  "publicComment": "Not indicated on agenda.",
+  "actionItems": [
+    "scheduled to vote on Resolution 2026-09 regarding direct charging for public fire protection",
+    "expected to consider and act on a lead exceedance water quality contract"
+  ],
+  "issues": [
+    "water_utilities",
+    "taxes_fees"
+  ],
+  "topics": [
+    "Water Utility Rates",
+    "Fire Protection Billing",
+    "Water Quality",
+    "Lead Testing"
+  ],
+  "_source": "agenda",
+  "title": "Water Utility Commission - 2026-12-14",
+  "url": "https://www.rothschildwi.com/12-14-2026%20Water%20Utility%20Agenda.pdf#rz1011",
+  "source": "rothschild",
+  "doc_url": "https://www.rothschildwi.com/12-14-2026%20Water%20Utility%20Agenda.pdf#rz1011",
+  "processed_at": "2026-12-14T03:03:40.617959+00:00"
+}

@@ -1,0 +1,127 @@
+{
+  "overview": "Based on the published agenda, the Town of Stettin Board was scheduled to meet on December 14, 2026, to handle routine business and consider several substantive matters. These included planning commission appointments, a potential attorney rate increase, dog license fees, and a water quality grant program. The board was also set to conduct a closed session employee review.",
+  "committee": "Town of Stettin Board",
+  "presiding": "Chairman Tim Buttke",
+  "agenda": [
+    {
+      "time": "7:00 pm",
+      "item": "Meeting called to order"
+    },
+    {
+      "time": "N/A",
+      "item": "Pledge of allegiance"
+    },
+    {
+      "time": "N/A",
+      "item": "Approval of previous meeting minutes"
+    },
+    {
+      "time": "N/A",
+      "item": "Treasurer's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Zoning Administrator's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Clerk's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion Period for audience (3-minute limit)"
+    },
+    {
+      "time": "N/A",
+      "item": "Planning commission member appointments for January 1, 2027 to December 31, 2028"
+    },
+    {
+      "time": "N/A",
+      "item": "Attorney rate increase"
+    },
+    {
+      "time": "N/A",
+      "item": "Resolution No 1-2027 Dog License Fees"
+    },
+    {
+      "time": "N/A",
+      "item": "Marathon County DNR PFAS Community Sampling Grant Program"
+    },
+    {
+      "time": "N/A",
+      "item": "Closed Session - Employee Review"
+    },
+    {
+      "time": "N/A",
+      "item": "Open Session - Discussion and possible action on employee review"
+    },
+    {
+      "time": "N/A",
+      "item": "Chairman's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Supervisor's Reports"
+    },
+    {
+      "time": "N/A",
+      "item": "New Business"
+    },
+    {
+      "time": "N/A",
+      "item": "Review and approval of accounts payable"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Planning commission member appointments for January 1, 2027 to December 31, 2028",
+      "body": "The board was scheduled to discuss and possibly act on appointments for seven planning commission members. The members up for reappointment or consideration were Robert Voigt, Ed Schmidt, Kris Schumacher, Perry Nikolai, Bruce Jaecks, Roger Lang, and Bill Buttke. Their term would run from January 1, 2027, through December 31, 2028."
+    },
+    {
+      "item": "Attorney rate increase",
+      "body": "The board was set to discuss and possibly act on an increase to the town's attorney rates. The agenda did not specify the proposed new rate or the reason for the increase."
+    },
+    {
+      "item": "Resolution No 1-2027 Dog License Fees",
+      "body": "The board was scheduled to discuss and possibly act on Resolution No 1-2027 regarding dog license fees. The agenda did not specify what changes to fees were being considered."
+    },
+    {
+      "item": "Marathon County DNR PFAS Community Sampling Grant Program",
+      "body": "The board was set to discuss and possibly act on participation in a Marathon County DNR grant program for PFAS sampling. PFAS are toxic chemicals found in drinking water and other sources. The agenda did not specify the program's scope or the town's commitment required."
+    },
+    {
+      "item": "Employee review",
+      "body": "The board was scheduled to hold a closed session to review an employee's performance, employment, compensation, or other personnel matters under state privacy rules. The board was then expected to reconvene in open session to discuss and possibly act on the results."
+    }
+  ],
+  "publicComment": "Public comment was on the agenda as a discussion period with a 3-minute limit per person.",
+  "actionItems": [
+    "Expected to consider reappointment of seven planning commission members for the 2027-2028 term",
+    "Scheduled to vote on attorney rate increase",
+    "Scheduled to vote on Resolution No 1-2027 regarding dog license fees",
+    "Expected to consider participation in Marathon County DNR PFAS Community Sampling Grant Program",
+    "Scheduled to discuss and vote on employee review results in open session"
+  ],
+  "issues": [
+    "government_elections",
+    "staffing_pay",
+    "water_utilities"
+  ],
+  "topics": [
+    "Planning Commission Appointments",
+    "Attorney Fees",
+    "Dog License Fees",
+    "PFAS Water Quality",
+    "Employee Review"
+  ],
+  "_source": "agenda",
+  "title": "Town Board Meeting - 2026-12-14",
+  "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w",
+  "source": "stettin",
+  "doc_url": "https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w",
+  "processed_at": "2026-12-14T03:04:14.901896+00:00"
+}
