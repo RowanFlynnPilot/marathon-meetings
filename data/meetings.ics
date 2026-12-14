@@ -178,6 +178,17 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:2d62a66a9c43b6e93ebe@marathon-meetings
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/Chicago:20261221T180000
+DTEND;TZID=America/Chicago:20261221T193000
+SUMMARY:Village of Kronenwetter: Plan Commission Meeting
+URL:https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission
+ -meeting-35
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:616ae4a2db6816ef61a0@marathon-meetings
 DTSTAMP:20261222T000000Z
 DTSTART;TZID=America/Chicago:20261222T150000

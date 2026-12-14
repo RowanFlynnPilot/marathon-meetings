@@ -10558,5 +10558,25 @@
     "input_tokens": 3096,
     "output_tokens": 926,
     "usd": 0.023178
+  },
+  {
+    "ts": "2026-12-14T18:19:25.839672+00:00",
+    "meeting_id": "cc_3666",
+    "jurisdiction": "wausau",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 3062,
+    "output_tokens": 2411,
+    "usd": 0.015117
+  },
+  {
+    "ts": "2026-12-14T18:19:43.608998+00:00",
+    "meeting_id": "cc_3607",
+    "jurisdiction": "wausau",
+    "purpose": "agenda_with_votes_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 3299,
+    "output_tokens": 1602,
+    "usd": 0.011309
   }
 ]

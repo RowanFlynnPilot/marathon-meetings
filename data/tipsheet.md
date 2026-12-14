@@ -265,4 +265,5 @@ Every decision the past week's summaries state has a vote listed for it.
 
 - City of Wausau: 1 meeting with no agenda read yet
 - Marathon County: 2 meetings with no agenda read yet
+- Village of Kronenwetter: 1 meeting with no agenda read yet
 - Village of Weston: 2 meetings with no agenda read yet

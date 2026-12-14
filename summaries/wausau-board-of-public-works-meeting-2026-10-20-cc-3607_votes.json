@@ -1,0 +1,355 @@
+{
+  "event_id": 3607,
+  "agenda_id": 2719,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "October 13, 2026 Regular Board of Public Works Minutes.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "MaryAnne Groat",
+              "seconder": "Eric Lindman",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "BoardofPublicWorks_Regular_DRAFTMinutes_10132026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10158)",
+              "type": "application/pdf",
+              "size": 1014951
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Open bids and make recommendation for the 2026 Sewer Rehabilitation Project.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "award the contract to Visu-Sewer in the amount of $435,027.50",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Change Order #1 to the agreement with GHD regarding the Wausau Water Supply Superfund Site.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Change Order #1 to the agreement with GHD regarding the Wausau Water Supply Superfund Site in the amount of $34,000",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "GHD WW Supply Superfund Site CO 1",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10084)",
+              "type": "application/pdf",
+              "size": 241224
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "2026 Street Construction Project A - Stark Street: Switlick & Sons, Inc., Pay Estimate #7.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Pay Estimate #7 in the amount of $256,047.03",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Switlick 2026 Proj A Pay Est 7",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10159)",
+              "type": "application/pdf",
+              "size": 6340977
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "d",
+          "name": "2026 Asphalt Paving Project A: RC Pavers, LLC, Pay Estimate #5.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Pay Estimate #5 in the amount of $176,721.15",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "RC Pavers 2026 Asphalt Paving Proj A Pay Est 5",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10150)",
+              "type": "application/pdf",
+              "size": 1680568
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "e",
+          "name": "Washington Street Siphon Replacement Project: A-1 Excavating LLC, Final Payment.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the final payment in the amount of $1,000.00",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "A1 Excavating Washington St Siphon Pay Est Final",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10151)",
+              "type": "application/pdf",
+              "size": 2628234
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "f",
+          "name": "2026 Riverfront Parking Lot Project: PGA, Inc., Pay Estimate #1.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Pay Estimate #1 in the amount of $343,279.49",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "PGA Riverfront Parking Lot Pay Est 1",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10152)",
+              "type": "application/pdf",
+              "size": 5315263
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "g",
+          "name": "2026 City Hall & Fire Department Concrete Project: Concrete Creations of WI, Inc., Change Order #1.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Change Order #1 in the amount of $800.00",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Concrete Creations CH FD CO 1",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10153)",
+              "type": "application/pdf",
+              "size": 628394
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "h",
+          "name": "2026 City Hall & Fire Department Concrete Project: Concrete Creations of WI, Inc., Pay Estimate #2.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Pay Estimate #2 in the amount of $2,983.00",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Concrete Creations CH FD Pay Est 2",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10154)",
+              "type": "application/pdf",
+              "size": 1595086
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "i",
+          "name": "Crocker Street Lift Station Replacement: Haas Sons, Inc., Pay Estimate #1.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve Pay Estimate #1 in the amount of $192,340.80",
+              "passed": true,
+              "initiator": "Eric Lindman",
+              "seconder": "MaryAnne Groat",
+              "yes": [
+                "Eric Lindman",
+                "MaryAnne Groat",
+                "Anne Jacobson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Haas Crocker St LS Pay Est 1",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10155)",
+              "type": "application/pdf",
+              "size": 2691666
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "j",
+          "name": "Pay Estimate #35 with Community Infrastructure Partners for replacement of lead service lines.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "CIP Year 3 LSL Disbursement Request Form 8700-366-CIP Request35",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10156)",
+              "type": "application/pdf",
+              "size": 1258778
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "k",
+          "name": "Pay Estimate with Community Infrastructure Partners for the Outreach Grant Program for work completed in September.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "September Outreach Wausau Disbursement Request Form - Supporting Worksheet Package",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10157)",
+              "type": "application/pdf",
+              "size": 1061883
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve [AGENDA_ITEM_NAME]",
+          "passed": true,
+          "initiator": "Eric Lindman",
+          "seconder": "MaryAnne Groat",
+          "yes": [
+            "Eric Lindman",
+            "MaryAnne Groat",
+            "Anne Jacobson"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

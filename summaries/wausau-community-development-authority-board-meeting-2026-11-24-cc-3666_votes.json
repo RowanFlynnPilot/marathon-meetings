@@ -1,0 +1,528 @@
+{
+  "event_id": 3666,
+  "agenda_id": 2773,
+  "items": [
+    {
+      "number": "1",
+      "name": "Call the Meeting to Order",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Approval of Minutes from 09/22/26",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Minutes 09-22-26",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Minutes 09-22-26",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11627)",
+              "type": "application/pdf",
+              "size": 127414
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Introductions and Welcome to new CDA Commissioner and CDA Administrative Assistant",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "4",
+      "name": "Finance Committee Report",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Finance Committee Chair Report",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "11-18-26 Chair Report",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11658)",
+              "type": "application/pdf",
+              "size": 293317
+            },
+            {
+              "name": "CFP 2026 Grant Detail Sept 2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11632)",
+              "type": "application/pdf",
+              "size": 253745
+            },
+            {
+              "name": "CDA Income Stmt Summary 09-30-26",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11633)",
+              "type": "application/pdf",
+              "size": 73290
+            },
+            {
+              "name": "Financials 3rd Qtr 2026 Income Statement",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11634)",
+              "type": "application/pdf",
+              "size": 79130
+            },
+            {
+              "name": "Financials 3rd Qtr 2026 Balance Sheet",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11635)",
+              "type": "application/pdf",
+              "size": 76158
+            },
+            {
+              "name": "RVT Income Stmt Summary 09-30-26",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11636)",
+              "type": "application/pdf",
+              "size": 73636
+            },
+            {
+              "name": "RVT LLC Financials",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11637)",
+              "type": "application/pdf",
+              "size": 298260
+            },
+            {
+              "name": "2027 HCV",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11638)",
+              "type": "application/pdf",
+              "size": 95931
+            },
+            {
+              "name": "2027 PH",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11639)",
+              "type": "application/pdf",
+              "size": 122307
+            },
+            {
+              "name": "2027 TER",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11640)",
+              "type": "application/pdf",
+              "size": 120761
+            },
+            {
+              "name": "2027 RVT LLC",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11641)",
+              "type": "application/pdf",
+              "size": 126269
+            },
+            {
+              "name": "2027 Fulton",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11642)",
+              "type": "application/pdf",
+              "size": 112976
+            },
+            {
+              "name": "2027 8th Avenue",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11643)",
+              "type": "application/pdf",
+              "size": 97378
+            },
+            {
+              "name": "HCV Interest",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11644)",
+              "type": "application/pdf",
+              "size": 1167874
+            },
+            {
+              "name": "WCDA Interest Income payback to HUD calculation",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11645)",
+              "type": "application/pdf",
+              "size": 39624
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Consideration and Possible Action on 2027 Housing Choice Voucher (HCV) Program Budget",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "2027 HCV",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2027 HCV",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11646)",
+              "type": "application/pdf",
+              "size": 95934
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Consideration and Possible Action on Resolution #26-011 - 2027 Public Housing Program Budget",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "2027 PH",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "PHA Board Resolution HUD-52574_WI031 ID 14532",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11647)",
+              "type": "application/pdf",
+              "size": 103023
+            },
+            {
+              "name": "2027 PH",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11648)",
+              "type": "application/pdf",
+              "size": 122252
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "name": "Consideration and Possible Action on 2027 Riverview Terrace Program Budget",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "2027 TER",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2027 TER",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11649)",
+              "type": "application/pdf",
+              "size": 120752
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "8",
+      "name": "Consideration and Possible Action on 2027 Riverview Towers, LLC Program Budget",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "2027 RVT",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2027 RVT LLC",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11650)",
+              "type": "application/pdf",
+              "size": 128077
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "9",
+      "name": "Consideration and Possible Action on 2027 Fulton Street Budget",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "2027 Fulton",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2027 FUL",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11651)",
+              "type": "application/pdf",
+              "size": 112965
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "name": "Consideration and Possible Action on 2027 8th Avenue Budget",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "2027 8TH",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "2027 8TH",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11652)",
+              "type": "application/pdf",
+              "size": 97902
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "11",
+      "name": "Presentation by S.C. Koegler Consulting, LLC on Comprehensive Repositioning Options Plans for Wausau Community Development Authority - Scattered Sites Public Housing",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "PH Section 18",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "WCDA PH Respositioning Plan Options Report",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11653)",
+              "type": "application/pdf",
+              "size": 481803
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "name": "Consideration and Possible Action on Resolution #26-012 Section 18 Repositioning - Public Housing Scattered Sites to Project-Based Vouchers",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Resolution 26-012",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Resolution 26-012 Sesction 18 Repositioning",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11654)",
+              "type": "application/pdf",
+              "size": 95183
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "13",
+      "name": "Discussion and Possible Action on Authorizing the Sub- Recipient Agreement with the City of Wausau Community Development Department and Wausau Community Development Authority - Rental Property Agreement for 405 S 8th Avenue, Wausau",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Subrecipient Agreement",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Subrecipient Agreement Development rental management - Final",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11655)",
+              "type": "application/pdf",
+              "size": 185183
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "14",
+      "name": "Discussion and Possible Action on Bids Received for Riverview Towers LLC Masonry and Concrete Fa\u00e7ade Repair",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Concrete Facade Bids",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Invitation for Bids - RVT LLC Masonry & Concrete Facade Repair",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11656)",
+              "type": "application/pdf",
+              "size": 107659
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Bids",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Masonry Restoration Inc",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12666)",
+              "type": "application/pdf",
+              "size": 1825245
+            },
+            {
+              "name": "Building Restoration",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12667)",
+              "type": "application/pdf",
+              "size": 13556367
+            },
+            {
+              "name": "Advanced Masonry Restoration",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12668)",
+              "type": "application/pdf",
+              "size": 10237723
+            },
+            {
+              "name": "Innovative Masonry Restoration of WI",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12669)",
+              "type": "application/pdf",
+              "size": 26163138
+            },
+            {
+              "name": "Bid Tabulation",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12670)",
+              "type": "application/pdf",
+              "size": 491305
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "15",
+      "name": "Discussion and Possible Action on Request for Proposals - Capital Needs Assessment for the Wausau Community Development Authority - Scattered Sites Public Housing Properties",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "\u200bCNA",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "WCDA CNA 2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11657)",
+              "type": "application/pdf",
+              "size": 325358
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "16",
+      "name": "CLOSED SESSION pursuant to 19-85(1)(e) of the Wisconsin Statutes for delibertaing or negotiating the purchase of public properties, the investing of public funds, or conducting other specified public business, whenever competitive or bargaining reasons require a close session; For Request for Proposals Received for the Capital Needs Assessment for the Scattered Sites Public Housing Properties",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "17",
+      "name": "RECONVENE into Open Session to Take Action on Closed Session Item, if Necessary",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "18",
+      "name": "Operational Issues & Current Activities",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Occupancy Overview",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": [
+            {
+              "number": "",
+              "name": "Board Occupancy Overview",
+              "desc": "",
+              "votes": [],
+              "docs": [
+                {
+                  "name": "Board Occupancy Overview 2026",
+                  "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=11629)",
+                  "type": "application/pdf",
+                  "size": 194158
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "number": "b",
+          "name": "Update on 405 S 8th Avenue",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Legal Procurement for Outside Counsel - Section 18 Repositioning and LIHTC Close Out",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

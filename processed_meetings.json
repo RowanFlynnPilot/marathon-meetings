@@ -4522,6 +4522,28 @@
       "video_url": null,
       "processed_at": "2026-12-14T14:55:59.036000+00:00",
       "summary_file": "summaries/wausau-board-of-zoning-appeals-meeting-2026-10-21-cc-3642.md"
+    },
+    "cc_3666": {
+      "title": "Community Development Authority Board Meeting - 2026-11-24",
+      "source": "wausau",
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/3666/files",
+      "upload_date": "20261124",
+      "meeting_date": "20261124",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-14T18:19:25.849264+00:00",
+      "summary_file": "summaries/wausau-community-development-authority-board-meeting-2026-11-24-cc-3666.md"
+    },
+    "cc_3607": {
+      "title": "Board of Public Works Meeting - 2026-10-20",
+      "source": "wausau",
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/3607/files",
+      "upload_date": "20261020",
+      "meeting_date": "20261020",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-14T18:19:43.617978+00:00",
+      "summary_file": "summaries/wausau-board-of-public-works-meeting-2026-10-20-cc-3607.md"
     }
   }
 }
