@@ -10698,5 +10698,25 @@
     "input_tokens": 14298,
     "output_tokens": 2530,
     "usd": 0.080844
+  },
+  {
+    "ts": "2026-12-14T23:00:26.617239+00:00",
+    "meeting_id": "ac_520260528",
+    "jurisdiction": "weston",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 3526,
+    "output_tokens": 1140,
+    "usd": 0.027678
+  },
+  {
+    "ts": "2026-12-14T23:00:55.301028+00:00",
+    "meeting_id": "ac_520260810",
+    "jurisdiction": "weston",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 4332,
+    "output_tokens": 2095,
+    "usd": 0.044421
   }
 ]

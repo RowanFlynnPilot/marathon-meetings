@@ -4577,6 +4577,28 @@
       "video_url": "https://www.youtube.com/watch?v=UceU4qxy2RQ",
       "processed_at": "2026-12-14T21:17:45.513384+00:00",
       "summary_file": "summaries/weston-safer-board-of-directors-2026-10-13-ac-720261013.md"
+    },
+    "ac_520260528": {
+      "title": "Public Works Committee Special Assessment Hearing - 2026-05-28",
+      "source": "weston",
+      "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_05282026-1921",
+      "upload_date": "20260528",
+      "meeting_date": "20260528",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-14T23:00:26.625143+00:00",
+      "summary_file": "summaries/weston-public-works-committee-special-assessment-hearing-2026-05-28-ac-520260528.md"
+    },
+    "ac_520260810": {
+      "title": "Public Works Committee - 2026-08-10",
+      "source": "weston",
+      "doc_url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_08102026-1954",
+      "upload_date": "20260810",
+      "meeting_date": "20260810",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-14T23:00:55.308554+00:00",
+      "summary_file": "summaries/weston-public-works-committee-2026-08-10-ac-520260810.md"
     }
   }
 }
