@@ -10668,5 +10668,35 @@
     "input_tokens": 5334,
     "output_tokens": 1007,
     "usd": 0.010369
+  },
+  {
+    "ts": "2026-12-14T21:44:26.172568+00:00",
+    "meeting_id": "ac_720261013",
+    "jurisdiction": "weston",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 18453,
+    "output_tokens": 1981,
+    "usd": 0.085074
+  },
+  {
+    "ts": "2026-12-14T21:44:57.441079+00:00",
+    "meeting_id": "kw_51516c759297414687a6c1787c9508dd",
+    "jurisdiction": "kronenwetter",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 8745,
+    "output_tokens": 1455,
+    "usd": 0.04806
+  },
+  {
+    "ts": "2026-12-14T21:45:48.388318+00:00",
+    "meeting_id": "kw_6d8764e98acd4fb69cae1f00cc02d83b",
+    "jurisdiction": "kronenwetter",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 14298,
+    "output_tokens": 2530,
+    "usd": 0.080844
   }
 ]

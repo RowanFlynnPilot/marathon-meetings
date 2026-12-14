@@ -1,11 +1,23 @@
 {
-  "overview": "Based on the published agenda, the Utility Committee of the Village of Kronenwetter was scheduled to meet on June 2, 2026, to address approval of previous meeting minutes, receive a Director of Public Works and Utilities report, and consider new business items including requests for proposals for a new garage and discussion of village property near Lea Road.",
+  "overview": "The Kronenwetter Utility Committee met on Tuesday, June 2, 2026 and approved a recommendation to hire SD Allen Becker as the design-build contractor for a new six-bay village garage. The director of public works reported that a major storm the previous week knocked out power to lift stations and forced costly emergency pumping. The committee was told contractors at two lift station projects failed to have generators ready, and the village plans to bill them for those costs. Committee members also heard that a trail project near the village well heads will move forward, with security upgrades for the wells to be explored.",
   "committee": "Utility Committee",
-  "presiding": "",
+  "presiding": "Craig Mortensen, Trustee (chair inferred from role in meeting)",
   "agenda": [
     {
       "time": "N/A",
-      "item": "Approval of Minutes from May 5, 2026 Utility Committee Meeting"
+      "item": "Call to Order and Pledge of Allegiance"
+    },
+    {
+      "time": "N/A",
+      "item": "Roll Call"
+    },
+    {
+      "time": "N/A",
+      "item": "Public Comment"
+    },
+    {
+      "time": "N/A",
+      "item": "Approval of Minutes from Last Utility Committee Meeting"
     },
     {
       "time": "N/A",
@@ -13,51 +25,104 @@
     },
     {
       "time": "N/A",
-      "item": "New Garage RFPs"
+      "item": "New Business: Discussion and Possible Action on New Garage RFP (Request for Proposals)"
     },
     {
       "time": "N/A",
-      "item": "Village Property by Lea Road"
+      "item": "Well Head Trail Project and Security Update"
+    },
+    {
+      "time": "N/A",
+      "item": "Next Meeting Date and Future Agenda Items"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjournment"
     }
   ],
   "discussions": [
     {
-      "item": "Approval of Minutes from May 5, 2026 Utility Committee Meeting",
-      "body": "The committee was scheduled to review and take possible action on approval of the minutes from the previous Utility Committee meeting held on May 5, 2026."
-    },
-    {
       "item": "Director of Public Works and Utilities Report",
-      "body": "The committee was set to receive a report from the Director of Public Works and Utilities covering matters related to village utilities and public works operations."
+      "body": "The public works director reported that a severe storm the prior Wednesday knocked out power to half the village and affected multiple lift stations. At lift station 6, the contractor had not yet installed a generator hookup port, forcing the village to hire Country Pumpers to remove about 3,000 gallons at a cost the village plans to pass to the contractor as liquidated damages. At lift station 8, the contractor cut power without having their own generator ready and used the village generator for about eight days. The village kept all fuel and hour records and will bill the contractor. A resident on Field Road suffered a basement backup twice in one month due to lift station 8 issues, and the contractor's insurance company is handling that claim."
     },
     {
-      "item": "New Garage RFPs",
-      "body": "The committee was scheduled to discuss and take possible action on requests for proposals related to a new garage project for the village."
+      "item": "New Business: Discussion and Possible Action on New Garage RFP",
+      "body": "The public works director explained that a new six-bay garage is needed to house a sewer truck and hoist truck the village cannot purchase without proper storage. Six contractors responded to the open-ended RFP (a request for proposals) out of a budget of $800,000. SD Allen Becker of Athens was recommended because they were the only firm to visit the site, meet with staff for about an hour, and submit a preliminary design showing they could meet the budget. The director said the village's finance director confirmed the village has enough cash on hand and does not need to borrow. The committee voted to recommend SD Allen Becker to the village board as the design-build general contractor."
     },
     {
-      "item": "Village Property by Lea Road",
-      "body": "The committee was scheduled to discuss and take possible action regarding village property located by Lea Road."
+      "item": "Well Head Trail Project and Security Update",
+      "body": "The director informed the committee that a previously approved trail project near the village well heads is moving forward, with the parking lot and driveway access being removed to limit traffic. He noted the change was approved at the Committee of Land and Infrastructure Planning (CLIP) level and goes to the board next week. Because more residents could walk near the well heads, the director said he plans to explore security options such as cameras, door alarms, and electronic key fobs. No quotes or costs were available yet, with the director planning to bring options back next month. Members noted that current security consists only of traditional keyed locks."
     }
   ],
-  "publicComment": "Public comment was scheduled on the agenda, with a maximum of 15 minutes total and a three-minute time period per person, subject to extension at the Chief Presiding Officer's discretion.",
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "Expected to vote on approval of May 5, 2026 Utility Committee meeting minutes",
-    "Scheduled to consider action on New Garage RFPs",
-    "Scheduled to consider action on Village Property by Lea Road"
+    "Recommend to the village board that SD Allen Becker be selected as the design-build general contractor for the new six-bay garage",
+    "Bill lift station 6 contractor for emergency pumping costs incurred during the storm power outage",
+    "Bill lift station 8 contractor (Earth Inc.) for village generator fuel and hours used over approximately eight days",
+    "Obtain quotes for security upgrades at the village well heads (cameras, door alarms, key fobs) to present at the July meeting",
+    "Finance director John to attend the July 7 meeting to report on utility fund balances",
+    "Well head trail project change to go to the village board for approval next week"
   ],
-  "_source": "agenda",
+  "issues": [
+    "water_utilities",
+    "buildings_facilities"
+  ],
+  "topics": [
+    "Utilities",
+    "Lift Station Repairs",
+    "Garage Construction",
+    "Well Head Security",
+    "Storm Damage"
+  ],
+  "attendance": {
+    "present": [
+      "Craig Mortensen",
+      "Alex Fedovic",
+      "Dan Ryskowski"
+    ],
+    "absent": [
+      "Jim Buck"
+    ]
+  },
+  "votes": [
+    {
+      "item": "Approval of minutes from the last Utility Committee meeting",
+      "motion": null,
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Recommend to the village board to select SD Allen Becker as general contractor design-build for the new garage",
+      "motion": "Motion to recommend to the village board to select SD Allen Becker as the general contractor design-build for the new garage",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjournment",
+      "motion": null,
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 26310,
+  "_transcript_hash": "38570e15fd53f4f4",
   "title": "Utility Committee Meeting - 2026-06-02",
   "url": "https://kronenwetter-wi.municodemeetings.com/bc-uc/page/utility-committee-meeting-27",
   "source": "kronenwetter",
   "doc_url": "https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-51516c759297414687a6c1787c9508dd.pdf",
-  "processed_at": "2026-06-10T20:26:49.678093+00:00",
-  "topics": [
-    "Utilities",
-    "Facilities",
-    "Lea Road"
-  ],
-  "issues": [
-    "water_utilities",
-    "buildings_facilities",
-    "zoning_land_use"
-  ]
+  "processed_at": "2026-12-14T21:44:57.448622+00:00"
 }
