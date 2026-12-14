@@ -1,0 +1,76 @@
+{
+  "overview": "Based on the published agenda, the Municipal Projects & Public Property Committee was scheduled to review village infrastructure and facilities. The meeting was set to consider a roads spreadsheet, project priorities, and a village hall roof project. These items affect how the village manages and maintains public property.",
+  "committee": "Municipal Projects & Public Property Committee",
+  "presiding": "",
+  "agenda": [
+    {
+      "time": "10:00 a.m.",
+      "item": "Call to order"
+    },
+    {
+      "time": "N/A",
+      "item": "Roll call"
+    },
+    {
+      "time": "N/A",
+      "item": "Approve minutes of November 18, 2026 meeting"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and Review – Roads Spreadsheet"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and Possible Action – Project Priority List"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and Possible Action – Village Hall Roof"
+    },
+    {
+      "time": "N/A",
+      "item": "Schedule next meeting"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Roads Spreadsheet",
+      "body": "The committee was set to review a roads spreadsheet. This item was scheduled for discussion only. The spreadsheet likely tracks village street conditions or maintenance needs."
+    },
+    {
+      "item": "Project Priority List",
+      "body": "The committee was scheduled to discuss and possibly take action on a project priority list. This would rank which village infrastructure or public property projects should be tackled first. The board may vote on which projects to pursue."
+    },
+    {
+      "item": "Village Hall Roof",
+      "body": "The committee was scheduled to discuss and possibly take action on the village hall roof. This likely involves repair or replacement of the roof at village hall. The board may vote to move forward with the project."
+    }
+  ],
+  "publicComment": "Not indicated on agenda.",
+  "actionItems": [
+    "Expected to approve minutes from the November 18, 2026 meeting",
+    "Scheduled to consider and possibly vote on the project priority list",
+    "Scheduled to consider and possibly vote on the village hall roof project"
+  ],
+  "issues": [
+    "buildings_facilities",
+    "roads_transportation"
+  ],
+  "topics": [
+    "Village Infrastructure",
+    "Roads Maintenance",
+    "Village Hall Roof",
+    "Capital Projects",
+    "Project Priorities"
+  ],
+  "_source": "agenda",
+  "title": "Municipal Projects & Public Property - 2026-12-14",
+  "url": "https://villageofmaine.org/?post_type=twd_repository&p=1947",
+  "source": "maine",
+  "doc_url": "https://villageofmaine.org/?post_type=twd_repository&p=1947",
+  "processed_at": "2026-12-14T07:02:28.734873+00:00"
+}

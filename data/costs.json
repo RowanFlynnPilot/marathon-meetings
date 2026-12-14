@@ -10398,5 +10398,25 @@
     "input_tokens": 2557,
     "output_tokens": 1284,
     "usd": 0.008977
+  },
+  {
+    "ts": "2026-12-14T07:02:28.728753+00:00",
+    "meeting_id": "tw_1947",
+    "jurisdiction": "maine",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2006,
+    "output_tokens": 671,
+    "usd": 0.005361
+  },
+  {
+    "ts": "2026-12-14T07:02:40.576337+00:00",
+    "meeting_id": "tw_1943",
+    "jurisdiction": "maine",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2635,
+    "output_tokens": 2117,
+    "usd": 0.01322
   }
 ]
