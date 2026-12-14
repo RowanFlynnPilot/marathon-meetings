@@ -259,7 +259,6 @@ Every decision the past week's summaries state has a vote listed for it.
 ## Still waiting on a recording or minutes
 
 - [DC Everest School Board, Special School Board Meeting (November 9, 2026): agenda only, 35 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_771386/)
-- [Village of Kronenwetter, Police and Fire Commission Meeting (November 10, 2026): agenda only, 34 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_321dc8f6baf04e6bbb0b624a422ad98b/)
 - [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 13 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
 
 ## Next week's meetings without a preview

@@ -3,20 +3,22 @@
 **Organization:** Village of Kronenwetter  
 **Source:** https://kronenwetter-wi.municodemeetings.com/bc-vb/page/revised-special-village-board-meeting-2  
 **Documents:** https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-dfa01e306c3f48089c892a6df5855a3f.pdf  
-**Summarized:** 2026-08-29 21:23 UTC
+**Summarized:** 2026-12-14 18:03 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, this revised special Village Board meeting was scheduled to address personnel matters in closed session, including concerns regarding a former employee and a current employment issue. The meeting was set for August 18, 2026, at the Kronenwetter Municipal Center.
+The Kronenwetter Village Board held a special meeting on Tuesday, August 18, 2026, moving immediately into closed session to discuss a personnel matter involving a current employee and an unemployment issue. After returning to open session at 5:11 p.m., the board voted 5-1 to act on what was discussed behind closed doors. The meeting lasted only about two minutes in open session and adjourned at 5:12 p.m. The personnel matter was not described publicly, so residents do not know what action was taken.
 
 ## Key Discussions
-### Closed Session - Personnel and Employment Matters
-The board was scheduled to convene in closed session to consider employment, compensation, and performance evaluation matters of public employees under Wisconsin Statute 19.85(1)(c), as well as disciplinary data and personnel problems under statute 19.85(1)(f). The closed session was set to address specific concerns regarding a former employee and a current personnel employment issue with possible action to follow.
+### Motion to convene in closed session
+Village President Dan Joling read the statutory basis for closing the meeting under Wisconsin Statute 19.851F. The stated reason was to discuss a personnel matter: specific concerns about a current employee and a possible unemployment issue. Kelly Coyle moved to enter closed session. Aaron Myszka seconded. The board voted 6-0 to close the meeting.
+
+### Action after closed session
+The board returned to open session at 5:11 p.m. Village attorney Ryan Hyden had been invited into the closed session. Kelly Coyle moved to act on what was discussed in closed session. Mary Solheim seconded. The board approved the motion 5-1. No detail about the action was stated publicly.
 
 ## Public Comment
-Not indicated on agenda.
+No public comment was offered.
 
 ## Action Items
-- scheduled to convene in closed session to address personnel matters
-- expected to consider possible action regarding former and current employee concerns
+- Board approved, 5-1, an unspecified action arising from the closed-session discussion of a current employee and unemployment matter

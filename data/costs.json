@@ -10528,5 +10528,35 @@
     "input_tokens": 10679,
     "output_tokens": 2240,
     "usd": 0.065637
+  },
+  {
+    "ts": "2026-12-14T18:02:05.913463+00:00",
+    "meeting_id": "kw_3ac7964efee943b284a49f1af88be58d",
+    "jurisdiction": "kronenwetter",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 23952,
+    "output_tokens": 2366,
+    "usd": 0.107346
+  },
+  {
+    "ts": "2026-12-14T18:02:51.265767+00:00",
+    "meeting_id": "kw_a1cf1e0be9fb4217aeeb180d8ef4cbcf",
+    "jurisdiction": "kronenwetter",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 13970,
+    "output_tokens": 2228,
+    "usd": 0.07533
+  },
+  {
+    "ts": "2026-12-14T18:03:06.604049+00:00",
+    "meeting_id": "kw_dfa01e306c3f48089c892a6df5855a3f",
+    "jurisdiction": "kronenwetter",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 3096,
+    "output_tokens": 926,
+    "usd": 0.023178
   }
 ]

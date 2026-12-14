@@ -1,40 +1,102 @@
 {
-  "overview": "Based on the published agenda, this revised special Village Board meeting was scheduled to address personnel matters in closed session, including concerns regarding a former employee and a current employment issue. The meeting was set for August 18, 2026, at the Kronenwetter Municipal Center.",
-  "committee": "Village of Kronenwetter Board",
-  "presiding": "",
+  "overview": "The Kronenwetter Village Board held a special meeting on Tuesday, August 18, 2026, moving immediately into closed session to discuss a personnel matter involving a current employee and an unemployment issue. After returning to open session at 5:11 p.m., the board voted 5-1 to act on what was discussed behind closed doors. The meeting lasted only about two minutes in open session and adjourned at 5:12 p.m. The personnel matter was not described publicly, so residents do not know what action was taken.",
+  "committee": "Village of Kronenwetter Village Board",
+  "presiding": "Dan Joling, Village President",
   "agenda": [
     {
       "time": "N/A",
-      "item": "Closed session pursuant to Wisconsin Statutes 19.85(1)(c) and 19.85(1)(f) regarding specific concerns with a former employee and current personnel employment issue"
+      "item": "Motion to convene in closed session — personnel matter involving a current employee and unemployment issue"
+    },
+    {
+      "time": "N/A",
+      "item": "Closed session"
+    },
+    {
+      "time": "N/A",
+      "item": "Return to open session"
     },
     {
       "time": "N/A",
       "item": "Action after closed session"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjournment"
     }
   ],
   "discussions": [
     {
-      "item": "Closed Session - Personnel and Employment Matters",
-      "body": "The board was scheduled to convene in closed session to consider employment, compensation, and performance evaluation matters of public employees under Wisconsin Statute 19.85(1)(c), as well as disciplinary data and personnel problems under statute 19.85(1)(f). The closed session was set to address specific concerns regarding a former employee and a current personnel employment issue with possible action to follow."
+      "item": "Motion to convene in closed session",
+      "body": "Village President Dan Joling read the statutory basis for closing the meeting under Wisconsin Statute 19.851F. The stated reason was to discuss a personnel matter: specific concerns about a current employee and a possible unemployment issue. Kelly Coyle moved to enter closed session. Aaron Myszka seconded. The board voted 6-0 to close the meeting."
+    },
+    {
+      "item": "Action after closed session",
+      "body": "The board returned to open session at 5:11 p.m. Village attorney Ryan Hyden had been invited into the closed session. Kelly Coyle moved to act on what was discussed in closed session. Mary Solheim seconded. The board approved the motion 5-1. No detail about the action was stated publicly."
     }
   ],
-  "publicComment": "Not indicated on agenda.",
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "scheduled to convene in closed session to address personnel matters",
-    "expected to consider possible action regarding former and current employee concerns"
+    "Board approved, 5-1, an unspecified action arising from the closed-session discussion of a current employee and unemployment matter"
+  ],
+  "issues": [
+    "staffing_pay"
   ],
   "topics": [
-    "Staffing",
-    "Personnel",
-    "Employment"
+    "Personnel Matter",
+    "Closed Session",
+    "Employee Discipline",
+    "Unemployment Issue"
   ],
-  "_source": "agenda",
+  "attendance": {
+    "present": [
+      "Dan Joling",
+      "Dan Lesniak",
+      "Aaron Myszka",
+      "Jessica Stowell",
+      "Kelly Coyle",
+      "Mary Solheim"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Move into closed session to discuss personnel matter",
+      "motion": "Motion to move into closed session",
+      "mover": "Kelly Coyle",
+      "second": "Aaron Myszka",
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Action after closed session — act on what was discussed in closed session",
+      "motion": "Motion to move forward with what was discussed in closed session",
+      "mover": "Kelly Coyle",
+      "second": "Mary Solheim",
+      "outcome": "Approved",
+      "tally": "5-1",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjourn",
+      "motion": "Motion to adjourn",
+      "mover": "Jessica Stowell",
+      "second": "Aaron Myszka",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 2021,
+  "_transcript_hash": "223c3a7a53bb9616",
   "title": "REVISED Special Village Board Meeting - 2026-08-18",
   "url": "https://kronenwetter-wi.municodemeetings.com/bc-vb/page/revised-special-village-board-meeting-2",
   "source": "kronenwetter",
   "doc_url": "https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-dfa01e306c3f48089c892a6df5855a3f.pdf",
-  "processed_at": "2026-08-29T21:23:07.891614+00:00",
-  "issues": [
-    "staffing_pay"
-  ]
+  "processed_at": "2026-12-14T18:03:06.610536+00:00"
 }
