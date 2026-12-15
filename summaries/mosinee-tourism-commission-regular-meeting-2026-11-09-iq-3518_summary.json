@@ -1,11 +1,15 @@
 {
-  "overview": "Based on the published agenda, the Mosinee Tourism Commission was scheduled to hold a regular meeting to welcome a new commission member, review and act on two event grant applications for a basketball tournament and bar box championships, and conduct routine business including approval of minutes and agenda items.",
-  "committee": "Tourism Commission",
-  "presiding": "",
+  "overview": "The Mosinee Tourism Commission approved two tourism event grants totaling $11,000 at its November 9, 2026 meeting. The commission gave $5,000 to support a youth basketball tournament set for December 19-20, 2026. It also gave $5,000 — not the $6,000 requested — to support a billiards tournament at a local bar over four weekends in January and February 2027. Both votes were unanimous 5-0.",
+  "committee": "City of Mosinee Tourism Commission",
+  "presiding": "Tom Helbach, Mayor",
   "agenda": [
     {
       "time": "N/A",
-      "item": "Welcome New Commission Member - New Commission Member Appointment"
+      "item": "Public Meeting Video/Audio Participation Notice"
+    },
+    {
+      "time": "N/A",
+      "item": "Welcome New Commission Member"
     },
     {
       "time": "N/A",
@@ -13,51 +17,141 @@
     },
     {
       "time": "N/A",
-      "item": "Approval of Meeting Minutes"
+      "item": "Approval of Meeting Minutes - Tourism Commission Special Meetings (April 13, May 11, June 8, and August 10, 2026)"
     },
     {
       "time": "N/A",
-      "item": "Discussion and possible action on Event/Project Grant Application - GNBL 7th Grade B-Ball Tournament"
+      "item": "Event/Project Grant Application - GNBL 7th Grade B-Ball Tournament"
     },
     {
       "time": "N/A",
-      "item": "Discussion and possible action on Event/Project Grant Application - WI Bar Box Championships"
+      "item": "Event/Project Grant Application - WI Bar Box Championships"
     },
     {
       "time": "N/A",
       "item": "Future Meeting Agenda Items"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjourn"
     }
   ],
   "discussions": [
     {
+      "item": "Welcome New Commission Member",
+      "body": "Mayor Helbach welcomed Morgan Lesniak as a new Tourism Commission member. Lesniak serves as General Manager of the Cobblestone Hotel & Suites in Mosinee. Lesniak fills the tourism industry representative seat on the commission. This was an informational item with no vote taken."
+    },
+    {
       "item": "Event/Project Grant Application - GNBL 7th Grade B-Ball Tournament",
-      "body": "The commission was scheduled to discuss and potentially act on a grant application related to a GNBL 7th Grade Basketball Tournament. This item was set for consideration as part of the commission's review of event and project funding requests."
+      "body": "Scott Laurila attended via Zoom on behalf of the Mosinee Girls Bucket Backers. He asked the commission for a $5,000 Tourism Event Grant. The grant would support the Great Northwest Basketball League (GNBL) 7th Grade Championship Tournament. The tournament is scheduled for December 19-20, 2026. Nelson Pasha Jr. moved to approve the full $5,000 grant. Mark Viau seconded. The commission approved it unanimously 5-0."
     },
     {
       "item": "Event/Project Grant Application - WI Bar Box Championships",
-      "body": "The commission was scheduled to discuss and potentially act on a grant application for the Wisconsin Bar Box Championships. This item was set for consideration as part of the commission's review of event and project funding requests."
+      "body": "Todd Holzer, owner of On The Hill Bar, asked for a $6,000 Tourism Event Grant. The grant would support the Wisconsin Bar Box Championships, a billiards event at the bar over four weekends in January and February 2027. Holzer said event proceeds would fund projector equipment for the Pool and Life Academy for Youth (PLAY). Commissioner Lesniak noted a room block had been reserved at the Cobblestone Hotel, but no tournament-related reservations had been made yet. Nelson Pasha Jr. moved to approve $5,000 — $1,000 less than requested. Mark Viau seconded and the commission approved it unanimously 5-0."
     }
   ],
-  "publicComment": "Not indicated on agenda.",
+  "publicComment": "No public comment was recorded.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "scheduled to approve meeting agenda",
-    "scheduled to approve meeting minutes",
-    "scheduled to consider action on GNBL 7th Grade B-Ball Tournament grant application",
-    "scheduled to consider action on WI Bar Box Championships grant application"
+    "Approved a $5,000 Tourism Event Grant to support the GNBL 7th Grade Championship Tournament on December 19-20, 2026",
+    "Approved a $5,000 Tourism Event Grant to support the Wisconsin Bar Box Championships at On The Hill Bar over four weekends in January and February 2027"
+  ],
+  "issues": [
+    "growth_development"
   ],
   "topics": [
-    "Tourism",
-    "Events",
-    "Grant Applications",
+    "Tourism Grants",
+    "Youth Sports Tourism",
+    "Wisconsin Bar Box Championships",
+    "GNBL Basketball Tournament",
     "Economic Development"
   ],
-  "_source": "agenda",
+  "attendance": {
+    "present": [
+      "Tom Helbach",
+      "Doug Mielke",
+      "Nelson Pasha Jr.",
+      "Mark Viau",
+      "Morgan Lesniak"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approve meeting agenda",
+      "motion": "Motion to approve Meeting Agenda",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve minutes - Tourism Commission Special Meeting April 13, 2026",
+      "motion": "Motion to accept meeting minutes",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve minutes - Tourism Commission Special Meeting May 11, 2026",
+      "motion": "Motion to accept meeting minutes",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve minutes - Tourism Commission Special Meeting June 8, 2026",
+      "motion": "Motion to accept meeting minutes",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve minutes - Tourism Commission Special Meeting August 10, 2026",
+      "motion": "Motion to accept meeting minutes",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "$5,000 Tourism Event Grant for GNBL 7th Grade Championship Tournament",
+      "motion": "Motion to approve a Tourism Event Grant in the amount of $5,000 to support the Great Northwest Basketball League (GNBL) 7th Grade Championship Tournament",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "$5,000 Tourism Event Grant for Wisconsin Bar Box Championships",
+      "motion": "Motion to approve a Tourism Event Grant in the amount of $5,000 to support the Wisconsin Bar Box Championships",
+      "mover": "Nelson Pasha Jr.",
+      "second": "Mark Viau",
+      "outcome": "Approved",
+      "tally": "Unanimous",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "minutes",
   "title": "Tourism Commission - Regular Meeting - 2026-11-09",
   "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3518",
   "source": "mosinee",
   "doc_url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3518",
-  "processed_at": "2026-11-21T07:31:03.727630+00:00",
-  "issues": [
-    "growth_development"
-  ]
+  "processed_at": "2026-12-15T07:03:52.973172+00:00"
 }

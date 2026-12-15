@@ -1165,7 +1165,7 @@
     "url": "https://villageofmaine.org/?post_type=twd_repository&p=1943",
     "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1943",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Village of Maine Board of Trustees was scheduled to address multiple items including fire protection service agreements, zoning ordinance changes, a conditional use permit for a grain mill, and a road project. The meeting also included closed session discussion of fire chief compensation.",
     "agenda": [
       {
@@ -1386,7 +1386,7 @@
     "url": "https://villageofmaine.org/?post_type=twd_repository&p=1947",
     "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1947",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Municipal Projects & Public Property Committee was scheduled to review village infrastructure and facilities. The meeting was set to consider a roads spreadsheet, project priorities, and a village hall roof project. These items affect how the village manages and maintains public property.",
     "agenda": [
       {
@@ -12930,7 +12930,7 @@
     "url": "https://wausauwi.portal.civicclerk.com/event/2128/files",
     "docUrl": "https://wausauwi.portal.civicclerk.com/event/2128/files",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Bicycle & Pedestrian Advisory Committee was scheduled to review the city's bikeshare program performance, examine community sustainability survey results, and receive updates on bike and pedestrian infrastructure projects including street conditions and traffic safety devices.",
     "agenda": [
       {
@@ -14545,7 +14545,7 @@
     "url": "https://wausauwi.portal.civicclerk.com/event/3659/files",
     "docUrl": "https://wausauwi.portal.civicclerk.com/event/3659/files",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Community Development Authority Finance Committee was scheduled to review the authority's financial accounts, capital funds, and third-quarter 2026 results. The committee was set to discuss 2027 program budgets and approve an interest payment to the state Department of Health and Human Services.",
     "agenda": [
       {
@@ -14830,7 +14830,7 @@
     "url": "https://wausauwi.portal.civicclerk.com/event/678/files",
     "docUrl": "https://wausauwi.portal.civicclerk.com/event/678/files",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Citizen Advisory Committee was scheduled to review updates to community development programs funded by federal grants. The meeting focused on potential changes to housing assistance programs and planning for the city's federal funding priorities in 2027.",
     "agenda": [
       {
@@ -17808,7 +17808,7 @@
     "url": "https://wausauwi.portal.civicclerk.com/event/3652/files",
     "docUrl": "https://wausauwi.portal.civicclerk.com/event/3652/files",
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Liquor License Review Subcommittee voted on an application for a Class A Beer & Liquor License at Fuel On The full license application failed, but the subcommittee approved a provisional license instead. The vote to approve the provisional license passed.",
     "agenda": [
       {
@@ -20407,7 +20407,7 @@
     "url": "https://wausauwi.portal.civicclerk.com/event/3671/files",
     "docUrl": "https://wausauwi.portal.civicclerk.com/event/3671/files",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Historic Preservation Commission was scheduled to meet to discuss and possibly approve a Certificate of Appropriateness for a property at 809 McIndoe Street in Wausau. A Certificate of Appropriateness is a city approval required when changes are proposed to historic buildings or in historic districts.",
     "agenda": [
       {
@@ -24110,7 +24110,7 @@
     "url": "https://wausauwi.portal.civicclerk.com/event/3654/files",
     "docUrl": "https://wausauwi.portal.civicclerk.com/event/3654/files",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Wausau Arts Commission was scheduled to approve minutes from a prior meeting, select winners of a city photo contest, and discuss the commission's purpose, meeting schedule, and potential outside funding sources.",
     "agenda": [
       {
@@ -25025,6 +25025,166 @@
     ]
   },
   {
+    "id": "iq_3518",
+    "source": "mosinee",
+    "title": "Tourism Commission - Regular Meeting",
+    "date": "November 9, 2026",
+    "shortDate": "NOV 9",
+    "committee": "Tourism Commission",
+    "duration": null,
+    "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3518",
+    "docUrl": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3518",
+    "isAgendaOnly": false,
+    "badge": null,
+    "overview": "The Mosinee Tourism Commission approved two tourism event grants totaling $11,000 at its November 9, 2026 meeting. The commission gave $5,000 to support a youth basketball tournament set for December 19-20, 2026. It also gave $5,000 — not the $6,000 requested — to support a billiards tournament at a local bar over four weekends in January and February 2027. Both votes were unanimous 5-0.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Public Meeting Video/Audio Participation Notice"
+      },
+      {
+        "time": "N/A",
+        "item": "Welcome New Commission Member"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Meeting Agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Meeting Minutes - Tourism Commission Special Meetings (April 13, May 11, June 8, and August 10, 2026)"
+      },
+      {
+        "time": "N/A",
+        "item": "Event/Project Grant Application - GNBL 7th Grade B-Ball Tournament"
+      },
+      {
+        "time": "N/A",
+        "item": "Event/Project Grant Application - WI Bar Box Championships"
+      },
+      {
+        "time": "N/A",
+        "item": "Future Meeting Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Welcome New Commission Member",
+        "body": "Mayor Helbach welcomed Morgan Lesniak as a new Tourism Commission member. Lesniak serves as General Manager of the Cobblestone Hotel & Suites in Mosinee. Lesniak fills the tourism industry representative seat on the commission. This was an informational item with no vote taken."
+      },
+      {
+        "item": "Event/Project Grant Application - GNBL 7th Grade B-Ball Tournament",
+        "body": "Scott Laurila attended via Zoom on behalf of the Mosinee Girls Bucket Backers. He asked the commission for a $5,000 Tourism Event Grant. The grant would support the Great Northwest Basketball League (GNBL) 7th Grade Championship Tournament. The tournament is scheduled for December 19-20, 2026. Nelson Pasha Jr. moved to approve the full $5,000 grant. Mark Viau seconded. The commission approved it unanimously 5-0."
+      },
+      {
+        "item": "Event/Project Grant Application - WI Bar Box Championships",
+        "body": "Todd Holzer, owner of On The Hill Bar, asked for a $6,000 Tourism Event Grant. The grant would support the Wisconsin Bar Box Championships, a billiards event at the bar over four weekends in January and February 2027. Holzer said event proceeds would fund projector equipment for the Pool and Life Academy for Youth (PLAY). Commissioner Lesniak noted a room block had been reserved at the Cobblestone Hotel, but no tournament-related reservations had been made yet. Nelson Pasha Jr. moved to approve $5,000 — $1,000 less than requested. Mark Viau seconded and the commission approved it unanimously 5-0."
+      }
+    ],
+    "publicComment": "No public comment was recorded.",
+    "actionItems": [
+      "Approved a $5,000 Tourism Event Grant to support the GNBL 7th Grade Championship Tournament on December 19-20, 2026",
+      "Approved a $5,000 Tourism Event Grant to support the Wisconsin Bar Box Championships at On The Hill Bar over four weekends in January and February 2027"
+    ],
+    "topics": [
+      "Tourism Grants",
+      "Youth Sports Tourism",
+      "Wisconsin Bar Box Championships",
+      "GNBL Basketball Tournament",
+      "Economic Development"
+    ],
+    "votes": [
+      {
+        "item": "Approve meeting agenda",
+        "motion": "Motion to approve Meeting Agenda",
+        "mover": "Nelson Pasha Jr.",
+        "second": "Mark Viau",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve minutes - Tourism Commission Special Meeting April 13, 2026",
+        "motion": "Motion to accept meeting minutes",
+        "mover": "Nelson Pasha Jr.",
+        "second": "Mark Viau",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve minutes - Tourism Commission Special Meeting May 11, 2026",
+        "motion": "Motion to accept meeting minutes",
+        "mover": "Nelson Pasha Jr.",
+        "second": "Mark Viau",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve minutes - Tourism Commission Special Meeting June 8, 2026",
+        "motion": "Motion to accept meeting minutes",
+        "mover": "Nelson Pasha Jr.",
+        "second": "Mark Viau",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve minutes - Tourism Commission Special Meeting August 10, 2026",
+        "motion": "Motion to accept meeting minutes",
+        "mover": "Nelson Pasha Jr.",
+        "second": "Mark Viau",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "$5,000 Tourism Event Grant for GNBL 7th Grade Championship Tournament",
+        "motion": "Motion to approve a Tourism Event Grant in the amount of $5,000 to support the Great Northwest Basketball League (GNBL) 7th Grade Championship Tournament",
+        "mover": "Nelson Pasha Jr.",
+        "second": "Mark Viau",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "$5,000 Tourism Event Grant for Wisconsin Bar Box Championships",
+        "motion": "Motion to approve a Tourism Event Grant in the amount of $5,000 to support the Wisconsin Bar Box Championships",
+        "mover": "Nelson Pasha Jr.",
+        "second": "Mark Viau",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "growth_development"
+    ],
+    "attendance": {
+      "present": [
+        "Tom Helbach",
+        "Doug Mielke",
+        "Nelson Pasha Jr.",
+        "Mark Viau",
+        "Morgan Lesniak"
+      ],
+      "absent": []
+    }
+  },
+  {
     "id": "rv_936963",
     "source": "rib_mountain",
     "title": "Park Commission Regular Meeting",
@@ -25800,73 +25960,6 @@
       "growth_development",
       "parks_recreation",
       "staffing_pay"
-    ]
-  },
-  {
-    "id": "iq_3518",
-    "source": "mosinee",
-    "title": "Tourism Commission - Regular Meeting",
-    "date": "November 9, 2026",
-    "shortDate": "NOV 9",
-    "committee": "Tourism Commission",
-    "duration": null,
-    "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3518",
-    "docUrl": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3518",
-    "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Mosinee Tourism Commission was scheduled to hold a regular meeting to welcome a new commission member, review and act on two event grant applications for a basketball tournament and bar box championships, and conduct routine business including approval of minutes and agenda items.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Welcome New Commission Member - New Commission Member Appointment"
-      },
-      {
-        "time": "N/A",
-        "item": "Approval of Meeting Agenda"
-      },
-      {
-        "time": "N/A",
-        "item": "Approval of Meeting Minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion and possible action on Event/Project Grant Application - GNBL 7th Grade B-Ball Tournament"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion and possible action on Event/Project Grant Application - WI Bar Box Championships"
-      },
-      {
-        "time": "N/A",
-        "item": "Future Meeting Agenda Items"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Event/Project Grant Application - GNBL 7th Grade B-Ball Tournament",
-        "body": "The commission was scheduled to discuss and potentially act on a grant application related to a GNBL 7th Grade Basketball Tournament. This item was set for consideration as part of the commission's review of event and project funding requests."
-      },
-      {
-        "item": "Event/Project Grant Application - WI Bar Box Championships",
-        "body": "The commission was scheduled to discuss and potentially act on a grant application for the Wisconsin Bar Box Championships. This item was set for consideration as part of the commission's review of event and project funding requests."
-      }
-    ],
-    "publicComment": "Not indicated on agenda.",
-    "actionItems": [
-      "scheduled to approve meeting agenda",
-      "scheduled to approve meeting minutes",
-      "scheduled to consider action on GNBL 7th Grade B-Ball Tournament grant application",
-      "scheduled to consider action on WI Bar Box Championships grant application"
-    ],
-    "topics": [
-      "Tourism",
-      "Events",
-      "Grant Applications",
-      "Economic Development"
-    ],
-    "votes": [],
-    "issues": [
-      "growth_development"
     ]
   },
   {

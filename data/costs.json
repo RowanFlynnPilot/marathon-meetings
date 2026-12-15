@@ -10778,5 +10778,15 @@
     "input_tokens": 2734,
     "output_tokens": 1333,
     "usd": 0.009399
+  },
+  {
+    "ts": "2026-12-15T07:03:52.963575+00:00",
+    "meeting_id": "iq_3518",
+    "jurisdiction": "mosinee",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 3586,
+    "output_tokens": 1713,
+    "usd": 0.036453
   }
 ]
