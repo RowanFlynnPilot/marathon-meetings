@@ -1,0 +1,194 @@
+{
+  "event_id": 3768,
+  "agenda_id": 2791,
+  "items": [
+    {
+      "number": "1",
+      "name": "Call the Meeting to Order",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Approval of Minutes from 11/24/26",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Minutes 11/24/26",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Minutes 11-24-26",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12839)",
+              "type": "application/pdf",
+              "size": 149431
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion and Possible Action on Authorizing the Amendment of Sub- Recipient Agreement with the City of Wausau for the Use of Community Development Department Funds for Redevelopment and Construction of 405 S 8th Avenue, Wausau",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Sub-Recipient Agreement Development Funds - 1st Amendment",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Sub-Recipient Agreement Development Funds - 1st Amendment",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12840)",
+              "type": "application/pdf",
+              "size": 193288
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Consideration and Possible Action on Resolution #26-013 - 2026 Doubtful Accounts for the Public Housing Program",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Doubtful Accounts",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "26-013 PH Doubtful Accts",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12841)",
+              "type": "application/pdf",
+              "size": 92016
+            },
+            {
+              "name": "PH 2026 Write Off",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12842)",
+              "type": "application/pdf",
+              "size": 6469
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Consideration and Possible Action on Resolution #26-014 - 2026 Doubtful Account for Riverview Towers LLC",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "\u200bDoubtful Accounts",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "26-014 RVT LLC Doubtful Accts",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12843)",
+              "type": "application/pdf",
+              "size": 94088
+            },
+            {
+              "name": "RVT 2026 Write Off",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12844)",
+              "type": "application/pdf",
+              "size": 6730
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Consideration and Possible Action on Resolution #26-015 Section 18 Repositioning Application to Special Applications Center (SAC) - Public Housing Scattered Sites to Project-Based Vouchers",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Section 8 Repositioning Application",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "26-015 Section 18 Repositioning Application",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12845)",
+              "type": "application/pdf",
+              "size": 109066
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "name": "Operational Issues & Current Activities",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Occupancy Overview",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Board Occupancy Overview 2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12846)",
+              "type": "application/pdf",
+              "size": 194401
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Update on 405 S 8th Avenue",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Update on Section 18 Repositioning - LLC Formation",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "d",
+          "name": "Scattered Sites Concrete Repair Project",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

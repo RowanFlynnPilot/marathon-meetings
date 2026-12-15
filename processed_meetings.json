@@ -3373,7 +3373,7 @@
       "video_url": null,
       "processed_at": "2026-11-18T17:16:51.942601+00:00",
       "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cw6dquf-9vk.md",
-      "portal_votes_checked": "2026-12-14"
+      "portal_votes_checked": "2026-12-15"
     },
     "kPvpA6dRbYM": {
       "title": "Wausau Transit Commission Meeting",
@@ -3385,7 +3385,7 @@
       "video_url": null,
       "processed_at": "2026-11-21T01:40:08.157220+00:00",
       "summary_file": "summaries/wausau-wausau-transit-commission-meeting-kpvpa6drbym.md",
-      "portal_votes_checked": "2026-12-14"
+      "portal_votes_checked": "2026-12-15"
     },
     "dg_494": {
       "title": "Regular School Board Meeting - 2026-11-17",
@@ -3628,7 +3628,7 @@
       "video_url": null,
       "processed_at": "2026-11-25T14:32:20.456288+00:00",
       "summary_file": "summaries/wausau-wausau-city-council-meeting-pt2-wvgz3j7gbog.md",
-      "portal_votes_checked": "2026-12-14"
+      "portal_votes_checked": "2026-12-15"
     },
     "920E2RFqjPA": {
       "title": "Wausau City Council Finance Committee Meeting",
@@ -3754,7 +3754,7 @@
       "video_url": null,
       "processed_at": "2026-12-04T14:07:08.416492+00:00",
       "summary_file": "summaries/wausau-wausau-economic-development-meeting-dqoyjdfhwai.md",
-      "portal_votes_checked": "2026-12-14"
+      "portal_votes_checked": "2026-12-15"
     },
     "eTAz1r0DbJI": {
       "title": "Wausau Youth Workshop Meeting",
@@ -4599,6 +4599,72 @@
       "video_url": null,
       "processed_at": "2026-12-14T23:00:55.308554+00:00",
       "summary_file": "summaries/weston-public-works-committee-2026-08-10-ac-520260810.md"
+    },
+    "dg_499": {
+      "title": "Regular School Board Meeting - 2026-12-15",
+      "source": "mosinee_schools",
+      "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=499",
+      "upload_date": "20261215",
+      "meeting_date": "20261215",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-15T03:03:29.466973+00:00",
+      "summary_file": "summaries/mosinee-schools-regular-school-board-meeting-2026-12-15-dg-499.md"
+    },
+    "dg_498": {
+      "title": "Personnel Committee Meeting - 2026-12-15",
+      "source": "mosinee_schools",
+      "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=498",
+      "upload_date": "20261215",
+      "meeting_date": "20261215",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-15T03:03:36.522519+00:00",
+      "summary_file": "summaries/mosinee-schools-personnel-committee-meeting-2026-12-15-dg-498.md"
+    },
+    "dg_497": {
+      "title": "Instructional Programs Committee Meeting - 2026-12-15",
+      "source": "mosinee_schools",
+      "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=497",
+      "upload_date": "20261215",
+      "meeting_date": "20261215",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-15T03:03:46.301619+00:00",
+      "summary_file": "summaries/mosinee-schools-instructional-programs-committee-meeting-2026-12-15-dg-497.md"
+    },
+    "dg_496": {
+      "title": "Finance & Building Committee Meeting - 2026-12-15",
+      "source": "mosinee_schools",
+      "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=496",
+      "upload_date": "20261215",
+      "meeting_date": "20261215",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-15T03:03:55.442601+00:00",
+      "summary_file": "summaries/mosinee-schools-finance-building-committee-meeting-2026-12-15-dg-496.md"
+    },
+    "rv_936973": {
+      "title": "Village Board Regular Meeting - 2026-12-15",
+      "source": "rib_mountain",
+      "doc_url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/261215%20VB%20Agenda.pdf#rz973",
+      "upload_date": "20261215",
+      "meeting_date": "20261215",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-15T03:04:14.337976+00:00",
+      "summary_file": "summaries/rib-mountain-village-board-regular-meeting-2026-12-15-rv-936973.md"
+    },
+    "cc_3768": {
+      "title": "Community Development Authority Board Meeting - 2026-12-15",
+      "source": "wausau",
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/3768/files",
+      "upload_date": "20261215",
+      "meeting_date": "20261215",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-15T03:04:35.487746+00:00",
+      "summary_file": "summaries/wausau-community-development-authority-board-meeting-2026-12-15-cc-3768.md"
     }
   }
 }

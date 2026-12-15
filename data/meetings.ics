@@ -27,57 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1f2b5a6ff7bea0f5b8a4@marathon-meetings
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=America/Chicago:20261214T164500
-DTEND;TZID=America/Chicago:20261214T181500
-SUMMARY:City of Wausau: Human Resources Committee Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/2036/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:66d060e64238d3058f96@marathon-meetings
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=America/Chicago:20261214T170000
-DTEND;TZID=America/Chicago:20261214T183000
-SUMMARY:Wausau School Board: Regular Meeting
-URL:https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:7fc4b240625bbaece3a4@marathon-meetings
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=America/Chicago:20261214T180000
-DTEND;TZID=America/Chicago:20261214T193000
-SUMMARY:Village of Weston: Plan Commission
-URL:https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12142026-2000
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:368ad7b822f141b8279e@marathon-meetings
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=America/Chicago:20261214T180000
-DTEND;TZID=America/Chicago:20261214T193000
-SUMMARY:Village of Weston: Public Works Committee
-URL:https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12142026-1997
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:341aea124c711e682460@marathon-meetings
-DTSTAMP:20261214T000000Z
-DTSTART;TZID=America/Chicago:20261214T180000
-DTEND;TZID=America/Chicago:20261214T193000
-SUMMARY:Village of Kronenwetter: Village Board Meeting
-URL:https://kronenwetter-wi.municodemeetings.com/bc-vb/page/village-board-m
- eeting-70
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:79b501d8ef793513b2cf@marathon-meetings
 DTSTAMP:20261215T000000Z
 DTSTART;TZID=America/Chicago:20261215T120000

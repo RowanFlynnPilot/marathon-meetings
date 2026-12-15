@@ -1,5 +1,895 @@
 [
   {
+    "id": "cc_3768",
+    "source": "wausau",
+    "title": "Community Development Authority Board Meeting",
+    "date": "December 15, 2026",
+    "shortDate": "DEC 15",
+    "committee": "Community Development Authority Board of the City of Wausau",
+    "duration": null,
+    "url": "https://wausauwi.portal.civicclerk.com/event/3768/files",
+    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3768/files",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Community Development Authority Board was scheduled to consider amendments to a funding agreement for redevelopment at 405 S 8th Avenue. The board was also set to act on resolutions related to public housing programs, including doubtful accounts and a Section 18 repositioning application to convert scattered public housing sites to project-based vouchers.",
+    "agenda": [
+      {
+        "time": "N/A",
+        "item": "Call the Meeting to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Minutes from 11/24/26"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Action on Authorizing the Amendment of Sub-Recipient Agreement with the City of Wausau for the Use of Community Development Department Funds for Redevelopment and Construction of 405 S 8th Avenue, Wausau"
+      },
+      {
+        "time": "N/A",
+        "item": "Consideration and Possible Action on Resolution #26-013 - 2026 Doubtful Accounts for the Public Housing Program"
+      },
+      {
+        "time": "N/A",
+        "item": "Consideration and Possible Action on Resolution #26-014 - 2026 Doubtful Account for Riverview Towers LLC"
+      },
+      {
+        "time": "N/A",
+        "item": "Consideration and Possible Action on Resolution #26-015 Section 18 Repositioning Application to Special Applications Center (SAC) - Public Housing Scattered Sites to Project-Based Vouchers"
+      },
+      {
+        "time": "N/A",
+        "item": "Operational Issues & Current Activities: Occupancy Overview"
+      },
+      {
+        "time": "N/A",
+        "item": "Operational Issues & Current Activities: Update on 405 S 8th Avenue"
+      },
+      {
+        "time": "N/A",
+        "item": "Operational Issues & Current Activities: Update on Section 18 Repositioning - LLC Formation"
+      },
+      {
+        "time": "N/A",
+        "item": "Operational Issues & Current Activities: Scattered Sites Concrete Repair Project"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Amendment of Sub-Recipient Agreement for 405 S 8th Avenue Redevelopment",
+        "body": "The board was scheduled to discuss and act on amending a funding agreement between the Community Development Authority and the City of Wausau. The amendment would govern use of Community Development Department funds for redevelopment and construction at 405 S 8th Avenue. The board was also set to hear an update on this project during operational issues."
+      },
+      {
+        "item": "Resolution #26-013 - 2026 Doubtful Accounts for the Public Housing Program",
+        "body": "The board was scheduled to consider and act on a resolution addressing doubtful accounts in the Public Housing Program. This resolution handles accounts that may not be collectible."
+      },
+      {
+        "item": "Resolution #26-014 - 2026 Doubtful Account for Riverview Towers LLC",
+        "body": "The board was scheduled to consider and act on a resolution addressing a doubtful account for Riverview Towers LLC. This resolution handles accounts that may not be collectible."
+      },
+      {
+        "item": "Resolution #26-015 - Section 18 Repositioning Application",
+        "body": "The board was scheduled to consider and act on submitting a Section 18 Repositioning Application to the Special Applications Center. The application seeks to convert public housing scattered sites to project-based vouchers. The board was also set to hear an update on LLC formation related to this repositioning effort."
+      },
+      {
+        "item": "Scattered Sites Concrete Repair Project",
+        "body": "The board was scheduled to hear an update on a concrete repair project at scattered public housing sites."
+      }
+    ],
+    "publicComment": "Public comment was available by email to juli.birkenmeier@wausauwi.gov with subject line 'Community Development Authority Board Meeting Public Comment' at least 2 hours before the meeting. In-person public comment may have been accepted but specific procedures were not detailed on the agenda.",
+    "actionItems": [
+      "scheduled to vote on amending the Sub-Recipient Agreement for 405 S 8th Avenue redevelopment and construction funding",
+      "scheduled to vote on Resolution #26-013 regarding 2026 Doubtful Accounts for the Public Housing Program",
+      "scheduled to vote on Resolution #26-014 regarding 2026 Doubtful Account for Riverview Towers LLC",
+      "scheduled to vote on Resolution #26-015 Section 18 Repositioning Application to Special Applications Center for Public Housing Scattered Sites to Project-Based Vouchers"
+    ],
+    "topics": [
+      "Public Housing",
+      "405 S 8th Avenue Redevelopment",
+      "Section 18 Repositioning",
+      "Scattered Sites Repair",
+      "Community Development Funding"
+    ],
+    "votes": [],
+    "issues": [
+      "growth_development",
+      "budgets_spending"
+    ],
+    "civicItems": [
+      {
+        "number": "1",
+        "name": "Call the Meeting to Order",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": []
+      },
+      {
+        "number": "2",
+        "name": "Approval of Minutes from 11/24/26",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Minutes 11/24/26",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Minutes 11-24-26",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12839)",
+                "type": "application/pdf",
+                "size": 149431
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "3",
+        "name": "Discussion and Possible Action on Authorizing the Amendment of Sub- Recipient Agreement with the City of Wausau for the Use of Community Development Department Funds for Redevelopment and Construction of 405 S 8th Avenue, Wausau",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Sub-Recipient Agreement Development Funds - 1st Amendment",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Sub-Recipient Agreement Development Funds - 1st Amendment",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12840)",
+                "type": "application/pdf",
+                "size": 193288
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "4",
+        "name": "Consideration and Possible Action on Resolution #26-013 - 2026 Doubtful Accounts for the Public Housing Program",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Doubtful Accounts",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "26-013 PH Doubtful Accts",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12841)",
+                "type": "application/pdf",
+                "size": 92016
+              },
+              {
+                "name": "PH 2026 Write Off",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12842)",
+                "type": "application/pdf",
+                "size": 6469
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "5",
+        "name": "Consideration and Possible Action on Resolution #26-014 - 2026 Doubtful Account for Riverview Towers LLC",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "​Doubtful Accounts",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "26-014 RVT LLC Doubtful Accts",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12843)",
+                "type": "application/pdf",
+                "size": 94088
+              },
+              {
+                "name": "RVT 2026 Write Off",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12844)",
+                "type": "application/pdf",
+                "size": 6730
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "6",
+        "name": "Consideration and Possible Action on Resolution #26-015 Section 18 Repositioning Application to Special Applications Center (SAC) - Public Housing Scattered Sites to Project-Based Vouchers",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Section 8 Repositioning Application",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "26-015 Section 18 Repositioning Application",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12845)",
+                "type": "application/pdf",
+                "size": 109066
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "number": "7",
+        "name": "Operational Issues & Current Activities",
+        "desc": "",
+        "votes": [],
+        "docs": [],
+        "children": [
+          {
+            "number": "a",
+            "name": "Occupancy Overview",
+            "desc": "",
+            "votes": [],
+            "docs": [
+              {
+                "name": "Board Occupancy Overview 2026",
+                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12846)",
+                "type": "application/pdf",
+                "size": 194401
+              }
+            ],
+            "children": []
+          },
+          {
+            "number": "b",
+            "name": "Update on 405 S 8th Avenue",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "c",
+            "name": "Update on Section 18 Repositioning - LLC Formation",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          },
+          {
+            "number": "d",
+            "name": "Scattered Sites Concrete Repair Project",
+            "desc": "",
+            "votes": [],
+            "docs": [],
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rv_936973",
+    "source": "rib_mountain",
+    "title": "Village Board Regular Meeting",
+    "date": "December 15, 2026",
+    "shortDate": "DEC 15",
+    "committee": "Village Board",
+    "duration": null,
+    "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/261215%20VB%20Agenda.pdf#rz973",
+    "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2026/Agenda/261215%20VB%20Agenda.pdf#rz973",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Village of Rib Mountain Board of Trustees was scheduled to meet on December 15, 2026, to consider zoning changes related to floodplain management, review an emergency management plan, and decide on spending for a park project. The meeting also included routine business such as approving prior minutes and operator licenses.",
+    "agenda": [
+      {
+        "time": "6:00 P.M.",
+        "item": "Call to Order – Pledge of Allegiance – Roll Call"
+      },
+      {
+        "time": "N/A",
+        "item": "Comments From the Public Related to Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Minutes of the 12/1/2026 Regular Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Acknowledgment of December 9, 2026, Plan Commission Minutes"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Docket #2026-017: Ordinance #26-11 Zoning Ordinance Amendment repealing Chapter 26 Floodplain Overlay District and modifying Floodplain Overlay Zoning Subsection 17.2.04(3) implementing 2019 Act 175, adopting Letter of Map Revision Case #25-05-2073P and Case #26-05-0730P, and adopting Rothschild Dam Failure analysis approved by the Wisconsin DNR on August 13, 1991"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Emergency Management Plan"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Utilization of One-Time Expense for Liberty Park Project"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Action on Operator Licenses"
+      },
+      {
+        "time": "N/A",
+        "item": "Reports by Board Members, Outside Agencies, Attorney, and Staff"
+      },
+      {
+        "time": "N/A",
+        "item": "Commission & Committee Reports"
+      },
+      {
+        "time": "N/A",
+        "item": "General Comments"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Docket #2026-017: Ordinance #26-11 Zoning Ordinance Amendment—Floodplain Overlay District",
+        "body": "The board was scheduled to consider changes to the village's floodplain zoning rules. The amendment would repeal the current Floodplain Overlay District and modify related zoning rules to follow 2019 Wisconsin Act 175. It also adopts updated flood maps from the federal government and a dam failure analysis approved by the Wisconsin Department of Natural Resources in 1991."
+      },
+      {
+        "item": "Discussion and Action on Emergency Management Plan",
+        "body": "The board was scheduled to discuss and act on the village's emergency management plan. The agenda does not provide details on what changes or actions were expected."
+      },
+      {
+        "item": "Discussion and Action on Utilization of One-Time Expense for Liberty Park Project",
+        "body": "The board was scheduled to consider how to spend a one-time expense fund for the Liberty Park Project. The agenda does not specify the dollar amount or the nature of the planned park improvements."
+      }
+    ],
+    "publicComment": "Public comment on agenda items was indicated on the agenda.",
+    "actionItems": [
+      "Scheduled to vote on Ordinance #26-11 to amend floodplain zoning rules and adopt updated federal flood maps and dam failure analysis",
+      "Expected to consider and act on the Emergency Management Plan",
+      "Expected to decide on use of one-time funds for the Liberty Park Project",
+      "Scheduled to approve or act on operator licenses"
+    ],
+    "topics": [
+      "Floodplain Zoning",
+      "Emergency Management",
+      "Liberty Park Project",
+      "Flood Maps",
+      "Dam Safety"
+    ],
+    "votes": [],
+    "issues": [
+      "zoning_land_use",
+      "budgets_spending",
+      "environment_energy"
+    ]
+  },
+  {
+    "id": "dg_496",
+    "source": "mosinee_schools",
+    "title": "Finance & Building Committee Meeting",
+    "date": "December 15, 2026",
+    "shortDate": "DEC 15",
+    "committee": "Finance & Building Committee",
+    "duration": null,
+    "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=496",
+    "docUrl": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=496",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Mosinee School Board's Finance & Building Committee was scheduled to review the district's 10-year construction plan and playground project. The committee was also set to discuss investment opportunities, monthly financial reports, and school resource officer invoices.",
+    "agenda": [
+      {
+        "time": "5:00 p.m.",
+        "item": "Meeting Called to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call of Committee Members"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Minutes from Regular Finance & Building Committee Meeting (Nov 17, 2026)"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Review: 10 Year Construction Plan"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Review: Playground Project"
+      },
+      {
+        "time": "N/A",
+        "item": "OPEB/FD73 conference call with Foster & Foster - John Lavarda"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: Approval of Monthly Voucher List"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: Acceptance of Monthly Treasurer's Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: FD46 investment opportunities"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: SRO invoices"
+      },
+      {
+        "time": "N/A",
+        "item": "Future Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "10 Year Construction Plan",
+        "body": "The committee was scheduled to discuss and review the district's 10-year construction plan. This plan outlines major building projects the school district expects to undertake over the next decade."
+      },
+      {
+        "item": "Playground Project",
+        "body": "The committee was set to discuss and review a playground project. Details on the scope, cost, or timeline were not provided in the agenda."
+      },
+      {
+        "item": "OPEB/FD73 conference call with Foster & Foster",
+        "body": "The committee was scheduled for a conference call with Foster & Foster regarding OPEB (Other Post-Employment Benefits), a type of health care and life insurance benefit districts provide to retired employees. John Lavarda was listed as the contact."
+      },
+      {
+        "item": "FD46 investment opportunities",
+        "body": "The committee was set to discuss and possibly recommend action on FD46 investment opportunities. Additional information was to be provided at the meeting."
+      },
+      {
+        "item": "SRO invoices",
+        "body": "The committee was scheduled to discuss and possibly recommend action on school resource officer invoices. No details on costs or scope were provided in the agenda."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Expected to approve the meeting agenda",
+      "Expected to approve minutes from the November 17, 2026 meeting",
+      "Scheduled to discuss the 10-year construction plan",
+      "Scheduled to discuss the playground project",
+      "Scheduled to hold a conference call with Foster & Foster regarding OPEB",
+      "Expected to consider approval of the monthly voucher list",
+      "Expected to consider acceptance of the monthly treasurer's report",
+      "Expected to consider FD46 investment opportunities",
+      "Expected to consider SRO invoices"
+    ],
+    "topics": [
+      "Budget",
+      "School Construction",
+      "Capital Planning",
+      "Playground Project",
+      "Investments"
+    ],
+    "votes": [],
+    "issues": [
+      "budgets_spending",
+      "buildings_facilities"
+    ]
+  },
+  {
+    "id": "dg_497",
+    "source": "mosinee_schools",
+    "title": "Instructional Programs Committee Meeting",
+    "date": "December 15, 2026",
+    "shortDate": "DEC 15",
+    "committee": "Instructional Programs Committee",
+    "duration": null,
+    "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=497",
+    "docUrl": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=497",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Mosinee School Board's Instructional Programs Committee was scheduled to review and possibly recommend new high school courses including organic chemistry and robotics applications. The committee was also set to discuss a revised high school course and career guide for the 2027-28 school year, consider an extended field trip, and review K-5 English language arts materials.",
+    "agenda": [
+      {
+        "time": "5:15 p.m.",
+        "item": "Meeting Called to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call of Committee Members"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Minutes from November 17, 2026"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: HS Course Additions K.HP Fall 2026 Course Revisions"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: Course Proposal - Introduction to Organic Chemistry"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: Robotic Applications Education"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: HS Course and Career Guide SY 27-28"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: Extended Field Trip"
+      },
+      {
+        "time": "N/A",
+        "item": "Presentation: WSCA Presentation Recap"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Recommendation: K-5 ELA Materials Review"
+      },
+      {
+        "time": "N/A",
+        "item": "Future Agenda Items"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "HS Course Additions and Fall 2026 Course Revisions",
+        "body": "The committee was scheduled to discuss and possibly recommend new high school courses. These included an Introduction to Organic Chemistry course and Robotic Applications Education. The agenda listed supporting course proposal documents for the committee's review."
+      },
+      {
+        "item": "HS Course and Career Guide SY 27-28",
+        "body": "The committee was set to discuss and possibly recommend a revised high school course and career guide for the 2027-28 school year. This guide helps students plan their academic paths and explore career options."
+      },
+      {
+        "item": "Extended Field Trip",
+        "body": "The committee was scheduled to discuss and possibly recommend approval of an extended field trip. No details about the destination, grade level, or duration were provided on the agenda."
+      },
+      {
+        "item": "WSCA Presentation Recap",
+        "body": "The committee was set to hear a presentation recapping information from WSCA, an organization related to school curriculum or instructional programs. The specific content of the presentation was not detailed on the agenda."
+      },
+      {
+        "item": "K-5 ELA Materials Review",
+        "body": "The committee was scheduled to discuss and possibly recommend changes to English language arts materials used in elementary grades K through 5. This review may inform future curriculum decisions for the district."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Expected to vote on recommending new high school courses: Introduction to Organic Chemistry and Robotic Applications Education",
+      "Expected to vote on recommending revised HS Course and Career Guide for SY 27-28",
+      "Expected to vote on recommending approval of extended field trip",
+      "Expected to vote on recommending K-5 ELA materials"
+    ],
+    "topics": [
+      "High School Curriculum",
+      "New Course Proposals",
+      "Career Planning",
+      "Elementary Materials",
+      "Field Trips"
+    ],
+    "votes": [],
+    "issues": [
+      "schools_learning"
+    ]
+  },
+  {
+    "id": "dg_498",
+    "source": "mosinee_schools",
+    "title": "Personnel Committee Meeting",
+    "date": "December 15, 2026",
+    "shortDate": "DEC 15",
+    "committee": "Personnel Committee",
+    "duration": null,
+    "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=498",
+    "docUrl": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=498",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Mosinee School Board Personnel Committee was scheduled to meet to consider hiring decisions for spring coaches, review a compensation analysis called Schedule G, and plan staffing matters for the coming year. The meeting was set to address personnel and staffing needs for the 2026-27 school year.",
+    "agenda": [
+      {
+        "time": "5:30 p.m.",
+        "item": "Meeting Called to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call of Committee Members"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Minutes from November 17, 2026 Personnel Committee Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Consent Agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: 2027 Spring Coaches"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion: Schedule G Analysis"
+      },
+      {
+        "time": "N/A",
+        "item": "Review January In-Service Agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Staffing Projections"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "2027 Spring Coaches",
+        "body": "The committee was scheduled to discuss and decide on hiring coaches for spring sports in the 2027 season. This agenda item was set for both discussion and possible action by the committee."
+      },
+      {
+        "item": "Schedule G Analysis",
+        "body": "The committee was set to discuss Schedule G, which is a compensation analysis document. The nature of changes or issues under review was not detailed in the agenda."
+      },
+      {
+        "item": "Staffing Projections",
+        "body": "The committee was scheduled to consider staffing projections, likely for planning the district's personnel needs going forward. This was listed as a future agenda item for discussion."
+      }
+    ],
+    "publicComment": "Not indicated on agenda.",
+    "actionItems": [
+      "Expected to vote on a consent agenda",
+      "Scheduled to decide on hiring 2027 spring coaches",
+      "Set to discuss Schedule G compensation analysis",
+      "Scheduled to review January in-service agenda",
+      "Expected to consider staffing projections"
+    ],
+    "topics": [
+      "Staffing",
+      "Coaches",
+      "Compensation",
+      "School Personnel"
+    ],
+    "votes": [],
+    "issues": [
+      "staffing_pay"
+    ]
+  },
+  {
+    "id": "dg_499",
+    "source": "mosinee_schools",
+    "title": "Regular School Board Meeting",
+    "date": "December 15, 2026",
+    "shortDate": "DEC 15",
+    "committee": "Regular Meeting",
+    "duration": null,
+    "url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=499",
+    "docUrl": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=499",
+    "isAgendaOnly": true,
+    "badge": "new",
+    "overview": "Based on the published agenda, the Mosinee School Board was scheduled to meet on December 15, 2026, to address routine governance items plus several substantive decisions. Key items included evaluations of school violence drills, approval of a girls hockey cooperative funding change, and consideration of policies on bullying and classroom displays.",
+    "agenda": [
+      {
+        "time": "6:00 PM",
+        "item": "Meeting Called to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Roll Call of Directors"
+      },
+      {
+        "time": "N/A",
+        "item": "Pledge of Allegiance"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Agenda"
+      },
+      {
+        "time": "N/A",
+        "item": "Approval of Minutes from November 17, 2026 Regular Meeting, December 1, 2026 Student Expulsion Hearing, and December 1, 2026 Special Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Student Board Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Special Presentation: Summer School Presentation"
+      },
+      {
+        "time": "N/A",
+        "item": "Special Presentation: High School Presentation"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Donation from Fall PTO Fundraiser"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Donation to Mosinee Manufacturing in Memory of Ben Larsen"
+      },
+      {
+        "time": "N/A",
+        "item": "Public Forum"
+      },
+      {
+        "time": "N/A",
+        "item": "Consent Agenda: Finance & Building Committee, Personnel Committee, Instructional Programs Committee"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Approval of Monthly Voucher List"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Acceptance of Monthly Treasurer's Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: WASB Resolutions and Priorities"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Evaluations of School Violence Drills"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion: Audit Report and Management Letter for 2026 Financial Statement"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Second Reading of Policy 2240.01 - Classroom Displays"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Change in Funding for Girls Hockey Cooperative"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Lease Agreement with Turf Tank for Robotic Line Painter"
+      },
+      {
+        "time": "N/A",
+        "item": "Discussion and Possible Decision: Policy 5517.01 - Bullying"
+      },
+      {
+        "time": "N/A",
+        "item": "Administrative Reports from Superintendent, Directors, and Principals"
+      },
+      {
+        "time": "N/A",
+        "item": "WASB Report - Correspondence and Upcoming Meetings"
+      },
+      {
+        "time": "N/A",
+        "item": "CESA 9 Report - Correspondence and Monthly Meeting Report"
+      },
+      {
+        "time": "N/A",
+        "item": "Future Agenda Setting: Superintendent Evaluation, Resolution on Space Availability Caps, Elementary School Staff Presentation"
+      },
+      {
+        "time": "N/A",
+        "item": "Closed Session: Administrative Evaluations"
+      },
+      {
+        "time": "N/A",
+        "item": "Return to Open Session"
+      },
+      {
+        "time": "N/A",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Evaluations of School Violence Drills",
+        "body": "The board was set to discuss and possibly decide on an evaluation of school violence drills. This item addresses how well the district's emergency preparedness procedures are working. The evaluation findings may lead to changes in drill procedures or safety protocols."
+      },
+      {
+        "item": "Second Reading of Policy 2240.01 - Classroom Displays",
+        "body": "The board was scheduled for a second reading and possible decision on Policy 2240.01 regarding classroom displays. This policy governs what materials and decorations may be posted in school classrooms. The second reading suggests a policy change may be adopted."
+      },
+      {
+        "item": "Change in Funding for Girls Hockey Cooperative",
+        "body": "The board was set to discuss and possibly decide on a change in how the district funds girls hockey through a cooperative arrangement. This involves a school funding decision for an athletic program. The decision could affect how the program is financed going forward."
+      },
+      {
+        "item": "Lease Agreement with Turf Tank for a Robotic Line Painter",
+        "body": "The board was scheduled to discuss and possibly decide on leasing a robotic line painter from Turf Tank. This equipment would likely be used to maintain athletic field markings at district facilities. The lease decision involves a facilities management equipment contract."
+      },
+      {
+        "item": "Policy 5517.01 - Bullying",
+        "body": "The board was set to discuss and possibly decide on Policy 5517.01 addressing bullying in the schools. This policy establishes the district's rules and procedures for handling bullying incidents. The decision could result in updated bullying prevention or response procedures."
+      },
+      {
+        "item": "Audit Report and Management Letter for 2026 Financial Statement",
+        "body": "The board was scheduled to discuss the district's 2026 financial audit report and management letter. This review examines the district's finances and identifies any findings or recommendations. The discussion allows board members to understand the district's financial position and any issues identified by auditors."
+      },
+      {
+        "item": "Donation from Fall PTO Fundraiser",
+        "body": "The board was set to discuss and possibly decide on accepting a donation from the fall PTO fundraiser. This involves a gift to the district from parent-teacher organization fundraising efforts. The decision will determine whether the board accepts the funds and how they may be used."
+      },
+      {
+        "item": "Donation to Mosinee Manufacturing in Memory of Ben Larsen",
+        "body": "The board was scheduled to discuss and possibly decide on making a donation to Mosinee Manufacturing in memory of Ben Larsen. This involves a charitable gift from the school district. The decision will address whether the board approves this memorial donation."
+      }
+    ],
+    "publicComment": "Public Forum was indicated on the agenda at item 8. Residents could sign up to ask questions about or address issues on the meeting agenda.",
+    "actionItems": [
+      "scheduled to vote on approval of November and December meeting minutes",
+      "expected to consider approval of monthly voucher list",
+      "expected to consider acceptance of monthly treasurer's report",
+      "scheduled to discuss and possibly vote on WASB resolutions and priorities",
+      "scheduled to discuss and possibly vote on evaluations of school violence drills",
+      "scheduled to discuss 2026 audit report and management letter",
+      "scheduled to vote on second reading of Policy 2240.01 on classroom displays",
+      "scheduled to discuss and possibly vote on change in girls hockey cooperative funding",
+      "scheduled to discuss and possibly vote on lease agreement with Turf Tank for robotic line painter",
+      "scheduled to discuss and possibly vote on Policy 5517.01 on bullying",
+      "scheduled to discuss and possibly vote on donation from fall PTO fundraiser",
+      "scheduled to discuss and possibly vote on donation to Mosinee Manufacturing in memory of Ben Larsen",
+      "scheduled to discuss administrative evaluations in closed session"
+    ],
+    "topics": [
+      "School Safety and Emergency Drills",
+      "Bullying and Student Discipline",
+      "Athletic Programs Funding",
+      "School Facilities and Equipment",
+      "District Budget and Finances"
+    ],
+    "votes": [],
+    "issues": [
+      "schools_learning",
+      "budgets_spending",
+      "buildings_facilities"
+    ]
+  },
+  {
     "id": "kw_1d35bb269cc34540bdb8864a9c5b4775",
     "source": "kronenwetter",
     "title": "Village Board Meeting",
@@ -10,7 +900,7 @@
     "url": "https://kronenwetter-wi.municodemeetings.com/bc-vb/page/village-board-meeting-70",
     "docUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-1d35bb269cc34540bdb8864a9c5b4775.pdf",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Village of Kronenwetter Board was scheduled to address three significant items: a union contract covering 2027 to 2029, the appointment of a citizen member to the Utility Committee, and consideration of a fire department rescue truck replacement. The meeting also included routine staff reports and consent agenda approvals.",
     "agenda": [
       {
@@ -112,7 +1002,7 @@
     "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222",
     "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Wausau School District Board of Education was scheduled to hold a regular meeting on December 14, 2026, to consider multiple action items including approval of a 2025–2026 audit report, a substitute staffing contract with EduStaff, and a 4K program agreement for 2027–2028. The board was also expected to review and act on numerous district policies and hear updates on staff turnover, referendum budget planning, and secondary social studies curriculum adjustments.",
     "agenda": [
       {
@@ -576,7 +1466,7 @@
     "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w",
     "docUrl": "https://app.heygov.com/townofstettin.org/meetings/me_01m9k8gxr1vmw2psj9bpc6qn4w",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Town of Stettin Board was scheduled to meet on December 14, 2026, to handle routine business and consider several substantive matters. These included planning commission appointments, a potential attorney rate increase, dog license fees, and a water quality grant program. The board was also set to conduct a closed session employee review.",
     "agenda": [
       {
@@ -707,7 +1597,7 @@
     "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Park%20Commission/2026/Agendas/261214%20Park%20Agenda.pdf#rz972",
     "docUrl": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Park%20Commission/2026/Agendas/261214%20Park%20Agenda.pdf#rz972",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Rib Mountain Park Commission was scheduled to meet to consider a request from the Wausau Noon Optimists to use Rookery Park and to discuss the future of tennis courts at two elementary schools. The meeting also included routine reports from the parks director and commission members.",
     "agenda": [
       {
@@ -801,7 +1691,7 @@
     "url": "https://www.rothschildwi.com/12-14-2026%20Village%20Board%20Agenda.pdf#rz1010",
     "docUrl": "https://www.rothschildwi.com/12-14-2026%20Village%20Board%20Agenda.pdf#rz1010",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Village of Rothschild Board was scheduled to review the 2027 fee schedule and a salary resolution for staff. The board also planned to discuss intergovernmental agreements with neighboring municipalities and updates to the Cedar Creek Recreation Area.",
     "agenda": [
       {
@@ -926,7 +1816,7 @@
     "url": "https://www.rothschildwi.com/12-14-2026%20Water%20Utility%20Agenda.pdf#rz1011",
     "docUrl": "https://www.rothschildwi.com/12-14-2026%20Water%20Utility%20Agenda.pdf#rz1011",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Rothschild Water Utility Commission was scheduled to consider two substantive matters: a resolution about how the village charges for public fire protection through its waterworks, and a contract issue related to lead exceedance in the water supply. These items affect how residents' water bills are structured and water quality safeguards.",
     "agenda": [
       {
@@ -984,7 +1874,7 @@
     "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3520",
     "docUrl": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3520",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the Mosinee Common Council was scheduled to hold its regular meeting to address the 2027 utility budget, water quality concerns, employee compensation, and animal services agreements. The meeting covered routine city operations and several items requiring council action.",
     "agenda": [
       {
@@ -24132,212 +25022,6 @@
       "budgets_spending",
       "taxes_fees",
       "staffing_pay"
-    ]
-  },
-  {
-    "id": "S_UGYvK2peI",
-    "source": "weston",
-    "title": "Public Works Committee",
-    "date": "November 9, 2026",
-    "shortDate": "NOV 9",
-    "committee": "Public Works",
-    "duration": "1h 27m",
-    "url": "https://www.youtube.com/watch?v=S_UGYvK2peI",
-    "docUrl": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11092026-1988",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Village of Weston Public Works Committee held its regular meeting on November 10, 2026, covering a detailed infiltration and inflow (I&I) study presentation for the Rothschild sewer basin, a sewer rate increase recommendation, and approvals of several intergovernmental agreements and design contracts. Key decisions included recommending Option F for 2027 sewer rates, approving a pedestrian crossing design contract at County Trunk X and Sternberg Avenue, approving a storm pond construction agreement, and approving an intergovernmental agreement with the Town of Weston for Ross Avenue reconstruction.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order and Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Roll Call"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 6: Approval of October 2, 2026 Public Works and Utility Committee Minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 7: Acknowledge October 2026 Water and Sewer Permits"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 8: I&I (Infiltration and Inflow) Study Presentation by Sean Dudy of Inpipe Technology"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 9: VIP (Village Improvement Projects) Update"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 10: Street Operations Update"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 11: Fleet and Maintenance Equipment Update / Utility Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 12: 2027 Sanitary Sewer Rate Policy Discussion and Recommendation"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 13: Sidewalk Snow Removal Policy Discussion"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 14: County Trunk X and Sternberg Avenue Pedestrian Design Contract"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 15: Business 51 Storm Pond Construction Intergovernmental Agreement"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 16: Ross Avenue/Town of Weston Intergovernmental Agreement"
-      },
-      {
-        "time": "N/A",
-        "item": "Items 17-21: Future Meeting Dates, Future Topics, Staff Remarks, Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "I&I Study Presentation",
-        "body": "Sean Dudy of Inpipe Technology presented results of a 44-day infiltration and inflow study covering approximately 26,000 feet of sewer pipe in the Rothschild area south of Highway 29. The study identified two 'red' priority areas — basin 2 and basin 3 — totaling about 3,300 feet, where groundwater infiltration and rain-driven inflow were highest, with one area showing 500-600% flow increases during rain events. Staff noted they had already identified a low manhole in one hot spot and discussed potential slip lining as a remediation tool. Committee members asked about flow volumes (approximately 1.9 to 5 gallons per minute in problem areas) and whether CCTV inspection had been done; staff confirmed historical televising exists but has not yet targeted these specific areas. Staff framed the study as providing data-driven direction to focus limited maintenance dollars rather than treating the entire neighborhood."
-      },
-      {
-        "item": "VIP (Village Improvement Projects) Update",
-        "body": "Public Works Director Michael provided updates on numerous active projects: Weston A special assessments are expected for the board next Monday; Scullfield A has concrete work remaining for spring 2027 with Treweiler as subcontractor; Bladl Avenue final paving is complete; Concord and Bayberry paving began the morning of the meeting; Ross Avenue Metro to Alderson project is targeted for February bid; Fuller Street punch list work was completed. The Ross Avenue and County Road X design contract (item 14) was previewed, with committee members raising concerns about insurance and liability limitation language in the consultant contract. Staff confirmed they would align the contract with the village's standard attorney-reviewed template before board execution."
-      },
-      {
-        "item": "Street Operations Update",
-        "body": "Staff reported completion of storm sewer work at wells 7 and 8 near the golf course, reconstruction of the outfall structure at Kathy Street including a new trash guard to prevent children from entering the pipe, overlay of Heron Street's northbound lane using a combination of contracted RC Pavers equipment and village-hauled asphalt, and replacement of a culvert on Harney Avenue. Fall curbside yard waste and leaf pickup operations were described as requiring at least four DPW staff members daily, with vac trucks averaging 10 loads each at 20 cubic yards per load. A committee member asked staff to quantify the cost savings from using in-house labor alongside contracted paving services; staff agreed to compile those figures for the December meeting, noting two competing bids differed by about $15,000."
-      },
-      {
-        "item": "2027 Sanitary Sewer Rate Policy Discussion and Recommendation",
-        "body": "Staff presented updated rate options following the previous month's discussion, noting that simply breaking even (Option A) was not considered viable by committee members. Discussion centered on Options G (projected net income ~$160,000) and F (projected net revenue ~$113,000). One member noted that at average usage of 12,000 gallons per year, the difference between G and F is roughly $5 per quarter or $20 per year per household. Committee members cited the need for funds to support slip lining projects, rising Mountain Metro treatment costs (up nearly $800,000 since 2019), and aging infrastructure including 10 miles of asbestos water main. The committee voted to recommend Option F, with staff noting rates could be lowered in future years if significant surplus developed."
-      },
-      {
-        "item": "Sidewalk Snow Removal Policy",
-        "body": "Discussion was prompted by a resident letter from someone abutting Fuller Street who is handicapped and cannot clear their sidewalk. Committee members unanimously agreed that creating an individual exception would be unworkable and set a problematic precedent, with one member stating 'if you don't follow it, you just don't even have one really.' The committee voted to make no substantive change to the snow removal policy but directed staff to update the written policy to reflect current actual practices, including newly added paths not previously listed. One member suggested the village newsletter could solicit volunteer 'sidewalk angels' to assist residents in need; staff agreed to include that in the newsletter."
-      },
-      {
-        "item": "County Trunk X and Sternberg Avenue Pedestrian Design Contract",
-        "body": "Staff explained the village did not receive the TAP (Transportation Alternatives Program) grant it had applied for, meaning pedestrian crossing improvements at County Trunk X and Sternberg Avenue — identified in the West Elementary School Safe Routes to School plan — would now be fully at village expense, estimated at $150,000-$200,000 construction cost with a design fee around $45,000. The improvements include a refuge island and pedestrian-activated warning lights. The committee voted to recommend awarding the design contract, contingent on staff reviewing and aligning the consultant's liability limitation language with the village's standard contract template before execution."
-      },
-      {
-        "item": "Business 51 Storm Pond Construction Intergovernmental Agreement",
-        "body": "Staff presented a construction-phase intergovernmental agreement for the Highway 29/Business 51 storm water pond shared with the Village of Rothschild and City of Schofield. Staff noted updated hydraulic modeling now shows the pond will remove 225 pounds of phosphorus annually — nearly double the originally estimated 122 pounds — which will delay the need for additional phosphorus removal projects. The village's cost share percentage increases slightly as a result, but staff framed this as favorable overall. The committee voted to recommend the village board approve the agreement."
-      },
-      {
-        "item": "Ross Avenue/Town of Weston Intergovernmental Agreement",
-        "body": "Staff presented a draft intergovernmental agreement with the Town of Weston for reconstruction of Ross Avenue from Riverbend Road to Paula's Avenue, programmed for 2028 construction with a surface transportation grant covering approximately 75% of costs (over $2.2 million). The cost split is approximately 51% village and 49% town based on right-of-way analysis. The agreement includes annexation provisions so that if town land annexes to the village post-construction, the village would reimburse the town for its proportionate remaining debt payments. A committee member raised a question about whether driveways should be explicitly included in the annexation reimbursement language, and staff agreed to refine that language. The committee voted to recommend approval with possible minor clarifications on pre- and post-annexation cost provisions."
-      }
-    ],
-    "publicComment": "No public comment was offered. A representative from Inpipe Technology (Sean Dudy) was present to deliver the I&I study presentation as a scheduled agenda item, not as a public commenter.",
-    "actionItems": [
-      "Staff to compile cost comparison data showing village savings from using in-house labor alongside contracted paving services, for presentation at December meeting",
-      "Staff to compile full fall leaf/yard waste pickup cost figures for December meeting as part of annual recycling grant report",
-      "Staff to review County Trunk X pedestrian design contract insurance and liability limitation language against village standard contract template before board execution",
-      "Staff to update sidewalk snow removal policy in writing to reflect current actual maintenance routes and newly added paths",
-      "Staff to include volunteer 'sidewalk angel' call-to-action in village newsletter",
-      "Staff to recommend Option F for 2027 sanitary sewer rates to the village board",
-      "Village board to consider approval of Business 51 storm pond construction intergovernmental agreement with Rothschild and Schofield",
-      "Village board to consider approval of Ross Avenue intergovernmental agreement with Town of Weston, with refined annexation/driveway cost language",
-      "Staff to review full I&I study report and begin planning CCTV inspection and potential slip lining of identified red priority areas in Rothschild",
-      "Staff to progress MSA survey work for water main replacement topic ahead of next meeting",
-      "Staff to present leaf pickup and Shirley Avenue project cost-savings information to full village board",
-      "Next regular meeting: Monday, December 14, 2026 at 4:30 p.m.",
-      "Following regular meeting: Monday, January 11, 2027 at 4:30 p.m."
-    ],
-    "topics": [
-      "Utilities",
-      "Roads",
-      "Budget",
-      "I&I Study Rothschild Sewer Basin",
-      "Ross Avenue Reconstruction",
-      "Sternberg Avenue Pedestrian Safety",
-      "Business 51 Storm Pond"
-    ],
-    "votes": [
-      {
-        "item": "Approval of October 2, 2026 Public Works and Utility Committee minutes",
-        "motion": "Move to approve",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Acknowledge October 2026 water and sewer permits",
-        "motion": "Motion to acknowledge October 2026 water and sewer permits",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "2027 sanitary sewer rate — recommend Option F",
-        "motion": "Move to have them consider utilizing Weston F as the rate to be used in the future",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Sidewalk snow removal policy — no change, update to reflect current practice",
-        "motion": "Move that the village does not change its policy regarding snow removal or sidewalks but does update to reflect current roads and routes",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "County Trunk X and Sternberg Avenue pedestrian crossing design contract award",
-        "motion": "Move to recommend staff awards the contract to incorporate Sternberg Avenue intersection improvements into the county highway X and Ross Avenue project slated for construction in 2028",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Business 51 storm pond construction intergovernmental agreement with Rothschild and Schofield",
-        "motion": "Move to recommend the village board approve the agreement with the Village of Rothschild and the City of Schofield for the construction of the Business 51 storm water pond",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Ross Avenue intergovernmental agreement with Town of Weston",
-        "motion": "Move to recommend the village board approve the intergovernmental agreement with the Town of Weston for the reconstruction of Ross Avenue from Riverbend Road to Paula's Avenue with possible minor clarifications of the before and after annexation costs",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Adjournment",
-        "motion": "So move",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "water_utilities",
-      "roads_transportation",
-      "taxes_fees"
     ]
   },
   {
