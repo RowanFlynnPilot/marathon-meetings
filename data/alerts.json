@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "id": "r_hI5UCND9p2Y",
+      "kind": "result",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Plan Commission",
+      "date": "2026-12-14",
+      "time": "",
+      "issues": [
+        "zoning_land_use",
+        "public_safety",
+        "growth_development"
+      ],
+      "text": "The Village of Weston Plan Commission met on Monday, December 14, 2026 and acted on several zoning and land use items. The commission approved a conditional use permit for Gangster Construction LLC to operate a light industrial contractor shop at 5900 Meer Street, with 16 conditions including a requirement that HVAC upgrades be completed before final occupancy.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/hI5UCND9p2Y/",
+      "first_seen": "2026-12-15T17:07:08+00:00"
+    },
+    {
+      "id": "r_17gyMbCHJx8",
+      "kind": "result",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Public Works Committee",
+      "date": "2026-12-14",
+      "time": "",
+      "issues": [
+        "roads_transportation",
+        "water_utilities",
+        "budgets_spending"
+      ],
+      "text": "The Village of Weston Public Works Committee met December 14, 2026 and approved several infrastructure items. The committee closed out the Bladel Avenue project under budget by about $42,000. It approved a change order for the Concord-Bayberry project adding about $47,000 in costs.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/17gyMbCHJx8/",
+      "first_seen": "2026-12-15T17:07:08+00:00"
+    },
+    {
       "id": "r_ac_720261209",
       "kind": "result",
       "source": "weston",
@@ -3251,6 +3287,7 @@
     "a_fcf581f151d40f6d7e78": "2026-12-04T14:13:10+00:00",
     "r_-lWYezOdlqQ": "2026-11-24T01:39:19+00:00",
     "r_0bScOP-rhOE": "2026-11-24T01:39:19+00:00",
+    "r_17gyMbCHJx8": "2026-12-15T17:07:08+00:00",
     "r_1MuGCAijiwY": "2026-11-24T01:39:19+00:00",
     "r_1XBXalxLhkw": "2026-11-24T01:39:19+00:00",
     "r_3Xl6NL9Pn3Y": "2026-11-24T01:39:19+00:00",
@@ -3323,6 +3360,7 @@
     "r_dfCbFPJr8DU": "2026-12-09T00:31:32+00:00",
     "r_dqoYjDFHwAI": "2026-12-04T14:13:10+00:00",
     "r_eTAz1r0DbJI": "2026-12-04T14:13:10+00:00",
+    "r_hI5UCND9p2Y": "2026-12-15T17:07:08+00:00",
     "r_jJSODjKNYEM": "2026-11-24T01:39:19+00:00",
     "r_kGlsOrxl_5A": "2026-12-10T02:59:26+00:00",
     "r_kPvpA6dRbYM": "2026-11-24T01:39:19+00:00",
