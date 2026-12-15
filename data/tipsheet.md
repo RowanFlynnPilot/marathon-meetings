@@ -26,8 +26,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: One-time spending for Liberty Park project. The board will discuss and vote on how to use one-time expense money for the Liberty Park project.
   - VOTE: Emergency Management Plan. The board will discuss and vote on the village's Emergency Management Plan.
 - [Wednesday, Dec 16, 6:30 PM: DC Everest School Board, Regular School Board Meeting (residents can speak; closed session)](https://meetings.boardbook.org/Public/Agenda/1315?meeting=778801)
-  - VOTE: General obligation bonds up to $94.1 million for facilities. The board will vote on resolutions to authorize bonds and schedule a referendum election so voters can decide whether to approve borrowing for district facilities.
-  - VOTE: Second reading of four district policies. The board will consider final approval of policies on disability discrimination, student clubs, public records, and wellness.
+  - VOTE: General Obligation Bonds for $94.1 million. The board will vote on resolutions to authorize bonds and schedule a referendum election so voters can approve borrowing for facility projects.
+  - VOTE: Second reading of four district policies. The board will vote on updated rules covering disability discrimination, school clubs, public records access, and wellness programs.
+  - VOTE: Senior high boys' basketball trip to Florida. The board will consider approving a student athletics trip.
 
 ## Contested votes, past week
 
@@ -196,7 +197,7 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Next week's meetings without a preview
 
-- City of Wausau: 2 meetings with no agenda read yet
+- City of Wausau: 3 meetings with no agenda read yet
 - Marathon County: 3 meetings with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet
 - Village of Weston: 2 meetings with no agenda read yet

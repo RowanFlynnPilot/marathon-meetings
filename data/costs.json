@@ -10828,5 +10828,15 @@
     "input_tokens": 30492,
     "output_tokens": 3280,
     "usd": 0.140676
+  },
+  {
+    "ts": "2026-12-15T19:38:14.434936+00:00",
+    "meeting_id": "8ace6d8325e2e48f838b",
+    "jurisdiction": "dc_everest",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2666,
+    "output_tokens": 446,
+    "usd": 0.004896
   }
 ]

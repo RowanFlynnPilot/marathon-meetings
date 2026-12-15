@@ -664,14 +664,14 @@
     "source": "mosinee_schools"
   },
   "8ace6d8325e2e48f838b": {
-    "checked": "2026-12-15T07:04:06+00:00",
+    "checked": "2026-12-15T19:38:07+00:00",
     "date": "2026-12-16",
-    "generations": 1,
-    "hash": "b8f874490501ab8ddaeec73d0d95a669a73a634b",
+    "generations": 2,
+    "hash": "235bbab82112980096a1edc6084bd9bacc950acc",
     "name": "Regular School Board Meeting",
     "preview": {
       "closedSession": true,
-      "generated": "2026-12-14T03:04:55+00:00",
+      "generated": "2026-12-15T19:38:07+00:00",
       "hearings": [],
       "issues": [
         "borrowing_debt",
@@ -681,36 +681,36 @@
       "items": [
         {
           "action": "vote",
-          "item": "General obligation bonds up to $94.1 million for facilities",
-          "why": "The board will vote on resolutions to authorize bonds and schedule a referendum election so voters can decide whether to approve borrowing for district facilities."
-        },
-        {
-          "action": "report",
-          "item": "Facility Study presentation and updates",
-          "why": "Superintendent Dr. Casey Nye will present findings from a facility study that likely guides the bond proposal."
-        },
-        {
-          "action": "report",
-          "item": "Certified staff compensation refresh study results",
-          "why": "The board will hear results from a teacher pay study that may lead to changes in how much teachers earn."
-        },
-        {
-          "action": "discussion",
-          "item": "School calendar start date waiver request",
-          "why": "Dr. Nye is requesting a waiver to change when the school year begins, which requires board consideration."
+          "item": "General Obligation Bonds for $94.1 million",
+          "why": "The board will vote on resolutions to authorize bonds and schedule a referendum election so voters can approve borrowing for facility projects."
         },
         {
           "action": "vote",
           "item": "Second reading of four district policies",
-          "why": "The board will consider final approval of policies on disability discrimination, student clubs, public records, and wellness."
+          "why": "The board will vote on updated rules covering disability discrimination, school clubs, public records access, and wellness programs."
         },
         {
           "action": "report",
-          "item": "Budget preparations and early learning programs",
-          "why": "Dr. Nye will present updates on how the district is preparing next year's budget and developing early learning options."
+          "item": "Teacher compensation study results",
+          "why": "The superintendent will present findings from a pay study to inform decisions about teacher wages."
+        },
+        {
+          "action": "discussion",
+          "item": "School calendar and start date waiver",
+          "why": "The board will hear a request to start school before the state's standard date and discuss the upcoming school calendar."
+        },
+        {
+          "action": "report",
+          "item": "Facility study update",
+          "why": "The superintendent will report on a study of district buildings and infrastructure needs."
+        },
+        {
+          "action": "vote",
+          "item": "Senior high boys' basketball trip to Florida",
+          "why": "The board will consider approving a student athletics trip."
         }
       ],
-      "overview": "The DC Everest School Board is scheduled to vote on a $94.1 million bond referendum to fund major facility improvements. The board will also discuss teacher pay, school calendar changes, and early learning programs.",
+      "overview": "The DC Everest School Board is scheduled to vote on a $94.1 million bond to fund facility improvements and set a referendum election date. The board will also hear about teacher pay and the school calendar.",
       "publicComment": true
     },
     "prompt": "5",
