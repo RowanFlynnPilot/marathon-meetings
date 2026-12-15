@@ -1,51 +1,41 @@
 # Regular Meeting - 2026-12-14
 
 **Organization:** Wausau School Board  
-**Source:** https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222  
+**Source:** https://www.youtube.com/watch?v=pkBzrmrV1w8  
 **Documents:** https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222  
-**Summarized:** 2026-12-14 03:02 UTC
+**Summarized:** 2026-12-15 22:05 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Wausau School District Board of Education was scheduled to hold a regular meeting on December 14, 2026, to consider multiple action items including approval of a 2025–2026 audit report, a substitute staffing contract with EduStaff, and a 4K program agreement for 2027–2028. The board was also expected to review and act on numerous district policies and hear updates on staff turnover, referendum budget planning, and secondary social studies curriculum adjustments.
+The Wausau School Board held its final meeting before winter break on Monday, December 14, 2026. Wausau West High School students and staff opened the meeting with achievements in academics, athletics, and community service. The board approved the 2025-2026 audit report, which showed a clean opinion and a general fund balance of about $27.3 million. The board voted to contract with EDU Staff to manage substitute teacher administration, replacing an in-house system after a staff resignation. The board also approved $50,000 for a waiting room at Wausau East and remaining referendum funds for a Riverview roof project.
 
 ## Key Discussions
-### Excellence in Action: Wausau West High School
-The board was scheduled to hear a presentation highlighting accomplishments and initiatives at Wausau West High School.
+### 2025-2026 Audit Report
+Amber Eert from Hawkins Ash presented the audit. The district received an unmodified opinion, the best possible result. The general fund balance was about $27.3 million, down about $1 million from the prior year. Outstanding long-term bonds totaled $57.7 million, down about $22 million as payments were made. One finding was noted: significant audit adjustments tied to cleanup from the prior year's books, about $200,000 total. Board member Charles Burger asked about the dollar impact of the finding and whether better tracking was now in place; district staff confirmed the system was cleaned up. Board member Jon Creisher raised a question about a prior unresolved timeliness finding; Eert said it was essentially resolved and the audit wrapped up faster than usual this year.
 
-### Approve 2025–2026 Audit Report
-Amber Ebert from Hawkins Ash CPAs was expected to present the results of the district's June 30, 2026, audited financial statements. The presentation was estimated to take 15 minutes.
+### Referendum Budget Summary: Wausau East Wait Room and Riverview Roof
+The board approved $50,000 for a waiting room at Wausau East using referendum funds. The remaining referendum balance from the 2022 referendum was also approved for the Riverview roof project. District finance staff said there was nothing new to add beyond what was presented two weeks earlier at the committee of the whole, which is a working session board members use to review items before formal votes. The board voted unanimously to approve both expenditures.
 
-### Referendum Budget Summary Updates
-Dr. Elizabeth Channel, Assistant Superintendent of Operations, was scheduled to provide an update on the Referendum Budget. This was estimated to take 2 minutes.
+### Contract with EDU Staff for Substitute Process Administration
+HR Director Tabitha Gundram presented a recommendation to contract with EDU Staff to handle substitute teacher scheduling and payroll, after the district's HR specialist who managed the program resigned. She noted a failed outsourcing attempt in 2019-2020 and said this would be different because the district keeps its current scheduling system, Frontline, and a local on-site coordinator. EDU Staff quoted a 25% markup on substitute pay, the lowest of three proposals, adding about $20,000 in net cost compared to in-house management. The company reported 100% retention across all 23 Wisconsin partner districts since 2018. Board member Jon Creisher said he was present for the failed 2019-2020 contract and called that approval one of the worst he had made in 15 years, but said it would be shortsighted to reject this opportunity based on past experience. The board voted unanimously to approve the contract.
 
-### Substitute Contract
-Director of Human Resources Tabatha Gundrum was expected to present information on a recommendation to enter a contract with EduStaff for Substitute Process Administration services. The presentation was estimated to take 20 minutes.
+### Secondary Social Studies Scope and Sequence
+The board approved the adjusted 6th through 12th grade scope and sequence for secondary social studies as presented at the November committee of the whole. No additional information was provided. Board President Bouché noted a motion was needed even though the item had been listed as informational. The board voted unanimously to move forward.
 
-### 4K Program Agreement
-Kara Rakowski, 4K Principal and Early Childhood Coordinator, and Julie Schell, Director of Elementary Education, were scheduled to present the 2027–2028 4K Program Agreement for board approval. This was estimated to take 2 minutes.
-
-### Staff Turnover Report
-Tabatha Gundrum was expected to present a turnover and retention report for each employee group in the district and discuss areas for improvement in the coming year. This was estimated to take 2 minutes.
-
-### Neola Update
-The board was scheduled to review policy updates covering curriculum development, student assessment, health services, transportation, food services, and other administrative areas under the Neola policy management system. The presentation was estimated to take 10 minutes and included both general updates and district-initiated changes.
-
-### 2026–2027 Student Demographic Report
-Director of Technology Ralph Williams was scheduled to present the demographic report for the 2026–2027 school year. This was estimated to take 2 minutes.
-
-### Secondary Social Studies Update
-Dr. Tomski was expected to present adjusted scope and sequence for 6th through 12th grade secondary social studies instruction. This was estimated to take 2 minutes.
+### Closed Session for Potential Litigation
+The board voted to move into closed session to discuss potential litigation under Wisconsin open meetings law section 19.85(g), which allows closed sessions for strategy on pending or likely legal matters. A roll call vote was taken. Board member Nick Crochiere voted yes but was told he would not be joining the closed session.
 
 ## Public Comment
-A public and student comment period was included on this agenda.
+A representative from the teachers union (WAU) spoke briefly before the consent agenda. She noted the union had been successfully recertified and praised ongoing collaboration with the board and district staff, specifically mentioning a productive call with a Longfellow team member about items on that night's agenda. No other public comment was offered.
 
 ## Action Items
-- Board was expected to approve the Consent Agenda, which included staff appointments, separations, leaves of absence, retirements, and meeting minutes.
-- Action was requested to approve the 2025–2026 Audit Report.
-- Board was expected to approve the Referendum Budget Summary Updates.
-- Action was requested to enter a contract with EduStaff for Substitute Process Administration.
-- Action was requested to approve the 2027–2028 4K Program Agreement.
-- Action was requested to approve the Neola policy updates and district-initiated policy changes.
-- Action was requested to approve the Secondary Social Studies scope and sequence updates.
+- Approve 2025-2026 audit report as presented by Hawkins Ash
+- Approve $50,000 for Wausau East waiting room from referendum funds
+- Approve remaining 2022 referendum balance for Riverview roof project
+- Enter contract with EDU Staff to provide substitute process administration to the district
+- Approve 4K program agreements for 2027-2028
+- Approve second reading of updated board policies
+- Approve adjusted 6th through 12th grade social studies scope and sequence
+- Board member Cory Sillars to report on CESA 9 governmental process meeting at next meeting
+- Move to closed session to discuss potential litigation

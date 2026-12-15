@@ -94,15 +94,15 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Finance & Building Committee Meeting
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Regular School Board Meeting
   - AHEAD: Wednesday, Dec 16: DC Everest School Board, Regular School Board Meeting
-  - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
   - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
+  - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
   - PAST WEEK: City of Mosinee, Common Council - Regular Meeting (December 14, 2026)
   - PAST WEEK: Village of Weston, Mountain Bay Metropolitan Police Oversight Board (December 10, 2026)
 - Government Staffing & Pay: 2 ahead, 8 in the past week
   - AHEAD: Tuesday, Dec 15: Mosinee School Board, Personnel Committee Meeting
   - AHEAD: Wednesday, Dec 16: DC Everest School Board, Regular School Board Meeting
-  - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
+  - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
   - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
 - Zoning & Land Use: 2 ahead, 8 in the past week
@@ -160,14 +160,16 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Recurring specifics, past 30 days
 
-- Closed Session: 3 meetings (Mosinee School Board, Village of Maine, Wausau School Board)
-  - Mosinee School Board, Student Expulsion Hearing (December 1, 2026)
-  - Village of Maine, Board of Trustees Meeting (November 30, 2026)
-  - Wausau School Board, Special Meeting (November 23, 2026)
 - Water Quality: 3 meetings (City of Mosinee, Village of Kronenwetter, Village of Rothschild)
   - Village of Rothschild, Water Utility Commission (December 14, 2026)
   - City of Mosinee, Common Council - Regular Meeting (December 14, 2026)
   - Village of Kronenwetter, Utility Committee Meeting (December 1, 2026)
+- 2027 Budget: 2 meetings (City of Mosinee, Village of Maine)
+  - City of Mosinee, Common Council - Regular Meeting (December 14, 2026)
+  - Village of Maine, Board of Trustees Meeting (November 16, 2026)
+- Closed Session: 2 meetings (Mosinee School Board, Wausau School Board)
+  - Mosinee School Board, Student Expulsion Hearing (December 1, 2026)
+  - Wausau School Board, Special Meeting (November 23, 2026)
 - Fire Department Equipment: 2 meetings (City of Wausau, Village of Kronenwetter)
   - Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - City of Wausau, City Council Finance Committee Meeting (November 24, 2026)
@@ -181,9 +183,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - Village of Kronenwetter, Community Life, Infrastructure and Public Property (CLIPP) Committee Meeting (December 7, 2026)
   - City of Wausau, Police & Fire Commission Meeting (November 23, 2026)
 - Stormwater Management: 2 meetings (Village of Kronenwetter, Village of Rib Mountain)
-  - Village of Rib Mountain, Village Board Regular Meeting (December 1, 2026)
-  - Village of Kronenwetter, Plan Commission Meeting (November 16, 2026)
-- Traffic Safety: 2 meetings (Village of Kronenwetter, Village of Rib Mountain)
   - Village of Rib Mountain, Village Board Regular Meeting (December 1, 2026)
   - Village of Kronenwetter, Plan Commission Meeting (November 16, 2026)
 

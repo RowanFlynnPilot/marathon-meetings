@@ -1,60 +1,92 @@
 {
-  "overview": "Based on the published agenda, the Village of Maine Municipal Projects & Public Property Committee was scheduled to meet to review and approve meeting minutes, examine the roads spreadsheet and project priorities, and conduct routine administrative business on November 18th, 2026.",
+  "overview": "The Village of Maine Municipal Projects & Public Property Committee met on Wednesday, November 18, 2026 and reviewed the status of several public building and infrastructure projects. The HVAC system at the municipal center is complete. The committee discussed a needed upgrade to the wastewater treatment lab and a possible roof inspection to determine if repairs can wait another year. No major votes were taken beyond approving minutes and adjourning.",
   "committee": "Municipal Projects & Public Property Committee",
-  "presiding": "",
+  "presiding": "Randy Blaschka, Chairperson",
   "agenda": [
     {
-      "time": "5:30 p.m.",
-      "item": "Discussion and Possible Action – Approve minutes of the 09/22/2026 meeting"
+      "time": "N/A",
+      "item": "Approve minutes of the 09/22/2026 meeting"
     },
     {
-      "time": "5:30 p.m.",
-      "item": "Discussion and Review – Roads Spreadsheet"
+      "time": "N/A",
+      "item": "Roads Spreadsheet"
     },
     {
-      "time": "5:30 p.m.",
-      "item": "Discussion – Project Priority List"
+      "time": "N/A",
+      "item": "Project Priority List"
     },
     {
-      "time": "5:30 p.m.",
-      "item": "Schedule next meeting & member assigned to take minutes"
+      "time": "N/A",
+      "item": "Schedule next meeting and member assigned to take minutes"
     }
   ],
   "discussions": [
     {
-      "item": "Approve minutes of the 09/22/2026 meeting",
-      "body": "The committee was scheduled to review and consider approving the minutes from the previous meeting held on September 22nd, 2026. This was set for discussion and possible action."
-    },
-    {
       "item": "Roads Spreadsheet",
-      "body": "The committee was set to discuss and review a roads spreadsheet during the meeting. The agenda indicates this item was scheduled for both discussion and review of municipal road information or status."
+      "body": "The committee reviewed a spreadsheet tracking road projects. Bruce Reynolds was assigned to meet with public works within the next month. The meeting focused on reviewing budget dollars available for road projects. No vote was taken on this item."
     },
     {
       "item": "Project Priority List",
-      "body": "The committee was scheduled to discuss the project priority list at this meeting. This item was set for discussion to potentially inform future municipal planning and project decisions."
+      "body": "The committee reviewed the status of several ongoing projects. The HVAC project at the municipal center is complete. The wastewater treatment lab needs an upgrade, with one option being to place an office in Brokaw Hall. Jim Kraemer was assigned to inspect the roof to determine if it can last another year. Work on the fire department and public works building is in progress."
+    },
+    {
+      "item": "Schedule next meeting",
+      "body": "The committee scheduled its next meeting for December 14, 2026 at 10:00 a.m. A member was assigned to take minutes at that meeting."
     }
   ],
-  "publicComment": "Not indicated on agenda",
+  "publicComment": "No public comment was recorded.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "scheduled to vote on approval of September 22nd, 2026 meeting minutes",
-    "expected to review roads spreadsheet",
-    "scheduled to discuss project priority list",
-    "expected to schedule next meeting and assign member for minutes"
+    "Bruce Reynolds to meet with public works within the next month to review budget dollars for road projects.",
+    "Jim Kraemer to inspect the municipal center roof to assess whether it can last another year.",
+    "Committee to explore wastewater treatment lab upgrade options, including an office space in Brokaw Hall.",
+    "Next meeting scheduled for December 14, 2026 at 10:00 a.m."
+  ],
+  "issues": [
+    "buildings_facilities",
+    "roads_transportation",
+    "water_utilities"
   ],
   "topics": [
+    "Public Building Projects",
     "Roads",
-    "Municipal Projects",
-    "Public Property",
-    "Project Priorities"
+    "Wastewater Treatment Lab",
+    "HVAC",
+    "Road Budget Review"
   ],
-  "_source": "agenda",
+  "attendance": {
+    "present": [
+      "Dan Brandenburg",
+      "Bruce Reynolds"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approve minutes of the 09/22/2026 meeting",
+      "motion": "Motion to approve the minutes of the 09/22/2026 meeting",
+      "mover": "Jim Kraemer",
+      "second": "Randy Blaschka",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjourn",
+      "motion": "Motion to adjourn at 6:40 p.m.",
+      "mover": "Dan Brandenburg",
+      "second": "Jim Kraemer",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "minutes",
   "title": "Municipal Projects & Public Property - 2026-11-18",
   "url": "https://villageofmaine.org/?post_type=twd_repository&p=1913",
   "source": "maine",
   "doc_url": "https://villageofmaine.org/?post_type=twd_repository&p=1913",
-  "processed_at": "2026-11-21T08:33:03.380991+00:00",
-  "issues": [
-    "roads_transportation",
-    "budgets_spending"
-  ]
+  "processed_at": "2026-12-15T22:03:33.283099+00:00"
 }

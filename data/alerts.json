@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "id": "r_bb_779222",
+      "kind": "result",
+      "source": "school_board",
+      "board": "Wausau School Board",
+      "meeting": "Regular Meeting",
+      "date": "2026-12-14",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "staffing_pay",
+        "schools_learning"
+      ],
+      "text": "The Wausau School Board held its final meeting before winter break on Monday, December 14, 2026. Wausau West High School students and staff opened the meeting with achievements in academics, athletics, and community service. The board approved the 2025-2026 audit report, which showed a clean opinion and a general fund balance of about $27.3 million.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_779222/",
+      "first_seen": "2026-12-15T22:06:29+00:00"
+    },
+    {
       "id": "r_hI5UCND9p2Y",
       "kind": "result",
       "source": "weston",
@@ -3351,6 +3369,7 @@
     "r_bb_774423": "2026-12-07T08:32:20+00:00",
     "r_bb_778459": "2026-12-10T02:59:26+00:00",
     "r_bb_778498": "2026-12-10T02:59:26+00:00",
+    "r_bb_779222": "2026-12-15T22:06:29+00:00",
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
     "r_cc_2505": "2026-12-12T21:02:50+00:00",
     "r_cc_3652": "2026-12-14T05:28:57+00:00",

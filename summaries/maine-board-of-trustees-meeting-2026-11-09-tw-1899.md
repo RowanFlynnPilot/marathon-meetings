@@ -3,75 +3,63 @@
 **Organization:** Village of Maine  
 **Source:** https://villageofmaine.org/?post_type=twd_repository&p=1899  
 **Documents:** https://villageofmaine.org/?post_type=twd_repository&p=1899  
-**Summarized:** 2026-11-21 08:33 UTC
+**Summarized:** 2026-12-15 22:04 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Village of Maine Board of Trustees was scheduled to hold a regular meeting to address multiple items including a $2,025,000 State Trust Fund Loan application, several zoning and ordinance amendments, infrastructure projects, and review of the 2027 proposed budget. The meeting was set to include reports from various departments and committees affecting village operations and future planning.
+The Village of Maine board voted 4-1 to borrow $2,025,000 through a State Trust Fund Loan, the meeting's biggest financial decision. The board also sent three zoning rules back to the Planning Commission for more work. It approved a $27,772.50 quote for road shouldering on Timber Drive and North 20th Ave. A budget hearing is set for Monday, November 16, 2026 at 6 p.m.
 
 ## Key Discussions
 ### State Trust Fund Loan Application
-The board was scheduled to discuss and consider approving Resolution 2026-03 to authorize borrowing through the State Trust Fund Loan in the amount of $2,025,000. This action was expected to address significant capital funding needs for the village.
+The board voted to move forward with a State Trust Fund Loan — a government lending program — for $2,025,000. Reynolds moved and Brandenburg seconded. The motion carried 4-1. The board then voted separately to approve Resolution 2026-03, which formally authorizes the borrowing. Brandenburg moved and Reynolds seconded. The roll call showed Seidler voting no; all others voted yes. That vote also carried 4-1.
 
 ### Ordinance §17.08-5 Accessory Uses and Structures
-The board was set to discuss and take possible action on amendments to ordinance provisions governing accessory uses and structures within the village. This was expected to involve zoning regulation updates.
+The board voted to send this zoning rule about accessory buildings back to the Planning Commission. Seidler's suggested percentage-based changes and electric-related issues were included as direction for the commission. Brandenburg moved and Seidler seconded. The motion carried 5-0.
 
 ### Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area
-The board was scheduled to review and potentially act on amendments to regulations concerning principal building lot area requirements in residential districts. This action was expected to modify zoning standards for residential development.
+The board sent this rule about minimum lot size in residential districts back to the Planning Commission for more work. Reynolds moved and Brandenburg seconded. The motion carried 5-0.
 
 ### Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area
-The board was set to discuss and consider amendments to principal building lot area requirements for multiple family residence districts. This action was expected to adjust zoning regulations for multi-family housing development.
+The board also sent the similar rule for multi-family districts back to the Planning Commission. Brandenburg moved and Seidler seconded. The motion carried 5-0.
 
 ### Ordinance §8.15.050 Village Board Meetings
-The board was scheduled to review and take possible action on amendments to ordinance provisions governing village board meeting procedures and conduct. This was expected to update meeting governance standards.
+The board approved changes to the rule governing board meeting structure. The changes add a municipal projects committee and rename the finance and personnel committee to finance only. Seidler moved and Reynolds seconded. The motion carried 5-0.
 
 ### Purchasing Policy
-The board was set to discuss and consider action on village purchasing policy updates or revisions. This was expected to address procurement procedures and standards.
+The board approved an updated purchasing policy. It added a requirement that the board be notified of any emergency spending over $20,000 in a timely manner. Seidler moved and Schoepke seconded. The motion carried 5-0.
 
 ### Shouldering Timber Drive & North 20th Ave
-The board was scheduled to discuss and take possible action on road shouldering work for Timber Drive and North 20th Avenue. This was expected to address road infrastructure maintenance or improvements.
+The board approved a quote from RC Paver for $27,772.50 to do road shouldering — adding gravel or material to road edges — on Timber Drive and North 20th Ave. Schoepke moved and Seidler seconded. The motion carried 5-0.
 
 ### Falcon Drive and Lower Brokaw Housing RFP Preparation by REI
-The board was set to discuss and consider action regarding request for proposal preparation by REI for housing development projects at Falcon Drive and Lower Brokaw. This was expected to advance housing development initiatives in the village.
+The board discussed a request for proposals — a formal process to invite developer bids — for housing at Falcon Drive and Lower Brokaw. No vote was taken. The board directed staff to reach out to developers before moving forward.
 
 ### Rent of Village Hall
-The board was scheduled to discuss and take possible action on village hall rental policies or rates. This was expected to address facility use and revenue-related matters.
+The board discussed a policy for renting Village Hall. No vote was taken. President Hase will make revisions and bring the item back in December.
 
 ### Village Website Design Quotes
-The board was set to review and consider action on quotes for village website design and redesign services. This was expected to address technology and communication infrastructure updates.
+The board approved a three-year contract with Catalis for village website design at $6,867.20. Schoepke moved and Brandenburg seconded. The motion carried 5-0.
 
 ### Assessor Contract
-The board was scheduled to discuss and take possible action regarding the assessor contract. This was expected to address property assessment services for the village.
-
-### Fall newsletter
-The board was set to discuss and consider action regarding the fall newsletter. This was expected to address village communications to residents.
-
-### Holiday Lights at Village Hall
-The board was scheduled to discuss and take possible action on holiday lights at the village hall. This was expected to address seasonal decoration and community appearance matters.
+The board discussed contracts with assessors Moeller and Rubow. No vote was taken. The board directed staff to request five-year contracts with language allowing early termination. The item was tabled until December.
 
 ### Review of 2027 Proposed Budget
-The board was scheduled to review the proposed 2027 budget with a public hearing set for Monday, November 16, 2026, at 6:00 p.m. This was expected to allow for public input on the village's financial planning for the upcoming year.
-
-### TerX Update
-The board was set to receive an update on TerX. This was expected to provide information on this ongoing matter or project.
+The board reviewed the proposed 2027 budget. No vote was taken at this meeting. A public budget hearing is scheduled for Monday, November 16, 2026 at 6 p.m.
 
 ## Public Comment
-Public comment was scheduled regarding other business items, limited to three minutes per speaker.
+No public comment was recorded.
 
 ## Action Items
-- Expected to vote on Resolution 2026-03 authorizing State Trust Fund Loan borrowing in the amount of $2,025,000
-- Scheduled to approve minutes from 09/14/2026 Regular Meeting
-- Scheduled to approve minutes from 09/28/2026 Special Meeting
-- Scheduled to approve minutes from 10/22/2026 Special Meeting
-- Expected to consider amendments to Ordinance §17.08-5 regarding Accessory Uses and Structures
-- Expected to consider amendments to Ordinance §17.13-7(3)(c) regarding Residential Districts Principal Building Lot Area
-- Expected to consider amendments to Ordinance §17.13-8(3)(c) regarding Multiple Family Residence District Principal Building Lot Area
-- Expected to consider amendments to Ordinance §8.15.050 regarding Village Board Meetings
-- Expected to consider updates to Purchasing Policy
-- Expected to take action on Shouldering Timber Drive & North 20th Ave project
-- Expected to consider RFP preparation by REI for Falcon Drive and Lower Brokaw housing
-- Expected to take action on Village Hall rental policies or rates
-- Expected to review and decide on Village Website Design quotes
-- Expected to take action on Assessor Contract
-- Expected to approve Monthly Vouchers for Payment
+- Proceed with State Trust Fund Loan for $2,025,000 as authorized by Resolution 2026-03
+- Send Ordinance §17.08-5 back to Planning Commission with Seidler's percentage parameters and electric issue direction
+- Send Ordinance §17.13-7(3)(c) back to Planning Commission
+- Send Ordinance §17.13-8(3)(c) back to Planning Commission
+- Update board meeting ordinance to add municipal projects committee and rename finance and personnel committee to finance only
+- Enforce updated purchasing policy requiring board notification of emergency spending over $20,000
+- RC Paver to perform shouldering work on Timber Drive and North 20th Ave for $27,772.50
+- Staff to reach out to developers before moving forward on Falcon Drive and Lower Brokaw Housing RFP
+- President Hase to revise Village Hall rental policy and bring back in December
+- Sign three-year website contract with Catalis for $6,867.20
+- Request five-year contracts from Moeller and Rubow with early-termination language; item tabled until December
+- Hold 2027 budget hearing on Monday, November 16, 2026 at 6 p.m.

@@ -1,229 +1,357 @@
 {
-  "overview": "Based on the published agenda, the Village of Maine Board of Trustees was scheduled to hold a regular meeting to address multiple items including a $2,025,000 State Trust Fund Loan application, several zoning and ordinance amendments, infrastructure projects, and review of the 2027 proposed budget. The meeting was set to include reports from various departments and committees affecting village operations and future planning.",
-  "committee": "Board of Trustees",
+  "overview": "The Village of Maine board voted 4-1 to borrow $2,025,000 through a State Trust Fund Loan, the meeting's biggest financial decision. The board also sent three zoning rules back to the Planning Commission for more work. It approved a $27,772.50 quote for road shouldering on Timber Drive and North 20th Ave. A budget hearing is set for Monday, November 16, 2026 at 6 p.m.",
+  "committee": "Village of Maine Board of Trustees",
   "presiding": "Judith Hase, Village President",
   "agenda": [
     {
-      "time": "5:30 PM",
-      "item": "Trustees to view payment vouchers"
+      "time": "5:30 p.m.",
+      "item": "Review of Vouchers by Board of Trustees"
     },
     {
-      "time": "6:00 PM",
-      "item": "General business to commence"
-    },
-    {
-      "time": "N/A",
-      "item": "Village President Report"
+      "time": "6:00 p.m.",
+      "item": "Call to Order"
     },
     {
       "time": "N/A",
-      "item": "Public Works & Utility Report"
+      "item": "Agenda Item #14 – State Trust Fund Loan Application"
     },
     {
       "time": "N/A",
-      "item": "Finance Committee Report"
+      "item": "Agenda Item #14(a) – Resolution 2026-03 Authorizing Borrowing through State Trust Fund Loan ($2,025,000)"
     },
     {
       "time": "N/A",
-      "item": "Municipal Projects & Public Property Committee Report"
+      "item": "Agenda Item #15 – Approve Minutes of 09/14/2026 Regular Meeting"
     },
     {
       "time": "N/A",
-      "item": "Treasurer Report"
+      "item": "Agenda Item #16 – Approve Minutes of 09/28/2026 Special Meeting"
     },
     {
       "time": "N/A",
-      "item": "Clerk Report"
+      "item": "Agenda Item #17 – Approve Minutes of 10/22/2026 Special Meeting"
     },
     {
       "time": "N/A",
-      "item": "Fire Department Report"
+      "item": "Agenda Item #18 – Ordinance §17.08-5 Accessory Uses and Structures"
     },
     {
       "time": "N/A",
-      "item": "County Supervisor Report"
+      "item": "Agenda Item #19 – Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area"
     },
     {
       "time": "N/A",
-      "item": "Public comment regarding other business items, limited to three minutes"
+      "item": "Agenda Item #20 – Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – State Trust Fund Loan Application"
+      "item": "Agenda Item #21 – Ordinance §8.15.050 Village Board Meetings"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Approve minutes of the 09/14/2026 Regular Meeting"
+      "item": "Agenda Item #22 – Purchasing Policy"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Approve minutes of the 09/28/2026 Special Meeting"
+      "item": "Agenda Item #23 – Shouldering Timber Drive & North 20th Ave"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Approve minutes of the 10/22/2026 Special Meeting"
+      "item": "Agenda Item #24 – Falcon Drive and Lower Brokaw Housing RFP Preparation by REI"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Ordinance §17.08-5 Accessory Uses and Structures"
+      "item": "Agenda Item #25 – Rent of Village Hall"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area"
+      "item": "Agenda Item #26 – Village Website Design Quotes"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area"
+      "item": "Agenda Item #27 – Assessor Contract"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Ordinance §8.15.050 Village Board Meetings"
+      "item": "Agenda Item #28 – Fall Newsletter"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Purchasing Policy"
+      "item": "Agenda Item #29 – Holiday Lights at Village Hall"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Shouldering Timber Drive & North 20th Ave"
+      "item": "Agenda Item #30 – Review of 2027 Proposed Budget"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Falcon Drive and Lower Brokaw Housing RFP Preparation by REI"
+      "item": "Agenda Item #31 – TerX Update"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Rent of Village Hall"
+      "item": "Agenda Item #32 – Approve Monthly Vouchers for Payment"
     },
     {
       "time": "N/A",
-      "item": "Discussion & Possible Action – Village Website Design Quotes"
-    },
-    {
-      "time": "N/A",
-      "item": "Discussion & Possible Action – Assessor Contract"
-    },
-    {
-      "time": "N/A",
-      "item": "Discussion & Possible Action – Fall newsletter"
-    },
-    {
-      "time": "N/A",
-      "item": "Discussion & Possible Action – Holiday Lights at Village Hall"
-    },
-    {
-      "time": "N/A",
-      "item": "Review of 2027 Proposed Budget"
-    },
-    {
-      "time": "N/A",
-      "item": "Update – TerX"
-    },
-    {
-      "time": "N/A",
-      "item": "Approve Monthly Vouchers for Payment"
-    },
-    {
-      "time": "N/A",
-      "item": "New Business"
+      "item": "New Business – Fire Department Elections"
     }
   ],
   "discussions": [
     {
       "item": "State Trust Fund Loan Application",
-      "body": "The board was scheduled to discuss and consider approving Resolution 2026-03 to authorize borrowing through the State Trust Fund Loan in the amount of $2,025,000. This action was expected to address significant capital funding needs for the village."
+      "body": "The board voted to move forward with a State Trust Fund Loan — a government lending program — for $2,025,000. Reynolds moved and Brandenburg seconded. The motion carried 4-1. The board then voted separately to approve Resolution 2026-03, which formally authorizes the borrowing. Brandenburg moved and Reynolds seconded. The roll call showed Seidler voting no; all others voted yes. That vote also carried 4-1."
     },
     {
       "item": "Ordinance §17.08-5 Accessory Uses and Structures",
-      "body": "The board was set to discuss and take possible action on amendments to ordinance provisions governing accessory uses and structures within the village. This was expected to involve zoning regulation updates."
+      "body": "The board voted to send this zoning rule about accessory buildings back to the Planning Commission. Seidler's suggested percentage-based changes and electric-related issues were included as direction for the commission. Brandenburg moved and Seidler seconded. The motion carried 5-0."
     },
     {
       "item": "Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area",
-      "body": "The board was scheduled to review and potentially act on amendments to regulations concerning principal building lot area requirements in residential districts. This action was expected to modify zoning standards for residential development."
+      "body": "The board sent this rule about minimum lot size in residential districts back to the Planning Commission for more work. Reynolds moved and Brandenburg seconded. The motion carried 5-0."
     },
     {
       "item": "Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area",
-      "body": "The board was set to discuss and consider amendments to principal building lot area requirements for multiple family residence districts. This action was expected to adjust zoning regulations for multi-family housing development."
+      "body": "The board also sent the similar rule for multi-family districts back to the Planning Commission. Brandenburg moved and Seidler seconded. The motion carried 5-0."
     },
     {
       "item": "Ordinance §8.15.050 Village Board Meetings",
-      "body": "The board was scheduled to review and take possible action on amendments to ordinance provisions governing village board meeting procedures and conduct. This was expected to update meeting governance standards."
+      "body": "The board approved changes to the rule governing board meeting structure. The changes add a municipal projects committee and rename the finance and personnel committee to finance only. Seidler moved and Reynolds seconded. The motion carried 5-0."
     },
     {
       "item": "Purchasing Policy",
-      "body": "The board was set to discuss and consider action on village purchasing policy updates or revisions. This was expected to address procurement procedures and standards."
+      "body": "The board approved an updated purchasing policy. It added a requirement that the board be notified of any emergency spending over $20,000 in a timely manner. Seidler moved and Schoepke seconded. The motion carried 5-0."
     },
     {
       "item": "Shouldering Timber Drive & North 20th Ave",
-      "body": "The board was scheduled to discuss and take possible action on road shouldering work for Timber Drive and North 20th Avenue. This was expected to address road infrastructure maintenance or improvements."
+      "body": "The board approved a quote from RC Paver for $27,772.50 to do road shouldering — adding gravel or material to road edges — on Timber Drive and North 20th Ave. Schoepke moved and Seidler seconded. The motion carried 5-0."
     },
     {
       "item": "Falcon Drive and Lower Brokaw Housing RFP Preparation by REI",
-      "body": "The board was set to discuss and consider action regarding request for proposal preparation by REI for housing development projects at Falcon Drive and Lower Brokaw. This was expected to advance housing development initiatives in the village."
+      "body": "The board discussed a request for proposals — a formal process to invite developer bids — for housing at Falcon Drive and Lower Brokaw. No vote was taken. The board directed staff to reach out to developers before moving forward."
     },
     {
       "item": "Rent of Village Hall",
-      "body": "The board was scheduled to discuss and take possible action on village hall rental policies or rates. This was expected to address facility use and revenue-related matters."
+      "body": "The board discussed a policy for renting Village Hall. No vote was taken. President Hase will make revisions and bring the item back in December."
     },
     {
       "item": "Village Website Design Quotes",
-      "body": "The board was set to review and consider action on quotes for village website design and redesign services. This was expected to address technology and communication infrastructure updates."
+      "body": "The board approved a three-year contract with Catalis for village website design at $6,867.20. Schoepke moved and Brandenburg seconded. The motion carried 5-0."
     },
     {
       "item": "Assessor Contract",
-      "body": "The board was scheduled to discuss and take possible action regarding the assessor contract. This was expected to address property assessment services for the village."
-    },
-    {
-      "item": "Fall newsletter",
-      "body": "The board was set to discuss and consider action regarding the fall newsletter. This was expected to address village communications to residents."
-    },
-    {
-      "item": "Holiday Lights at Village Hall",
-      "body": "The board was scheduled to discuss and take possible action on holiday lights at the village hall. This was expected to address seasonal decoration and community appearance matters."
+      "body": "The board discussed contracts with assessors Moeller and Rubow. No vote was taken. The board directed staff to request five-year contracts with language allowing early termination. The item was tabled until December."
     },
     {
       "item": "Review of 2027 Proposed Budget",
-      "body": "The board was scheduled to review the proposed 2027 budget with a public hearing set for Monday, November 16, 2026, at 6:00 p.m. This was expected to allow for public input on the village's financial planning for the upcoming year."
-    },
-    {
-      "item": "TerX Update",
-      "body": "The board was set to receive an update on TerX. This was expected to provide information on this ongoing matter or project."
+      "body": "The board reviewed the proposed 2027 budget. No vote was taken at this meeting. A public budget hearing is scheduled for Monday, November 16, 2026 at 6 p.m."
     }
   ],
-  "publicComment": "Public comment was scheduled regarding other business items, limited to three minutes per speaker.",
+  "publicComment": "No public comment was recorded.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "Expected to vote on Resolution 2026-03 authorizing State Trust Fund Loan borrowing in the amount of $2,025,000",
-    "Scheduled to approve minutes from 09/14/2026 Regular Meeting",
-    "Scheduled to approve minutes from 09/28/2026 Special Meeting",
-    "Scheduled to approve minutes from 10/22/2026 Special Meeting",
-    "Expected to consider amendments to Ordinance §17.08-5 regarding Accessory Uses and Structures",
-    "Expected to consider amendments to Ordinance §17.13-7(3)(c) regarding Residential Districts Principal Building Lot Area",
-    "Expected to consider amendments to Ordinance §17.13-8(3)(c) regarding Multiple Family Residence District Principal Building Lot Area",
-    "Expected to consider amendments to Ordinance §8.15.050 regarding Village Board Meetings",
-    "Expected to consider updates to Purchasing Policy",
-    "Expected to take action on Shouldering Timber Drive & North 20th Ave project",
-    "Expected to consider RFP preparation by REI for Falcon Drive and Lower Brokaw housing",
-    "Expected to take action on Village Hall rental policies or rates",
-    "Expected to review and decide on Village Website Design quotes",
-    "Expected to take action on Assessor Contract",
-    "Expected to approve Monthly Vouchers for Payment"
+    "Proceed with State Trust Fund Loan for $2,025,000 as authorized by Resolution 2026-03",
+    "Send Ordinance §17.08-5 back to Planning Commission with Seidler's percentage parameters and electric issue direction",
+    "Send Ordinance §17.13-7(3)(c) back to Planning Commission",
+    "Send Ordinance §17.13-8(3)(c) back to Planning Commission",
+    "Update board meeting ordinance to add municipal projects committee and rename finance and personnel committee to finance only",
+    "Enforce updated purchasing policy requiring board notification of emergency spending over $20,000",
+    "RC Paver to perform shouldering work on Timber Drive and North 20th Ave for $27,772.50",
+    "Staff to reach out to developers before moving forward on Falcon Drive and Lower Brokaw Housing RFP",
+    "President Hase to revise Village Hall rental policy and bring back in December",
+    "Sign three-year website contract with Catalis for $6,867.20",
+    "Request five-year contracts from Moeller and Rubow with early-termination language; item tabled until December",
+    "Hold 2027 budget hearing on Monday, November 16, 2026 at 6 p.m."
+  ],
+  "issues": [
+    "borrowing_debt",
+    "zoning_land_use",
+    "roads_transportation"
   ],
   "topics": [
-    "Budget",
-    "Zoning",
-    "Roads",
-    "Development",
-    "Public Infrastructure"
+    "State Trust Fund Loan",
+    "Zoning Ordinances",
+    "Road Shouldering",
+    "Purchasing Policy",
+    "Budget Hearing"
   ],
-  "_source": "agenda",
+  "attendance": {
+    "present": [
+      "Dan Brandenburg",
+      "Judith Hase",
+      "Bruce Reynolds",
+      "Wes Schoepke",
+      "Ben Seidler"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "State Trust Fund Loan Application — proceed with $2,025,000 loan",
+      "motion": "We proceed forward with the State Trust Loan for the amount that's listed $2,025,000",
+      "mover": "Bruce Reynolds",
+      "second": "Dan Brandenburg",
+      "outcome": "Approved",
+      "tally": "4-1",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Resolution 2026-03 — authorize borrowing $2,025,000 through State Trust Fund Loan",
+      "motion": "Motion for the resolution",
+      "mover": "Dan Brandenburg",
+      "second": "Bruce Reynolds",
+      "outcome": "Approved",
+      "tally": "4-1",
+      "no": [
+        "Ben Seidler"
+      ],
+      "abstain": []
+    },
+    {
+      "item": "Approve minutes of 09/14/2026 Regular Meeting",
+      "motion": "We approve the minutes",
+      "mover": "Dan Brandenburg",
+      "second": "Ben Seidler",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve minutes of 09/28/2026 Special Meeting",
+      "motion": "To approve those meeting minutes of 9/28",
+      "mover": "Bruce Reynolds",
+      "second": "Dan Brandenburg",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve minutes of 10/22/2026 Special Meeting",
+      "motion": "To approve the October 22nd",
+      "mover": "Ben Seidler",
+      "second": "Bruce Reynolds",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Ordinance §17.08-5 Accessory Uses and Structures — send back to Planning Commission",
+      "motion": "To send back to Planning Commission with Ben's parameters of percentages for modification as a recommendation and address the electric",
+      "mover": "Dan Brandenburg",
+      "second": "Ben Seidler",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area — send back to Plan Commission",
+      "motion": "To send back to Plan Commission",
+      "mover": "Bruce Reynolds",
+      "second": "Dan Brandenburg",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area — send back to Plan Commission",
+      "motion": "To send back to Plan Commission",
+      "mover": "Dan Brandenburg",
+      "second": "Ben Seidler",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Ordinance §8.15.050 Village Board Meetings — approve changes",
+      "motion": "To accept the changes as on the board and then to change to finance only and add municipal projects",
+      "mover": "Ben Seidler",
+      "second": "Bruce Reynolds",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Purchasing Policy — approve with emergency expenditure notification addition",
+      "motion": "To approve and then with the addition of the board being notified of an emergency expenditure of over $20,000 in a timely manner",
+      "mover": "Ben Seidler",
+      "second": "Wes Schoepke",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Shouldering Timber Drive & North 20th Ave — approve RC Paver quote",
+      "motion": "Approve the RC Paver quote at $27,772.50",
+      "mover": "Wes Schoepke",
+      "second": "Ben Seidler",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Village Website Design — sign three-year contract with Catalis",
+      "motion": "That we sign a three-year contract with Catalis for $6867.20",
+      "mover": "Wes Schoepke",
+      "second": "Dan Brandenburg",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Fall Newsletter — approve",
+      "motion": "That we approve it",
+      "mover": "Dan Brandenburg",
+      "second": "Ben Seidler",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Holiday Lights at Village Hall — approve",
+      "motion": "We approve it",
+      "mover": "Dan Brandenburg",
+      "second": "Judith Hase",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve monthly vouchers for payment",
+      "motion": "To approve the bills",
+      "mover": "Dan Brandenburg",
+      "second": "Wes Schoepke",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjourn",
+      "motion": "To adjourn at 8:55 p.m.",
+      "mover": "Wes Schoepke",
+      "second": "Dan Brandenburg",
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "minutes",
   "title": "Board of Trustees Meeting - 2026-11-09",
   "url": "https://villageofmaine.org/?post_type=twd_repository&p=1899",
   "source": "maine",
   "doc_url": "https://villageofmaine.org/?post_type=twd_repository&p=1899",
-  "processed_at": "2026-11-21T08:33:29.921347+00:00",
-  "issues": [
-    "borrowing_debt",
-    "zoning_land_use",
-    "growth_development"
-  ]
+  "processed_at": "2026-12-15T22:04:41.199014+00:00"
 }

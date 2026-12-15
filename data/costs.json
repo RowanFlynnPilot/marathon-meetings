@@ -10838,5 +10838,55 @@
     "input_tokens": 2666,
     "output_tokens": 446,
     "usd": 0.004896
+  },
+  {
+    "ts": "2026-12-15T22:03:33.277021+00:00",
+    "meeting_id": "tw_1913",
+    "jurisdiction": "maine",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2570,
+    "output_tokens": 863,
+    "usd": 0.020655
+  },
+  {
+    "ts": "2026-12-15T22:03:55.153082+00:00",
+    "meeting_id": "tw_1909",
+    "jurisdiction": "maine",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2846,
+    "output_tokens": 1618,
+    "usd": 0.032808
+  },
+  {
+    "ts": "2026-12-15T22:04:41.192864+00:00",
+    "meeting_id": "tw_1899",
+    "jurisdiction": "maine",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 3617,
+    "output_tokens": 3994,
+    "usd": 0.070761
+  },
+  {
+    "ts": "2026-12-15T22:04:58.171373+00:00",
+    "meeting_id": "tw_1933",
+    "jurisdiction": "maine",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2712,
+    "output_tokens": 1382,
+    "usd": 0.028866
+  },
+  {
+    "ts": "2026-12-15T22:05:59.562089+00:00",
+    "meeting_id": "bb_779222",
+    "jurisdiction": "school_board",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 15513,
+    "output_tokens": 2342,
+    "usd": 0.081669
   }
 ]

@@ -3,28 +3,28 @@
 **Organization:** Village of Maine  
 **Source:** https://villageofmaine.org/?post_type=twd_repository&p=1913  
 **Documents:** https://villageofmaine.org/?post_type=twd_repository&p=1913  
-**Summarized:** 2026-11-21 08:33 UTC
+**Summarized:** 2026-12-15 22:03 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Village of Maine Municipal Projects & Public Property Committee was scheduled to meet to review and approve meeting minutes, examine the roads spreadsheet and project priorities, and conduct routine administrative business on November 18th, 2026.
+The Village of Maine Municipal Projects & Public Property Committee met on Wednesday, November 18, 2026 and reviewed the status of several public building and infrastructure projects. The HVAC system at the municipal center is complete. The committee discussed a needed upgrade to the wastewater treatment lab and a possible roof inspection to determine if repairs can wait another year. No major votes were taken beyond approving minutes and adjourning.
 
 ## Key Discussions
-### Approve minutes of the 09/22/2026 meeting
-The committee was scheduled to review and consider approving the minutes from the previous meeting held on September 22nd, 2026. This was set for discussion and possible action.
-
 ### Roads Spreadsheet
-The committee was set to discuss and review a roads spreadsheet during the meeting. The agenda indicates this item was scheduled for both discussion and review of municipal road information or status.
+The committee reviewed a spreadsheet tracking road projects. Bruce Reynolds was assigned to meet with public works within the next month. The meeting focused on reviewing budget dollars available for road projects. No vote was taken on this item.
 
 ### Project Priority List
-The committee was scheduled to discuss the project priority list at this meeting. This item was set for discussion to potentially inform future municipal planning and project decisions.
+The committee reviewed the status of several ongoing projects. The HVAC project at the municipal center is complete. The wastewater treatment lab needs an upgrade, with one option being to place an office in Brokaw Hall. Jim Kraemer was assigned to inspect the roof to determine if it can last another year. Work on the fire department and public works building is in progress.
+
+### Schedule next meeting
+The committee scheduled its next meeting for December 14, 2026 at 10:00 a.m. A member was assigned to take minutes at that meeting.
 
 ## Public Comment
-Not indicated on agenda
+No public comment was recorded.
 
 ## Action Items
-- scheduled to vote on approval of September 22nd, 2026 meeting minutes
-- expected to review roads spreadsheet
-- scheduled to discuss project priority list
-- expected to schedule next meeting and assign member for minutes
+- Bruce Reynolds to meet with public works within the next month to review budget dollars for road projects.
+- Jim Kraemer to inspect the municipal center roof to assess whether it can last another year.
+- Committee to explore wastewater treatment lab upgrade options, including an office space in Brokaw Hall.
+- Next meeting scheduled for December 14, 2026 at 10:00 a.m.

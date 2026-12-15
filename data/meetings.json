@@ -890,6 +890,209 @@
     ]
   },
   {
+    "id": "bb_779222",
+    "source": "school_board",
+    "title": "Regular Meeting",
+    "date": "December 14, 2026",
+    "shortDate": "DEC 14",
+    "committee": "Regular Meeting",
+    "duration": "1h 6m",
+    "url": "https://www.youtube.com/watch?v=pkBzrmrV1w8",
+    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222",
+    "isAgendaOnly": false,
+    "badge": null,
+    "overview": "The Wausau School Board held its final meeting before winter break on Monday, December 14, 2026. Wausau West High School students and staff opened the meeting with achievements in academics, athletics, and community service. The board approved the 2025-2026 audit report, which showed a clean opinion and a general fund balance of about $27.3 million. The board voted to contract with EDU Staff to manage substitute teacher administration, replacing an in-house system after a staff resignation. The board also approved $50,000 for a waiting room at Wausau East and remaining referendum funds for a Riverview roof project.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Call to Order and Roll Call"
+      },
+      {
+        "time": "0:00",
+        "item": "National Anthem performed by a Wausau West student"
+      },
+      {
+        "time": "5:01",
+        "item": "Wausau West High School presentation: student achievements, athletics, clubs, and community service"
+      },
+      {
+        "time": "17:00",
+        "item": "Public speakers / union representative remarks"
+      },
+      {
+        "time": "18:00",
+        "item": "Approve consent agenda including staff actions, minutes, bills, budget report, and donations"
+      },
+      {
+        "time": "20:01",
+        "item": "Approve 2025-2026 audit report presented by Hawkins Ash"
+      },
+      {
+        "time": "27:00",
+        "item": "Referendum budget summary updates and approval of spending for Wausau East wait room and Riverview roof"
+      },
+      {
+        "time": "30:00",
+        "item": "Administrative recommendation to contract with EDU Staff for substitute process administration"
+      },
+      {
+        "time": "1:00:00",
+        "item": "Approve 4K program agreements for 2027-2028"
+      },
+      {
+        "time": "1:01:00",
+        "item": "Second reading and approval of updated board policies; student demographics report; secondary social studies scope and sequence"
+      },
+      {
+        "time": "1:05:02",
+        "item": "Board member reports and move to closed session for potential litigation discussion"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "2025-2026 Audit Report",
+        "body": "Amber Eert from Hawkins Ash presented the audit. The district received an unmodified opinion, the best possible result. The general fund balance was about $27.3 million, down about $1 million from the prior year. Outstanding long-term bonds totaled $57.7 million, down about $22 million as payments were made. One finding was noted: significant audit adjustments tied to cleanup from the prior year's books, about $200,000 total. Board member Charles Burger asked about the dollar impact of the finding and whether better tracking was now in place; district staff confirmed the system was cleaned up. Board member Jon Creisher raised a question about a prior unresolved timeliness finding; Eert said it was essentially resolved and the audit wrapped up faster than usual this year."
+      },
+      {
+        "item": "Referendum Budget Summary: Wausau East Wait Room and Riverview Roof",
+        "body": "The board approved $50,000 for a waiting room at Wausau East using referendum funds. The remaining referendum balance from the 2022 referendum was also approved for the Riverview roof project. District finance staff said there was nothing new to add beyond what was presented two weeks earlier at the committee of the whole, which is a working session board members use to review items before formal votes. The board voted unanimously to approve both expenditures."
+      },
+      {
+        "item": "Contract with EDU Staff for Substitute Process Administration",
+        "body": "HR Director Tabitha Gundram presented a recommendation to contract with EDU Staff to handle substitute teacher scheduling and payroll, after the district's HR specialist who managed the program resigned. She noted a failed outsourcing attempt in 2019-2020 and said this would be different because the district keeps its current scheduling system, Frontline, and a local on-site coordinator. EDU Staff quoted a 25% markup on substitute pay, the lowest of three proposals, adding about $20,000 in net cost compared to in-house management. The company reported 100% retention across all 23 Wisconsin partner districts since 2018. Board member Jon Creisher said he was present for the failed 2019-2020 contract and called that approval one of the worst he had made in 15 years, but said it would be shortsighted to reject this opportunity based on past experience. The board voted unanimously to approve the contract."
+      },
+      {
+        "item": "Secondary Social Studies Scope and Sequence",
+        "body": "The board approved the adjusted 6th through 12th grade scope and sequence for secondary social studies as presented at the November committee of the whole. No additional information was provided. Board President Bouché noted a motion was needed even though the item had been listed as informational. The board voted unanimously to move forward."
+      },
+      {
+        "item": "Closed Session for Potential Litigation",
+        "body": "The board voted to move into closed session to discuss potential litigation under Wisconsin open meetings law section 19.85(g), which allows closed sessions for strategy on pending or likely legal matters. A roll call vote was taken. Board member Nick Crochiere voted yes but was told he would not be joining the closed session."
+      }
+    ],
+    "publicComment": "A representative from the teachers union (WAU) spoke briefly before the consent agenda. She noted the union had been successfully recertified and praised ongoing collaboration with the board and district staff, specifically mentioning a productive call with a Longfellow team member about items on that night's agenda. No other public comment was offered.",
+    "actionItems": [
+      "Approve 2025-2026 audit report as presented by Hawkins Ash",
+      "Approve $50,000 for Wausau East waiting room from referendum funds",
+      "Approve remaining 2022 referendum balance for Riverview roof project",
+      "Enter contract with EDU Staff to provide substitute process administration to the district",
+      "Approve 4K program agreements for 2027-2028",
+      "Approve second reading of updated board policies",
+      "Approve adjusted 6th through 12th grade social studies scope and sequence",
+      "Board member Cory Sillars to report on CESA 9 governmental process meeting at next meeting",
+      "Move to closed session to discuss potential litigation"
+    ],
+    "topics": [
+      "Audit Report",
+      "Substitute Staffing",
+      "Referendum Spending",
+      "Wausau West Achievements",
+      "Social Studies Curriculum"
+    ],
+    "votes": [
+      {
+        "item": "Approve consent agenda",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve 2025-2026 audit report",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve $50,000 for Wausau East wait room and remaining referendum balance for Riverview roof project",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Contract with EDU Staff for substitute process administration",
+        "motion": "Motion to approve contract with EDU Staff to provide Wausau School District with substitute management administration",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve 4K program agreements for 2027-2028",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve second reading of updated board policies",
+        "motion": "Motion to approve proposed revisions to the attached policies",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve adjusted 6th through 12th grade social studies scope and sequence",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Move to closed session for potential litigation discussion under 19.85(g)",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "issues": [
+      "budgets_spending",
+      "staffing_pay",
+      "schools_learning"
+    ],
+    "attendance": {
+      "present": [
+        "Sarah Brock",
+        "Charles Burger",
+        "Jon Creisher",
+        "Nick Crochiere",
+        "Jennifer Paoli",
+        "Pat McKee",
+        "Lance Trollop",
+        "James Bouché"
+      ],
+      "absent": [
+        "Cory Sillars"
+      ]
+    }
+  },
+  {
     "id": "hI5UCND9p2Y",
     "source": "weston",
     "title": "Plan Commission",
@@ -1436,169 +1639,6 @@
       "staffing_pay",
       "public_safety",
       "water_utilities"
-    ]
-  },
-  {
-    "id": "bb_779222",
-    "source": "school_board",
-    "title": "Regular Meeting",
-    "date": "December 14, 2026",
-    "shortDate": "DEC 14",
-    "committee": "Regular Meeting",
-    "duration": null,
-    "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222",
-    "docUrl": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779222",
-    "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Wausau School District Board of Education was scheduled to hold a regular meeting on December 14, 2026, to consider multiple action items including approval of a 2025–2026 audit report, a substitute staffing contract with EduStaff, and a 4K program agreement for 2027–2028. The board was also expected to review and act on numerous district policies and hear updates on staff turnover, referendum budget planning, and secondary social studies curriculum adjustments.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order"
-      },
-      {
-        "time": "N/A",
-        "item": "Roll Call"
-      },
-      {
-        "time": "N/A",
-        "item": "Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Reading of the Mission Statement"
-      },
-      {
-        "time": "N/A",
-        "item": "Excellence in Action: Wausau West High School"
-      },
-      {
-        "time": "N/A",
-        "item": "Public and Student Comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Approve Consent Agenda"
-      },
-      {
-        "time": "N/A",
-        "item": "Approve 2025–2026 Audit Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Referendum Budget Summary Updates"
-      },
-      {
-        "time": "N/A",
-        "item": "Substitute Contract"
-      },
-      {
-        "time": "N/A",
-        "item": "4K Program Agreement"
-      },
-      {
-        "time": "N/A",
-        "item": "Staff Turnover Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Neola Policy Update"
-      },
-      {
-        "time": "N/A",
-        "item": "2026–2027 Student Demographic Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Secondary Social Studies Update"
-      },
-      {
-        "time": "N/A",
-        "item": "Board Member Professional Growth & Development Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Legislative Liaison"
-      },
-      {
-        "time": "N/A",
-        "item": "Superintendent Commentary"
-      },
-      {
-        "time": "N/A",
-        "item": "Presiding Officer Commentary"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion Regarding Potential Litigation"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjourn"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Excellence in Action: Wausau West High School",
-        "body": "The board was scheduled to hear a presentation highlighting accomplishments and initiatives at Wausau West High School."
-      },
-      {
-        "item": "Approve 2025–2026 Audit Report",
-        "body": "Amber Ebert from Hawkins Ash CPAs was expected to present the results of the district's June 30, 2026, audited financial statements. The presentation was estimated to take 15 minutes."
-      },
-      {
-        "item": "Referendum Budget Summary Updates",
-        "body": "Dr. Elizabeth Channel, Assistant Superintendent of Operations, was scheduled to provide an update on the Referendum Budget. This was estimated to take 2 minutes."
-      },
-      {
-        "item": "Substitute Contract",
-        "body": "Director of Human Resources Tabatha Gundrum was expected to present information on a recommendation to enter a contract with EduStaff for Substitute Process Administration services. The presentation was estimated to take 20 minutes."
-      },
-      {
-        "item": "4K Program Agreement",
-        "body": "Kara Rakowski, 4K Principal and Early Childhood Coordinator, and Julie Schell, Director of Elementary Education, were scheduled to present the 2027–2028 4K Program Agreement for board approval. This was estimated to take 2 minutes."
-      },
-      {
-        "item": "Staff Turnover Report",
-        "body": "Tabatha Gundrum was expected to present a turnover and retention report for each employee group in the district and discuss areas for improvement in the coming year. This was estimated to take 2 minutes."
-      },
-      {
-        "item": "Neola Update",
-        "body": "The board was scheduled to review policy updates covering curriculum development, student assessment, health services, transportation, food services, and other administrative areas under the Neola policy management system. The presentation was estimated to take 10 minutes and included both general updates and district-initiated changes."
-      },
-      {
-        "item": "2026–2027 Student Demographic Report",
-        "body": "Director of Technology Ralph Williams was scheduled to present the demographic report for the 2026–2027 school year. This was estimated to take 2 minutes."
-      },
-      {
-        "item": "Secondary Social Studies Update",
-        "body": "Dr. Tomski was expected to present adjusted scope and sequence for 6th through 12th grade secondary social studies instruction. This was estimated to take 2 minutes."
-      }
-    ],
-    "publicComment": "A public and student comment period was included on this agenda.",
-    "actionItems": [
-      "Board was expected to approve the Consent Agenda, which included staff appointments, separations, leaves of absence, retirements, and meeting minutes.",
-      "Action was requested to approve the 2025–2026 Audit Report.",
-      "Board was expected to approve the Referendum Budget Summary Updates.",
-      "Action was requested to enter a contract with EduStaff for Substitute Process Administration.",
-      "Action was requested to approve the 2027–2028 4K Program Agreement.",
-      "Action was requested to approve the Neola policy updates and district-initiated policy changes.",
-      "Action was requested to approve the Secondary Social Studies scope and sequence updates."
-    ],
-    "topics": [
-      "Staff Turnover and Retention",
-      "Substitute Staffing Contract",
-      "Curriculum and Social Studies",
-      "Early Childhood Programs",
-      "Policy Updates",
-      "Financial Audit",
-      "Wausau West High School"
-    ],
-    "votes": [],
-    "issues": [
-      "schools_learning",
-      "staffing_pay",
-      "budgets_spending"
     ]
   },
   {
@@ -10650,33 +10690,25 @@
     "duration": null,
     "url": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
     "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1933",
-    "isAgendaOnly": true,
+    "isAgendaOnly": false,
     "badge": null,
-    "overview": "Based on the published agenda, the Village of Maine Board of Trustees scheduled a special meeting to consider personnel matters in closed session. The board was set to interview a candidate for part-time Treasurer/Deputy Clerk and set wages for that position and for a part-time snowplow driver.",
+    "overview": "The Village of Maine Board of Trustees met in special session on Monday, November 30, 2026 to interview and act on staffing matters. The board approved Gina Paoli Roemke for the part-time Treasurer/Deputy Clerk position. It set her pay at $30 per hour. The board also set pay for a part-time snowplow driver at $27 per hour. All three actions passed 5-0.",
     "agenda": [
       {
-        "time": "5:30 pm",
-        "item": "Call to order"
+        "time": "5:30 p.m.",
+        "item": "Call to Order and Roll Call"
       },
       {
         "time": "N/A",
-        "item": "Roll call"
+        "item": "Convene in Closed Session — interview for part-time Treasurer/Deputy Clerk, set wage for Treasurer/Deputy Clerk, set wage for part-time snowplow driver"
       },
       {
         "time": "N/A",
-        "item": "Pledge of Allegiance"
+        "item": "Return to Open Session"
       },
       {
         "time": "N/A",
-        "item": "Public comment regarding other business items, limited to three minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Request motion to convene in closed session for employment, promotion, compensation, or performance evaluation of public employees"
-      },
-      {
-        "time": "N/A",
-        "item": "Interview for part-time Treasurer/Deputy Clerk position"
+        "item": "Approve appointment of Treasurer/Deputy Clerk"
       },
       {
         "time": "N/A",
@@ -10687,46 +10719,105 @@
         "item": "Set wage for part-time snowplow driver"
       },
       {
-        "time": "N/A",
-        "item": "Request motion to adjourn closed session and reconvene into open session"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion and possible action from closed session"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
+        "time": "5:48 p.m.",
+        "item": "Adjourn"
       }
     ],
     "discussions": [
       {
-        "item": "Closed session for personnel matters",
-        "body": "The board was scheduled to hold a closed session, which is a private meeting allowed by Wisconsin law. The session was set to cover an interview for a part-time Treasurer/Deputy Clerk position. The board was also expected to set wages for the Treasurer/Deputy Clerk role and for a part-time snowplow driver."
+        "item": "Closed Session",
+        "body": "The board voted 5-0 to enter closed session under Wisconsin Statutes 19.85(1)(c). That state law allows closed-door talks about public employees. The session covered an interview for the part-time Treasurer/Deputy Clerk position and setting pay for that role and for a part-time snowplow driver. Dan Brandenburg moved and Judith Hase seconded. All five trustees voted yes by roll call."
       },
       {
-        "item": "Discussion and possible action from closed session",
-        "body": "After reconvening in open session, the board was scheduled to discuss and potentially act on matters covered during the closed session. This could include decisions about hiring, compensation, or other personnel matters."
+        "item": "Appointment of Treasurer/Deputy Clerk",
+        "body": "After returning to open session, the board voted 5-0 to approve Gina Paoli Roemke for the part-time Treasurer/Deputy Clerk position. Bruce Reynolds moved and Dan Brandenburg seconded."
+      },
+      {
+        "item": "Wage for Treasurer/Deputy Clerk",
+        "body": "The board voted 5-0 to set the Treasurer/Deputy Clerk pay at $30 per hour. Ben Seidler moved and Dan Brandenburg seconded."
+      },
+      {
+        "item": "Wage for Part-Time Snowplow Driver",
+        "body": "The board voted 5-0 to set pay for the part-time snowplow driver at $27 per hour. Dan Brandenburg moved and Ben Seidler seconded."
       }
     ],
-    "publicComment": "Public comment was on the agenda, limited to three minutes for items listed as 'Other Business'.",
+    "publicComment": "No public comment was recorded.",
     "actionItems": [
-      "scheduled to interview candidate for part-time Treasurer/Deputy Clerk position",
-      "scheduled to set wage for part-time Treasurer/Deputy Clerk",
-      "scheduled to set wage for part-time snowplow driver",
-      "scheduled to take action on closed session matters during open session discussion"
+      "Gina Paoli Roemke approved for the part-time Treasurer/Deputy Clerk position at $30 per hour",
+      "Part-time snowplow driver pay set at $27 per hour"
     ],
     "topics": [
-      "Personnel Hiring",
-      "Staffing Wages",
-      "Treasurer/Deputy Clerk",
-      "Snowplow Driver",
-      "Closed Session"
+      "Staffing",
+      "Employee Wages",
+      "Treasurer/Deputy Clerk Appointment",
+      "Snowplow Driver"
     ],
-    "votes": [],
+    "votes": [
+      {
+        "item": "Convene in closed session",
+        "motion": "Motion to convene in closed session per Wisconsin Statutes 19.85(1)(c) for interview, wage-setting for Treasurer/Deputy Clerk, and wage-setting for part-time snowplow driver",
+        "mover": "Dan Brandenburg",
+        "second": "Judith Hase",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Return to open session",
+        "motion": "Motion to move back to open session",
+        "mover": "Dan Brandenburg",
+        "second": "Ben Seidler",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve Gina Paoli Roemke for part-time Treasurer/Deputy Clerk",
+        "motion": "Motion to approve Gina Paoli Roemke for the Treasurer/Deputy Clerk position",
+        "mover": "Bruce Reynolds",
+        "second": "Dan Brandenburg",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Set Treasurer/Deputy Clerk wage at $30/hour",
+        "motion": "Motion to set $30 per hour for the Treasurer/Deputy Clerk position",
+        "mover": "Ben Seidler",
+        "second": "Dan Brandenburg",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Set part-time snowplow driver wage at $27/hour",
+        "motion": "Motion to set $27 per hour for part-time snow plowing",
+        "mover": "Dan Brandenburg",
+        "second": "Ben Seidler",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
     "issues": [
       "staffing_pay"
-    ]
+    ],
+    "attendance": {
+      "present": [
+        "Dan Brandenburg",
+        "Judith Hase",
+        "Bruce Reynolds",
+        "Wes Schoepke",
+        "Ben Seidler"
+      ],
+      "absent": []
+    }
   },
   {
     "id": "tw_1936",
@@ -15704,59 +15795,90 @@
     "duration": null,
     "url": "https://villageofmaine.org/?post_type=twd_repository&p=1913",
     "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1913",
-    "isAgendaOnly": true,
+    "isAgendaOnly": false,
     "badge": null,
-    "overview": "Based on the published agenda, the Village of Maine Municipal Projects & Public Property Committee was scheduled to meet to review and approve meeting minutes, examine the roads spreadsheet and project priorities, and conduct routine administrative business on November 18th, 2026.",
+    "overview": "The Village of Maine Municipal Projects & Public Property Committee met on Wednesday, November 18, 2026 and reviewed the status of several public building and infrastructure projects. The HVAC system at the municipal center is complete. The committee discussed a needed upgrade to the wastewater treatment lab and a possible roof inspection to determine if repairs can wait another year. No major votes were taken beyond approving minutes and adjourning.",
     "agenda": [
       {
-        "time": "5:30 p.m.",
-        "item": "Discussion and Possible Action – Approve minutes of the 09/22/2026 meeting"
+        "time": "N/A",
+        "item": "Approve minutes of the 09/22/2026 meeting"
       },
       {
-        "time": "5:30 p.m.",
-        "item": "Discussion and Review – Roads Spreadsheet"
+        "time": "N/A",
+        "item": "Roads Spreadsheet"
       },
       {
-        "time": "5:30 p.m.",
-        "item": "Discussion – Project Priority List"
+        "time": "N/A",
+        "item": "Project Priority List"
       },
       {
-        "time": "5:30 p.m.",
-        "item": "Schedule next meeting & member assigned to take minutes"
+        "time": "N/A",
+        "item": "Schedule next meeting and member assigned to take minutes"
       }
     ],
     "discussions": [
       {
-        "item": "Approve minutes of the 09/22/2026 meeting",
-        "body": "The committee was scheduled to review and consider approving the minutes from the previous meeting held on September 22nd, 2026. This was set for discussion and possible action."
-      },
-      {
         "item": "Roads Spreadsheet",
-        "body": "The committee was set to discuss and review a roads spreadsheet during the meeting. The agenda indicates this item was scheduled for both discussion and review of municipal road information or status."
+        "body": "The committee reviewed a spreadsheet tracking road projects. Bruce Reynolds was assigned to meet with public works within the next month. The meeting focused on reviewing budget dollars available for road projects. No vote was taken on this item."
       },
       {
         "item": "Project Priority List",
-        "body": "The committee was scheduled to discuss the project priority list at this meeting. This item was set for discussion to potentially inform future municipal planning and project decisions."
+        "body": "The committee reviewed the status of several ongoing projects. The HVAC project at the municipal center is complete. The wastewater treatment lab needs an upgrade, with one option being to place an office in Brokaw Hall. Jim Kraemer was assigned to inspect the roof to determine if it can last another year. Work on the fire department and public works building is in progress."
+      },
+      {
+        "item": "Schedule next meeting",
+        "body": "The committee scheduled its next meeting for December 14, 2026 at 10:00 a.m. A member was assigned to take minutes at that meeting."
       }
     ],
-    "publicComment": "Not indicated on agenda",
+    "publicComment": "No public comment was recorded.",
     "actionItems": [
-      "scheduled to vote on approval of September 22nd, 2026 meeting minutes",
-      "expected to review roads spreadsheet",
-      "scheduled to discuss project priority list",
-      "expected to schedule next meeting and assign member for minutes"
+      "Bruce Reynolds to meet with public works within the next month to review budget dollars for road projects.",
+      "Jim Kraemer to inspect the municipal center roof to assess whether it can last another year.",
+      "Committee to explore wastewater treatment lab upgrade options, including an office space in Brokaw Hall.",
+      "Next meeting scheduled for December 14, 2026 at 10:00 a.m."
     ],
     "topics": [
+      "Public Building Projects",
       "Roads",
-      "Municipal Projects",
-      "Public Property",
-      "Project Priorities"
+      "Wastewater Treatment Lab",
+      "HVAC",
+      "Road Budget Review"
     ],
-    "votes": [],
+    "votes": [
+      {
+        "item": "Approve minutes of the 09/22/2026 meeting",
+        "motion": "Motion to approve the minutes of the 09/22/2026 meeting",
+        "mover": "Jim Kraemer",
+        "second": "Randy Blaschka",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn",
+        "motion": "Motion to adjourn at 6:40 p.m.",
+        "mover": "Dan Brandenburg",
+        "second": "Jim Kraemer",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
     "issues": [
+      "buildings_facilities",
       "roads_transportation",
-      "budgets_spending"
-    ]
+      "water_utilities"
+    ],
+    "attendance": {
+      "present": [
+        "Dan Brandenburg",
+        "Bruce Reynolds"
+      ],
+      "absent": []
+    }
   },
   {
     "id": "rv_2201001",
@@ -19408,73 +19530,167 @@
     "duration": null,
     "url": "https://villageofmaine.org/?post_type=twd_repository&p=1909",
     "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1909",
-    "isAgendaOnly": true,
+    "isAgendaOnly": false,
     "badge": null,
-    "overview": "Based on the published agenda, this special Board of Trustees meeting for the Village of Maine was scheduled to address fire department officer elections, hold a public hearing on the 2027 budget and consider its adoption, set the village's 2026 tax levy, and approve an emergency medical responder. The meeting was set to occur in mid-November 2026.",
+    "overview": "The Village of Maine Board of Trustees approved the 2027 budget and set the 2026 tax levy payable in 2027 at its special meeting on Monday, November 16, 2026. Both votes carried 4-0. The board also accepted fire department officer election results and approved a new emergency medical responder. Residents asked questions during a public budget hearing that ran from 6:07 to 6:47 p.m. These decisions set the village's spending plan and property tax bill for the coming year.",
     "agenda": [
       {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Fire Department Officer Elections"
+        "time": "6:00 PM",
+        "item": "Call to Order and Roll Call"
       },
       {
         "time": "N/A",
-        "item": "Public Hearing – 2027 Budget"
+        "item": "Agenda reorder: move Item #6, then renumber to #7"
       },
       {
         "time": "N/A",
-        "item": "Discussion & Possible Action – Adoption of the 2027 Budget"
+        "item": "Agenda Item #5 - Discussion & Possible Action - Fire Department Officer Elections"
       },
       {
         "time": "N/A",
-        "item": "Discussion & Possible Action – Resolution 2026-04 setting the Village of Maine's 2026 Tax Levy Payable in 2027"
+        "item": "Agenda Item #6 - Discussion & Possible Action - Approve EMR Carrie Genrich"
+      },
+      {
+        "time": "6:07 PM",
+        "item": "2027 Budget Public Hearing"
       },
       {
         "time": "N/A",
-        "item": "Discussion & Possible Action – Approve EMR Carrie Genrich"
+        "item": "Agenda Item #7a - Discussion & Possible Action - Adoption of the 2027 Budget"
       },
       {
         "time": "N/A",
-        "item": "Public Comment regarding Other Business items, limited to three minutes"
+        "item": "Agenda Item #7b - Discussion & Possible Action - Resolution 2026-04 Setting the 2026 Tax Levy Payable in 2027"
+      },
+      {
+        "time": "7:00 PM",
+        "item": "Adjournment"
       }
     ],
     "discussions": [
       {
         "item": "Fire Department Officer Elections",
-        "body": "The board was scheduled to discuss and take possible action on elections for fire department officers. No additional details were provided in the agenda regarding the positions or candidates."
+        "body": "The board considered the results of fire department officer elections. Judith Hase moved to accept the elections as stated. Dan Brandenburg seconded. The motion carried 4-0."
       },
       {
-        "item": "2027 Budget Public Hearing and Adoption",
-        "body": "The village was set to hold a public hearing on the proposed 2027 budget, followed by board discussion and possible action on its adoption. This hearing was scheduled to allow community members to comment on the village's spending plans for the upcoming fiscal year."
+        "item": "Approve EMR Carrie Genrich",
+        "body": "The board considered approving Carrie Genrich as an emergency medical responder (a certified first-responder role). Bruce Reynolds moved to approve. Judith Hase seconded. The motion carried 4-0."
       },
       {
-        "item": "Resolution 2026-04: 2026 Tax Levy Setting",
-        "body": "The board was scheduled to discuss and consider possible action on Resolution 2026-04, which would set the Village of Maine's 2026 tax levy payable in 2027. This action was expected to establish the property tax amount for residents."
+        "item": "2027 Budget Public Hearing",
+        "body": "President Hase opened the budget public hearing at 6:07 p.m. Residents asked various questions. The board and CLA representative Jon Trautman answered them. Dan Brandenburg moved to close the hearing. Bruce Reynolds seconded. The hearing closed at 6:47 p.m. The motion carried 4-0."
       },
       {
-        "item": "Emergency Medical Responder Carrie Genrich Approval",
-        "body": "The board was set to discuss and take possible action to approve Carrie Genrich as an emergency medical responder for the village. No additional details regarding the position or circumstances were provided in the agenda."
+        "item": "Adoption of the 2027 Budget",
+        "body": "The board voted on the village's full spending plan for 2027. Dan Brandenburg moved to approve the budget. Bruce Reynolds seconded. A roll-call vote was taken. All four present trustees voted yes. Ben Seidler was absent. The motion carried 4-0."
+      },
+      {
+        "item": "Resolution 2026-04 - 2026 Tax Levy Payable in 2027",
+        "body": "The board set the village property tax levy — the total amount the village will collect from property owners — for taxes due in 2027. Bruce Reynolds moved to adopt the levy as written. Dan Brandenburg seconded. A roll-call vote was taken. All four present trustees voted yes. Ben Seidler was absent. The motion carried 4-0."
       }
     ],
-    "publicComment": "Public comment was scheduled on the agenda, limited to three minutes, regarding Other Business items.",
+    "publicComment": "Residents spoke during the 2027 budget public hearing. The minutes do not record how many spoke. Their questions were answered by the board and by Jon Trautman of CLA, the village's financial adviser.",
     "actionItems": [
-      "scheduled to vote on fire department officer elections",
-      "scheduled to hold a public hearing on the 2027 budget",
-      "scheduled to vote on adoption of the 2027 budget",
-      "scheduled to vote on Resolution 2026-04 setting the 2026 tax levy payable in 2027",
-      "scheduled to vote on approval of EMR Carrie Genrich"
+      "Fire department officer elections accepted as stated.",
+      "Carrie Genrich approved as emergency medical responder.",
+      "2027 village budget adopted.",
+      "Resolution 2026-04 adopted, setting the 2026 tax levy payable in 2027.",
+      "Next meeting scheduled for December 14, 2026 at 5:00 p.m. for assessor presentations."
     ],
     "topics": [
-      "Budget",
-      "Fire Department",
+      "2027 Budget",
       "Tax Levy",
-      "Staffing"
+      "Fire Department Officer Elections",
+      "Emergency Medical Responder Appointment"
     ],
-    "votes": [],
+    "votes": [
+      {
+        "item": "Reorder agenda items",
+        "motion": "Move Agenda Item #6 and then move #6 to #7",
+        "mover": "Judith Hase",
+        "second": "Bruce Reynolds",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Accept fire department officer elections",
+        "motion": "Accept elections as stated",
+        "mover": "Judith Hase",
+        "second": "Dan Brandenburg",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve EMR Carrie Genrich",
+        "motion": "That we approve",
+        "mover": "Bruce Reynolds",
+        "second": "Judith Hase",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Close 2027 budget public hearing",
+        "motion": "Close the public hearing at 6:47 p.m.",
+        "mover": "Dan Brandenburg",
+        "second": "Bruce Reynolds",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adopt 2027 budget",
+        "motion": "Approve the budget",
+        "mover": "Dan Brandenburg",
+        "second": "Bruce Reynolds",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adopt Resolution 2026-04 - 2026 tax levy payable in 2027",
+        "motion": "Adopt the levy as it is written",
+        "mover": "Bruce Reynolds",
+        "second": "Dan Brandenburg",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn",
+        "motion": "Adjourn at 7:00 p.m.",
+        "mover": "Dan Brandenburg",
+        "second": "Bruce Reynolds",
+        "outcome": "Approved",
+        "tally": "4-0",
+        "no": [],
+        "abstain": []
+      }
+    ],
     "issues": [
       "budgets_spending",
       "taxes_fees",
-      "public_safety"
-    ]
+      "staffing_pay"
+    ],
+    "attendance": {
+      "present": [
+        "Dan Brandenburg",
+        "Judith Hase",
+        "Bruce Reynolds",
+        "Wes Schoepke"
+      ],
+      "absent": [
+        "Ben Seidler"
+      ]
+    }
   },
   {
     "id": "rv_2201000",
@@ -24354,7 +24570,7 @@
     "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11092026-1987",
     "docUrl": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_11092026-1987",
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Plan Commission deferred action on a conditional use permit (CUP — a permit allowing a specific use in a zoning district) for Ganster Construction until December 14, 2026. Staff flagged safety and environmental concerns after a surprise site inspection. The commission also voted 6-0 to recommend conditional approval of a condominium plat for a duplex at 3404 and 3406 Carter Avenue, sending it to the Village Board. Both votes passed 6-0, with one member excused.",
     "agenda": [
       {
@@ -25088,6 +25304,366 @@
     ]
   },
   {
+    "id": "tw_1899",
+    "source": "maine",
+    "title": "Board of Trustees Meeting",
+    "date": "November 9, 2026",
+    "shortDate": "NOV 9",
+    "committee": "Board of Trustees",
+    "duration": null,
+    "url": "https://villageofmaine.org/?post_type=twd_repository&p=1899",
+    "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1899",
+    "isAgendaOnly": false,
+    "badge": null,
+    "overview": "The Village of Maine board voted 4-1 to borrow $2,025,000 through a State Trust Fund Loan, the meeting's biggest financial decision. The board also sent three zoning rules back to the Planning Commission for more work. It approved a $27,772.50 quote for road shouldering on Timber Drive and North 20th Ave. A budget hearing is set for Monday, November 16, 2026 at 6 p.m.",
+    "agenda": [
+      {
+        "time": "5:30 p.m.",
+        "item": "Review of Vouchers by Board of Trustees"
+      },
+      {
+        "time": "6:00 p.m.",
+        "item": "Call to Order"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #14 – State Trust Fund Loan Application"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #14(a) – Resolution 2026-03 Authorizing Borrowing through State Trust Fund Loan ($2,025,000)"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #15 – Approve Minutes of 09/14/2026 Regular Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #16 – Approve Minutes of 09/28/2026 Special Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #17 – Approve Minutes of 10/22/2026 Special Meeting"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #18 – Ordinance §17.08-5 Accessory Uses and Structures"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #19 – Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #20 – Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #21 – Ordinance §8.15.050 Village Board Meetings"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #22 – Purchasing Policy"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #23 – Shouldering Timber Drive & North 20th Ave"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #24 – Falcon Drive and Lower Brokaw Housing RFP Preparation by REI"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #25 – Rent of Village Hall"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #26 – Village Website Design Quotes"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #27 – Assessor Contract"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #28 – Fall Newsletter"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #29 – Holiday Lights at Village Hall"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #30 – Review of 2027 Proposed Budget"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #31 – TerX Update"
+      },
+      {
+        "time": "N/A",
+        "item": "Agenda Item #32 – Approve Monthly Vouchers for Payment"
+      },
+      {
+        "time": "N/A",
+        "item": "New Business – Fire Department Elections"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "State Trust Fund Loan Application",
+        "body": "The board voted to move forward with a State Trust Fund Loan — a government lending program — for $2,025,000. Reynolds moved and Brandenburg seconded. The motion carried 4-1. The board then voted separately to approve Resolution 2026-03, which formally authorizes the borrowing. Brandenburg moved and Reynolds seconded. The roll call showed Seidler voting no; all others voted yes. That vote also carried 4-1."
+      },
+      {
+        "item": "Ordinance §17.08-5 Accessory Uses and Structures",
+        "body": "The board voted to send this zoning rule about accessory buildings back to the Planning Commission. Seidler's suggested percentage-based changes and electric-related issues were included as direction for the commission. Brandenburg moved and Seidler seconded. The motion carried 5-0."
+      },
+      {
+        "item": "Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area",
+        "body": "The board sent this rule about minimum lot size in residential districts back to the Planning Commission for more work. Reynolds moved and Brandenburg seconded. The motion carried 5-0."
+      },
+      {
+        "item": "Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area",
+        "body": "The board also sent the similar rule for multi-family districts back to the Planning Commission. Brandenburg moved and Seidler seconded. The motion carried 5-0."
+      },
+      {
+        "item": "Ordinance §8.15.050 Village Board Meetings",
+        "body": "The board approved changes to the rule governing board meeting structure. The changes add a municipal projects committee and rename the finance and personnel committee to finance only. Seidler moved and Reynolds seconded. The motion carried 5-0."
+      },
+      {
+        "item": "Purchasing Policy",
+        "body": "The board approved an updated purchasing policy. It added a requirement that the board be notified of any emergency spending over $20,000 in a timely manner. Seidler moved and Schoepke seconded. The motion carried 5-0."
+      },
+      {
+        "item": "Shouldering Timber Drive & North 20th Ave",
+        "body": "The board approved a quote from RC Paver for $27,772.50 to do road shouldering — adding gravel or material to road edges — on Timber Drive and North 20th Ave. Schoepke moved and Seidler seconded. The motion carried 5-0."
+      },
+      {
+        "item": "Falcon Drive and Lower Brokaw Housing RFP Preparation by REI",
+        "body": "The board discussed a request for proposals — a formal process to invite developer bids — for housing at Falcon Drive and Lower Brokaw. No vote was taken. The board directed staff to reach out to developers before moving forward."
+      },
+      {
+        "item": "Rent of Village Hall",
+        "body": "The board discussed a policy for renting Village Hall. No vote was taken. President Hase will make revisions and bring the item back in December."
+      },
+      {
+        "item": "Village Website Design Quotes",
+        "body": "The board approved a three-year contract with Catalis for village website design at $6,867.20. Schoepke moved and Brandenburg seconded. The motion carried 5-0."
+      },
+      {
+        "item": "Assessor Contract",
+        "body": "The board discussed contracts with assessors Moeller and Rubow. No vote was taken. The board directed staff to request five-year contracts with language allowing early termination. The item was tabled until December."
+      },
+      {
+        "item": "Review of 2027 Proposed Budget",
+        "body": "The board reviewed the proposed 2027 budget. No vote was taken at this meeting. A public budget hearing is scheduled for Monday, November 16, 2026 at 6 p.m."
+      }
+    ],
+    "publicComment": "No public comment was recorded.",
+    "actionItems": [
+      "Proceed with State Trust Fund Loan for $2,025,000 as authorized by Resolution 2026-03",
+      "Send Ordinance §17.08-5 back to Planning Commission with Seidler's percentage parameters and electric issue direction",
+      "Send Ordinance §17.13-7(3)(c) back to Planning Commission",
+      "Send Ordinance §17.13-8(3)(c) back to Planning Commission",
+      "Update board meeting ordinance to add municipal projects committee and rename finance and personnel committee to finance only",
+      "Enforce updated purchasing policy requiring board notification of emergency spending over $20,000",
+      "RC Paver to perform shouldering work on Timber Drive and North 20th Ave for $27,772.50",
+      "Staff to reach out to developers before moving forward on Falcon Drive and Lower Brokaw Housing RFP",
+      "President Hase to revise Village Hall rental policy and bring back in December",
+      "Sign three-year website contract with Catalis for $6,867.20",
+      "Request five-year contracts from Moeller and Rubow with early-termination language; item tabled until December",
+      "Hold 2027 budget hearing on Monday, November 16, 2026 at 6 p.m."
+    ],
+    "topics": [
+      "State Trust Fund Loan",
+      "Zoning Ordinances",
+      "Road Shouldering",
+      "Purchasing Policy",
+      "Budget Hearing"
+    ],
+    "votes": [
+      {
+        "item": "State Trust Fund Loan Application — proceed with $2,025,000 loan",
+        "motion": "We proceed forward with the State Trust Loan for the amount that's listed $2,025,000",
+        "mover": "Bruce Reynolds",
+        "second": "Dan Brandenburg",
+        "outcome": "Approved",
+        "tally": "4-1",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Resolution 2026-03 — authorize borrowing $2,025,000 through State Trust Fund Loan",
+        "motion": "Motion for the resolution",
+        "mover": "Dan Brandenburg",
+        "second": "Bruce Reynolds",
+        "outcome": "Approved",
+        "tally": "4-1",
+        "no": [
+          "Ben Seidler"
+        ],
+        "abstain": []
+      },
+      {
+        "item": "Approve minutes of 09/14/2026 Regular Meeting",
+        "motion": "We approve the minutes",
+        "mover": "Dan Brandenburg",
+        "second": "Ben Seidler",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve minutes of 09/28/2026 Special Meeting",
+        "motion": "To approve those meeting minutes of 9/28",
+        "mover": "Bruce Reynolds",
+        "second": "Dan Brandenburg",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve minutes of 10/22/2026 Special Meeting",
+        "motion": "To approve the October 22nd",
+        "mover": "Ben Seidler",
+        "second": "Bruce Reynolds",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Ordinance §17.08-5 Accessory Uses and Structures — send back to Planning Commission",
+        "motion": "To send back to Planning Commission with Ben's parameters of percentages for modification as a recommendation and address the electric",
+        "mover": "Dan Brandenburg",
+        "second": "Ben Seidler",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area — send back to Plan Commission",
+        "motion": "To send back to Plan Commission",
+        "mover": "Bruce Reynolds",
+        "second": "Dan Brandenburg",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area — send back to Plan Commission",
+        "motion": "To send back to Plan Commission",
+        "mover": "Dan Brandenburg",
+        "second": "Ben Seidler",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Ordinance §8.15.050 Village Board Meetings — approve changes",
+        "motion": "To accept the changes as on the board and then to change to finance only and add municipal projects",
+        "mover": "Ben Seidler",
+        "second": "Bruce Reynolds",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Purchasing Policy — approve with emergency expenditure notification addition",
+        "motion": "To approve and then with the addition of the board being notified of an emergency expenditure of over $20,000 in a timely manner",
+        "mover": "Ben Seidler",
+        "second": "Wes Schoepke",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Shouldering Timber Drive & North 20th Ave — approve RC Paver quote",
+        "motion": "Approve the RC Paver quote at $27,772.50",
+        "mover": "Wes Schoepke",
+        "second": "Ben Seidler",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Village Website Design — sign three-year contract with Catalis",
+        "motion": "That we sign a three-year contract with Catalis for $6867.20",
+        "mover": "Wes Schoepke",
+        "second": "Dan Brandenburg",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Fall Newsletter — approve",
+        "motion": "That we approve it",
+        "mover": "Dan Brandenburg",
+        "second": "Ben Seidler",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Holiday Lights at Village Hall — approve",
+        "motion": "We approve it",
+        "mover": "Dan Brandenburg",
+        "second": "Judith Hase",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve monthly vouchers for payment",
+        "motion": "To approve the bills",
+        "mover": "Dan Brandenburg",
+        "second": "Wes Schoepke",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn",
+        "motion": "To adjourn at 8:55 p.m.",
+        "mover": "Wes Schoepke",
+        "second": "Dan Brandenburg",
+        "outcome": "Approved",
+        "tally": "5-0",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "borrowing_debt",
+      "zoning_land_use",
+      "roads_transportation"
+    ],
+    "attendance": {
+      "present": [
+        "Dan Brandenburg",
+        "Judith Hase",
+        "Bruce Reynolds",
+        "Wes Schoepke",
+        "Ben Seidler"
+      ],
+      "absent": []
+    }
+  },
+  {
     "id": "iq_3518",
     "source": "mosinee",
     "title": "Tourism Commission - Regular Meeting",
@@ -25666,239 +26242,6 @@
       ],
       "absent": []
     }
-  },
-  {
-    "id": "tw_1899",
-    "source": "maine",
-    "title": "Board of Trustees Meeting",
-    "date": "November 9, 2026",
-    "shortDate": "NOV 9",
-    "committee": "Board of Trustees",
-    "duration": null,
-    "url": "https://villageofmaine.org/?post_type=twd_repository&p=1899",
-    "docUrl": "https://villageofmaine.org/?post_type=twd_repository&p=1899",
-    "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Village of Maine Board of Trustees was scheduled to hold a regular meeting to address multiple items including a $2,025,000 State Trust Fund Loan application, several zoning and ordinance amendments, infrastructure projects, and review of the 2027 proposed budget. The meeting was set to include reports from various departments and committees affecting village operations and future planning.",
-    "agenda": [
-      {
-        "time": "5:30 PM",
-        "item": "Trustees to view payment vouchers"
-      },
-      {
-        "time": "6:00 PM",
-        "item": "General business to commence"
-      },
-      {
-        "time": "N/A",
-        "item": "Village President Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Works & Utility Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Finance Committee Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Municipal Projects & Public Property Committee Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Treasurer Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Clerk Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Fire Department Report"
-      },
-      {
-        "time": "N/A",
-        "item": "County Supervisor Report"
-      },
-      {
-        "time": "N/A",
-        "item": "Public comment regarding other business items, limited to three minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – State Trust Fund Loan Application"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Approve minutes of the 09/14/2026 Regular Meeting"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Approve minutes of the 09/28/2026 Special Meeting"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Approve minutes of the 10/22/2026 Special Meeting"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Ordinance §17.08-5 Accessory Uses and Structures"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Ordinance §8.15.050 Village Board Meetings"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Purchasing Policy"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Shouldering Timber Drive & North 20th Ave"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Falcon Drive and Lower Brokaw Housing RFP Preparation by REI"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Rent of Village Hall"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Village Website Design Quotes"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Assessor Contract"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Fall newsletter"
-      },
-      {
-        "time": "N/A",
-        "item": "Discussion & Possible Action – Holiday Lights at Village Hall"
-      },
-      {
-        "time": "N/A",
-        "item": "Review of 2027 Proposed Budget"
-      },
-      {
-        "time": "N/A",
-        "item": "Update – TerX"
-      },
-      {
-        "time": "N/A",
-        "item": "Approve Monthly Vouchers for Payment"
-      },
-      {
-        "time": "N/A",
-        "item": "New Business"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "State Trust Fund Loan Application",
-        "body": "The board was scheduled to discuss and consider approving Resolution 2026-03 to authorize borrowing through the State Trust Fund Loan in the amount of $2,025,000. This action was expected to address significant capital funding needs for the village."
-      },
-      {
-        "item": "Ordinance §17.08-5 Accessory Uses and Structures",
-        "body": "The board was set to discuss and take possible action on amendments to ordinance provisions governing accessory uses and structures within the village. This was expected to involve zoning regulation updates."
-      },
-      {
-        "item": "Ordinance §17.13-7(3)(c) Residential Districts Principal Building Lot Area",
-        "body": "The board was scheduled to review and potentially act on amendments to regulations concerning principal building lot area requirements in residential districts. This action was expected to modify zoning standards for residential development."
-      },
-      {
-        "item": "Ordinance §17.13-8(3)(c) Multiple Family Residence District Principal Building Lot Area",
-        "body": "The board was set to discuss and consider amendments to principal building lot area requirements for multiple family residence districts. This action was expected to adjust zoning regulations for multi-family housing development."
-      },
-      {
-        "item": "Ordinance §8.15.050 Village Board Meetings",
-        "body": "The board was scheduled to review and take possible action on amendments to ordinance provisions governing village board meeting procedures and conduct. This was expected to update meeting governance standards."
-      },
-      {
-        "item": "Purchasing Policy",
-        "body": "The board was set to discuss and consider action on village purchasing policy updates or revisions. This was expected to address procurement procedures and standards."
-      },
-      {
-        "item": "Shouldering Timber Drive & North 20th Ave",
-        "body": "The board was scheduled to discuss and take possible action on road shouldering work for Timber Drive and North 20th Avenue. This was expected to address road infrastructure maintenance or improvements."
-      },
-      {
-        "item": "Falcon Drive and Lower Brokaw Housing RFP Preparation by REI",
-        "body": "The board was set to discuss and consider action regarding request for proposal preparation by REI for housing development projects at Falcon Drive and Lower Brokaw. This was expected to advance housing development initiatives in the village."
-      },
-      {
-        "item": "Rent of Village Hall",
-        "body": "The board was scheduled to discuss and take possible action on village hall rental policies or rates. This was expected to address facility use and revenue-related matters."
-      },
-      {
-        "item": "Village Website Design Quotes",
-        "body": "The board was set to review and consider action on quotes for village website design and redesign services. This was expected to address technology and communication infrastructure updates."
-      },
-      {
-        "item": "Assessor Contract",
-        "body": "The board was scheduled to discuss and take possible action regarding the assessor contract. This was expected to address property assessment services for the village."
-      },
-      {
-        "item": "Fall newsletter",
-        "body": "The board was set to discuss and consider action regarding the fall newsletter. This was expected to address village communications to residents."
-      },
-      {
-        "item": "Holiday Lights at Village Hall",
-        "body": "The board was scheduled to discuss and take possible action on holiday lights at the village hall. This was expected to address seasonal decoration and community appearance matters."
-      },
-      {
-        "item": "Review of 2027 Proposed Budget",
-        "body": "The board was scheduled to review the proposed 2027 budget with a public hearing set for Monday, November 16, 2026, at 6:00 p.m. This was expected to allow for public input on the village's financial planning for the upcoming year."
-      },
-      {
-        "item": "TerX Update",
-        "body": "The board was set to receive an update on TerX. This was expected to provide information on this ongoing matter or project."
-      }
-    ],
-    "publicComment": "Public comment was scheduled regarding other business items, limited to three minutes per speaker.",
-    "actionItems": [
-      "Expected to vote on Resolution 2026-03 authorizing State Trust Fund Loan borrowing in the amount of $2,025,000",
-      "Scheduled to approve minutes from 09/14/2026 Regular Meeting",
-      "Scheduled to approve minutes from 09/28/2026 Special Meeting",
-      "Scheduled to approve minutes from 10/22/2026 Special Meeting",
-      "Expected to consider amendments to Ordinance §17.08-5 regarding Accessory Uses and Structures",
-      "Expected to consider amendments to Ordinance §17.13-7(3)(c) regarding Residential Districts Principal Building Lot Area",
-      "Expected to consider amendments to Ordinance §17.13-8(3)(c) regarding Multiple Family Residence District Principal Building Lot Area",
-      "Expected to consider amendments to Ordinance §8.15.050 regarding Village Board Meetings",
-      "Expected to consider updates to Purchasing Policy",
-      "Expected to take action on Shouldering Timber Drive & North 20th Ave project",
-      "Expected to consider RFP preparation by REI for Falcon Drive and Lower Brokaw housing",
-      "Expected to take action on Village Hall rental policies or rates",
-      "Expected to review and decide on Village Website Design quotes",
-      "Expected to take action on Assessor Contract",
-      "Expected to approve Monthly Vouchers for Payment"
-    ],
-    "topics": [
-      "Budget",
-      "Zoning",
-      "Roads",
-      "Development",
-      "Public Infrastructure"
-    ],
-    "votes": [],
-    "issues": [
-      "borrowing_debt",
-      "zoning_land_use",
-      "growth_development"
-    ]
   },
   {
     "id": "rv_220999",

@@ -600,12 +600,12 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:ea67660c4eda07220b84@marathon-meetings
+UID:3ef5733f2dae3206439c@marathon-meetings
 DTSTAMP:20270126T000000Z
 DTSTART;TZID=America/Chicago:20270126T183000
 DTEND;TZID=America/Chicago:20270126T200000
-SUMMARY:City of Wausau: Common Council Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/1986/overview
+SUMMARY:City of Wausau: Joint County Board and Common Council Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/4770/overview
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
