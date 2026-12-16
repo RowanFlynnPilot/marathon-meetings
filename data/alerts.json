@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "id": "r_A_7nCvMnfFw",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Board of Public Works Meeting",
+      "date": "2026-12-15",
+      "time": "",
+      "issues": [
+        "roads_transportation",
+        "water_utilities",
+        "taxes_fees"
+      ],
+      "text": "The Wausau Board of Public Works held a public hearing on December 15, 2026 to take comments on special assessments for 2027 street reconstruction projects. Six residents spoke, most objecting to being charged extra on top of property taxes and a wheel tax. The assessment rate for street reconstruction is $60 per linear foot, up from $55 in 2026, and the sewer lateral replacement fee doubled from $500 to $1,000.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/A_7nCvMnfFw/",
+      "first_seen": "2026-12-16T12:04:45+00:00"
+    },
+    {
       "id": "r_GL9RraPPTRo",
       "kind": "result",
       "source": "wausau",
@@ -3350,6 +3368,7 @@
     "r_8cbyiMGaNPQ": "2026-11-24T01:39:19+00:00",
     "r_8m5OZcOtN4A": "2026-11-24T01:39:19+00:00",
     "r_920E2RFqjPA": "2026-11-26T00:32:28+00:00",
+    "r_A_7nCvMnfFw": "2026-12-16T12:04:45+00:00",
     "r_An7A45Ez0_U": "2026-11-24T01:39:19+00:00",
     "r_CpZBcnyw6gc": "2026-12-16T03:04:55+00:00",
     "r_EwyT8MJXctI": "2026-11-24T01:39:19+00:00",

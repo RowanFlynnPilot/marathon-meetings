@@ -79,16 +79,21 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
+- Water & Utilities: 6 in the past week
+  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
+  - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
+  - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
+  - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
 - Public Safety: 5 in the past week
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
   - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
-- Water & Utilities: 5 in the past week
+- Roads & Transportation: 5 in the past week
+  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
-  - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
-  - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
-  - PAST WEEK: Village of Rothschild, Water Utility Commission (December 14, 2026)
+  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
+  - PAST WEEK: Village of Maine, Municipal Projects & Public Property (December 14, 2026)
 - Growth & Development: 4 in the past week
   - PAST WEEK: City of Wausau, Plan Commission Meeting (December 15, 2026)
   - PAST WEEK: City of Wausau, Community Development Authority Board Meeting (December 15, 2026)
@@ -99,21 +104,17 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Mosinee School Board, Regular School Board Meeting (December 15, 2026)
   - PAST WEEK: Village of Maine, Municipal Projects & Public Property (December 14, 2026)
   - PAST WEEK: Marathon County, Human Resources, Finance, & Property Committee Meeting Pt.2 (December 9, 2026)
-- Roads & Transportation: 4 in the past week
-  - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
-  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
-  - PAST WEEK: Village of Maine, Municipal Projects & Public Property (December 14, 2026)
-  - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
 - Schools & Learning: 3 in the past week
   - PAST WEEK: Mosinee School Board, Instructional Programs Committee Meeting (December 15, 2026)
   - PAST WEEK: Mosinee School Board, Regular School Board Meeting (December 15, 2026)
   - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
+- Taxes & Fees: 3 in the past week
+  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
+  - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
+  - PAST WEEK: Village of Rothschild, Water Utility Commission (December 14, 2026)
 - Parks & Recreation: 2 in the past week
   - PAST WEEK: Village of Rib Mountain, Park Commission Regular Meeting (December 14, 2026)
   - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
-- Taxes & Fees: 2 in the past week
-  - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
-  - PAST WEEK: Village of Rothschild, Water Utility Commission (December 14, 2026)
 - Borrowing & Debt: 1 ahead
   - AHEAD: Wednesday, Dec 16: DC Everest School Board, Regular School Board Meeting
 - Elections & Open Government: 1 in the past week
@@ -123,7 +124,7 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Crowded public comment, past week
 
-No meeting in the past week had 3 or more residents speak.
+- [6 residents spoke: City of Wausau, Board of Public Works Meeting (December 15, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/A_7nCvMnfFw/)
 
 ## Recurring specifics, past 30 days
 
