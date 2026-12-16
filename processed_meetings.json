@@ -4708,7 +4708,8 @@
       "duration": 138,
       "video_url": null,
       "processed_at": "2026-12-16T03:04:13.880014+00:00",
-      "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cpzbcnyw6gc.md"
+      "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cpzbcnyw6gc.md",
+      "portal_votes_checked": "2026-12-16"
     },
     "GL9RraPPTRo": {
       "title": "Wausau Plan Commission Meeting",
@@ -4719,7 +4720,8 @@
       "duration": 451,
       "video_url": null,
       "processed_at": "2026-12-16T03:04:31.496759+00:00",
-      "summary_file": "summaries/wausau-wausau-plan-commission-meeting-gl9rrapptro.md"
+      "summary_file": "summaries/wausau-wausau-plan-commission-meeting-gl9rrapptro.md",
+      "portal_votes_checked": "2026-12-16"
     }
   }
 }
