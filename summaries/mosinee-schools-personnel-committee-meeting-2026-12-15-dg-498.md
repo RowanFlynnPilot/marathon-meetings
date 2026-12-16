@@ -3,29 +3,28 @@
 **Organization:** Mosinee School Board  
 **Source:** https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=498  
 **Documents:** https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=498  
-**Summarized:** 2026-12-15 03:03 UTC
+**Summarized:** 2026-12-16 17:05 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Mosinee School Board Personnel Committee was scheduled to meet to consider hiring decisions for spring coaches, review a compensation analysis called Schedule G, and plan staffing matters for the coming year. The meeting was set to address personnel and staffing needs for the 2026-27 school year.
+The Mosinee School Board Personnel Committee met on Tuesday, December 15, 2026 and approved a consent agenda covering routine personnel items. The committee also approved 2027 spring coaches. Superintendent Greg Doverspike presented an analysis of Schedule G, a compensation schedule reviewed under board policy. The meeting lasted about 11 minutes and all motions carried.
 
 ## Key Discussions
+### Consent Agenda
+The committee approved the consent agenda, which covers routine personnel items bundled for a single vote. Paul Nievinski moved approval and Jessica Maple seconded. The motion carried. No tally was recorded.
+
 ### 2027 Spring Coaches
-The committee was scheduled to discuss and decide on hiring coaches for spring sports in the 2027 season. This agenda item was set for both discussion and possible action by the committee.
+The committee approved the 2027 spring coaches. Paul Nievinski moved approval and Jessica Maple seconded. The motion carried. No tally was recorded.
 
 ### Schedule G Analysis
-The committee was set to discuss Schedule G, which is a compensation analysis document. The nature of changes or issues under review was not detailed in the agenda.
-
-### Staffing Projections
-The committee was scheduled to consider staffing projections, likely for planning the district's personnel needs going forward. This was listed as a future agenda item for discussion.
+Superintendent Greg Doverspike presented an analysis of Schedule G, a staff compensation schedule reviewed under board policy. The minutes note that the analysis followed the standard policy process. No vote was taken on this item. It was listed as a discussion only.
 
 ## Public Comment
-Not indicated on agenda.
+No public comment was recorded.
 
 ## Action Items
-- Expected to vote on a consent agenda
-- Scheduled to decide on hiring 2027 spring coaches
-- Set to discuss Schedule G compensation analysis
-- Scheduled to review January in-service agenda
-- Expected to consider staffing projections
+- Consent agenda approved.
+- 2027 spring coaches approved.
+- Schedule G analysis presented by Superintendent Doverspike; no action taken.
+- Future agenda items noted: Review January In-Service Agenda and Staffing Projections.

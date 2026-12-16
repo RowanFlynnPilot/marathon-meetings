@@ -1,0 +1,91 @@
+{
+  "event_id": 3698,
+  "agenda_id": 2787,
+  "items": [
+    {
+      "number": "1",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "December 8, 2026 Regular Board of Public Works Minutes.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "Vincent Bonino",
+              "seconder": "Eric Lindman",
+              "yes": [
+                "Eric Lindman",
+                "Vincent Bonino"
+              ],
+              "no": [],
+              "abstain": []
+            },
+            {
+              "motion": "approve [AGENDA_ITEM_NAME]",
+              "passed": false,
+              "initiator": " ",
+              "seconder": " ",
+              "yes": [],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "BoardofPublicWorks_Regular_DRAFTMinutes_12082026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12834)",
+              "type": "application/pdf",
+              "size": 860100
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Public Hearing",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "2027 Street Construction Projects: South 11th Avenue from West Thomas Street to Flieth Street Ethel Street from Grand Avenue to Zimmerman Street Emerson Street from Ethel Street to Eau Claire Boulevard Mount View Boulevard from Ethel Street to Eau Claire Boulevard Pied Piper Lane from Ethel Street to Eau Claire Boulevard",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve [AGENDA_ITEM_NAME]",
+          "passed": true,
+          "initiator": "Eric Lindman",
+          "seconder": "MaryAnne Groat",
+          "yes": [
+            "Eric Lindman",
+            "MaryAnne Groat",
+            "Vincent Bonino"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

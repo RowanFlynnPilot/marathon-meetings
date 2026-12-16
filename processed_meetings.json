@@ -4726,13 +4726,14 @@
     "A_7nCvMnfFw": {
       "title": "Wausau Board of Public Works Meeting",
       "source": "wausau",
-      "doc_url": null,
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/3698/files",
       "upload_date": "20261215",
       "meeting_date": "20261215",
       "duration": 1382,
       "video_url": null,
       "processed_at": "2026-12-16T12:04:16.380641+00:00",
-      "summary_file": "summaries/wausau-wausau-board-of-public-works-meeting-a-7ncvmnffw.md"
+      "summary_file": "summaries/wausau-wausau-board-of-public-works-meeting-a-7ncvmnffw.md",
+      "portal_votes_checked": "2026-12-16"
     }
   }
 }

@@ -1,6 +1,71 @@
 {
   "entries": [
     {
+      "id": "a_d06cb3e10c8da8d689b8",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Public Health & Safety Committee Meeting",
+      "date": "2026-12-21",
+      "time": "5:15 PM",
+      "issues": [
+        "public_safety",
+        "government_elections"
+      ],
+      "text": "The Public Health & Safety Committee is scheduled to vote on new city rules about sex offender residency and vehicle impoundment. The committee will also consider moving an alcohol license to a new location.",
+      "items": [
+        {
+          "item": "Sex Offender Residency Regulations",
+          "action": "vote"
+        },
+        {
+          "item": "Vehicle Impoundment Rules",
+          "action": "vote"
+        },
+        {
+          "item": "Alcohol License Transfer for M&R Station",
+          "action": "vote"
+        },
+        {
+          "item": "Various License Applications",
+          "action": "vote"
+        },
+        {
+          "item": "Rules of the Road and Vehicle Operations",
+          "action": "vote"
+        },
+        {
+          "item": "5-Year Homelessness Response Plan",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/2472/overview",
+      "first_seen": "2026-12-16T17:06:39+00:00"
+    },
+    {
+      "id": "a_08b73d10d80563db4eee",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Liquor License Review Subcommittee Meeting",
+      "date": "2026-12-21",
+      "time": "5:00 PM",
+      "issues": [],
+      "text": "The Liquor License Review Subcommittee is scheduled to review a new beer and liquor license application for Parker John's BBQ & Pizza on Stewart Avenue.",
+      "items": [
+        {
+          "item": "New Class B Beer & Liquor license for Parker John's BBQ & Pizza",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": false,
+      "url": "https://wausauwi.portal.civicclerk.com/event/4769/overview",
+      "first_seen": "2026-12-16T17:06:39+00:00"
+    },
+    {
       "id": "r_A_7nCvMnfFw",
       "kind": "result",
       "source": "wausau",
@@ -3321,6 +3386,7 @@
     }
   ],
   "seen": {
+    "a_08b73d10d80563db4eee": "2026-12-16T17:06:39+00:00",
     "a_0c89150ef3ccc6c635df": "2026-11-26T14:05:40+00:00",
     "a_158b12686fb1c1ad040a": "2026-12-04T14:13:10+00:00",
     "a_1840f1f9e200f1ed5335": "2026-11-24T01:39:19+00:00",
@@ -3347,6 +3413,7 @@
     "a_c0025436f0c30c706fd8": "2026-11-24T01:39:19+00:00",
     "a_c2d7d5f70a51023c78b9": "2026-12-04T14:13:10+00:00",
     "a_cfffc878ec13aac024ff": "2026-12-04T14:13:10+00:00",
+    "a_d06cb3e10c8da8d689b8": "2026-12-16T17:06:39+00:00",
     "a_d78892cece5e0fb3dad8": "2026-12-04T14:13:10+00:00",
     "a_d817efe7bb4f36cfd03c": "2026-12-04T14:13:10+00:00",
     "a_ecfc3480ee8066504ea3": "2026-11-26T14:05:40+00:00",

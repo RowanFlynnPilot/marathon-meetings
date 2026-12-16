@@ -10928,5 +10928,45 @@
     "input_tokens": 7027,
     "output_tokens": 1751,
     "usd": 0.047346
+  },
+  {
+    "ts": "2026-12-16T17:05:22.340926+00:00",
+    "meeting_id": "dg_498",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2687,
+    "output_tokens": 1143,
+    "usd": 0.025206
+  },
+  {
+    "ts": "2026-12-16T17:05:50.069263+00:00",
+    "meeting_id": "rv_936963",
+    "jurisdiction": "rib_mountain",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 3524,
+    "output_tokens": 1726,
+    "usd": 0.036462
+  },
+  {
+    "ts": "2026-12-16T17:06:06.465791+00:00",
+    "meeting_id": "08b73d10d80563db4eee",
+    "jurisdiction": "wausau",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2346,
+    "output_tokens": 170,
+    "usd": 0.003196
+  },
+  {
+    "ts": "2026-12-16T17:06:13.400094+00:00",
+    "meeting_id": "d06cb3e10c8da8d689b8",
+    "jurisdiction": "wausau",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2633,
+    "output_tokens": 534,
+    "usd": 0.005303
   }
 ]

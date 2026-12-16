@@ -8,6 +8,12 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: General Obligation Bonds for $94.1 million. The board will vote on resolutions to authorize bonds and schedule a referendum election so voters can approve borrowing for facility projects.
   - VOTE: Second reading of four district policies. The board will vote on updated rules covering disability discrimination, school clubs, public records access, and wellness programs.
   - VOTE: Senior high boys' basketball trip to Florida. The board will consider approving a student athletics trip.
+- [Monday, Dec 21, 5:15 PM: City of Wausau, Public Health & Safety Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/2472/overview)
+  - VOTE: Sex Offender Residency Regulations. The committee is scheduled to vote on creating new Wausau Municipal Code § 9.33, which establishes rules about where sex offenders can live in the city.
+  - VOTE: Vehicle Impoundment Rules. The committee is scheduled to vote on creating new Wausau Municipal Code § 10.01.070, which sets rules for impounding vehicles.
+  - VOTE: Alcohol License Transfer for M&R Station. The committee is scheduled to vote on approving or denying the transfer of a Class B beer and liquor license from 818 S. 3rd Avenue to 740 Washington Street for M&R Station LLC.
+  - VOTE: Various License Applications. The committee is scheduled to vote on approving or denying various license applications.
+  - VOTE: Rules of the Road and Vehicle Operations. The committee is scheduled to vote on amending Wausau Municipal Code § 10.40.020(c) and § 10.40.040 and repealing § 10.40.100 regarding definitions and rules for areas of operation and prohibited devices.
 
 ## Contested votes, past week
 
@@ -79,16 +85,17 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
+- Public Safety: 1 ahead, 5 in the past week
+  - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
+  - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
+  - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
+  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
+  - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
 - Water & Utilities: 6 in the past week
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
-- Public Safety: 5 in the past week
-  - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
-  - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
-  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
-  - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
 - Roads & Transportation: 5 in the past week
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
@@ -112,13 +119,14 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
   - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
   - PAST WEEK: Village of Rothschild, Water Utility Commission (December 14, 2026)
+- Elections & Open Government: 1 ahead, 1 in the past week
+  - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
+  - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
 - Parks & Recreation: 2 in the past week
   - PAST WEEK: Village of Rib Mountain, Park Commission Regular Meeting (December 14, 2026)
   - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
 - Borrowing & Debt: 1 ahead
   - AHEAD: Wednesday, Dec 16: DC Everest School Board, Regular School Board Meeting
-- Elections & Open Government: 1 in the past week
-  - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
 - Environment & Energy: 1 in the past week
   - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
 
@@ -164,7 +172,7 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Next week's meetings without a preview
 
-- City of Wausau: 3 meetings with no agenda read yet
+- City of Wausau: 1 meeting with no agenda read yet
 - Marathon County: 3 meetings with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet
 - Village of Weston: 2 meetings with no agenda read yet

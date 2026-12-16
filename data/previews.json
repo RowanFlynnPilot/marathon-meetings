@@ -1,4 +1,28 @@
 {
+  "08b73d10d80563db4eee": {
+    "checked": "2026-12-16T17:06:03+00:00",
+    "date": "2026-12-21",
+    "generations": 1,
+    "hash": "f06abc80cd8ed4bf8d5a082f439a9303c83ae511",
+    "name": "Liquor License Review Subcommittee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-16T17:06:03+00:00",
+      "hearings": [],
+      "issues": [],
+      "items": [
+        {
+          "action": "discussion",
+          "item": "New Class B Beer & Liquor license for Parker John's BBQ & Pizza",
+          "why": "The subcommittee will review the application from Viand Hospitality to operate a beer and liquor establishment at 2510 Stewart Avenue, Suite 1."
+        }
+      ],
+      "overview": "The Liquor License Review Subcommittee is scheduled to review a new beer and liquor license application for Parker John's BBQ & Pizza on Stewart Avenue.",
+      "publicComment": false
+    },
+    "prompt": "5",
+    "source": "wausau"
+  },
   "1765afc32a2b689e2809": {
     "checked": "2026-12-14T12:03:08+00:00",
     "date": "2026-12-14",
@@ -948,5 +972,57 @@
     },
     "prompt": "5",
     "source": "maine"
+  },
+  "d06cb3e10c8da8d689b8": {
+    "checked": "2026-12-16T17:06:03+00:00",
+    "date": "2026-12-21",
+    "generations": 1,
+    "hash": "e07fd997a75aa488fcbda1b07ea7cca003696d63",
+    "name": "Public Health & Safety Committee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-16T17:06:03+00:00",
+      "hearings": [],
+      "issues": [
+        "public_safety",
+        "government_elections"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Sex Offender Residency Regulations",
+          "why": "The committee is scheduled to vote on creating new Wausau Municipal Code § 9.33, which establishes rules about where sex offenders can live in the city."
+        },
+        {
+          "action": "vote",
+          "item": "Vehicle Impoundment Rules",
+          "why": "The committee is scheduled to vote on creating new Wausau Municipal Code § 10.01.070, which sets rules for impounding vehicles."
+        },
+        {
+          "action": "vote",
+          "item": "Alcohol License Transfer for M&R Station",
+          "why": "The committee is scheduled to vote on approving or denying the transfer of a Class B beer and liquor license from 818 S. 3rd Avenue to 740 Washington Street for M&R Station LLC."
+        },
+        {
+          "action": "vote",
+          "item": "Various License Applications",
+          "why": "The committee is scheduled to vote on approving or denying various license applications."
+        },
+        {
+          "action": "vote",
+          "item": "Rules of the Road and Vehicle Operations",
+          "why": "The committee is scheduled to vote on amending Wausau Municipal Code § 10.40.020(c) and § 10.40.040 and repealing § 10.40.100 regarding definitions and rules for areas of operation and prohibited devices."
+        },
+        {
+          "action": "report",
+          "item": "5-Year Homelessness Response Plan",
+          "why": "City staff will present a draft Marathon County and City of Wausau 5-year Strategic Plan on Homelessness Response for committee feedback."
+        }
+      ],
+      "overview": "The Public Health & Safety Committee is scheduled to vote on new city rules about sex offender residency and vehicle impoundment. The committee will also consider moving an alcohol license to a new location.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
   }
 }
