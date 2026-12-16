@@ -1,0 +1,100 @@
+{
+  "overview": "The Wausau Plan Commission met on Tuesday, December 15, 2026 for a brief session with two substantive items. The commission approved vacating a portion of right-of-way near 15 Fulton Street to help enable the Wanguard apartment development. Staff gave a check-in on the city's comprehensive plan update, which targets adoption by fall 2027. No public comment was offered.",
+  "committee": "City of Wausau Plan Commission",
+  "presiding": "Doug Diny, Mayor",
+  "agenda": [
+    {
+      "time": "0:12",
+      "item": "Public comment on agenda items"
+    },
+    {
+      "time": "0:12",
+      "item": "Approval of November 17, 2026 meeting minutes"
+    },
+    {
+      "time": "0:12",
+      "item": "Discussion and possible action: vacating a portion of right-of-way near 15 Fulton Street"
+    },
+    {
+      "time": "5:00",
+      "item": "Discussion only: City of Wausau comprehensive plan update check-in"
+    },
+    {
+      "time": "5:00",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Vacating a portion of right-of-way near 15 Fulton Street",
+      "body": "Staff member Lenz explained the item involves a hammerhead section at the south end of Fulton Street, near the Wanguard development site. The piece is no longer needed for public use because the street will not extend south as originally planned. A building will instead be constructed parallel to Fulton Street. The Infrastructure Committee had already held a public hearing and voted in favor. The commission approved the vacation unanimously."
+    },
+    {
+      "item": "City of Wausau comprehensive plan update check-in",
+      "body": "Staff member Edmondson reported that three chapters have come before the commission so far: issues and opportunities, natural resources, and housing. Chapters four and five — covering utilities, community facilities, and transportation — will be presented in January. She noted newly passed state legislation on land use and zoning density maps takes effect in January 2028 and will shape the future land use map. Public engagement has included focus groups on housing and economic development, four neighborhood meetings, and outreach in Spanish and Hmong languages. The goal is to adopt the full plan by fall 2027."
+    }
+  ],
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
+  "actionItems": [
+    "Vacation of right-of-way near 15 Fulton Street approved to facilitate Wanguard apartment development",
+    "Comprehensive plan chapters 4 and 5 to be presented at the January 20 meeting",
+    "Staff to bring future land use map and discussion of new state zoning density legislation in early next year",
+    "Next meeting scheduled for January 20"
+  ],
+  "issues": [
+    "zoning_land_use",
+    "growth_development"
+  ],
+  "topics": [
+    "Zoning",
+    "Development",
+    "Comprehensive Plan Update",
+    "Wanguard Development",
+    "15 Fulton Street"
+  ],
+  "attendance": {
+    "present": [],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approval of November 17, 2026 meeting minutes",
+      "motion": "Move to adopt",
+      "mover": "Borman",
+      "second": "Bruce Trueblood",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Vacating a portion of right-of-way near 15 Fulton Street",
+      "motion": null,
+      "mover": "Bruce Trueblood",
+      "second": "Borman",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjournment",
+      "motion": "So moved",
+      "mover": "Trueblood",
+      "second": "Balken",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 6238,
+  "_transcript_hash": "12c7d0f563b01df6",
+  "title": "Wausau Plan Commission Meeting",
+  "url": "https://www.youtube.com/watch?v=GL9RraPPTRo",
+  "source": "wausau",
+  "doc_url": null,
+  "processed_at": "2026-12-16T03:04:31.495942+00:00"
+}

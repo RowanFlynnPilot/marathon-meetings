@@ -1,6 +1,37 @@
 {
   "entries": [
     {
+      "id": "r_GL9RraPPTRo",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Plan Commission Meeting",
+      "date": "2026-12-15",
+      "time": "",
+      "issues": [
+        "zoning_land_use",
+        "growth_development"
+      ],
+      "text": "The Wausau Plan Commission met on Tuesday, December 15, 2026 for a brief session with two substantive items. The commission approved vacating a portion of right-of-way near 15 Fulton Street to help enable the Wanguard apartment development. Staff gave a check-in on the city's comprehensive plan update, which targets adoption by fall 2027. No public comment was offered.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/GL9RraPPTRo/",
+      "first_seen": "2026-12-16T03:04:55+00:00"
+    },
+    {
+      "id": "r_CpZBcnyw6gc",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Plan Commission Meeting",
+      "date": "2026-12-15",
+      "time": "",
+      "issues": [],
+      "text": "The transcript cuts off almost immediately after the meeting is called to order, with the remainder consumed by an audio/technical troubleshooting exchange. No agenda items were discussed, no votes were taken, and no substantive business was conducted in the available recording. ```json { \"overview\": \"The Wausau Plan Commission convened on Tuesday, December 15, 2026 at 5:00 p.m. in Wausau City Hall Council Chambers.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/CpZBcnyw6gc/",
+      "first_seen": "2026-12-16T03:04:55+00:00"
+    },
+    {
       "id": "r_bb_779222",
       "kind": "result",
       "source": "school_board",
@@ -3320,9 +3351,11 @@
     "r_8m5OZcOtN4A": "2026-11-24T01:39:19+00:00",
     "r_920E2RFqjPA": "2026-11-26T00:32:28+00:00",
     "r_An7A45Ez0_U": "2026-11-24T01:39:19+00:00",
+    "r_CpZBcnyw6gc": "2026-12-16T03:04:55+00:00",
     "r_EwyT8MJXctI": "2026-11-24T01:39:19+00:00",
     "r_EyftyU37JDQ": "2026-11-24T01:39:19+00:00",
     "r_FbHVlv1qUyI": "2026-11-24T01:39:19+00:00",
+    "r_GL9RraPPTRo": "2026-12-16T03:04:55+00:00",
     "r_H2L9MztpQeQ": "2026-12-11T22:10:45+00:00",
     "r_IF_YvRGk-64": "2026-11-24T01:39:19+00:00",
     "r_JMnn_Xfhsm0": "2026-11-24T01:39:19+00:00",

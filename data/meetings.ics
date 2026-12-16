@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:79b501d8ef793513b2cf@marathon-meetings
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=America/Chicago:20261215T120000
-DTEND;TZID=America/Chicago:20261215T133000
-SUMMARY:City of Wausau: Community Development Authority Board Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/3768/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:a18807bf8e79f3d42c92@marathon-meetings
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=America/Chicago:20261215T160000
-DTEND;TZID=America/Chicago:20261215T173000
-SUMMARY:City of Wausau: Board of Public Works Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/3698/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:41ba41c0390d57fce9ca@marathon-meetings
-DTSTAMP:20261215T000000Z
-DTSTART;TZID=America/Chicago:20261215T170000
-DTEND;TZID=America/Chicago:20261215T183000
-SUMMARY:City of Wausau: Plan Commission Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/3522/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:8ace6d8325e2e48f838b@marathon-meetings
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=America/Chicago:20261216T183000
@@ -606,6 +576,16 @@ DTSTART;TZID=America/Chicago:20270126T183000
 DTEND;TZID=America/Chicago:20270126T200000
 SUMMARY:City of Wausau: Joint County Board and Common Council Meeting
 URL:https://wausauwi.portal.civicclerk.com/event/4770/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:a6c28bc66744c67d661b@marathon-meetings
+DTSTAMP:20270127T000000Z
+DTSTART;TZID=America/Chicago:20270127T163000
+DTEND;TZID=America/Chicago:20270127T180000
+SUMMARY:City of Wausau: Historic Preservation Commission Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/3726/overview
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT

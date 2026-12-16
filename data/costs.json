@@ -10888,5 +10888,35 @@
     "input_tokens": 15513,
     "output_tokens": 2342,
     "usd": 0.081669
+  },
+  {
+    "ts": "2026-12-16T03:02:44.610165+00:00",
+    "meeting_id": "bb_778801",
+    "jurisdiction": "dc_everest",
+    "purpose": "boardbook_agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 4482,
+    "output_tokens": 2574,
+    "usd": 0.017352
+  },
+  {
+    "ts": "2026-12-16T03:04:13.871624+00:00",
+    "meeting_id": "CpZBcnyw6gc",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2853,
+    "output_tokens": 428,
+    "usd": 0.014979
+  },
+  {
+    "ts": "2026-12-16T03:04:31.488499+00:00",
+    "meeting_id": "GL9RraPPTRo",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 4093,
+    "output_tokens": 1024,
+    "usd": 0.027639
   }
 ]

@@ -3373,7 +3373,7 @@
       "video_url": null,
       "processed_at": "2026-11-18T17:16:51.942601+00:00",
       "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cw6dquf-9vk.md",
-      "portal_votes_checked": "2026-12-15"
+      "portal_votes_checked": "2026-12-16"
     },
     "kPvpA6dRbYM": {
       "title": "Wausau Transit Commission Meeting",
@@ -3385,7 +3385,7 @@
       "video_url": null,
       "processed_at": "2026-11-21T01:40:08.157220+00:00",
       "summary_file": "summaries/wausau-wausau-transit-commission-meeting-kpvpa6drbym.md",
-      "portal_votes_checked": "2026-12-15"
+      "portal_votes_checked": "2026-12-16"
     },
     "dg_494": {
       "title": "Regular School Board Meeting - 2026-11-17",
@@ -3628,7 +3628,7 @@
       "video_url": null,
       "processed_at": "2026-11-25T14:32:20.456288+00:00",
       "summary_file": "summaries/wausau-wausau-city-council-meeting-pt2-wvgz3j7gbog.md",
-      "portal_votes_checked": "2026-12-15"
+      "portal_votes_checked": "2026-12-16"
     },
     "920E2RFqjPA": {
       "title": "Wausau City Council Finance Committee Meeting",
@@ -3754,7 +3754,7 @@
       "video_url": null,
       "processed_at": "2026-12-04T14:07:08.416492+00:00",
       "summary_file": "summaries/wausau-wausau-economic-development-meeting-dqoyjdfhwai.md",
-      "portal_votes_checked": "2026-12-15"
+      "portal_votes_checked": "2026-12-16"
     },
     "eTAz1r0DbJI": {
       "title": "Wausau Youth Workshop Meeting",
@@ -4687,6 +4687,39 @@
       "video_url": null,
       "processed_at": "2026-12-15T17:03:54.151465+00:00",
       "summary_file": "summaries/weston-public-works-committee-17gymbchjx8.md"
+    },
+    "bb_778801": {
+      "title": "Regular School Board Meeting - 2026-12-16",
+      "source": "dc_everest",
+      "doc_url": "https://meetings.boardbook.org/Public/Agenda/1315?meeting=778801",
+      "upload_date": "20261216",
+      "meeting_date": "20261216",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-16T03:02:44.617145+00:00",
+      "summary_file": "summaries/dc-everest-regular-school-board-meeting-2026-12-16-bb-778801.md"
+    },
+    "CpZBcnyw6gc": {
+      "title": "Wausau Plan Commission Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261215",
+      "meeting_date": "20261215",
+      "duration": 138,
+      "video_url": null,
+      "processed_at": "2026-12-16T03:04:13.880014+00:00",
+      "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cpzbcnyw6gc.md"
+    },
+    "GL9RraPPTRo": {
+      "title": "Wausau Plan Commission Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261215",
+      "meeting_date": "20261215",
+      "duration": 451,
+      "video_url": null,
+      "processed_at": "2026-12-16T03:04:31.496759+00:00",
+      "summary_file": "summaries/wausau-wausau-plan-commission-meeting-gl9rrapptro.md"
     }
   }
 }
