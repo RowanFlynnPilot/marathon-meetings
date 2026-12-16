@@ -239,6 +239,59 @@
     "prompt": "5",
     "source": "weston"
   },
+  "3ff9e1037d637b50d6b3": {
+    "checked": "2026-12-16T22:03:50+00:00",
+    "date": "2026-12-21",
+    "generations": 1,
+    "hash": "d27b8e2a6eb34d04b3d20b23d3b3902eecd836fe",
+    "name": "Village Board of Trustees",
+    "preview": {
+      "closedSession": true,
+      "generated": "2026-12-16T22:03:50+00:00",
+      "hearings": [],
+      "issues": [
+        "water_utilities",
+        "budgets_spending",
+        "buildings_facilities"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Sanitary sewer rate increase",
+          "why": "The board will discuss and vote on raising sanitary sewer rates for residents."
+        },
+        {
+          "action": "vote",
+          "item": "2026 budget amendments",
+          "why": "The board will vote on changes to the current year's spending plan."
+        },
+        {
+          "action": "vote",
+          "item": "Mountain Bay Metro Police Department site plan",
+          "why": "The board will vote on a site plan for a new cold storage building at police headquarters (3600 Community Center Drive), including changes due to a gas easement."
+        },
+        {
+          "action": "vote",
+          "item": "2027 fee schedule",
+          "why": "The board will vote on a resolution adopting fees residents and businesses pay to the village."
+        },
+        {
+          "action": "vote",
+          "item": "Interim village clerk appointment",
+          "why": "The board will vote on a resolution to appoint an interim clerk."
+        },
+        {
+          "action": "report",
+          "item": "Staff compensation adjustments report",
+          "why": "The board will hear a departmental report on proposed 2027 pay increases for village employees."
+        }
+      ],
+      "overview": "The Village Board will vote on a sewer rate increase and consider several spending decisions, including budget amendments and site plan approval for a new police building addition.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "weston"
+  },
   "41ba41c0390d57fce9ca": {
     "checked": "2026-12-15T17:04:35+00:00",
     "date": "2026-12-15",
@@ -688,7 +741,7 @@
     "source": "mosinee_schools"
   },
   "8ace6d8325e2e48f838b": {
-    "checked": "2026-12-16T09:15:14+00:00",
+    "checked": "2026-12-16T22:03:50+00:00",
     "date": "2026-12-16",
     "generations": 2,
     "hash": "235bbab82112980096a1edc6084bd9bacc950acc",

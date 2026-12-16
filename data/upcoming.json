@@ -402,6 +402,57 @@
   "weston": [
     {
       "date": "2026-12-21",
+      "time": "",
+      "name": "Village Board of Trustees",
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12212026-2001",
+      "source": "weston",
+      "preview": {
+        "closedSession": true,
+        "generated": "2026-12-16T22:03:50+00:00",
+        "hearings": [],
+        "issues": [
+          "water_utilities",
+          "budgets_spending",
+          "buildings_facilities"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Sanitary sewer rate increase",
+            "why": "The board will discuss and vote on raising sanitary sewer rates for residents."
+          },
+          {
+            "action": "vote",
+            "item": "2026 budget amendments",
+            "why": "The board will vote on changes to the current year's spending plan."
+          },
+          {
+            "action": "vote",
+            "item": "Mountain Bay Metro Police Department site plan",
+            "why": "The board will vote on a site plan for a new cold storage building at police headquarters (3600 Community Center Drive), including changes due to a gas easement."
+          },
+          {
+            "action": "vote",
+            "item": "2027 fee schedule",
+            "why": "The board will vote on a resolution adopting fees residents and businesses pay to the village."
+          },
+          {
+            "action": "vote",
+            "item": "Interim village clerk appointment",
+            "why": "The board will vote on a resolution to appoint an interim clerk."
+          },
+          {
+            "action": "report",
+            "item": "Staff compensation adjustments report",
+            "why": "The board will hear a departmental report on proposed 2027 pay increases for village employees."
+          }
+        ],
+        "overview": "The Village Board will vote on a sewer rate increase and consider several spending decisions, including budget amendments and site plan approval for a new police building addition.",
+        "publicComment": true
+      }
+    },
+    {
+      "date": "2026-12-21",
       "time": "5:30 PM",
       "name": "Finance & Human Resources Committee",
       "url": "https://www.westonwi.gov/agendacenter",

@@ -1,6 +1,51 @@
 {
   "entries": [
     {
+      "id": "a_3ff9e1037d637b50d6b3",
+      "kind": "agenda",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Village Board of Trustees",
+      "date": "2026-12-21",
+      "time": "",
+      "issues": [
+        "water_utilities",
+        "budgets_spending",
+        "buildings_facilities"
+      ],
+      "text": "The Village Board will vote on a sewer rate increase and consider several spending decisions, including budget amendments and site plan approval for a new police building addition.",
+      "items": [
+        {
+          "item": "Sanitary sewer rate increase",
+          "action": "vote"
+        },
+        {
+          "item": "2026 budget amendments",
+          "action": "vote"
+        },
+        {
+          "item": "Mountain Bay Metro Police Department site plan",
+          "action": "vote"
+        },
+        {
+          "item": "2027 fee schedule",
+          "action": "vote"
+        },
+        {
+          "item": "Interim village clerk appointment",
+          "action": "vote"
+        },
+        {
+          "item": "Staff compensation adjustments report",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12212026-2001",
+      "first_seen": "2026-12-16T22:05:36+00:00"
+    },
+    {
       "id": "a_d06cb3e10c8da8d689b8",
       "kind": "agenda",
       "source": "wausau",
@@ -3396,6 +3441,7 @@
     "a_3a44246273eee2e25e4c": "2026-11-26T14:05:40+00:00",
     "a_3aead98e105c3d8b0c7a": "2026-12-04T14:13:10+00:00",
     "a_3f17973f8a3c3ed07eca": "2026-12-04T23:26:04+00:00",
+    "a_3ff9e1037d637b50d6b3": "2026-12-16T22:05:36+00:00",
     "a_41ba41c0390d57fce9ca": "2026-12-10T17:07:27+00:00",
     "a_475a2e1dc00cf556c98b": "2026-11-24T15:02:39+00:00",
     "a_5cef5fc6072fa237b04f": "2026-11-24T15:02:39+00:00",
