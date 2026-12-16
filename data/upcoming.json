@@ -536,6 +536,13 @@
       "name": "Plan Commission Meeting",
       "url": "https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission-meeting-35",
       "source": "kronenwetter"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "5:45 PM",
+      "name": "Utility Committee Meeting",
+      "url": "https://kronenwetter-wi.municodemeetings.com/bc-uc/page/utility-committee-meeting-32",
+      "source": "kronenwetter"
     }
   ],
   "dc_everest": [
@@ -652,7 +659,7 @@
       "date": "2027-01-05",
       "time": "6:00 PM",
       "name": "Village Board Regular Meeting",
-      "url": "https://www.ribmountainwi.gov/government/meetings/town_board.php",
+      "url": "https://www.ribmountainwi.gov/government/meetings/town_board.php#agendas_minutes_rz984",
       "source": "rib_mountain"
     },
     {

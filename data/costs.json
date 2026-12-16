@@ -10968,5 +10968,15 @@
     "input_tokens": 2633,
     "output_tokens": 534,
     "usd": 0.005303
+  },
+  {
+    "ts": "2026-12-16T21:11:26.252338+00:00",
+    "meeting_id": "rv_936970",
+    "jurisdiction": "rib_mountain",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 4914,
+    "output_tokens": 3342,
+    "usd": 0.064872
   }
 ]
