@@ -1,6 +1,6 @@
 {
   "08b73d10d80563db4eee": {
-    "checked": "2026-12-16T17:06:03+00:00",
+    "checked": "2026-12-17T06:01:35+00:00",
     "date": "2026-12-21",
     "generations": 1,
     "hash": "f06abc80cd8ed4bf8d5a082f439a9303c83ae511",
@@ -107,6 +107,59 @@
     },
     "prompt": "5",
     "source": "wausau"
+  },
+  "486c847d5c6620406795": {
+    "checked": "2026-12-17T06:01:35+00:00",
+    "date": "2026-12-21",
+    "generations": 1,
+    "hash": "ab4a08bbc4ab3d341b92b8973ac20b00c6860f80",
+    "name": "Finance & Human Resources Committee",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-17T06:01:35+00:00",
+      "hearings": [],
+      "issues": [
+        "taxes_fees",
+        "budgets_spending",
+        "water_utilities"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Sanitary sewer rates for 2027",
+          "why": "The committee will vote on what residents pay for sewer service next year after a failed vote in November left the question unresolved."
+        },
+        {
+          "action": "vote",
+          "item": "2027 Fee Schedule",
+          "why": "The committee will vote on a list of fees residents and businesses pay for village services and permits in the coming year."
+        },
+        {
+          "action": "vote",
+          "item": "2027 Budget adjustments",
+          "why": "The committee will vote on changes to the village's spending plan for 2027 before it goes to the full board."
+        },
+        {
+          "action": "report",
+          "item": "Staff pay adjustments for 2027",
+          "why": "Finance staff will present a report on proposed pay changes for village employees, which the committee may discuss."
+        },
+        {
+          "action": "vote",
+          "item": "Accounts Receivable Policy",
+          "why": "The committee will vote on rules for how the village writes off unpaid bills and collects past-due money."
+        },
+        {
+          "action": "discussion",
+          "item": "Ethics rules for boards and staff",
+          "why": "The committee will discuss how to handle ethics and conflicts of interest among village officials and employees."
+        }
+      ],
+      "overview": "The Finance Committee will decide on sewer rates, fees, a budget adjustment, and an ethics policy that affects how the village handles conflicts of interest among board members and staff.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "weston"
   },
   "4cf8698235a23e9a673d": {
     "checked": "2026-12-15T17:04:35+00:00",
@@ -483,7 +536,7 @@
     "source": "mosinee_schools"
   },
   "d06cb3e10c8da8d689b8": {
-    "checked": "2026-12-16T17:06:03+00:00",
+    "checked": "2026-12-17T06:01:35+00:00",
     "date": "2026-12-21",
     "generations": 1,
     "hash": "e07fd997a75aa488fcbda1b07ea7cca003696d63",

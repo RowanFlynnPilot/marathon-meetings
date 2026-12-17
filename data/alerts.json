@@ -1,6 +1,51 @@
 {
   "entries": [
     {
+      "id": "a_486c847d5c6620406795",
+      "kind": "agenda",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Finance & Human Resources Committee",
+      "date": "2026-12-21",
+      "time": "5:30 PM",
+      "issues": [
+        "taxes_fees",
+        "budgets_spending",
+        "water_utilities"
+      ],
+      "text": "The Finance Committee will decide on sewer rates, fees, a budget adjustment, and an ethics policy that affects how the village handles conflicts of interest among board members and staff.",
+      "items": [
+        {
+          "item": "Sanitary sewer rates for 2027",
+          "action": "vote"
+        },
+        {
+          "item": "2027 Fee Schedule",
+          "action": "vote"
+        },
+        {
+          "item": "2027 Budget adjustments",
+          "action": "vote"
+        },
+        {
+          "item": "Staff pay adjustments for 2027",
+          "action": "report"
+        },
+        {
+          "item": "Accounts Receivable Policy",
+          "action": "vote"
+        },
+        {
+          "item": "Ethics rules for boards and staff",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12212026-2002",
+      "first_seen": "2026-12-17T06:04:17+00:00"
+    },
+    {
       "id": "a_3ff9e1037d637b50d6b3",
       "kind": "agenda",
       "source": "weston",
@@ -3444,6 +3489,7 @@
     "a_3ff9e1037d637b50d6b3": "2026-12-16T22:05:36+00:00",
     "a_41ba41c0390d57fce9ca": "2026-12-10T17:07:27+00:00",
     "a_475a2e1dc00cf556c98b": "2026-11-24T15:02:39+00:00",
+    "a_486c847d5c6620406795": "2026-12-17T06:04:17+00:00",
     "a_5cef5fc6072fa237b04f": "2026-11-24T15:02:39+00:00",
     "a_662de08195fcb475353f": "2026-11-24T01:39:19+00:00",
     "a_66d060e64238d3058f96": "2026-12-11T22:10:45+00:00",
