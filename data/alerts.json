@@ -1,6 +1,64 @@
 {
   "entries": [
     {
+      "id": "a_bea649015d1da1855081",
+      "kind": "agenda",
+      "source": "school_board",
+      "board": "Wausau School Board",
+      "meeting": "Special Meeting",
+      "date": "2026-12-21",
+      "time": "5:30 PM",
+      "issues": [
+        "public_safety"
+      ],
+      "text": "The school board will review annual safety reports and may hold a closed session to discuss potential litigation.",
+      "items": [
+        {
+          "item": "Annual School Safety Reports",
+          "action": "vote"
+        }
+      ],
+      "hearings": [],
+      "publicComment": false,
+      "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358",
+      "first_seen": "2026-12-17T17:05:40+00:00"
+    },
+    {
+      "id": "a_76acaca8f7742c197c36",
+      "kind": "agenda",
+      "source": "school_board",
+      "board": "Wausau School Board",
+      "meeting": "Committee of the Whole Meeting",
+      "date": "2026-12-21",
+      "time": "5:00 PM",
+      "issues": [
+        "schools_learning"
+      ],
+      "text": "The school board is scheduled to decide how many seats to open for nonresident students in the 2026-2027 school year. The board will also approve the district's annual school safety reports.",
+      "items": [
+        {
+          "item": "Open enrollment seat availability for 2026-2027 school year",
+          "action": "vote"
+        },
+        {
+          "item": "Annual school safety reports and compliance approval",
+          "action": "vote"
+        },
+        {
+          "item": "Educational update on professional development opportunities",
+          "action": "report"
+        },
+        {
+          "item": "Wausau East Hockey program status update",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779233",
+      "first_seen": "2026-12-17T17:05:40+00:00"
+    },
+    {
       "id": "a_cb56c5fb94efc69a5763",
       "kind": "agenda",
       "source": "wausau",
@@ -3571,12 +3629,14 @@
     "a_691af92809fe1c89d5c3": "2026-12-04T14:13:10+00:00",
     "a_6de66db983eb14bf5ba3": "2026-11-25T14:35:42+00:00",
     "a_71d8c2e923b3642681bb": "2026-11-26T14:05:40+00:00",
+    "a_76acaca8f7742c197c36": "2026-12-17T17:05:40+00:00",
     "a_79b501d8ef793513b2cf": "2026-12-11T17:09:46+00:00",
     "a_7fc4b240625bbaece3a4": "2026-12-10T22:10:19+00:00",
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
     "a_8ace6d8325e2e48f838b": "2026-12-14T03:05:37+00:00",
     "a_a18807bf8e79f3d42c92": "2026-12-11T17:09:46+00:00",
     "a_bde0eea9448c0311b6b8": "2026-12-11T17:09:46+00:00",
+    "a_bea649015d1da1855081": "2026-12-17T17:05:40+00:00",
     "a_c0025436f0c30c706fd8": "2026-11-24T01:39:19+00:00",
     "a_c2d7d5f70a51023c78b9": "2026-12-04T14:13:10+00:00",
     "a_cb56c5fb94efc69a5763": "2026-12-17T15:14:15+00:00",

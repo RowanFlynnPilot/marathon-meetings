@@ -642,6 +642,69 @@
   ],
   "school_board": [
     {
+      "date": "2026-12-21",
+      "time": "5:00 PM",
+      "name": "Committee of the Whole Meeting",
+      "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779233",
+      "source": "school_board",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-17T17:04:11+00:00",
+        "hearings": [],
+        "issues": [
+          "schools_learning"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Open enrollment seat availability for 2026-2027 school year",
+            "why": "State law requires the board to decide how many regular education and special education seats the district will open to nonresident students for next school year."
+          },
+          {
+            "action": "vote",
+            "item": "Annual school safety reports and compliance approval",
+            "why": "The school safety coordinator is asking the board to approve the district's safety assessments, violence prevention drills, and safety plans as required by state law."
+          },
+          {
+            "action": "report",
+            "item": "Educational update on professional development opportunities",
+            "why": "District administrators will present information about upcoming professional development for staff across the district."
+          },
+          {
+            "action": "report",
+            "item": "Wausau East Hockey program status update",
+            "why": "The principal will update the board on the status of Wausau East's hockey program."
+          }
+        ],
+        "overview": "The school board is scheduled to decide how many seats to open for nonresident students in the 2026-2027 school year. The board will also approve the district's annual school safety reports.",
+        "publicComment": true
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "5:30 PM",
+      "name": "Special Meeting",
+      "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358",
+      "source": "school_board",
+      "preview": {
+        "closedSession": true,
+        "generated": "2026-12-17T17:04:11+00:00",
+        "hearings": [],
+        "issues": [
+          "public_safety"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Annual School Safety Reports",
+            "why": "The board will act on annual safety assessments, violence prevention drills, and safety plans presented by Andy Grimm."
+          }
+        ],
+        "overview": "The school board will review annual safety reports and may hold a closed session to discuss potential litigation.",
+        "publicComment": false
+      }
+    },
+    {
       "date": "2026-12-28",
       "time": "5:00 PM",
       "name": "Education & Operations Committee",

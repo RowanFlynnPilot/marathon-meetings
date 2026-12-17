@@ -203,6 +203,12 @@
     "seen": "2026-12-12T00:49:56+00:00",
     "source": "rib_mountain"
   },
+  "76acaca8f7742c197c36": {
+    "date": "2026-12-21",
+    "name": "Committee of the Whole Meeting",
+    "seen": "2026-12-17T17:04:11+00:00",
+    "source": "school_board"
+  },
   "79b501d8ef793513b2cf": {
     "date": "2026-12-15",
     "name": "Community Development Authority Board Meeting",
@@ -274,6 +280,12 @@
     "name": "Transit Commission Meeting",
     "seen": "2026-12-11T17:02:27+00:00",
     "source": "wausau"
+  },
+  "bea649015d1da1855081": {
+    "date": "2026-12-21",
+    "name": "Special Meeting",
+    "seen": "2026-12-17T17:04:11+00:00",
+    "source": "school_board"
   },
   "c0025436f0c30c706fd8": {
     "date": "2026-11-24",

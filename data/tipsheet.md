@@ -10,6 +10,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Mountain Bay Metro Police Department site plan. The board will vote on a site plan for a new cold storage building at police headquarters (3600 Community Center Drive), including changes due to a gas easement.
   - VOTE: 2027 fee schedule. The board will vote on a resolution adopting fees residents and businesses pay to the village.
   - VOTE: Interim village clerk appointment. The board will vote on a resolution to appoint an interim clerk.
+- [Monday, Dec 21, 5:00 PM: Wausau School Board, Committee of the Whole Meeting (residents can speak)](https://meetings.boardbook.org/Public/Agenda/1360?meeting=779233)
+  - VOTE: Open enrollment seat availability for 2026-2027 school year. State law requires the board to decide how many regular education and special education seats the district will open to nonresident students for next school year.
+  - VOTE: Annual school safety reports and compliance approval. The school safety coordinator is asking the board to approve the district's safety assessments, violence prevention drills, and safety plans as required by state law.
 - [Monday, Dec 21, 5:15 PM: City of Wausau, Public Health & Safety Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/2472/overview)
   - VOTE: Sex Offender Residency Regulations. The committee is scheduled to vote on creating new Wausau Municipal Code § 9.33, which establishes rules about where sex offenders can live in the city.
   - VOTE: Vehicle Impoundment Rules. The committee is scheduled to vote on creating new Wausau Municipal Code § 10.01.070, which sets rules for impounding vehicles.
@@ -21,6 +24,8 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: 2027 Fee Schedule. The committee will vote on a list of fees residents and businesses pay for village services and permits in the coming year.
   - VOTE: 2027 Budget adjustments. The committee will vote on changes to the village's spending plan for 2027 before it goes to the full board.
   - VOTE: Accounts Receivable Policy. The committee will vote on rules for how the village writes off unpaid bills and collects past-due money.
+- [Monday, Dec 21, 5:30 PM: Wausau School Board, Special Meeting (closed session)](https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358)
+  - VOTE: Annual School Safety Reports. The board will act on annual safety assessments, violence prevention drills, and safety plans presented by Andy Grimm.
 - [Monday, Dec 21, 6:00 PM: Village of Kronenwetter, Plan Commission Meeting (residents can speak)](https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission-meeting-35)
   - HEARING: Zoning change: 94 acres at 2235 Pleasant Dr. to residential. East Wausau LLC is asking the Plan Commission to rezone approximately 23 acres to two-family residential and up to 69 acres to single-family residential as part of a subdivision proposal on property currently zoned institutional.
   - HEARING: Zoning change: 10 acres near 866 W. Nelson Rd. to agriculture and residential. Kurt Cieslek is requesting to rezone approximately 10 acres east of his property from rural residential to agriculture and residential zoning.
@@ -101,18 +106,19 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
+- Public Safety: 2 ahead, 4 in the past week
+  - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
+  - AHEAD: Monday, Dec 21: Wausau School Board, Special Meeting
+  - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
+  - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
+  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
+  - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
 - Zoning & Land Use: 1 ahead, 5 in the past week
   - AHEAD: Monday, Dec 21: Village of Kronenwetter, Plan Commission Meeting
   - PAST WEEK: City of Wausau, Plan Commission Meeting (December 15, 2026)
   - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
   - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
-- Public Safety: 1 ahead, 4 in the past week
-  - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
-  - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
-  - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
-  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
-  - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
 - Roads & Transportation: 5 in the past week
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
@@ -128,15 +134,16 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Mosinee School Board, Finance & Building Committee Meeting (December 15, 2026)
   - PAST WEEK: Mosinee School Board, Regular School Board Meeting (December 15, 2026)
   - PAST WEEK: Village of Maine, Municipal Projects & Public Property (December 14, 2026)
+- Schools & Learning: 1 ahead, 3 in the past week
+  - AHEAD: Monday, Dec 21: Wausau School Board, Committee of the Whole Meeting
+  - PAST WEEK: Mosinee School Board, Instructional Programs Committee Meeting (December 15, 2026)
+  - PAST WEEK: Mosinee School Board, Regular School Board Meeting (December 15, 2026)
+  - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
 - Taxes & Fees: 1 ahead, 3 in the past week
   - AHEAD: Monday, Dec 21: Village of Weston, Finance & Human Resources Committee
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
   - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
   - PAST WEEK: Village of Rothschild, Water Utility Commission (December 14, 2026)
-- Schools & Learning: 3 in the past week
-  - PAST WEEK: Mosinee School Board, Instructional Programs Committee Meeting (December 15, 2026)
-  - PAST WEEK: Mosinee School Board, Regular School Board Meeting (December 15, 2026)
-  - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
 - Elections & Open Government: 1 ahead, 1 in the past week
   - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
   - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)

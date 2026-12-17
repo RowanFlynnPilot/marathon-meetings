@@ -11018,5 +11018,25 @@
     "input_tokens": 2792,
     "output_tokens": 471,
     "usd": 0.005147
+  },
+  {
+    "ts": "2026-12-17T17:04:15.195650+00:00",
+    "meeting_id": "76acaca8f7742c197c36",
+    "jurisdiction": "school_board",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2157,
+    "output_tokens": 339,
+    "usd": 0.003852
+  },
+  {
+    "ts": "2026-12-17T17:04:16.898738+00:00",
+    "meeting_id": "bea649015d1da1855081",
+    "jurisdiction": "school_board",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1889,
+    "output_tokens": 134,
+    "usd": 0.002559
   }
 ]
