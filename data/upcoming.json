@@ -737,15 +737,15 @@
     {
       "date": "2026-12-21",
       "time": "6:00 PM",
-      "name": "Plan Commission Meeting",
-      "url": "https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission-meeting-35",
+      "name": "Revised Plan Commission Meeting",
+      "url": "https://kronenwetter-wi.municodemeetings.com/bc-pc/page/revised-plan-commission-meeting-1",
       "source": "kronenwetter",
       "preview": {
         "closedSession": false,
-        "generated": "2026-12-17T15:11:52+00:00",
+        "generated": "2026-12-17T20:39:40+00:00",
         "hearings": [
-          "Zoning change for approximately 94 acres at 2235 Pleasant Dr. from institutional to residential use",
-          "Zoning change for approximately 10 acres near 866 W. Nelson Rd. from rural residential to agriculture and residential"
+          "Zoning change request for approximately 10 acres on Nelson Road from RR5-Rural Residential 5 to AR-Agriculture and Residential",
+          "Subdivision preliminary plat and zoning changes for approximately 94 acres on Pleasant Drive from Institutional to two-family and single-family residential"
         ],
         "issues": [
           "zoning_land_use",
@@ -753,27 +753,22 @@
         ],
         "items": [
           {
-            "action": "hearing",
-            "item": "Zoning change: 94 acres at 2235 Pleasant Dr. to residential",
-            "why": "East Wausau LLC is asking the Plan Commission to rezone approximately 23 acres to two-family residential and up to 69 acres to single-family residential as part of a subdivision proposal on property currently zoned institutional."
+            "action": "vote",
+            "item": "Zoning change for 10 acres on Nelson Road from rural to agriculture-residential",
+            "why": "Kurt Cieslek is requesting to rezone property at 866 W. Nelson Rd. from RR5-Rural Residential 5 to AR-Agriculture and Residential. The commission will vote on whether to approve the change."
+          },
+          {
+            "action": "vote",
+            "item": "Subdivision and zoning changes for 94 acres on Pleasant Drive",
+            "why": "East Wausau LLC proposes dividing approximately 94 acres at 2235 Pleasant Dr. into two-family and single-family homes. The commission will vote on the subdivision preliminary plat and rezoning from Institutional to residential zones."
           },
           {
             "action": "discussion",
-            "item": "Subdivision preliminary plat for Pleasant Haven",
-            "why": "The Plan Commission will review and discuss the subdivision preliminary plat that accompanies the zoning change request for the 94-acre property."
-          },
-          {
-            "action": "hearing",
-            "item": "Zoning change: 10 acres near 866 W. Nelson Rd. to agriculture and residential",
-            "why": "Kurt Cieslek is requesting to rezone approximately 10 acres east of his property from rural residential to agriculture and residential zoning."
-          },
-          {
-            "action": "discussion",
-            "item": "Subdivision and Zoning Code review",
-            "why": "The Plan Commission will discuss a broader review of the village's subdivision and zoning rules."
+            "item": "Subdivision and Zoning Code Review",
+            "why": "The commission will discuss a review of the village's subdivision and zoning codes. The scope of potential changes is not specified in the agenda."
           }
         ],
-        "overview": "The Plan Commission will hold public hearings on two major zoning change requests that would reshape land use in Kronenwetter. One proposal would convert 94 acres near Pleasant Drive from institutional zoning into residential neighborhoods.",
+        "overview": "The Plan Commission will hold public hearings on two zoning change requests and a subdivision proposal that could bring significant residential development to Kronenwetter. Residents can comment on these projects before the commission votes.",
         "publicComment": true
       }
     },
@@ -804,6 +799,13 @@
     }
   ],
   "mosinee": [
+    {
+      "date": "2027-01-06",
+      "time": "6:30 PM",
+      "name": "Plan Commission - Regular Meeting",
+      "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3527",
+      "source": "mosinee"
+    },
     {
       "date": "2027-01-11",
       "time": "7:30 PM",

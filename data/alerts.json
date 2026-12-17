@@ -1,6 +1,41 @@
 {
   "entries": [
     {
+      "id": "a_942e11c7b1d176648eaf",
+      "kind": "agenda",
+      "source": "kronenwetter",
+      "board": "Village of Kronenwetter",
+      "meeting": "Revised Plan Commission Meeting",
+      "date": "2026-12-21",
+      "time": "6:00 PM",
+      "issues": [
+        "zoning_land_use",
+        "growth_development"
+      ],
+      "text": "The Plan Commission will hold public hearings on two zoning change requests and a subdivision proposal that could bring significant residential development to Kronenwetter. Residents can comment on these projects before the commission votes.",
+      "items": [
+        {
+          "item": "Zoning change for 10 acres on Nelson Road from rural to agriculture-residential",
+          "action": "vote"
+        },
+        {
+          "item": "Subdivision and zoning changes for 94 acres on Pleasant Drive",
+          "action": "vote"
+        },
+        {
+          "item": "Subdivision and Zoning Code Review",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [
+        "Zoning change request for approximately 10 acres on Nelson Road from RR5-Rural Residential 5 to AR-Agriculture and Residential",
+        "Subdivision preliminary plat and zoning changes for approximately 94 acres on Pleasant Drive from Institutional to two-family and single-family residential"
+      ],
+      "publicComment": true,
+      "url": "https://kronenwetter-wi.municodemeetings.com/bc-pc/page/revised-plan-commission-meeting-1",
+      "first_seen": "2026-12-17T20:42:20+00:00"
+    },
+    {
       "id": "a_bea649015d1da1855081",
       "kind": "agenda",
       "source": "school_board",
@@ -3634,6 +3669,7 @@
     "a_7fc4b240625bbaece3a4": "2026-12-10T22:10:19+00:00",
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
     "a_8ace6d8325e2e48f838b": "2026-12-14T03:05:37+00:00",
+    "a_942e11c7b1d176648eaf": "2026-12-17T20:42:20+00:00",
     "a_a18807bf8e79f3d42c92": "2026-12-11T17:09:46+00:00",
     "a_bde0eea9448c0311b6b8": "2026-12-11T17:09:46+00:00",
     "a_bea649015d1da1855081": "2026-12-17T17:05:40+00:00",

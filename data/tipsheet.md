@@ -26,11 +26,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Accounts Receivable Policy. The committee will vote on rules for how the village writes off unpaid bills and collects past-due money.
 - [Monday, Dec 21, 5:30 PM: Wausau School Board, Special Meeting (closed session)](https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358)
   - VOTE: Annual School Safety Reports. The board will act on annual safety assessments, violence prevention drills, and safety plans presented by Andy Grimm.
-- [Monday, Dec 21, 6:00 PM: Village of Kronenwetter, Plan Commission Meeting (residents can speak)](https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission-meeting-35)
-  - HEARING: Zoning change: 94 acres at 2235 Pleasant Dr. to residential. East Wausau LLC is asking the Plan Commission to rezone approximately 23 acres to two-family residential and up to 69 acres to single-family residential as part of a subdivision proposal on property currently zoned institutional.
-  - HEARING: Zoning change: 10 acres near 866 W. Nelson Rd. to agriculture and residential. Kurt Cieslek is requesting to rezone approximately 10 acres east of his property from rural residential to agriculture and residential zoning.
-  - HEARING: Zoning change for approximately 94 acres at 2235 Pleasant Dr. from institutional to residential use
-  - HEARING: Zoning change for approximately 10 acres near 866 W. Nelson Rd. from rural residential to agriculture and residential
+- [Monday, Dec 21, 6:00 PM: Village of Kronenwetter, Revised Plan Commission Meeting (residents can speak)](https://kronenwetter-wi.municodemeetings.com/bc-pc/page/revised-plan-commission-meeting-1)
+  - VOTE: Zoning change for 10 acres on Nelson Road from rural to agriculture-residential. Kurt Cieslek is requesting to rezone property at 866 W. Nelson Rd. from RR5-Rural Residential 5 to AR-Agriculture and Residential. The commission will vote on whether to approve the change.
+  - VOTE: Subdivision and zoning changes for 94 acres on Pleasant Drive. East Wausau LLC proposes dividing approximately 94 acres at 2235 Pleasant Dr. into two-family and single-family homes. The commission will vote on the subdivision preliminary plat and rezoning from Institutional to residential zones.
+  - HEARING: Zoning change request for approximately 10 acres on Nelson Road from RR5-Rural Residential 5 to AR-Agriculture and Residential
+  - HEARING: Subdivision preliminary plat and zoning changes for approximately 94 acres on Pleasant Drive from Institutional to two-family and single-family residential
 - [Tuesday, Dec 22, 5:15 PM: City of Wausau, Finance Committee Meeting (residents can speak; closed session)](https://wausauwi.portal.civicclerk.com/event/2434/overview)
   - VOTE: River Edge Parkway Grant from B.A. & Esther Greenheck Foundation. The committee is asked to authorize acceptance of a grant for River Edge Parkway.
   - VOTE: January 1, 2027 Insurance Proposals. The committee is asked to approve insurance proposals effective January 1, 2027.
@@ -114,7 +114,7 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
   - PAST WEEK: City of Wausau, City Infrastructure and Facilities Meeting (December 10, 2026)
 - Zoning & Land Use: 1 ahead, 5 in the past week
-  - AHEAD: Monday, Dec 21: Village of Kronenwetter, Plan Commission Meeting
+  - AHEAD: Monday, Dec 21: Village of Kronenwetter, Revised Plan Commission Meeting
   - PAST WEEK: City of Wausau, Plan Commission Meeting (December 15, 2026)
   - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
@@ -125,7 +125,7 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
   - PAST WEEK: Village of Maine, Municipal Projects & Public Property (December 14, 2026)
 - Growth & Development: 1 ahead, 3 in the past week
-  - AHEAD: Monday, Dec 21: Village of Kronenwetter, Plan Commission Meeting
+  - AHEAD: Monday, Dec 21: Village of Kronenwetter, Revised Plan Commission Meeting
   - PAST WEEK: City of Wausau, Plan Commission Meeting (December 15, 2026)
   - PAST WEEK: City of Wausau, Community Development Authority Board Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)

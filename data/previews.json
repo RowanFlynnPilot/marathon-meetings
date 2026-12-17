@@ -1,6 +1,6 @@
 {
   "08b73d10d80563db4eee": {
-    "checked": "2026-12-17T06:01:35+00:00",
+    "checked": "2026-12-17T20:39:40+00:00",
     "date": "2026-12-21",
     "generations": 1,
     "hash": "f06abc80cd8ed4bf8d5a082f439a9303c83ae511",
@@ -154,7 +154,7 @@
     "source": "wausau"
   },
   "486c847d5c6620406795": {
-    "checked": "2026-12-17T06:01:35+00:00",
+    "checked": "2026-12-17T20:39:40+00:00",
     "date": "2026-12-21",
     "generations": 1,
     "hash": "ab4a08bbc4ab3d341b92b8973ac20b00c6860f80",
@@ -441,6 +441,46 @@
     "prompt": "5",
     "source": "dc_everest"
   },
+  "942e11c7b1d176648eaf": {
+    "checked": "2026-12-17T20:39:40+00:00",
+    "date": "2026-12-21",
+    "generations": 1,
+    "hash": "14fa5bcd1b01eb61b75310de1f7b8c3f252d69bf",
+    "name": "Revised Plan Commission Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-17T20:39:40+00:00",
+      "hearings": [
+        "Zoning change request for approximately 10 acres on Nelson Road from RR5-Rural Residential 5 to AR-Agriculture and Residential",
+        "Subdivision preliminary plat and zoning changes for approximately 94 acres on Pleasant Drive from Institutional to two-family and single-family residential"
+      ],
+      "issues": [
+        "zoning_land_use",
+        "growth_development"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Zoning change for 10 acres on Nelson Road from rural to agriculture-residential",
+          "why": "Kurt Cieslek is requesting to rezone property at 866 W. Nelson Rd. from RR5-Rural Residential 5 to AR-Agriculture and Residential. The commission will vote on whether to approve the change."
+        },
+        {
+          "action": "vote",
+          "item": "Subdivision and zoning changes for 94 acres on Pleasant Drive",
+          "why": "East Wausau LLC proposes dividing approximately 94 acres at 2235 Pleasant Dr. into two-family and single-family homes. The commission will vote on the subdivision preliminary plat and rezoning from Institutional to residential zones."
+        },
+        {
+          "action": "discussion",
+          "item": "Subdivision and Zoning Code Review",
+          "why": "The commission will discuss a review of the village's subdivision and zoning codes. The scope of potential changes is not specified in the agenda."
+        }
+      ],
+      "overview": "The Plan Commission will hold public hearings on two zoning change requests and a subdivision proposal that could bring significant residential development to Kronenwetter. Residents can comment on these projects before the commission votes.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "kronenwetter"
+  },
   "9f7b9fa10b32b532207c": {
     "checked": "2026-12-15T17:04:35+00:00",
     "date": "2026-12-15",
@@ -689,7 +729,7 @@
     "source": "wausau"
   },
   "d06cb3e10c8da8d689b8": {
-    "checked": "2026-12-17T06:01:35+00:00",
+    "checked": "2026-12-17T20:39:40+00:00",
     "date": "2026-12-21",
     "generations": 1,
     "hash": "e07fd997a75aa488fcbda1b07ea7cca003696d63",
