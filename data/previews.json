@@ -23,6 +23,51 @@
     "prompt": "5",
     "source": "wausau"
   },
+  "2d62a66a9c43b6e93ebe": {
+    "checked": "2026-12-17T15:11:52+00:00",
+    "date": "2026-12-21",
+    "generations": 1,
+    "hash": "3c543c160303ddbf4f0aec8f3496b14858f4314a",
+    "name": "Plan Commission Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-17T15:11:52+00:00",
+      "hearings": [
+        "Zoning change for approximately 94 acres at 2235 Pleasant Dr. from institutional to residential use",
+        "Zoning change for approximately 10 acres near 866 W. Nelson Rd. from rural residential to agriculture and residential"
+      ],
+      "issues": [
+        "zoning_land_use",
+        "growth_development"
+      ],
+      "items": [
+        {
+          "action": "hearing",
+          "item": "Zoning change: 94 acres at 2235 Pleasant Dr. to residential",
+          "why": "East Wausau LLC is asking the Plan Commission to rezone approximately 23 acres to two-family residential and up to 69 acres to single-family residential as part of a subdivision proposal on property currently zoned institutional."
+        },
+        {
+          "action": "discussion",
+          "item": "Subdivision preliminary plat for Pleasant Haven",
+          "why": "The Plan Commission will review and discuss the subdivision preliminary plat that accompanies the zoning change request for the 94-acre property."
+        },
+        {
+          "action": "hearing",
+          "item": "Zoning change: 10 acres near 866 W. Nelson Rd. to agriculture and residential",
+          "why": "Kurt Cieslek is requesting to rezone approximately 10 acres east of his property from rural residential to agriculture and residential zoning."
+        },
+        {
+          "action": "discussion",
+          "item": "Subdivision and Zoning Code review",
+          "why": "The Plan Commission will discuss a broader review of the village's subdivision and zoning rules."
+        }
+      ],
+      "overview": "The Plan Commission will hold public hearings on two major zoning change requests that would reshape land use in Kronenwetter. One proposal would convert 94 acres near Pleasant Drive from institutional zoning into residential neighborhoods.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "kronenwetter"
+  },
   "3ff9e1037d637b50d6b3": {
     "checked": "2026-12-17T12:04:52+00:00",
     "date": "2026-12-21",
@@ -534,6 +579,47 @@
     },
     "prompt": "5",
     "source": "mosinee_schools"
+  },
+  "cb56c5fb94efc69a5763": {
+    "checked": "2026-12-17T15:11:52+00:00",
+    "date": "2026-12-22",
+    "generations": 1,
+    "hash": "579f2ae3e337711e83362bca9dc2ff54b9a3c4fd",
+    "name": "Finance Committee Meeting",
+    "preview": {
+      "closedSession": true,
+      "generated": "2026-12-17T15:11:52+00:00",
+      "hearings": [],
+      "issues": [
+        "budgets_spending"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "River Edge Parkway Grant from B.A. & Esther Greenheck Foundation",
+          "why": "The committee is asked to authorize acceptance of a grant for River Edge Parkway."
+        },
+        {
+          "action": "vote",
+          "item": "January 1, 2027 Insurance Proposals",
+          "why": "The committee is asked to approve insurance proposals effective January 1, 2027."
+        },
+        {
+          "action": "vote",
+          "item": "NeoGov Software Sole Source Purchase Request",
+          "why": "The committee is asked to approve a sole source request to purchase NeoGov Software."
+        },
+        {
+          "action": "report",
+          "item": "October 2026 General Fund Financial Report",
+          "why": "The committee will discuss the city's general fund finances for October 2026."
+        }
+      ],
+      "overview": "The Finance Committee will consider a grant for River Edge Parkway and weigh insurance proposals for 2027. The committee will also meet in closed session to discuss insurance litigation strategy with legal counsel.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
   },
   "d06cb3e10c8da8d689b8": {
     "checked": "2026-12-17T06:01:35+00:00",

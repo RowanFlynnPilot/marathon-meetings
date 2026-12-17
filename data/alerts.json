@@ -1,6 +1,80 @@
 {
   "entries": [
     {
+      "id": "a_cb56c5fb94efc69a5763",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Finance Committee Meeting",
+      "date": "2026-12-22",
+      "time": "5:15 PM",
+      "issues": [
+        "budgets_spending"
+      ],
+      "text": "The Finance Committee will consider a grant for River Edge Parkway and weigh insurance proposals for 2027. The committee will also meet in closed session to discuss insurance litigation strategy with legal counsel.",
+      "items": [
+        {
+          "item": "River Edge Parkway Grant from B.A. & Esther Greenheck Foundation",
+          "action": "vote"
+        },
+        {
+          "item": "January 1, 2027 Insurance Proposals",
+          "action": "vote"
+        },
+        {
+          "item": "NeoGov Software Sole Source Purchase Request",
+          "action": "vote"
+        },
+        {
+          "item": "October 2026 General Fund Financial Report",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/2434/overview",
+      "first_seen": "2026-12-17T15:14:15+00:00"
+    },
+    {
+      "id": "a_2d62a66a9c43b6e93ebe",
+      "kind": "agenda",
+      "source": "kronenwetter",
+      "board": "Village of Kronenwetter",
+      "meeting": "Plan Commission Meeting",
+      "date": "2026-12-21",
+      "time": "6:00 PM",
+      "issues": [
+        "zoning_land_use",
+        "growth_development"
+      ],
+      "text": "The Plan Commission will hold public hearings on two major zoning change requests that would reshape land use in Kronenwetter. One proposal would convert 94 acres near Pleasant Drive from institutional zoning into residential neighborhoods.",
+      "items": [
+        {
+          "item": "Zoning change: 94 acres at 2235 Pleasant Dr. to residential",
+          "action": "hearing"
+        },
+        {
+          "item": "Subdivision preliminary plat for Pleasant Haven",
+          "action": "discussion"
+        },
+        {
+          "item": "Zoning change: 10 acres near 866 W. Nelson Rd. to agriculture and residential",
+          "action": "hearing"
+        },
+        {
+          "item": "Subdivision and Zoning Code review",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [
+        "Zoning change for approximately 94 acres at 2235 Pleasant Dr. from institutional to residential use",
+        "Zoning change for approximately 10 acres near 866 W. Nelson Rd. from rural residential to agriculture and residential"
+      ],
+      "publicComment": true,
+      "url": "https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission-meeting-35",
+      "first_seen": "2026-12-17T15:14:15+00:00"
+    },
+    {
       "id": "a_486c847d5c6620406795",
       "kind": "agenda",
       "source": "weston",
@@ -3481,6 +3555,7 @@
     "a_158b12686fb1c1ad040a": "2026-12-04T14:13:10+00:00",
     "a_1840f1f9e200f1ed5335": "2026-11-24T01:39:19+00:00",
     "a_1f2b5a6ff7bea0f5b8a4": "2026-12-09T18:05:54+00:00",
+    "a_2d62a66a9c43b6e93ebe": "2026-12-17T15:14:15+00:00",
     "a_341aea124c711e682460": "2026-12-12T02:39:43+00:00",
     "a_368ad7b822f141b8279e": "2026-12-10T02:59:26+00:00",
     "a_3a44246273eee2e25e4c": "2026-11-26T14:05:40+00:00",
@@ -3504,6 +3579,7 @@
     "a_bde0eea9448c0311b6b8": "2026-12-11T17:09:46+00:00",
     "a_c0025436f0c30c706fd8": "2026-11-24T01:39:19+00:00",
     "a_c2d7d5f70a51023c78b9": "2026-12-04T14:13:10+00:00",
+    "a_cb56c5fb94efc69a5763": "2026-12-17T15:14:15+00:00",
     "a_cfffc878ec13aac024ff": "2026-12-04T14:13:10+00:00",
     "a_d06cb3e10c8da8d689b8": "2026-12-16T17:06:39+00:00",
     "a_d78892cece5e0fb3dad8": "2026-12-04T14:13:10+00:00",

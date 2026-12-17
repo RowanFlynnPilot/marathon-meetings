@@ -235,7 +235,39 @@
       "time": "5:15 PM",
       "name": "Finance Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/2434/overview",
-      "source": "wausau"
+      "source": "wausau",
+      "preview": {
+        "closedSession": true,
+        "generated": "2026-12-17T15:11:52+00:00",
+        "hearings": [],
+        "issues": [
+          "budgets_spending"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "River Edge Parkway Grant from B.A. & Esther Greenheck Foundation",
+            "why": "The committee is asked to authorize acceptance of a grant for River Edge Parkway."
+          },
+          {
+            "action": "vote",
+            "item": "January 1, 2027 Insurance Proposals",
+            "why": "The committee is asked to approve insurance proposals effective January 1, 2027."
+          },
+          {
+            "action": "vote",
+            "item": "NeoGov Software Sole Source Purchase Request",
+            "why": "The committee is asked to approve a sole source request to purchase NeoGov Software."
+          },
+          {
+            "action": "report",
+            "item": "October 2026 General Fund Financial Report",
+            "why": "The committee will discuss the city's general fund finances for October 2026."
+          }
+        ],
+        "overview": "The Finance Committee will consider a grant for River Edge Parkway and weigh insurance proposals for 2027. The committee will also meet in closed session to discuss insurance litigation strategy with legal counsel.",
+        "publicComment": true
+      }
     },
     {
       "date": "2026-12-28",
@@ -644,7 +676,43 @@
       "time": "6:00 PM",
       "name": "Plan Commission Meeting",
       "url": "https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission-meeting-35",
-      "source": "kronenwetter"
+      "source": "kronenwetter",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-17T15:11:52+00:00",
+        "hearings": [
+          "Zoning change for approximately 94 acres at 2235 Pleasant Dr. from institutional to residential use",
+          "Zoning change for approximately 10 acres near 866 W. Nelson Rd. from rural residential to agriculture and residential"
+        ],
+        "issues": [
+          "zoning_land_use",
+          "growth_development"
+        ],
+        "items": [
+          {
+            "action": "hearing",
+            "item": "Zoning change: 94 acres at 2235 Pleasant Dr. to residential",
+            "why": "East Wausau LLC is asking the Plan Commission to rezone approximately 23 acres to two-family residential and up to 69 acres to single-family residential as part of a subdivision proposal on property currently zoned institutional."
+          },
+          {
+            "action": "discussion",
+            "item": "Subdivision preliminary plat for Pleasant Haven",
+            "why": "The Plan Commission will review and discuss the subdivision preliminary plat that accompanies the zoning change request for the 94-acre property."
+          },
+          {
+            "action": "hearing",
+            "item": "Zoning change: 10 acres near 866 W. Nelson Rd. to agriculture and residential",
+            "why": "Kurt Cieslek is requesting to rezone approximately 10 acres east of his property from rural residential to agriculture and residential zoning."
+          },
+          {
+            "action": "discussion",
+            "item": "Subdivision and Zoning Code review",
+            "why": "The Plan Commission will discuss a broader review of the village's subdivision and zoning rules."
+          }
+        ],
+        "overview": "The Plan Commission will hold public hearings on two major zoning change requests that would reshape land use in Kronenwetter. One proposal would convert 94 acres near Pleasant Drive from institutional zoning into residential neighborhoods.",
+        "publicComment": true
+      }
     },
     {
       "date": "2027-01-05",

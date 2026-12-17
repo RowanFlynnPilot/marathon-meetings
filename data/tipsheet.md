@@ -21,6 +21,15 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: 2027 Fee Schedule. The committee will vote on a list of fees residents and businesses pay for village services and permits in the coming year.
   - VOTE: 2027 Budget adjustments. The committee will vote on changes to the village's spending plan for 2027 before it goes to the full board.
   - VOTE: Accounts Receivable Policy. The committee will vote on rules for how the village writes off unpaid bills and collects past-due money.
+- [Monday, Dec 21, 6:00 PM: Village of Kronenwetter, Plan Commission Meeting (residents can speak)](https://kronenwetter-wi.municodemeetings.com/bc-pc/page/plan-commission-meeting-35)
+  - HEARING: Zoning change: 94 acres at 2235 Pleasant Dr. to residential. East Wausau LLC is asking the Plan Commission to rezone approximately 23 acres to two-family residential and up to 69 acres to single-family residential as part of a subdivision proposal on property currently zoned institutional.
+  - HEARING: Zoning change: 10 acres near 866 W. Nelson Rd. to agriculture and residential. Kurt Cieslek is requesting to rezone approximately 10 acres east of his property from rural residential to agriculture and residential zoning.
+  - HEARING: Zoning change for approximately 94 acres at 2235 Pleasant Dr. from institutional to residential use
+  - HEARING: Zoning change for approximately 10 acres near 866 W. Nelson Rd. from rural residential to agriculture and residential
+- [Tuesday, Dec 22, 5:15 PM: City of Wausau, Finance Committee Meeting (residents can speak; closed session)](https://wausauwi.portal.civicclerk.com/event/2434/overview)
+  - VOTE: River Edge Parkway Grant from B.A. & Esther Greenheck Foundation. The committee is asked to authorize acceptance of a grant for River Edge Parkway.
+  - VOTE: January 1, 2027 Insurance Proposals. The committee is asked to approve insurance proposals effective January 1, 2027.
+  - VOTE: NeoGov Software Sole Source Purchase Request. The committee is asked to approve a sole source request to purchase NeoGov Software.
 
 ## Contested votes, past week
 
@@ -72,9 +81,10 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
-- Budgets & Spending: 2 ahead, 9 in the past week
+- Budgets & Spending: 3 ahead, 9 in the past week
   - AHEAD: Monday, Dec 21: Village of Weston, Village Board of Trustees
   - AHEAD: Monday, Dec 21: Village of Weston, Finance & Human Resources Committee
+  - AHEAD: Tuesday, Dec 22: City of Wausau, Finance Committee Meeting
   - PAST WEEK: DC Everest School Board, Regular School Board Meeting (December 16, 2026)
   - PAST WEEK: City of Wausau, Community Development Authority Board Meeting (December 15, 2026)
   - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
@@ -91,6 +101,12 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
+- Zoning & Land Use: 1 ahead, 5 in the past week
+  - AHEAD: Monday, Dec 21: Village of Kronenwetter, Plan Commission Meeting
+  - PAST WEEK: City of Wausau, Plan Commission Meeting (December 15, 2026)
+  - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
+  - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
+  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
 - Public Safety: 1 ahead, 4 in the past week
   - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
@@ -102,11 +118,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
   - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
   - PAST WEEK: Village of Maine, Municipal Projects & Public Property (December 14, 2026)
-- Zoning & Land Use: 5 in the past week
+- Growth & Development: 1 ahead, 3 in the past week
+  - AHEAD: Monday, Dec 21: Village of Kronenwetter, Plan Commission Meeting
   - PAST WEEK: City of Wausau, Plan Commission Meeting (December 15, 2026)
-  - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
+  - PAST WEEK: City of Wausau, Community Development Authority Board Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
-  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
 - Public Building Projects: 1 ahead, 3 in the past week
   - AHEAD: Monday, Dec 21: Village of Weston, Village Board of Trustees
   - PAST WEEK: Mosinee School Board, Finance & Building Committee Meeting (December 15, 2026)
@@ -117,10 +133,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
   - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
   - PAST WEEK: Village of Rothschild, Water Utility Commission (December 14, 2026)
-- Growth & Development: 3 in the past week
-  - PAST WEEK: City of Wausau, Plan Commission Meeting (December 15, 2026)
-  - PAST WEEK: City of Wausau, Community Development Authority Board Meeting (December 15, 2026)
-  - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
 - Schools & Learning: 3 in the past week
   - PAST WEEK: Mosinee School Board, Instructional Programs Committee Meeting (December 15, 2026)
   - PAST WEEK: Mosinee School Board, Regular School Board Meeting (December 15, 2026)
@@ -179,7 +191,5 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Next week's meetings without a preview
 
-- City of Wausau: 1 meeting with no agenda read yet
 - Marathon County: 3 meetings with no agenda read yet
-- Village of Kronenwetter: 1 meeting with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet
