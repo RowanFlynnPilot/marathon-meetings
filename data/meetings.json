@@ -10,7 +10,7 @@
     "url": "https://meetings.boardbook.org/Public/Agenda/1315?meeting=778801",
     "docUrl": "https://meetings.boardbook.org/Public/Agenda/1315?meeting=778801",
     "isAgendaOnly": true,
-    "badge": "new",
+    "badge": null,
     "overview": "Based on the published agenda, the D.C. Everest Area School District Board of Education was scheduled to consider a $94.1 million referendum for general obligation bonds, approve teacher compensation changes following a wage study, and vote on school calendar and calendar start date requests. The meeting also addressed facility planning, budget transfers, policy updates, and a Challenge Program presentation.",
     "agenda": [
       {
@@ -451,7 +451,7 @@
     "url": "https://www.youtube.com/watch?v=GL9RraPPTRo",
     "docUrl": null,
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The Wausau Plan Commission met on Tuesday, December 15, 2026 for a brief session with two substantive items. The commission approved vacating a portion of right-of-way near 15 Fulton Street to help enable the Wanguard apartment development. Staff gave a check-in on the city's comprehensive plan update, which targets adoption by fall 2027. No public comment was offered.",
     "agenda": [
       {
@@ -548,7 +548,7 @@
     "url": "https://www.youtube.com/watch?v=CpZBcnyw6gc",
     "docUrl": null,
     "isAgendaOnly": false,
-    "badge": "new",
+    "badge": null,
     "overview": "The transcript cuts off almost immediately after the meeting is called to order, with the remainder consumed by an audio/technical troubleshooting exchange. No agenda items were discussed, no votes were taken, and no substantive business was conducted in the available recording.\n\n```json\n{\n  \"overview\": \"The Wausau Plan Commission convened on Tuesday, December 15, 2026 at 5:00 p.m. in Wausau City Hall Council Chambers. The meeting was called to order with a quorum present. The available transcript ends almost immediately due to audio equipment problems. No agenda items were discussed, no votes were taken, and no decisions were made in the recorded portion.\",\n  \"committee\": \"City of Wausau Plan Commission\",\n  \"presiding\": \"Unknown — the chair was not identified by name in the transcript\",\n  \"agenda\": [\n    {\"time\": \"0:12\", \"item\": \"Call to order and quorum announcement\"},\n    {\"time\": \"0:12\", \"item\": \"Audio/technical troubleshooting — meeting unable to proceed in recorded portion\"}\n  ],\n  \"discussions\": [\n    {\n      \"item\": \"Audio equipment troubleshooting\",\n      \"body\": \"After calling the meeting to order, the chair and staff spent the remainder of the available recording troubleshooting a sound system failure. Speakers and microphones were not working properly for those seated at the back of the chambers. No substantive business was discussed before the transcript ends.\"\n    }\n  ],\n  \"publicComment\": \"No public comment was offered.\",\n  \"publicCommentSpeakers\": 0,\n  \"actionItems\": [\"Resolve audio equipment issues before proceeding with meeting business\"],\n  \"issues\": [],\n  \"topics\": [\"Plan Commission\", \"Meeting Procedures\"],\n  \"attendance\": {\"present\": [], \"absent\": []},\n  \"votes\": []\n}",
     "agenda": [
       {

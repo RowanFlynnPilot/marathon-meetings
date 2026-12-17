@@ -402,57 +402,6 @@
   "weston": [
     {
       "date": "2026-12-21",
-      "time": "",
-      "name": "Village Board of Trustees",
-      "url": "https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12212026-2001",
-      "source": "weston",
-      "preview": {
-        "closedSession": true,
-        "generated": "2026-12-16T22:03:50+00:00",
-        "hearings": [],
-        "issues": [
-          "water_utilities",
-          "budgets_spending",
-          "buildings_facilities"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "Sanitary sewer rate increase",
-            "why": "The board will discuss and vote on raising sanitary sewer rates for residents."
-          },
-          {
-            "action": "vote",
-            "item": "2026 budget amendments",
-            "why": "The board will vote on changes to the current year's spending plan."
-          },
-          {
-            "action": "vote",
-            "item": "Mountain Bay Metro Police Department site plan",
-            "why": "The board will vote on a site plan for a new cold storage building at police headquarters (3600 Community Center Drive), including changes due to a gas easement."
-          },
-          {
-            "action": "vote",
-            "item": "2027 fee schedule",
-            "why": "The board will vote on a resolution adopting fees residents and businesses pay to the village."
-          },
-          {
-            "action": "vote",
-            "item": "Interim village clerk appointment",
-            "why": "The board will vote on a resolution to appoint an interim clerk."
-          },
-          {
-            "action": "report",
-            "item": "Staff compensation adjustments report",
-            "why": "The board will hear a departmental report on proposed 2027 pay increases for village employees."
-          }
-        ],
-        "overview": "The Village Board will vote on a sewer rate increase and consider several spending decisions, including budget amendments and site plan approval for a new police building addition.",
-        "publicComment": true
-      }
-    },
-    {
-      "date": "2026-12-21",
       "time": "5:30 PM",
       "name": "Finance & Human Resources Committee",
       "url": "https://www.westonwi.gov/agendacenter",
@@ -548,6 +497,20 @@
       "name": "S.A.F.E.R. Board of Directors",
       "url": "https://www.westonwi.gov/agendacenter",
       "source": "weston"
+    },
+    {
+      "date": "2027-02-15",
+      "time": "5:30 PM",
+      "name": "Finance & Human Resources Committee",
+      "url": "https://www.westonwi.gov/agendacenter",
+      "source": "weston"
+    },
+    {
+      "date": "2027-02-15",
+      "time": "6:00 PM",
+      "name": "Board of Trustees",
+      "url": "https://www.westonwi.gov/agendacenter",
+      "source": "weston"
     }
   ],
   "school_board": [
@@ -597,57 +560,6 @@
     }
   ],
   "dc_everest": [
-    {
-      "date": "2026-12-16",
-      "time": "6:30 PM",
-      "name": "Regular School Board Meeting",
-      "url": "https://meetings.boardbook.org/Public/Agenda/1315?meeting=778801",
-      "source": "dc_everest",
-      "preview": {
-        "closedSession": true,
-        "generated": "2026-12-15T19:38:07+00:00",
-        "hearings": [],
-        "issues": [
-          "borrowing_debt",
-          "budgets_spending",
-          "staffing_pay"
-        ],
-        "items": [
-          {
-            "action": "vote",
-            "item": "General Obligation Bonds for $94.1 million",
-            "why": "The board will vote on resolutions to authorize bonds and schedule a referendum election so voters can approve borrowing for facility projects."
-          },
-          {
-            "action": "vote",
-            "item": "Second reading of four district policies",
-            "why": "The board will vote on updated rules covering disability discrimination, school clubs, public records access, and wellness programs."
-          },
-          {
-            "action": "report",
-            "item": "Teacher compensation study results",
-            "why": "The superintendent will present findings from a pay study to inform decisions about teacher wages."
-          },
-          {
-            "action": "discussion",
-            "item": "School calendar and start date waiver",
-            "why": "The board will hear a request to start school before the state's standard date and discuss the upcoming school calendar."
-          },
-          {
-            "action": "report",
-            "item": "Facility study update",
-            "why": "The superintendent will report on a study of district buildings and infrastructure needs."
-          },
-          {
-            "action": "vote",
-            "item": "Senior high boys' basketball trip to Florida",
-            "why": "The board will consider approving a student athletics trip."
-          }
-        ],
-        "overview": "The DC Everest School Board is scheduled to vote on a $94.1 million bond to fund facility improvements and set a referendum election date. The board will also hear about teacher pay and the school calendar.",
-        "publicComment": true
-      }
-    },
     {
       "date": "2027-01-20",
       "time": "6:30 PM",
