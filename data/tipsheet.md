@@ -85,14 +85,14 @@ No failed, tabled or split votes in the past week's summaries.
 
 ## By issue, next week and past week
 
-- Budgets & Spending: 3 ahead, 9 in the past week
+- Budgets & Spending: 3 ahead, 10 in the past week
   - AHEAD: Monday, Dec 21: Village of Weston, Village Board of Trustees
   - AHEAD: Monday, Dec 21: Village of Weston, Finance & Human Resources Committee
   - AHEAD: Tuesday, Dec 22: City of Wausau, Finance Committee Meeting
+  - PAST WEEK: City of Wausau, Transit Commission Meeting (December 17, 2026)
   - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
   - PAST WEEK: DC Everest School Board, Regular School Board Meeting (December 16, 2026)
   - PAST WEEK: City of Wausau, Community Development Authority Board Meeting (December 15, 2026)
-  - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
 - Government Staffing & Pay: 8 in the past week
   - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
   - PAST WEEK: DC Everest School Board, Regular School Board Meeting (December 16, 2026)
@@ -111,6 +111,11 @@ No failed, tabled or split votes in the past week's summaries.
   - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
+  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
+- Roads & Transportation: 5 in the past week
+  - PAST WEEK: City of Wausau, Transit Commission Meeting (December 17, 2026)
+  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
+  - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
   - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
 - Zoning & Land Use: 1 ahead, 4 in the past week
   - AHEAD: Monday, Dec 21: Village of Kronenwetter, Revised Plan Commission Meeting
@@ -132,11 +137,6 @@ No failed, tabled or split votes in the past week's summaries.
   - AHEAD: Monday, Dec 21: Village of Weston, Village Board of Trustees
   - PAST WEEK: Mosinee School Board, Finance & Building Committee Meeting (December 15, 2026)
   - PAST WEEK: Mosinee School Board, Regular School Board Meeting (December 15, 2026)
-  - PAST WEEK: Village of Maine, Municipal Projects & Public Property (December 14, 2026)
-- Roads & Transportation: 4 in the past week
-  - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
-  - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
-  - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
   - PAST WEEK: Village of Maine, Municipal Projects & Public Property (December 14, 2026)
 - Schools & Learning: 1 ahead, 3 in the past week
   - AHEAD: Monday, Dec 21: Wausau School Board, Committee of the Whole Meeting

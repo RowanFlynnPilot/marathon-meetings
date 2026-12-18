@@ -1,5 +1,128 @@
 [
   {
+    "id": "zSR5au-Lnys",
+    "source": "wausau",
+    "title": "Transit Commission Meeting",
+    "date": "December 17, 2026",
+    "shortDate": "DEC 17",
+    "committee": "Wausau Transit Commission",
+    "duration": "49m",
+    "url": "https://www.youtube.com/watch?v=zSR5au-Lnys",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Wausau Transit Commission met on Thursday, December 17, 2026 to hear updates on several ongoing projects. Transit director Ron reported that five new buses are now running, with a goal to retire all older buses by year's end. A new tap-card payment system called UMO is awaiting a final legal review before the city signs a contract, with a March 31 deadline to spend the grant funding. Real-time bus tracking via a smartphone app is expected to launch around February 1. The commission discussed barriers to expanding bus routes and hours, with the mayor challenging staff to study Green Bay's microtransit model as a possible pilot.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Call to order and roll call"
+      },
+      {
+        "time": "0:00",
+        "item": "Public comment"
+      },
+      {
+        "time": "0:00",
+        "item": "Consideration of minutes of the preceding meeting"
+      },
+      {
+        "time": "4:00",
+        "item": "New vehicle rollout update: deliveries, training, and operations"
+      },
+      {
+        "time": "9:00",
+        "item": "Wisco Transit Card (UMO) system rollout update"
+      },
+      {
+        "time": "19:00",
+        "item": "Real-time bus tracking via smartphone update"
+      },
+      {
+        "time": "24:00",
+        "item": "Challenges and opportunities: barriers to expanding Metroride hours and service area"
+      },
+      {
+        "time": "42:00",
+        "item": "Paratransit program overview and eligibility"
+      },
+      {
+        "time": "48:00",
+        "item": "Adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "New vehicle rollout update",
+        "body": "Transit director Ron reported five new buses are on the road. One was pulled temporarily due to a warning light. Staff are removing cameras and radios from old buses to reuse them in new ones due to funding limits. The goal is to retire all 2009-model buses by year's end. A commissioner raised concerns about overcrowding from strollers and grocery carts. Ron explained the seating layout changed after a passenger was injured when a driver braked hard, and said riders will be reminded of the two-bag limit."
+      },
+      {
+        "item": "Wisco Transit Card (UMO) system rollout update",
+        "body": "Ron described a proposed tap-card payment system called UMO, run through a partnership with Milwaukee Transit. The contract has stalled over a clause: Milwaukee Transit cannot guarantee UMO would keep serving Wausau if Milwaukee dropped the vendor. Ron said he and Mayor Doug Diny believe the risk is acceptable. A key factor is a $100,000 grant that expires March 31, meaning the money disappears whether the system is built or not. Ron is meeting with the city attorney the following day to get her view before deciding whether to sign."
+      },
+      {
+        "item": "Real-time bus tracking via smartphone update",
+        "body": "Ron said the tracking system is not yet live to the public because five older buses still lack the needed technology. GMV, the vendor, will install equipment on two 2008 buses in mid-January. Ron estimated the app would launch around February 1. Commissioners noted Transit Equity Day falls on February 4, which would be a natural launch date. The app will show riders where their bus is and how full it is. Staff are also completing National Transit Database certification for automatic passenger counters."
+      },
+      {
+        "item": "Challenges and opportunities: barriers to expanding service",
+        "body": "Commissioners asked about legal and financial barriers to extending routes into Rib Mountain and other suburbs. Ron said the city can legally drive buses anywhere but needs permission to place official stops on private or municipal property. Mayor Diny said he recently visited Green Bay, which runs a successful microtransit program shared among four communities, and challenged Ron to meet with Green Bay's director. Ron noted two smaller transit vans were purchased with future microtransit in mind. Staff said Saturday and late-night service was cut about 15 years ago, likely due to funding, and a coming five-year transit study will examine whether restoring it is feasible."
+      },
+      {
+        "item": "Paratransit program overview",
+        "body": "Ron explained that paratransit is available to anyone who cannot walk two blocks, not just for medical trips. Riders pay $2.50 each way, compared to roughly $17 for a rideshare. Applications are on the city's website and require a doctor's signature. Riders must schedule by 4:30 p.m. the day before. Service covers all areas within three-quarters of a mile of regular bus routes. Ron noted the scheduling software cost has risen and he is exploring a newer app-based system, but procurement is tied up by the same grant deadline affecting other projects."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Ron to meet with city attorney on December 18 to review the UMO contract and determine whether to proceed",
+      "Ron to contact Green Bay Transit director and visit their microtransit operation as directed by Mayor Diny",
+      "Complete installation of tracking technology on two remaining 2008 buses in mid-January; target app launch around February 1",
+      "Retire all 2009-model buses from service by end of year",
+      "Five-year transit study to include analysis of Saturday service, extended hours, and microtransit feasibility",
+      "Continue phone and in-person interviews for deputy director position"
+    ],
+    "topics": [
+      "Public Transit",
+      "Bus Fleet Modernization",
+      "Transit Card Payment System",
+      "Real-Time Bus Tracking",
+      "Microtransit Expansion"
+    ],
+    "votes": [
+      {
+        "item": "Approval of minutes of the preceding meeting",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjournment",
+        "motion": null,
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "roads_transportation",
+      "budgets_spending"
+    ],
+    "attendance": {
+      "present": [],
+      "absent": [
+        "Carol Lukens"
+      ]
+    }
+  },
+  {
     "id": "skwNJ-0g-Wk",
     "source": "marathon",
     "title": "Executive Committee Meeting",
@@ -24309,543 +24432,6 @@
       "budgets_spending",
       "borrowing_debt",
       "public_safety"
-    ]
-  },
-  {
-    "id": "UclNYQZAFAo",
-    "source": "wausau",
-    "title": "Board of Public Works Meeting",
-    "date": "November 10, 2026",
-    "shortDate": "NOV 10",
-    "committee": "Board of Public Works",
-    "duration": "5m",
-    "url": "https://www.youtube.com/watch?v=UclNYQZAFAo",
-    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3614/files",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Board of Public Works met on November 10th, 2026, approving a series of project awards and pay estimates totaling over $1.6 million across active city construction and infrastructure projects. Key actions included awarding a trail connector project to PGA, Inc. for approximately $967,000 and approving a public safety roof replacement contract. The board also moved into closed session to consider pre-qualification statements for demolition of 207 North 1st Avenue.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to order"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 1: Approval of minutes from November 4, 2026 regular meeting"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 2A: Award recommendation for Business Campus Trail East-West Connector (84th Ave to 72nd Ave), bid no. 6991881"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 2B: Construction administration award for Business Campus Trail East-West Connector"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 2C: 2026 Public Safety roof replacement no. 1 proposal award"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 2D: 2026 Riverfront Parking Lot Project - PJ Inc. pay estimate no. 2"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 2E: 2026 Street Construction Project A (Stark Street) - Switlick & Sons pay estimate no. 8"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 2F: 2026 Street Construction Project B (North 8th Avenue) - Switlick & Sons pay estimate no. 5"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 2G: 2025 Public Safety Building chiller replacement - Twedt & Garrow Mechanical final payment"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 3: Closed session - pre-qualification statements for demolition of 207 North 1st Avenue (MBX South)"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Minutes Approval - November 4, 2026",
-        "body": "The minutes from the previous regular Board of Public Works meeting were moved, seconded, and approved without discussion. No dissent was noted."
-      },
-      {
-        "item": "Item 2A: Business Campus Trail East-West Connector Award",
-        "body": "Staff reported that bids opened November 4th were reviewed for irregularities and submitted to the Wisconsin DOT for authorization to award, which was approved. A motion was made to award the project to PGA, Inc. in the total amount of $967,994.69. The motion was seconded and approved unanimously."
-      },
-      {
-        "item": "Item 2B: Construction Administration for Business Campus Trail East-West Connector",
-        "body": "Two proposals were received — one from Becker Hoppy and one from MSA Professionals. Staff indicated the proposals were graded by city engineer Alan Wizowski and engineering technician Kurt [Dbor], with MSA Professionals receiving the higher cumulative grade. A motion was made to award the contract to MSA Professionals with the contract amount to be negotiated between engineering and MSA; the motion was seconded and approved unanimously."
-      },
-      {
-        "item": "Item 2C: 2026 Public Safety Roof Replacement No. 1",
-        "body": "One proposal was received from Quality Roofing, Inc. in the amount of $52,07[inaudible — figure cut off in transcript]. The board moved to approve the award, seconded, and approved unanimously with no discussion."
-      },
-      {
-        "item": "Item 2D: 2026 Riverfront Parking Lot Project - Pay Estimate No. 2 (PJ Inc.)",
-        "body": "A pay estimate for work completed to date was reviewed and approved by Brian Pettit and the presenter. The board approved payment in the total amount of $147,6[inaudible — full figure unclear] unanimously."
-      },
-      {
-        "item": "Item 2E: 2026 Street Construction Project A (Stark Street) - Pay Estimate No. 8",
-        "body": "Pay estimate for Switlick & Sons for work completed to date, reviewed by Curt Summer and the presenter. The board approved payment of $53,517.61 unanimously without discussion."
-      },
-      {
-        "item": "Item 2F: 2026 Street Construction Project B (North 8th Avenue) - Pay Estimate No. 5",
-        "body": "Pay estimate for Switlick & Sons reviewed by project inspector Kurt [Dbor] and the presenter in the amount of $432,877.42. The board approved payment unanimously without discussion."
-      },
-      {
-        "item": "Item 2G: 2025 Public Safety Building Chiller Replacement - Final Payment",
-        "body": "Final payment to Twedt & Garrow Mechanical Inc. was reviewed and recommended by Leo Gao in the amount of $21,480. The board approved the final payment unanimously with no discussion."
-      },
-      {
-        "item": "Item 3: Closed Session - 207 North 1st Avenue Demolition Pre-Qualification",
-        "body": "The board voted to enter closed session pursuant to Wisconsin State Statute 19.85(1)(e) to consider and deliberate on pre-qualification statements for the 2026 demolition of 207 North 1st Avenue, identified as MBX South. The motion was seconded and approved."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Award Business Campus Trail East-West Connector construction contract to PGA, Inc. for $967,994.69",
-      "Award construction administration for Business Campus Trail East-West Connector to MSA Professionals; contract amount to be negotiated by city engineering staff",
-      "Award 2026 Public Safety roof replacement no. 1 to Quality Roofing, Inc.",
-      "Approve pay estimate no. 2 for PJ Inc. on the 2026 Riverfront Parking Lot Project",
-      "Approve pay estimate no. 8 for Switlick & Sons on 2026 Street Construction Project A (Stark Street) for $53,517.61",
-      "Approve pay estimate no. 5 for Switlick & Sons on 2026 Street Construction Project B (North 8th Avenue) for $432,877.42",
-      "Approve final payment to Twedt & Garrow Mechanical Inc. for 2025 Public Safety Building chiller replacement for $21,480",
-      "Conduct closed session to deliberate on pre-qualification statements for demolition of 207 North 1st Avenue (MBX South)"
-    ],
-    "topics": [
-      "Roads",
-      "Utilities",
-      "Public Safety",
-      "Business Campus Trail",
-      "207 North 1st Avenue Demolition"
-    ],
-    "votes": [
-      {
-        "item": "Approval of November 4, 2026 meeting minutes",
-        "motion": "Move to approve",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Award Business Campus Trail East-West Connector to PGA, Inc. for $967,994.69",
-        "motion": "Motion to award the project to PGA, Inc. in the total amount of $967,994.69",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Award construction administration for Business Campus Trail East-West Connector to MSA Professionals",
-        "motion": "Motion to award the contract to MSA Professionals",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Award 2026 Public Safety roof replacement no. 1 to Quality Roofing, Inc.",
-        "motion": "Move to approve",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Approve pay estimate no. 2 for PJ Inc. - 2026 Riverfront Parking Lot Project",
-        "motion": "Recommendation to approve in the total amount of $147,6[inaudible]",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Approve pay estimate no. 8 for Switlick & Sons - 2026 Street Construction Project A (Stark Street)",
-        "motion": "Move to approve payment of $53,517.61",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Approve pay estimate no. 5 for Switlick & Sons - 2026 Street Construction Project B (North 8th Avenue)",
-        "motion": "Move to approve payment of $432,877.42",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Approve final payment to Twedt & Garrow Mechanical Inc. for 2025 Public Safety Building chiller replacement",
-        "motion": "Motion to approve final payment of $21,480",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Enter closed session for 207 North 1st Avenue demolition pre-qualification deliberation",
-        "motion": "Closed session pursuant to Wisconsin State Statute 19.85(1)(e)",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      }
-    ],
-    "civicItems": [
-      {
-        "number": "1",
-        "name": "Consideration of the minutes of the preceding meeting(s).",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "November 4, 2026 Regular Board of Public Works Minutes.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve [AGENDA_ITEM_NAME]",
-                "passed": true,
-                "initiator": "Anne Jacobson",
-                "seconder": "MaryAnne Groat",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "BoardofPublicWorks_Regular_DRAFTMinutes_11042026",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10452)",
-                "type": "application/pdf",
-                "size": 980924
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "2",
-        "name": "Discussion and possible action.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Make recommendation for 6999-18-81 Business Campus Trail E/W Connector 84th Avenue to 72nd Avenue. (Bids were opened November 4, 2026.)",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "award the project to PGA, Inc. in the amount of $967,904.69",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "BidWorksheet_2026 Bus Campus EW 84th to 72nd",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10441)",
-                "type": "application/pdf",
-                "size": 98349
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "b",
-            "name": "Make recommendation for Construction Administration for the Business Campus Trail E/W Connector. (Proposals were opened November 4, 2026.)",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "award the contract to MSA Professional Services with the contract amount to be negotiated between Engineering and MSA",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "MaryAnne Groat",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "c",
-            "name": "Make recommendation for 2026 Public Safety Roof Replacement #1. (Proposals were opened November 4, 2026.)",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve the proposal from Quality Roofing",
-                "passed": true,
-                "initiator": "MaryAnne Groat",
-                "seconder": "Thomas Niksich",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Public Safety Roof Replacement Quality Roofing Proposal",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10443)",
-                "type": "application/pdf",
-                "size": 456473
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "d",
-            "name": "2026 Riverfront Parking Lot Project: PGA, Inc., Pay Estimate #2.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Pay Estimate #2 in the amount of $147,631.09",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "PGA Riverfront Parking Lot Pay Est 2",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10445)",
-                "type": "application/pdf",
-                "size": 4672228
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "e",
-            "name": "2026 Street Construction Project \"A\" - Stark Street: Switlick & Sons, Inc., Pay Estimate #8.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Pay Estimate #8 in the amount of $53,517.61",
-                "passed": true,
-                "initiator": "MaryAnne Groat",
-                "seconder": "Thomas Niksich",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Switlick 2026 Proj A Pay Est 8",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10446)",
-                "type": "application/pdf",
-                "size": 6253141
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "f",
-            "name": "2026 Street Construction Project \"B\" - North 8th Avenue: Switlick & Sons, Inc., Pay Estimate #5.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Pay Estimate #5 in the amount of $432,877.42",
-                "passed": true,
-                "initiator": "MaryAnne Groat",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Switlick 2026 Proj B Pay Est 5",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10447)",
-                "type": "application/pdf",
-                "size": 4539877
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "g",
-            "name": "2025 Public Safety Building Chiller Replacement: Tweet/Garot Mechanical, Inc., Final Payment.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve the final payment in the amount of $21,480",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "MaryAnne Groat",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Tweet Garot Final Payment",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10448)",
-                "type": "application/pdf",
-                "size": 697041
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "3",
-        "name": "Closed Session.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Closed Session pursuant to Wisconsin State Statute §19.85(1)(e) for the purpose of considering and deliberating on pre-qualification statements for 2026 Demolition of 207 North 1st Avenue (MBX South).",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "convene into closed session",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Plan Holders 2026 Demo MBX",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10475)",
-                "type": "application/pdf",
-                "size": 801512
-              },
-              {
-                "name": "MBX Demo PreBid Sign In",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10477)",
-                "type": "application/pdf",
-                "size": 815846
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "4",
-        "name": "Reconvene into Open Session, if necessary, to take action on Closed Session items.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "reconvene into open session",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "MaryAnne Groat",
-            "yes": [
-              "MaryAnne Groat",
-              "Anne Jacobson",
-              "Thomas Niksich"
-            ],
-            "no": [],
-            "abstain": []
-          },
-          {
-            "motion": "approve CA Excavating and Construction; Collyard; Dore & Associates, Inc.; Eckert Wrecking, Inc.; FireFird Construction; Haas Sons, Inc; Hosier Worldwide, Inc.; Integrity Grading & Excavating, Inc.; LinnCo, Inc.; PGA Inc.; RC Pavers LLC; Robinson Bro",
-            "passed": true,
-            "initiator": "Thomas Niksich",
-            "seconder": "MaryAnne Groat",
-            "yes": [
-              "MaryAnne Groat",
-              "Anne Jacobson",
-              "Thomas Niksich"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "5",
-        "name": "Adjournment.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "adjourn",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "MaryAnne Groat",
-            "yes": [
-              "MaryAnne Groat",
-              "Anne Jacobson",
-              "Thomas Niksich"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      }
-    ],
-    "issues": [
-      "roads_transportation",
-      "public_safety",
-      "parks_recreation"
     ]
   },
   {

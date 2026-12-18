@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "id": "r_zSR5au-Lnys",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Transit Commission Meeting",
+      "date": "2026-12-17",
+      "time": "",
+      "issues": [
+        "roads_transportation",
+        "budgets_spending"
+      ],
+      "text": "The Wausau Transit Commission met on Thursday, December 17, 2026 to hear updates on several ongoing projects. Transit director Ron reported that five new buses are now running, with a goal to retire all older buses by year's end. A new tap-card payment system called UMO is awaiting a final legal review before the city signs a contract, with a March 31 deadline to spend the grant funding.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/zSR5au-Lnys/",
+      "first_seen": "2026-12-18T17:05:41+00:00"
+    },
+    {
       "id": "r_skwNJ-0g-Wk",
       "kind": "result",
       "source": "marathon",
@@ -3865,6 +3882,7 @@
     "r_wJzPxkwVCJA": "2026-11-25T00:57:43+00:00",
     "r_x5ndfhfruMg": "2026-11-24T01:39:19+00:00",
     "r_xjMF82SnLmQ": "2026-12-09T00:58:08+00:00",
-    "r_y9ActBkcTx0": "2026-12-04T14:13:10+00:00"
+    "r_y9ActBkcTx0": "2026-12-04T14:13:10+00:00",
+    "r_zSR5au-Lnys": "2026-12-18T17:05:41+00:00"
   }
 }
