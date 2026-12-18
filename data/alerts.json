@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "r_7kJ3sOwI3Po",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Board Regular Meeting",
+      "date": "2026-12-17",
+      "time": "",
+      "issues": [
+        "borrowing_debt"
+      ],
+      "text": "The Marathon County Board met on Thursday, December 17, 2026, and quickly moved to close session — a private meeting closed to the public. The board voted to close the meeting to discuss strategy around Bug Tussle's failure to make payments on a county bond and an $8 million loan. County counsel explained that sharing negotiation strategy publicly could hurt the county's ability to recover money for taxpayers.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/7kJ3sOwI3Po/",
+      "first_seen": "2026-12-18T03:08:49+00:00"
+    },
+    {
       "id": "a_942e11c7b1d176648eaf",
       "kind": "agenda",
       "source": "kronenwetter",
@@ -3695,6 +3711,7 @@
     "r_68FOdDdxyIg": "2026-11-24T01:39:19+00:00",
     "r_6EGr6wbw5Do": "2026-11-24T01:39:19+00:00",
     "r_7OLPXH8UYC8": "2026-11-24T01:39:19+00:00",
+    "r_7kJ3sOwI3Po": "2026-12-18T03:08:49+00:00",
     "r_7uG0YZACZUY": "2026-11-24T01:39:19+00:00",
     "r_8cbyiMGaNPQ": "2026-11-24T01:39:19+00:00",
     "r_8m5OZcOtN4A": "2026-11-24T01:39:19+00:00",

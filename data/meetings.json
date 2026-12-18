@@ -1,5 +1,57 @@
 [
   {
+    "id": "7kJ3sOwI3Po",
+    "source": "marathon",
+    "title": "Board Regular Meeting",
+    "date": "December 17, 2026",
+    "shortDate": "DEC 17",
+    "committee": "County Board",
+    "duration": "3m",
+    "url": "https://www.youtube.com/watch?v=7kJ3sOwI3Po",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Marathon County Board met on Thursday, December 17, 2026, and quickly moved to close session — a private meeting closed to the public. The board voted to close the meeting to discuss strategy around Bug Tussle's failure to make payments on a county bond and an $8 million loan. County counsel explained that sharing negotiation strategy publicly could hurt the county's ability to recover money for taxpayers. The vote to enter closed session passed but was not unanimous. No other public business was conducted in the recorded portion of the meeting.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Motion to enter closed session — Bug Tussle bond and loan non-payment strategy"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Motion to enter closed session — Bug Tussle bond and loan non-payment strategy",
+        "body": "A supervisor moved to enter closed session under two state statutes covering public business requiring confidentiality and conferring with legal counsel about litigation strategy. The topic was the county's response to notices from a bond trustee about Bug Tussle failing to make payments. County counsel explained the county holds a bond issuance and an $8 million loan with Bug Tussle. Counsel said revealing negotiation strategy publicly could hurt the county's ability to recover money for taxpayers. The board voted to enter closed session. The motion passed but was not unanimous. A supervisor joining remotely was told they could not attend the closed session because board rules require in-person attendance."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Board entered closed session to discuss strategy in response to notices from bond trustee about Bug Tussle non-payment on county bond and $8 million loan"
+    ],
+    "topics": [
+      "Closed Session",
+      "Bug Tussle",
+      "Bond Default",
+      "County Loan Recovery"
+    ],
+    "votes": [
+      {
+        "item": "Motion to enter closed session to discuss Bug Tussle bond and loan non-payment strategy",
+        "motion": "Motion to go into closed session pursuant to Wisconsin statute 19.85(1)(e) and 19.85(1)(g) to discuss strategy in response to notices received from bond trustee regarding Bug Tussle non-payment",
+        "mover": null,
+        "second": "Cavelli",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "borrowing_debt"
+    ]
+  },
+  {
     "id": "bb_778801",
     "source": "dc_everest",
     "title": "Regular School Board Meeting",
@@ -25217,69 +25269,6 @@
       "public_safety",
       "budgets_spending",
       "government_elections"
-    ]
-  },
-  {
-    "id": "kw_321dc8f6baf04e6bbb0b624a422ad98b",
-    "source": "kronenwetter",
-    "title": "Police and Fire Commission Meeting",
-    "date": "November 10, 2026",
-    "shortDate": "NOV 10",
-    "committee": "Police & Fire Commission",
-    "duration": null,
-    "url": "https://kronenwetter-wi.municodemeetings.com/bc-pfc/page/police-and-fire-commission-meeting-28",
-    "docUrl": "https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-321dc8f6baf04e6bbb0b624a422ad98b.pdf",
-    "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Kronenwetter Police and Fire Commission was scheduled to meet to review meeting minutes, receive public comment, and conduct a closed session to interview Police Department applicants regarding employment matters.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Approval of September 28, 2026 meeting minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment"
-      },
-      {
-        "time": "N/A",
-        "item": "Closed Session - Consideration of motion to convene into closed session pursuant to Wis. Stat. 19.85 (1)(c) for consideration of employment, promotion, compensation or performance evaluation data of any public employee - to wit, interview Police Department applicants"
-      },
-      {
-        "time": "N/A",
-        "item": "Reconvene Open Session"
-      },
-      {
-        "time": "N/A",
-        "item": "Action After Closed Session"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of September 28, 2026 meeting minutes",
-        "body": "The commission was scheduled to review and approve the minutes from the previous Police and Fire Commission meeting held on September 28, 2026."
-      },
-      {
-        "item": "Police Department Applicant Interviews",
-        "body": "The commission was set to convene into closed session to interview Police Department applicants and consider employment, promotion, compensation, or performance evaluation matters in accordance with Wisconsin Statute 19.85(1)(c). The commission was expected to return to open session following the closed session proceedings."
-      }
-    ],
-    "publicComment": "Public comment was scheduled on the agenda with a 15-minute total period and three-minute limit per person, with time extension at the Chief Presiding Officer's discretion.",
-    "actionItems": [
-      "Scheduled to approve September 28, 2026 meeting minutes",
-      "Expected to consider motion to convene into closed session for Police Department applicant interviews",
-      "Expected to consider motion to reconvene into open session",
-      "Scheduled to consider action items following closed session"
-    ],
-    "topics": [
-      "Public Safety",
-      "Staffing",
-      "Police Department Hiring"
-    ],
-    "votes": [],
-    "issues": [
-      "public_safety",
-      "staffing_pay"
     ]
   },
   {

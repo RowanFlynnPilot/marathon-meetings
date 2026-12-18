@@ -11048,5 +11048,15 @@
     "input_tokens": 2848,
     "output_tokens": 443,
     "usd": 0.005063
+  },
+  {
+    "ts": "2026-12-18T03:06:57.385271+00:00",
+    "meeting_id": "7kJ3sOwI3Po",
+    "jurisdiction": "marathon",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2957,
+    "output_tokens": 652,
+    "usd": 0.018651
   }
 ]

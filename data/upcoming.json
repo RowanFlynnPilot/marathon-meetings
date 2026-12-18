@@ -1,20 +1,6 @@
 {
   "marathon": [
     {
-      "date": "2026-12-17",
-      "time": "3:00 PM",
-      "name": "Executive Committee",
-      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
-      "source": "marathon"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "6:00 PM",
-      "name": "County Board",
-      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
-      "source": "marathon"
-    },
-    {
       "date": "2026-12-22",
       "time": "3:00 PM",
       "name": "Human Resources, Finance, and Property Committee",
@@ -142,22 +128,6 @@
     }
   ],
   "wausau": [
-    {
-      "date": "2026-12-17",
-      "time": "4:45 PM",
-      "name": "Transit Commission Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2186/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": false,
-        "generated": "2026-12-11T17:02:27+00:00",
-        "hearings": [],
-        "issues": [],
-        "items": [],
-        "overview": "This Transit Commission meeting has only routine business on the agenda. There are no votes, hearings, or major decisions scheduled.",
-        "publicComment": true
-      }
-    },
     {
       "date": "2026-12-21",
       "time": "5:00 PM",
@@ -428,6 +398,13 @@
       "time": "4:30 PM",
       "name": "Historic Preservation Commission Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/3726/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-02-01",
+      "time": "5:15 PM",
+      "name": "Parks & Recreation Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2461/overview",
       "source": "wausau"
     }
   ],
@@ -792,6 +769,13 @@
   "mosinee_schools": [
     {
       "date": "2027-01-19",
+      "time": "6:00 PM",
+      "name": "Regular School Board Meeting",
+      "url": "https://mosineeschools.community.highbond.com/Portal/MeetingTypeList.aspx",
+      "source": "mosinee_schools"
+    },
+    {
+      "date": "2027-02-16",
       "time": "6:00 PM",
       "name": "Regular School Board Meeting",
       "url": "https://mosineeschools.community.highbond.com/Portal/MeetingTypeList.aspx",

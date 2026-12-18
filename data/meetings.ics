@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:78b383d7e8ed23baf551@marathon-meetings
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T150000
-DTEND;TZID=America/Chicago:20261217T163000
-SUMMARY:Marathon County: Executive Committee
-URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:bde0eea9448c0311b6b8@marathon-meetings
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T164500
-DTEND;TZID=America/Chicago:20261217T181500
-SUMMARY:City of Wausau: Transit Commission Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/2186/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:74992d64977421d3ad6b@marathon-meetings
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=America/Chicago:20261217T180000
-DTEND;TZID=America/Chicago:20261217T193000
-SUMMARY:Marathon County: County Board
-URL:https://www.marathoncounty.gov/about-us/county-calendar
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:3ff9e1037d637b50d6b3@marathon-meetings
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261221
@@ -616,6 +586,16 @@ DTSTART;TZID=America/Chicago:20270127T163000
 DTEND;TZID=America/Chicago:20270127T180000
 SUMMARY:City of Wausau: Historic Preservation Commission Meeting
 URL:https://wausauwi.portal.civicclerk.com/event/3726/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:66b787fd63f82d3653cb@marathon-meetings
+DTSTAMP:20270201T000000Z
+DTSTART;TZID=America/Chicago:20270201T171500
+DTEND;TZID=America/Chicago:20270201T184500
+SUMMARY:City of Wausau: Parks & Recreation Committee Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/2461/overview
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
