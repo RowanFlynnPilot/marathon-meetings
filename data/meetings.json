@@ -1,5 +1,322 @@
 [
   {
+    "id": "skwNJ-0g-Wk",
+    "source": "marathon",
+    "title": "Executive Committee Meeting",
+    "date": "December 17, 2026",
+    "shortDate": "DEC 17",
+    "committee": "Executive Committee",
+    "duration": "43m",
+    "url": "https://www.youtube.com/watch?v=skwNJ-0g-Wk",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Marathon County Executive Committee met on Thursday, December 17, 2026, and took action on three main items. The committee voted to advance only eight strategic plan objectives — rather than ten — to the full county board for consideration. The committee also approved an ordinance revision that removes specific dollar amounts from county fee rules and replaces them with a reference to the annual fee schedule adopted by the board. The county administrator disclosed that the county has hired Vanderwal Law Office to represent Marathon County in matters related to the Hub City Wind project and the Alliant Energy permitting process. The committee then moved into closed session to discuss legal strategy on the Bug Tussle payment default and the wind farm intervention.",
+    "agenda": [
+      {
+        "time": "0:00",
+        "item": "Call to Order and Pledge of Allegiance"
+      },
+      {
+        "time": "0:00",
+        "item": "Public Comment"
+      },
+      {
+        "time": "7:30",
+        "item": "Approval of November 11th and November 30th, 2026 Executive Committee Meeting Minutes"
+      },
+      {
+        "time": "8:00",
+        "item": "Strategic Plan: Discussion and possible action on 2027–2031 strategic plan objectives, including consideration of two additional objectives"
+      },
+      {
+        "time": "30:30",
+        "item": "Comprehensive Ordinance Revision to Eliminate Specific Fees and Dollar Amounts (Ordinance 0-59-26)"
+      },
+      {
+        "time": "35:00",
+        "item": "Update on Bug Tussle Relationship (open session portion)"
+      },
+      {
+        "time": "36:00",
+        "item": "Update on Alliant Energy / Hub City Wind Project Activity and Legal Representation"
+      },
+      {
+        "time": "40:00",
+        "item": "Motion to Enter Closed Session regarding Bug Tussle and Alliant Energy / Hub City Wind Strategy"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Public Comment",
+        "body": "Two residents spoke during public comment, each given three minutes. The first urged the committee not to hire or finalize outside legal counsel for the Hub City Wind project until it met privately with Debbie Stone of Wisconsinites for Local Control. He said her team has experience at the Public Service Commission — the state body that approves energy projects — and had already built expertise from the Columbia Wind Project in Columbia County. The second speaker read a written statement from a landowner in another Wisconsin county who hosts wind turbines. The statement described health complaints, disrupted TV reception, reduced farmland usability, and declining property values near turbines. Both speakers asked the county to intervene in the PSC permitting process for the Hub City Wind project and to consider Wisconsinites for Local Control as legal counsel."
+      },
+      {
+        "item": "2027–2031 Strategic Plan Objectives",
+        "body": "Vice Chair Boots opened discussion on which two additional objectives should be added to the eight already agreed upon by community members, county board members, and staff. Members debated whether objectives 3.1 (older adults and housing), 4.1 (affordable housing), 4.2 (homelessness), 7.1 (public safety services), and 12.3 (cost-effective public services) overlapped enough to combine. Supervisor Mash raised concern that the word 'provide' in objective 4.1 overpromised what the county can do on housing; the administrator acknowledged the correct word in the comprehensive plan is 'promote.' Supervisor Mash then moved to keep only the eight consensus objectives and forward them to the full board, arguing that adding more objectives dilutes focus. The motion passed but was not unanimous."
+      },
+      {
+        "item": "Comprehensive Ordinance Revision — Ordinance 0-59-26",
+        "body": "County Administrator Leonard explained that several county ordinances contained specific dollar amounts for fees, which became outdated and hard to maintain. The revision removes those amounts and directs residents to the annual fee schedule the board already adopts each budget cycle. Minor language updates were also made, such as correcting 'sheriff's department' to 'sheriff's office' and updating the name of the human resources department. One member flagged awkward language on page 21 under penalties; the administrator acknowledged it and said staff would review it before the full board meeting that same evening. The committee voted to approve the revisions and send them to the full board."
+      },
+      {
+        "item": "Update on Alliant Energy / Hub City Wind Project and Legal Representation",
+        "body": "Administrator Leonard announced the county has signed a retainer agreement with Vanderwal Law Office to represent Marathon County on the Hub City Wind project. He said the firm was chosen partly because it has no history of representing energy companies in siting cases. The administrator said he also met with Debbie Stone of Wisconsinites for Local Control to better understand the Columbia Wind proceeding. Supervisor Aaron Griner noted that the Town of McMillan may pursue a separate intervention representative from the other five townships, and emphasized the county board's direction was to pursue both a Joint Development Agreement and an intervention track — not just intervention alone. The committee declined to discuss strategy further in open session and moved to closed session."
+      },
+      {
+        "item": "Motion to Enter Closed Session",
+        "body": "County Counsel explained that disclosing legal strategy on the Bug Tussle matter — where Bug Tussle missed a payment to the county — or on the Hub City Wind intervention could undercut the county's ability to recover money or negotiate effectively. The committee voted unanimously by roll call to enter closed session under Wisconsin open meetings law provisions covering deliberation on public business requiring confidentiality and conferring with legal counsel about likely litigation. Members of the public were asked to leave."
+      }
+    ],
+    "publicComment": "Two residents spoke. The first, a Town of McMillan resident named Mike Lang, urged the committee to meet privately with Debbie Stone of Wisconsinites for Local Control before deciding on outside legal counsel for the Hub City Wind project. He described her background in energy infrastructure and regulatory affairs and said her team had already developed resources from the Columbia Wind Project. He asked the committee not to finalize a Joint Development Agreement or legal counsel choice until after that meeting. The second speaker, a Town of McMillan resident named Heidi Pesky, read a statement from a landowner in another Wisconsin county who lives near wind turbines. The statement described sleep disruption, health problems, shadow flicker, lost TV reception, damaged farmland, and reduced property values. The speaker said the money from turbine leases does not outweigh the harms and urged Marathon County to intervene in the PSC process and retain Wisconsinites for Local Control.",
+    "actionItems": [
+      "Forward the eight consensus 2027–2031 strategic plan objectives to the full county board for consideration, without adding additional objectives",
+      "Forward Ordinance 0-59-26 (fee and dollar amount revisions) to the full county board for action, with staff to review and potentially correct the penalty language on page 21 before the board meeting",
+      "County administrator to continue coordinating with Vanderwal Law Office on Hub City Wind intervention and Joint Development Agreement strategy",
+      "County administrator to continue outreach to legal representatives for local townships to align strategies on Hub City Wind",
+      "Proceed in closed session on Bug Tussle payment default strategy and Alliant Energy / Hub City Wind legal strategy"
+    ],
+    "topics": [
+      "Strategic Plan",
+      "Hub City Wind Project",
+      "Affordable Housing Objectives",
+      "Fee Schedule Ordinance",
+      "Bug Tussle"
+    ],
+    "votes": [
+      {
+        "item": "Approve November 11th and November 30th, 2026 Executive Committee meeting minutes",
+        "motion": null,
+        "mover": "Robinson",
+        "second": "Mash",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Move eight strategic plan objectives to the full county board for consideration",
+        "motion": "Motion to stick with the eight objectives, keeping in mind the other objectives in the comprehensive plan will continue to be worked on, and move the eight objectives to the full board for consideration",
+        "mover": "Morash",
+        "second": "Ritter",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Approve ordinance revisions to eliminate specific fees and dollar amounts in Ordinance 0-59-26 and forward to the full board",
+        "motion": "Motion to approve the ordinance revisions to eliminate specific fees and dollar amounts provided in Ordinance 0-59-26 and move it to the full board for consideration",
+        "mover": "Morash",
+        "second": "Arstead",
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Enter closed session to discuss Bug Tussle strategy and Alliant Energy / Hub City Wind legal strategy",
+        "motion": "Move to go into closed session pursuant to Wisconsin statute 19.85(1)(e) and 19.85(1)(g) for deliberating on specified public business requiring confidentiality and conferring with legal counsel regarding strategy in likely litigation — specifically Bug Tussle and Alliant Energy Hub City Wind",
+        "mover": "Robinson",
+        "second": "Rosenberg",
+        "outcome": "Approved",
+        "tally": "Unanimous",
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 2,
+    "issues": [
+      "budgets_spending",
+      "environment_energy",
+      "government_elections"
+    ],
+    "attendance": {
+      "present": [
+        "Kurt Gibbs",
+        "Chris Dickinson",
+        "Aaron Griner",
+        "Boots",
+        "Arstead",
+        "Ha",
+        "Mask",
+        "Morash",
+        "Ritter",
+        "Robinson",
+        "Rosenberg"
+      ],
+      "absent": []
+    }
+  },
+  {
+    "id": "VWLyoTUz8lk",
+    "source": "marathon",
+    "title": "Executive Committee Meeting",
+    "date": "December 17, 2026",
+    "shortDate": "DEC 17",
+    "committee": "Executive Committee",
+    "duration": "31m",
+    "url": "https://www.youtube.com/watch?v=VWLyoTUz8lk",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Marathon County Executive Committee met on December 17, 2026 and took up two main items. The committee voted to send a proposed scope of work for an outside legal opinion on the Flock license plate reader program back to the Infrastructure Committee for clarification. Members debated whether the original motion at Infrastructure was about constitutional authority or simply reviewing the Flock contract. The committee also discussed the county administrator's annual evaluation process, reaching consensus to pursue a 360-style review that would include all department heads.",
+    "agenda": [
+      {
+        "time": "0:05",
+        "item": "Return from closed session; administration given direction"
+      },
+      {
+        "time": "0:05",
+        "item": "Item 5B8: Update on scope of work for outside legal opinion on sheriff and county board authorities related to Flock license plate reader program"
+      },
+      {
+        "time": "20:03",
+        "item": "Educational presentation: Overview of administrator evaluation process"
+      },
+      {
+        "time": "24:00",
+        "item": "Discussion on 360-style department head input for administrator evaluation"
+      },
+      {
+        "time": "25:01",
+        "item": "Update on administrator's 2026 work plan"
+      },
+      {
+        "time": "30:01",
+        "item": "Data center moratorium update referenced; directed to ERC committee"
+      },
+      {
+        "time": "30:30",
+        "item": "Next meeting date, announcements, and adjournment"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Outside legal opinion on Flock license plate reader program and sheriff authority",
+        "body": "Corporation Counsel Brian Desmond presented a list of 13 law firms that could provide an outside legal opinion. Vice Chair Boots argued the original Infrastructure Committee motion was about reviewing the Flock contract, not about constitutional authority between the sheriff and the county board. Chair Gibbs said the recording of the Infrastructure meeting was not 100% clear on that point. Several supervisors said spending $20,000-$30,000 on a legal opinion may not be worthwhile given existing corp counsel guidance and ongoing legislative efforts. Supervisor Griner, who chairs the Infrastructure Committee, said referring the item back would let Supervisor Sybert clarify his original motion. The committee voted to refer the item back to the Infrastructure Committee."
+      },
+      {
+        "item": "Administrator evaluation process and 360 review",
+        "body": "Chair Gibbs introduced the evaluation process rules, noting this is the first year of the term and the Executive Committee conducts the review. The committee discussed whether to include a 360-style review gathering input from all department heads, a feature added to the rules last term. Members debated how to ensure integrity of responses and who should compile them, with consensus that corp counsel would be a conflict given the dual reporting relationship. Supervisor Robinson noted the DNR uses 360 reviews for managers. The committee reached consensus to have Chair Gibbs check with staff on options, including UW Extension, and bring a recommendation back in January."
+      },
+      {
+        "item": "Administrator's 2026 work plan update",
+        "body": "Administrator Leonard said the work plan is in the packet and highlighted several active areas including property divestment, data use, the Forensic Science Center, and homelessness response. He noted a joint meeting with the city on homelessness is planned for January. Chair Gibbs praised the administrator's dedication and said the county gets great value from his work. Supervisor Griner asked about the data center moratorium passed in August and was told it would be addressed at the next ERC committee meeting."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Refer the Flock license plate reader legal opinion scope of work back to the Infrastructure Committee for clarification on the original motion's intent",
+      "Chair Gibbs to consult with staff, including possibly UW Extension, on a 360-style department head review process for the administrator evaluation",
+      "Bring recommendation on 360 evaluation process and evaluation questions to the Executive Committee in January",
+      "Administrator Leonard to prepare a draft 2027 work plan for the first quarter",
+      "Data center moratorium update to be addressed at the next ERC committee meeting",
+      "Joint meeting with the City of Wausau on homelessness response planned for January",
+      "Next Executive Committee meeting scheduled for January 21, 2027 at 3 p.m."
+    ],
+    "topics": [
+      "License Plate Readers",
+      "Flock Camera Program",
+      "Sheriff Authority",
+      "Administrator Evaluation",
+      "Data Center Moratorium"
+    ],
+    "votes": [
+      {
+        "item": "Refer Flock legal opinion scope of work back to the Infrastructure Committee",
+        "motion": "Motion to send the item back to the Infrastructure Committee",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Adjourn",
+        "motion": "Motion to adjourn",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "public_safety",
+      "government_elections",
+      "staffing_pay"
+    ]
+  },
+  {
+    "id": "On6wqmlVsVA",
+    "source": "marathon",
+    "title": "Board Regular Meeting Pt.3",
+    "date": "December 17, 2026",
+    "shortDate": "DEC 17",
+    "committee": "County Board",
+    "duration": "2m",
+    "url": "https://www.youtube.com/watch?v=On6wqmlVsVA",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Marathon County Board resumed briefly after a break on December 17, 2026. The chair thanked the clerk and Supervisor Marash for providing cookies and snacks. County Administrator Leonard announced vacancies on the Transportation Coordinating Committee and the Social Services Board, asking interested supervisors to reach out. The board then voted to adjourn.",
+    "agenda": [
+      {
+        "time": "0:11",
+        "item": "Announcements and requests"
+      },
+      {
+        "time": "0:11",
+        "item": "Committee vacancy announcements from County Administrator"
+      },
+      {
+        "time": "0:11",
+        "item": "Motion to adjourn"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Announcements and requests",
+        "body": "Board Chair Kurt Gibbs thanked the clerk for snacks and cookies. He also thanked Supervisor Marash for bringing cookies throughout the year. Gibbs wished all supervisors and their families a happy holiday season and a happy New Year."
+      },
+      {
+        "item": "Committee vacancy announcements",
+        "body": "County Administrator Leonard announced one or two vacancies on the Transportation Coordinating Committee. He also noted a vacancy on the Social Services Board. Leonard asked interested supervisors to email him. He noted some committee memberships have overlap requirements."
+      },
+      {
+        "item": "Adjournment",
+        "body": "Chair Gibbs entertained a motion to adjourn. Supervisor Peak moved and Supervisor Marash seconded. The board approved adjournment by voice vote."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Supervisors interested in vacancies on the Transportation Coordinating Committee or Social Services Board should email County Administrator Leonard."
+    ],
+    "topics": [
+      "Adjournment",
+      "Committee Vacancies",
+      "Transportation Coordinating Committee",
+      "Social Services Board"
+    ],
+    "votes": [
+      {
+        "item": "Adjourn the meeting",
+        "motion": "Motion to adjourn",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0
+  },
+  {
     "id": "7kJ3sOwI3Po",
     "source": "marathon",
     "title": "Board Regular Meeting",
@@ -24529,746 +24846,6 @@
       "roads_transportation",
       "public_safety",
       "parks_recreation"
-    ]
-  },
-  {
-    "id": "8cbyiMGaNPQ",
-    "source": "wausau",
-    "title": "Board of Public Works Meeting",
-    "date": "November 10, 2026",
-    "shortDate": "NOV 10",
-    "committee": "Board of Public Works",
-    "duration": "1m",
-    "url": "https://www.youtube.com/watch?v=8cbyiMGaNPQ",
-    "docUrl": "https://wausauwi.portal.civicclerk.com/event/3614/files",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Wausau Board of Public Works held a brief meeting in which members approved a list of contractors for city work. The meeting was extremely short, consisting of a single contractor approval vote followed by adjournment.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Approval of contractor list"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of Contractor List",
-        "body": "A board member made a motion to approve a list of contractors for city work, briefly pausing mid-list to correct course ('Scratch that' regarding Mavo Systems before continuing). The list included CA Excavating Construction LLC, Collard Doran Associates Inc., Eert Wrecking Inc., Firebird Construction, Hos Suns Inc., Hoser Worldwide Inc., Integrity Grading and Excavating Inc., Lineco Inc., PGA Inc., RC Pavers, Robinson Brothers Environmental, The MRD Group, Velt and Company, Waller Excavating LLC, Wolverine Construction LLC, and WS Trucking and Construction LLC. The motion was seconded and passed unanimously on a voice vote."
-      }
-    ],
-    "publicComment": "No public comment was offered.",
-    "actionItems": [
-      "Approve the listed contractors: CA Excavating Construction LLC, Collard Doran Associates Inc., Eert Wrecking Inc., Firebird Construction, Hos Suns Inc., Hoser Worldwide Inc., Integrity Grading and Excavating Inc., Lineco Inc., PGA Inc., RC Pavers, Robinson Brothers Environmental, The MRD Group, Velt and Company, Waller Excavating LLC, Wolverine Construction LLC, and WS Trucking and Construction LLC"
-    ],
-    "topics": [
-      "Contractor Approvals",
-      "Public Works",
-      "Construction",
-      "Excavating"
-    ],
-    "votes": [
-      {
-        "item": "Approval of contractor list for city work",
-        "motion": "Motion to approve the listed contractors",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous voice vote"
-      },
-      {
-        "item": "Adjournment",
-        "motion": "Move to adjourn",
-        "mover": null,
-        "second": null,
-        "outcome": "Approved",
-        "tally": "Unanimous voice vote"
-      }
-    ],
-    "civicItems": [
-      {
-        "number": "1",
-        "name": "Consideration of the minutes of the preceding meeting(s).",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "November 4, 2026 Regular Board of Public Works Minutes.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve [AGENDA_ITEM_NAME]",
-                "passed": true,
-                "initiator": "Anne Jacobson",
-                "seconder": "MaryAnne Groat",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "BoardofPublicWorks_Regular_DRAFTMinutes_11042026",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10452)",
-                "type": "application/pdf",
-                "size": 980924
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "2",
-        "name": "Discussion and possible action.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Make recommendation for 6999-18-81 Business Campus Trail E/W Connector 84th Avenue to 72nd Avenue. (Bids were opened November 4, 2026.)",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "award the project to PGA, Inc. in the amount of $967,904.69",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "BidWorksheet_2026 Bus Campus EW 84th to 72nd",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10441)",
-                "type": "application/pdf",
-                "size": 98349
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "b",
-            "name": "Make recommendation for Construction Administration for the Business Campus Trail E/W Connector. (Proposals were opened November 4, 2026.)",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "award the contract to MSA Professional Services with the contract amount to be negotiated between Engineering and MSA",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "MaryAnne Groat",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [],
-            "children": []
-          },
-          {
-            "number": "c",
-            "name": "Make recommendation for 2026 Public Safety Roof Replacement #1. (Proposals were opened November 4, 2026.)",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve the proposal from Quality Roofing",
-                "passed": true,
-                "initiator": "MaryAnne Groat",
-                "seconder": "Thomas Niksich",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Public Safety Roof Replacement Quality Roofing Proposal",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10443)",
-                "type": "application/pdf",
-                "size": 456473
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "d",
-            "name": "2026 Riverfront Parking Lot Project: PGA, Inc., Pay Estimate #2.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Pay Estimate #2 in the amount of $147,631.09",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "PGA Riverfront Parking Lot Pay Est 2",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10445)",
-                "type": "application/pdf",
-                "size": 4672228
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "e",
-            "name": "2026 Street Construction Project \"A\" - Stark Street: Switlick & Sons, Inc., Pay Estimate #8.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Pay Estimate #8 in the amount of $53,517.61",
-                "passed": true,
-                "initiator": "MaryAnne Groat",
-                "seconder": "Thomas Niksich",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Switlick 2026 Proj A Pay Est 8",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10446)",
-                "type": "application/pdf",
-                "size": 6253141
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "f",
-            "name": "2026 Street Construction Project \"B\" - North 8th Avenue: Switlick & Sons, Inc., Pay Estimate #5.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve Pay Estimate #5 in the amount of $432,877.42",
-                "passed": true,
-                "initiator": "MaryAnne Groat",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Switlick 2026 Proj B Pay Est 5",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10447)",
-                "type": "application/pdf",
-                "size": 4539877
-              }
-            ],
-            "children": []
-          },
-          {
-            "number": "g",
-            "name": "2025 Public Safety Building Chiller Replacement: Tweet/Garot Mechanical, Inc., Final Payment.",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "approve the final payment in the amount of $21,480",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "MaryAnne Groat",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Tweet Garot Final Payment",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10448)",
-                "type": "application/pdf",
-                "size": 697041
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "3",
-        "name": "Closed Session.",
-        "desc": "",
-        "votes": [],
-        "docs": [],
-        "children": [
-          {
-            "number": "a",
-            "name": "Closed Session pursuant to Wisconsin State Statute §19.85(1)(e) for the purpose of considering and deliberating on pre-qualification statements for 2026 Demolition of 207 North 1st Avenue (MBX South).",
-            "desc": "",
-            "votes": [
-              {
-                "motion": "convene into closed session",
-                "passed": true,
-                "initiator": "Thomas Niksich",
-                "seconder": "Anne Jacobson",
-                "yes": [
-                  "MaryAnne Groat",
-                  "Anne Jacobson",
-                  "Thomas Niksich"
-                ],
-                "no": [],
-                "abstain": []
-              }
-            ],
-            "docs": [
-              {
-                "name": "Plan Holders 2026 Demo MBX",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10475)",
-                "type": "application/pdf",
-                "size": 801512
-              },
-              {
-                "name": "MBX Demo PreBid Sign In",
-                "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10477)",
-                "type": "application/pdf",
-                "size": 815846
-              }
-            ],
-            "children": []
-          }
-        ]
-      },
-      {
-        "number": "4",
-        "name": "Reconvene into Open Session, if necessary, to take action on Closed Session items.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "reconvene into open session",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "MaryAnne Groat",
-            "yes": [
-              "MaryAnne Groat",
-              "Anne Jacobson",
-              "Thomas Niksich"
-            ],
-            "no": [],
-            "abstain": []
-          },
-          {
-            "motion": "approve CA Excavating and Construction; Collyard; Dore & Associates, Inc.; Eckert Wrecking, Inc.; FireFird Construction; Haas Sons, Inc; Hosier Worldwide, Inc.; Integrity Grading & Excavating, Inc.; LinnCo, Inc.; PGA Inc.; RC Pavers LLC; Robinson Bro",
-            "passed": true,
-            "initiator": "Thomas Niksich",
-            "seconder": "MaryAnne Groat",
-            "yes": [
-              "MaryAnne Groat",
-              "Anne Jacobson",
-              "Thomas Niksich"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      },
-      {
-        "number": "5",
-        "name": "Adjournment.",
-        "desc": "",
-        "votes": [
-          {
-            "motion": "adjourn",
-            "passed": true,
-            "initiator": "Anne Jacobson",
-            "seconder": "MaryAnne Groat",
-            "yes": [
-              "MaryAnne Groat",
-              "Anne Jacobson",
-              "Thomas Niksich"
-            ],
-            "no": [],
-            "abstain": []
-          }
-        ],
-        "docs": [],
-        "children": []
-      }
-    ],
-    "issues": [
-      "buildings_facilities"
-    ]
-  },
-  {
-    "id": "JlCDth7F-RQ",
-    "source": "marathon",
-    "title": "(Budget) Meeting",
-    "date": "November 10, 2026",
-    "shortDate": "NOV 10",
-    "committee": "County Board",
-    "duration": "2h 44m",
-    "url": "https://www.youtube.com/watch?v=JlCDth7F-RQ",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Marathon County Board of Supervisors held its annual budget meeting on November 10, 2026, to adopt the 2027 budget and property tax levy. After debating four amendments — including a failed $1.75 million levy reduction, a passed Flock camera funding reallocation, a passed $250,000 legal fund for wind farm and broadband litigation, and a passed pathologist fee schedule update — the board approved the amended 2027 budget. The board also unanimously appointed Lee Peek to fill the District 9 supervisory seat vacated by the resignation of Supervisor Chantel Foot.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to order, Pledge of Allegiance, moment of reflection, reading of notice, roll call"
-      },
-      {
-        "time": "N/A",
-        "item": "Standing committee chairpersons presentations or reports (Item B) — Veterans Day acknowledgment"
-      },
-      {
-        "time": "N/A",
-        "item": "Consent agenda items C8 through C13B — vote"
-      },
-      {
-        "time": "N/A",
-        "item": "Consent agenda item C13C — authorizing sale of tax deeded property (Resolution 77-26), voted separately"
-      },
-      {
-        "time": "N/A",
-        "item": "Item D14A — ATV and UTV ordinance on Highway 34 (Ordinance 53-26)"
-      },
-      {
-        "time": "N/A",
-        "item": "Item — 2027 budget and property tax levy (Resolution 78-26): Amendment 5 — $1.75 million levy reduction"
-      },
-      {
-        "time": "N/A",
-        "item": "Amendment 1 — Flock camera funding reallocation ($6,300 from Sheriff's budget to HR Finance contingency); Amendment to Amendment — reduce levy instead of contingency"
-      },
-      {
-        "time": "N/A",
-        "item": "Amendment 2 — Increase sales tax revenue estimate by $250,000 for legal expenses (Hub City Wind/Bug Tussle)"
-      },
-      {
-        "time": "N/A",
-        "item": "Amendment 3 — Pathologist travel fee schedule update"
-      },
-      {
-        "time": "N/A",
-        "item": "Final vote on 2027 budget as amended"
-      },
-      {
-        "time": "N/A",
-        "item": "Item F — Appointment of Lee Peek to District 9 supervisory vacancy; oath of office"
-      },
-      {
-        "time": "N/A",
-        "item": "Item G — Miscellaneous business, announcements, adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Consent agenda items C8–C13B",
-        "body": "Supervisor Straub pulled item C13C for a separate vote. The remaining consent agenda items C8 through C13B were approved unanimously on a motion by Supervisor Dreybeck, seconded by Supervisor Joong."
-      },
-      {
-        "item": "C13C — Authorizing sale of tax deeded property (Resolution 77-26)",
-        "body": "Supervisor Straub argued against selling the property for $1, contending it was worth $25,000–$45,000 and that the county could demolish the mold-infested structure cheaply. Supervisor Robinson defended the sale, explaining the property was appraised at zero by a certified appraiser due to heavy mold infestation, that the city would demolish it and return it to the housing market, and that it relieved the county of a hazard. The motion to approve the $1 sale passed, but was not unanimous."
-      },
-      {
-        "item": "D14A — ATV/UTV ordinance on Highway 34 (Ordinance 53-26)",
-        "body": "Supervisor Hoppa raised safety concerns about lighting on the bridge; the Highway Commissioner confirmed no additional lighting would be installed but that ATVs are required to have headlights and taillights, and that signage would be posted at route entry and exit points. Supervisor Neisath expressed concern about the 55 mph speed limit for slow-moving UTVs but was told speed limits on the state road are state-controlled. Supervisor Mask encouraged support. The ordinance passed unanimously."
-      },
-      {
-        "item": "Amendment 5 — $1.75 million levy reduction",
-        "body": "Supervisor Sandelski moved to reduce the proposed tax levy increase by $1.75 million, arguing the county's healthy fund balances and investment returns made the 8% increase 'egregious.' Administrator Leonard and Supervisor Robinson countered that highway fund reserves are nearly fully committed, that the levy strategy is the least costly way to fund the $25 million highway shop shortfall without new borrowing, and that deferring the amount would simply shift it to next year's levy. Supervisors Dickinson and Straub supported the amendment, while Vice Chair Boes and Robinson urged rejection. After debate was closed by a two-thirds vote, the amendment was defeated."
-      },
-      {
-        "item": "Amendment 1 — Flock camera funding ($6,300); Amendment to Amendment — remove from levy instead of contingency",
-        "body": "Supervisor Robinson moved to transfer $6,300 for Flock automatic license plate reader cameras from the Sheriff's budget to the HR Finance contingency fund, pending policy discussions on data retention, access, auditing, and oversight. Supervisor Neisath offered an amendment to instead remove the $6,300 from the levy entirely, citing Fourth Amendment concerns and the direction Wausau had already taken in discontinuing Flock. Supervisors Trapp, Sandelski, Lammer, Rosenberg, and Hart supported removing the cameras entirely; Supervisors Kraebber, Robinson, Johnson, and Hoppa argued for keeping the tool with added oversight. The amendment to the amendment (levy reduction) failed; the original Amendment 1 (move to contingency) passed but was not unanimous."
-      },
-      {
-        "item": "Amendment 2 — $250,000 legal fund for Hub City Wind/Bug Tussle",
-        "body": "Supervisor Jensen moved to increase the sales tax revenue estimate by $250,000 and place that amount in the administrator's special projects budget for legal expenses related to potential PSC intervention in the Alliant Hub City Wind project and potential Bug Tussle litigation. The HR Finance Committee had broadened the amendment beyond wind intervention alone. Administrator Leonard noted the board would need to authorize any actual expenditure. Supervisor Lammer asked how spending would be managed before final sales tax receipts are known, and was reassured by working capital practices. The amendment passed but was not unanimous."
-      },
-      {
-        "item": "Amendment 3 — Pathologist travel fee schedule",
-        "body": "Supervisor Robinson moved adoption of Amendment 3, which creates separate billing rates for pathologist travel time when testifying in civil and criminal cases — set at half the professional testifying rate, billed in 15-minute increments. The amendment had passed unanimously out of HR Finance Committee. After clarifying questions from Supervisors Krebs, Zhong, and Dickinson, the amendment passed but was not unanimous."
-      },
-      {
-        "item": "2027 Budget — final vote as amended",
-        "body": "Finance Director Sam presented the revised budget figures incorporating all passed amendments, bringing the total budget to $238,881,841. The board then voted to adopt the 2027 budget and property tax levy as amended; the motion carried but was not unanimous. Supervisor Robinson publicly thanked administration and the finance director for their work and encouraged board members to communicate legislative barriers to the administrator and leadership."
-      },
-      {
-        "item": "Appointment of Lee Peek to District 9 supervisory vacancy",
-        "body": "Board Chair Gibbs thanked outgoing Supervisor Chantel Foot for nearly three years of service and noted her resignation effective midnight. The chair, vice chair, and clerk had interviewed three of four applicants. Supervisor Cavelli moved and Supervisor Krebs seconded the appointment of Lee Peek, a former county board member who served as vice chair in 2014 and 2016. Peek addressed the board, citing his prior service and familiarity with county issues. The appointment was approved unanimously and Peek was immediately sworn in."
-      }
-    ],
-    "publicComment": "No public comment was offered at this meeting. However, Supervisor Robinson referenced public input from the prior week's budget hearing, specifically concerns raised by a named citizen (Mr. Gallo) regarding the Flock license plate reader program, which informed Amendment 1. Supervisor Trapp read aloud from a November 2026 investigative article by the Wausau Pilot and Review regarding the Flock program, citing concerns about the number of agencies with access to Marathon County's Flock data, audit practices, and data-sharing policies.",
-    "actionItems": [
-      "2027 Marathon County budget adopted as amended with total appropriations of $238,881,841",
-      "Property tax levy set per Resolution 78-26 as amended",
-      "$6,300 Flock camera funding moved from Sheriff's hardware/software budget to HR Finance contingency pending policy review by Public Safety Committee and HR Finance Committee",
-      "Sheriff's Department and citizen representative (Mr. Gallo) directed to meet and develop Flock oversight policies including data retention, access, and audit requirements",
-      "$250,000 legal fund established in administrator's special projects budget for potential Hub City Wind PSC intervention and Bug Tussle litigation; any expenditure requires future board action",
-      "Pathologist travel billing rates established for civil and criminal cases at half the professional testifying rate",
-      "Lee Peek appointed to District 9 supervisory seat effective November 11, 2026, to fill unexpired term vacated by Supervisor Chantel Foot",
-      "Board members encouraged to communicate legislative barriers affecting county budgeting to administrator and leadership for forwarding to state and federal legislators",
-      "Staff directed to procure broker to sell Thomas Street and River Drive properties to help reduce highway shop interfund loan term",
-      "County to address approximately $347,000 Bug Tussle debt shortfall due approximately April 2026 (next year); board to be brought back for decision on funding source"
-    ],
-    "topics": [
-      "Budget",
-      "Public Safety",
-      "Flock Surveillance Cameras",
-      "Highway Shop Funding",
-      "Hub City Wind Farm"
-    ],
-    "votes": [
-      {
-        "item": "Consent agenda items C8 through C13B",
-        "motion": null,
-        "mover": "Supervisor Dreybeck",
-        "second": "Supervisor Joong",
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "C13C — Authorizing sale of tax deeded property (Resolution 77-26) for $1",
-        "motion": null,
-        "mover": "Supervisor Conway",
-        "second": "Supervisor Foot",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "D14A — ATV/UTV ordinance on Highway 34 (Ordinance 53-26)",
-        "motion": null,
-        "mover": "Supervisor Mask",
-        "second": "Supervisor Coyle",
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      },
-      {
-        "item": "Motion to call previous question on Amendment 5 debate",
-        "motion": null,
-        "mover": "Supervisor Krebs",
-        "second": "Supervisor Zhong",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Amendment 5 — Reduce 2027 tax levy by $1.75 million",
-        "motion": null,
-        "mover": "Supervisor Sandelski",
-        "second": "Supervisor Straub",
-        "outcome": "Failed",
-        "tally": null
-      },
-      {
-        "item": "Motion to call previous question on Flock amendment to amendment debate",
-        "motion": null,
-        "mover": "Supervisor Ritter",
-        "second": "Supervisor Griner",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Amendment to Amendment 1 — Remove $6,300 Flock funding from levy entirely (rather than move to contingency)",
-        "motion": null,
-        "mover": "Supervisor Neisath",
-        "second": "Supervisor Shaneborn",
-        "outcome": "Failed",
-        "tally": null
-      },
-      {
-        "item": "Amendment 1 — Transfer $6,300 Flock camera funding from Sheriff's budget to HR Finance contingency",
-        "motion": null,
-        "mover": "Supervisor Robinson",
-        "second": "Supervisor Rosenberg",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Amendment 2 — Increase sales tax revenue estimate by $250,000 for legal fund (Hub City Wind/Bug Tussle)",
-        "motion": null,
-        "mover": "Supervisor Jensen",
-        "second": "Supervisor Arsted",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Amendment 3 — Pathologist travel fee schedule update",
-        "motion": null,
-        "mover": "Supervisor Robinson",
-        "second": "Supervisor Mask",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "2027 Marathon County budget and property tax levy (Resolution 78-26) as amended",
-        "motion": null,
-        "mover": "Supervisor Marash",
-        "second": "Supervisor Robinson",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Appointment of Lee Peek to District 9 supervisory vacancy",
-        "motion": null,
-        "mover": "Supervisor Cavelli",
-        "second": "Supervisor Krebs",
-        "outcome": "Approved",
-        "tally": "Unanimous"
-      }
-    ],
-    "publicCommentSpeakers": 0,
-    "issues": [
-      "budgets_spending",
-      "taxes_fees",
-      "public_safety"
-    ]
-  },
-  {
-    "id": "EwyT8MJXctI",
-    "source": "marathon",
-    "title": "Public Safety Committee Meeting",
-    "date": "November 10, 2026",
-    "shortDate": "NOV 10",
-    "committee": "Public Safety",
-    "duration": "1h 30m",
-    "url": "https://www.youtube.com/watch?v=EwyT8MJXctI",
-    "docUrl": null,
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Marathon County Public Safety Committee held its November 2026 meeting focused heavily on the Sheriff's Office's Flock automatic license plate reader (ALPR) program, with significant public input and committee debate over data privacy, oversight, and whether to defund the cameras. The committee also received presentations on the Sheriff's Office drone program and a 2027 budget overview. No formal votes were taken at the committee level, though a budget amendment moving $6,300 in Flock funding to a contingency fund was noted as pending a full County Board vote that evening.",
-    "agenda": [
-      {
-        "time": "N/A",
-        "item": "Call to Order and Pledge of Allegiance"
-      },
-      {
-        "time": "N/A",
-        "item": "Public Comment - Felix Gallo on Flock ALPR data privacy concerns"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 4: Approval of September 8th and October 6th, 2026 Public Safety Committee Meeting Minutes"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 5A: Overview of Highlights of the 2027 Annual Budget for Committee Jurisdictions"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 6A: Educational Presentation - Sheriff's Office Drone Program"
-      },
-      {
-        "time": "N/A",
-        "item": "Item 6B: Sheriff's Office Update Regarding Flock Contract for License Plate Reading"
-      },
-      {
-        "time": "N/A",
-        "item": "Next Meeting Date, Announcements, and Future Agenda Items"
-      },
-      {
-        "time": "N/A",
-        "item": "Adjournment"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Approval of September 8th and October 6th, 2026 Meeting Minutes",
-        "body": "One supervisor objected to approving the minutes, alleging that his request to place Flock cameras on the October agenda was deflected off-camera by Administrator Lance Leonard, and that this was not captured in the record. The clerk explained that minutes only capture motions and actions, with video timestamps serving as the official record. The chair noted that Lance Leonard helps set agendas and that is why members are referred to him. The objecting supervisor refused to approve the minutes; the motion carried over his objection with the majority voting aye, though no specific tally was stated."
-      },
-      {
-        "item": "2027 Annual Budget Overview - Flock ALPR Funding",
-        "body": "Supervisor Robinson (referred to by others) explained that the Human Resources Finance and Property Committee had reviewed an amendment to move $6,300 budgeted for Flock cameras into a contingency fund, contingent on resolving concerns about access, oversight, and data retention. County Administrator Lance Leonard and Corporation Counsel Brian [inaudible] clarified that the county board cannot directly control sheriff's operational contracts due to the sheriff's status as a constitutional officer, creating a legal gray area. Committee members questioned whether pulling funding would actually force cameras down and whether future contracts would require board approval; both questions were left largely unresolved pending further legal analysis."
-      },
-      {
-        "item": "Sheriff's Office Drone Program",
-        "body": "Sheriff Chad Bileb presented the drone program, noting the office operates three types of drones used for crash investigations, search and rescue, building clearing, and community events. The team includes approximately seven members, with three or four Part 107 FAA-certified pilots. Captain Seibert was present to answer technical questions. Committee members asked about recreational drone pilots potentially assisting or interfering with law enforcement operations; the sheriff indicated legal liability and HR concerns would preclude using volunteer pilots, and that recreational operators are not required to submit footage unless legally compelled."
-      },
-      {
-        "item": "Flock ALPR Contract Update and Committee Discussion",
-        "body": "Sheriff Bileb addressed the committee's previously submitted questions: the office contracts for eight Falcon ALPR cameras funded by Wisconsin DOJ grants, plus two operated for the Village of Rib Mountain; cameras are located on I-39 and State Highway 29; early termination costs are $500 per camera. The sheriff acknowledged that up to 1,580 agencies have sharing access and that, following feedback from Felix Gallo, Captain Stefanik is auditing and significantly reducing that list. The sheriff maintained that Marathon County does not subscribe to Flock's traffic analytics product and that raw data is deleted after 30 days, but acknowledged disagreement with Gallo on what the contract's perpetual license covers. Multiple supervisors and non-committee county board members spoke against the program, citing mass surveillance concerns, Fourth Amendment issues, and lack of independent oversight, while supervisors Hoppa and one other expressed support or ambivalence, noting real public safety benefits. Sheriff Bileb stated he would not voluntarily remove the cameras, and indicated he expects state legislation on ALPR to emerge in the upcoming session."
-      }
-    ],
-    "publicComment": "Felix Gallo of Highland Park in Wausau spoke during public comment, raising detailed concerns about the Flock ALPR contract's data retention terms. He argued that the contract's perpetual data license (sections 4, 5, and 6.6) survives termination and is not limited to 30 days, contradicting the sheriff's office memo. He warned that images can be downloaded by thousands of external agencies during the first 30 days and retained indefinitely, and that so-called 'de-identified' aggregate data can be used by Flock for future products. He also flagged that the office was not auditing searches by the 1,500-plus external agencies with access. Additionally, Supervisor David Nyceath of District 21 (not a committee member) spoke at length during the Flock discussion, urging the committee to defund the cameras, citing Fourth Amendment concerns, risk of data breaches, mission creep, and the precedent set by Wausau's 9-1 vote to cover its cameras. Supervisor Joel [inaudible] read aloud a citizen group statement summarizing a Wausau Pilot and Review investigative report alleging discrepancies between what the sheriff told supervisors and what the office's own records and policies show.",
-    "actionItems": [
-      "Captain Stefanik to audit and significantly reduce the list of external agencies with access to Marathon County's Flock data",
-      "Sheriff's office to update the transparency portal policy language from 'may' to 'shall' conduct audits (noted as already in progress)",
-      "County Board to vote the same evening on a budget amendment moving $6,300 in Flock funding to HR Finance contingency fund",
-      "Sheriff Bileb to continue conversations with Felix Gallo to resolve contradictions between Flock's representations and contract language",
-      "Sheriff's office to participate in Badger Sheriffs Legislative Committee discussions on statewide ALPR legislation",
-      "Public Safety Committee to have periodic updates on Flock program oversight and policy conditions",
-      "Next Public Safety Committee meeting scheduled for Tuesday, December 8th at 1:30"
-    ],
-    "topics": [
-      "Public Safety",
-      "Surveillance Technology",
-      "Budget",
-      "Flock ALPR Cameras",
-      "Drone Program",
-      "Data Privacy"
-    ],
-    "votes": [
-      {
-        "item": "Approval of September 8th and October 6th 2026 Public Safety Committee meeting minutes",
-        "motion": null,
-        "mover": "Jennifer [inaudible]",
-        "second": "Deb [inaudible]",
-        "outcome": "Approved",
-        "tally": null
-      },
-      {
-        "item": "Adjournment",
-        "motion": null,
-        "mover": "Brandon [inaudible]",
-        "second": "Jason [inaudible]",
-        "outcome": "Approved",
-        "tally": null
-      }
-    ],
-    "issues": [
-      "public_safety",
-      "budgets_spending",
-      "government_elections"
     ]
   },
   {

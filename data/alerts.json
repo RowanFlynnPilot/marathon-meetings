@@ -1,6 +1,56 @@
 {
   "entries": [
     {
+      "id": "r_skwNJ-0g-Wk",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Executive Committee Meeting",
+      "date": "2026-12-17",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "environment_energy",
+        "government_elections"
+      ],
+      "text": "The Marathon County Executive Committee met on Thursday, December 17, 2026, and took action on three main items. The committee voted to advance only eight strategic plan objectives — rather than ten — to the full county board for consideration.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/skwNJ-0g-Wk/",
+      "first_seen": "2026-12-18T12:09:16+00:00"
+    },
+    {
+      "id": "r_VWLyoTUz8lk",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Executive Committee Meeting",
+      "date": "2026-12-17",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "government_elections",
+        "staffing_pay"
+      ],
+      "text": "The Marathon County Executive Committee met on December 17, 2026 and took up two main items. The committee voted to send a proposed scope of work for an outside legal opinion on the Flock license plate reader program back to the Infrastructure Committee for clarification. Members debated whether the original motion at Infrastructure was about constitutional authority or simply reviewing the Flock contract.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/VWLyoTUz8lk/",
+      "first_seen": "2026-12-18T12:09:16+00:00"
+    },
+    {
+      "id": "r_On6wqmlVsVA",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Board Regular Meeting Pt.3",
+      "date": "2026-12-17",
+      "time": "",
+      "issues": [],
+      "text": "The Marathon County Board resumed briefly after a break on December 17, 2026. The chair thanked the clerk and Supervisor Marash for providing cookies and snacks. County Administrator Leonard announced vacancies on the Transportation Coordinating Committee and the Social Services Board, asking interested supervisors to reach out. The board then voted to adjourn.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/On6wqmlVsVA/",
+      "first_seen": "2026-12-18T12:09:16+00:00"
+    },
+    {
       "id": "r_7kJ3sOwI3Po",
       "kind": "result",
       "source": "marathon",
@@ -3735,6 +3785,7 @@
     "r_NUaomnAnMuw": "2026-12-10T02:59:26+00:00",
     "r_NdPXuUa-XQc": "2026-12-09T12:10:18+00:00",
     "r_NmOIKtAOxEU": "2026-11-24T01:39:19+00:00",
+    "r_On6wqmlVsVA": "2026-12-18T12:09:16+00:00",
     "r_OnATUaljZjw": "2026-12-10T02:59:26+00:00",
     "r_Oohi-TzSdd8": "2026-12-01T22:51:01+00:00",
     "r_P2GhbpI7KkY": "2026-11-24T01:39:19+00:00",
@@ -3746,6 +3797,7 @@
     "r_UclNYQZAFAo": "2026-11-24T01:39:19+00:00",
     "r_UpcAT4xAvZc": "2026-11-24T01:39:19+00:00",
     "r_VQysP2OBjfI": "2026-11-24T01:39:19+00:00",
+    "r_VWLyoTUz8lk": "2026-12-18T12:09:16+00:00",
     "r_VwT65b86_JM": "2026-11-24T01:39:19+00:00",
     "r_WTIaWkoSthw": "2026-12-04T14:13:10+00:00",
     "r_WvGZ3J7Gbog": "2026-11-25T14:35:42+00:00",
@@ -3804,6 +3856,7 @@
     "r_raxHejkF0U0": "2026-11-24T01:39:19+00:00",
     "r_rr4xY0W5ETo": "2026-11-24T01:39:19+00:00",
     "r_sMlUgUewkq4": "2026-11-24T01:39:19+00:00",
+    "r_skwNJ-0g-Wk": "2026-12-18T12:09:16+00:00",
     "r_svZQYS81_uI": "2026-11-24T01:39:19+00:00",
     "r_ubLxX0CnB20": "2026-11-24T01:39:19+00:00",
     "r_vqL23xM50t8": "2026-11-24T01:39:19+00:00",

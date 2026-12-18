@@ -85,14 +85,19 @@ No failed, tabled or split votes in the past week's summaries.
 
 ## By issue, next week and past week
 
-- Budgets & Spending: 3 ahead, 8 in the past week
+- Budgets & Spending: 3 ahead, 9 in the past week
   - AHEAD: Monday, Dec 21: Village of Weston, Village Board of Trustees
   - AHEAD: Monday, Dec 21: Village of Weston, Finance & Human Resources Committee
   - AHEAD: Tuesday, Dec 22: City of Wausau, Finance Committee Meeting
+  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
   - PAST WEEK: DC Everest School Board, Regular School Board Meeting (December 16, 2026)
   - PAST WEEK: City of Wausau, Community Development Authority Board Meeting (December 15, 2026)
   - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
-  - PAST WEEK: Mosinee School Board, Finance & Building Committee Meeting (December 15, 2026)
+- Government Staffing & Pay: 8 in the past week
+  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
+  - PAST WEEK: DC Everest School Board, Regular School Board Meeting (December 16, 2026)
+  - PAST WEEK: Mosinee School Board, Personnel Committee Meeting (December 15, 2026)
+  - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
 - Water & Utilities: 2 ahead, 6 in the past week
   - AHEAD: Monday, Dec 21: Village of Weston, Village Board of Trustees
   - AHEAD: Monday, Dec 21: Village of Weston, Finance & Human Resources Committee
@@ -100,14 +105,10 @@ No failed, tabled or split votes in the past week's summaries.
   - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
-- Government Staffing & Pay: 7 in the past week
-  - PAST WEEK: DC Everest School Board, Regular School Board Meeting (December 16, 2026)
-  - PAST WEEK: Mosinee School Board, Personnel Committee Meeting (December 15, 2026)
-  - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
-  - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
-- Public Safety: 2 ahead, 3 in the past week
+- Public Safety: 2 ahead, 4 in the past week
   - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
   - AHEAD: Monday, Dec 21: Wausau School Board, Special Meeting
+  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
   - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
@@ -117,6 +118,11 @@ No failed, tabled or split votes in the past week's summaries.
   - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
   - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
+- Elections & Open Government: 1 ahead, 3 in the past week
+  - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
+  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
+  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
+  - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
 - Growth & Development: 1 ahead, 3 in the past week
   - AHEAD: Monday, Dec 21: Village of Kronenwetter, Revised Plan Commission Meeting
   - PAST WEEK: City of Wausau, Plan Commission Meeting (December 15, 2026)
@@ -145,14 +151,12 @@ No failed, tabled or split votes in the past week's summaries.
 - Borrowing & Debt: 2 in the past week
   - PAST WEEK: Marathon County, Board Regular Meeting (December 17, 2026)
   - PAST WEEK: DC Everest School Board, Regular School Board Meeting (December 16, 2026)
-- Elections & Open Government: 1 ahead, 1 in the past week
-  - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
-  - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
+- Environment & Energy: 2 in the past week
+  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
+  - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
 - Parks & Recreation: 2 in the past week
   - PAST WEEK: Village of Rib Mountain, Park Commission Regular Meeting (December 14, 2026)
   - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
-- Environment & Energy: 1 in the past week
-  - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
 
 ## Crowded public comment, past week
 
@@ -180,12 +184,12 @@ No failed, tabled or split votes in the past week's summaries.
 - Budget Review: 2 meetings (Village of Weston)
   - Village of Weston, Mountain Bay Metropolitan Police Oversight Board (December 10, 2026)
   - Village of Weston, S.A.F.E.R. Board of Directors (December 8, 2026)
+- Bug Tussle: 2 meetings (Marathon County)
+  - Marathon County, Executive Committee Meeting (December 17, 2026)
+  - Marathon County, Board Regular Meeting (December 17, 2026)
 - Capital Improvement Program: 2 meetings (Village of Weston)
   - Village of Weston, Public Works Committee (December 14, 2026)
   - Village of Weston, S.A.F.E.R. Board of Directors (December 9, 2026)
-- Deputy Chief Hiring: 2 meetings (City of Wausau)
-  - City of Wausau, Police & Fire Commission Special Meeting (December 2, 2026)
-  - City of Wausau, Police & Fire Commission Meeting (November 23, 2026)
 
 ## Check before quoting, past week
 
