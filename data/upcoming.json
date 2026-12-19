@@ -431,46 +431,46 @@
       "source": "weston",
       "preview": {
         "closedSession": true,
-        "generated": "2026-12-16T22:03:50+00:00",
+        "generated": "2026-12-19T05:22:58+00:00",
         "hearings": [],
         "issues": [
           "water_utilities",
-          "budgets_spending",
-          "buildings_facilities"
+          "taxes_fees",
+          "growth_development"
         ],
         "items": [
           {
             "action": "vote",
             "item": "Sanitary sewer rate increase",
-            "why": "The board will discuss and vote on raising sanitary sewer rates for residents."
-          },
-          {
-            "action": "vote",
-            "item": "2026 budget amendments",
-            "why": "The board will vote on changes to the current year's spending plan."
-          },
-          {
-            "action": "vote",
-            "item": "Mountain Bay Metro Police Department site plan",
-            "why": "The board will vote on a site plan for a new cold storage building at police headquarters (3600 Community Center Drive), including changes due to a gas easement."
+            "why": "The board will discuss and vote on raising sewer rates charged to residents."
           },
           {
             "action": "vote",
             "item": "2027 fee schedule",
-            "why": "The board will vote on a resolution adopting fees residents and businesses pay to the village."
+            "why": "Resolution No. 2026-035 would set fees residents and businesses pay to the village for various services."
+          },
+          {
+            "action": "discussion",
+            "item": "Accept stormwater land and approve tax reimbursement",
+            "why": "The board will discuss accepting Outlot 1 in the Hinner Springs Plat for public stormwater management and deciding whether to reimburse Denyon Homes, Inc. for property tax expenses."
           },
           {
             "action": "vote",
-            "item": "Interim village clerk appointment",
-            "why": "The board will vote on a resolution to appoint an interim clerk."
+            "item": "Mountain Bay Metro Police Department site plan approval",
+            "why": "The board will vote on a site plan for the police department at 3600 Community Center Drive, including an amendment for a gas easement and a new cold storage building."
           },
           {
-            "action": "report",
-            "item": "Staff compensation adjustments report",
-            "why": "The board will hear a departmental report on proposed 2027 pay increases for village employees."
+            "action": "vote",
+            "item": "2026 budget amendments",
+            "why": "The board will discuss and vote on changes to this year's budget."
+          },
+          {
+            "action": "discussion",
+            "item": "Street construction change orders and parking regulations",
+            "why": "The board will discuss and vote on change orders for Bloedel Avenue and Concord Avenue projects, and new no-parking rules for the south end of Richflex Street."
           }
         ],
-        "overview": "The Village Board will vote on a sewer rate increase and consider several spending decisions, including budget amendments and site plan approval for a new police building addition.",
+        "overview": "The Village Board will vote on a sewer rate increase and consider several infrastructure projects, including stormwater management and police building improvements. Residents concerned about rising costs or development should attend.",
         "publicComment": true
       }
     },
