@@ -11138,5 +11138,15 @@
     "input_tokens": 2585,
     "output_tokens": 292,
     "usd": 0.004045
+  },
+  {
+    "ts": "2026-12-19T17:05:59.498934+00:00",
+    "meeting_id": "qtkbim_2S8E",
+    "jurisdiction": "marathon",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 30358,
+    "output_tokens": 3642,
+    "usd": 0.145704
   }
 ]

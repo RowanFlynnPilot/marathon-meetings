@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "id": "r_qtkbim_2S8E",
+      "kind": "result",
+      "source": "marathon",
+      "board": "Marathon County",
+      "meeting": "Board Regular Meeting",
+      "date": "2026-12-17",
+      "time": "",
+      "issues": [
+        "parks_recreation",
+        "public_safety",
+        "water_utilities"
+      ],
+      "text": "The Marathon County Board held its regular December 17, 2026 meeting and acted on more than a dozen items. The board approved a one-year lease of the former Center for Civic Engagement building to the Marathon Center for Arts and Culture for $1, allowing the theater to stay open starting January 1, 2027.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/qtkbim_2S8E/",
+      "first_seen": "2026-12-19T17:07:49+00:00"
+    },
+    {
       "id": "r_zSR5au-Lnys",
       "kind": "result",
       "source": "wausau",
@@ -3869,6 +3887,7 @@
     "r_o1ODqgKozo8": "2026-11-24T01:39:19+00:00",
     "r_oLNO7g9EenE": "2026-11-24T01:39:19+00:00",
     "r_pz6Pskhse8g": "2026-12-04T14:13:10+00:00",
+    "r_qtkbim_2S8E": "2026-12-19T17:07:49+00:00",
     "r_r5YzEfUbJg8": "2026-12-04T14:13:10+00:00",
     "r_raxHejkF0U0": "2026-11-24T01:39:19+00:00",
     "r_rr4xY0W5ETo": "2026-11-24T01:39:19+00:00",
