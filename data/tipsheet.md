@@ -13,11 +13,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Open enrollment seat availability for 2026-2027 school year. State law requires the board to decide how many regular education and special education seats the district will open to nonresident students for next school year.
   - VOTE: Annual school safety reports and compliance approval. The school safety coordinator is asking the board to approve the district's safety assessments, violence prevention drills, and safety plans as required by state law.
 - [Monday, Dec 21, 5:15 PM: City of Wausau, Public Health & Safety Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/2472/overview)
-  - VOTE: Sex Offender Residency Regulations. The committee is scheduled to vote on creating new Wausau Municipal Code § 9.33, which establishes rules about where sex offenders can live in the city.
-  - VOTE: Vehicle Impoundment Rules. The committee is scheduled to vote on creating new Wausau Municipal Code § 10.01.070, which sets rules for impounding vehicles.
-  - VOTE: Alcohol License Transfer for M&R Station. The committee is scheduled to vote on approving or denying the transfer of a Class B beer and liquor license from 818 S. 3rd Avenue to 740 Washington Street for M&R Station LLC.
-  - VOTE: Various License Applications. The committee is scheduled to vote on approving or denying various license applications.
-  - VOTE: Rules of the Road and Vehicle Operations. The committee is scheduled to vote on amending Wausau Municipal Code § 10.40.020(c) and § 10.40.040 and repealing § 10.40.100 regarding definitions and rules for areas of operation and prohibited devices.
+  - VOTE: Sex Offender Residency Regulations. The committee is scheduled to vote on creating a new city rule about where sex offenders can live in Wausau.
+  - VOTE: Vehicle Impoundment Rule. The committee is scheduled to vote on creating a new city rule for impounding vehicles.
+  - VOTE: M&R Station Alcohol License Transfer. The committee is scheduled to vote on whether to approve moving the beer and liquor license from 818 S. 3rd Avenue to 740 Washington Street.
+  - VOTE: Rules of the Road for Vehicles. The committee is scheduled to vote on amending city rules about vehicle operations and removing rules about prohibited devices.
+  - VOTE: Various License Applications. The committee is scheduled to vote on approval or denial of various license applications.
 - [Monday, Dec 21, 5:30 PM: Village of Weston, Finance & Human Resources Committee (residents can speak)](https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12212026-2002)
   - VOTE: Sanitary sewer rates for 2027. The committee will vote on what residents will pay for sewer service next year. This was discussed at the last meeting but no agreement was reached.
   - VOTE: 2027 Fee Schedule. The committee will vote on fees residents and businesses pay to the village for permits, licenses, and services in 2027.
@@ -31,8 +31,7 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - HEARING: Subdivision preliminary plat and zoning changes for approximately 94 acres on Pleasant Drive from Institutional to two-family and single-family residential
 - [Tuesday, Dec 22, 5:15 PM: City of Wausau, Finance Committee Meeting (residents can speak; closed session)](https://wausauwi.portal.civicclerk.com/event/2434/overview)
   - VOTE: River Edge Parkway Grant from B.A. & Esther Greenheck Foundation. The committee is asked to authorize acceptance of a grant for River Edge Parkway.
-  - VOTE: January 1, 2027 Insurance Proposals. The committee is asked to approve insurance proposals effective January 1, 2027.
-  - VOTE: NeoGov Software Sole Source Purchase Request. The committee is asked to approve a sole source request to purchase NeoGov Software.
+  - VOTE: January 1, 2027 insurance proposals and NeoGov Software purchase. The committee is asked to approve insurance proposals and possibly approve a sole source software purchase with a budget change if needed.
 
 ## Contested votes, past week
 
@@ -132,16 +131,19 @@ No failed, tabled or split votes in the past week's summaries.
   - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Plan Commission (December 14, 2026)
   - PAST WEEK: Village of Maine, Board of Trustees Meeting (December 14, 2026)
-- Elections & Open Government: 1 ahead, 3 in the past week
-  - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
-  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
-  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
-  - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
 - Schools & Learning: 1 ahead, 3 in the past week
   - AHEAD: Monday, Dec 21: Wausau School Board, Committee of the Whole Meeting
   - PAST WEEK: Mosinee School Board, Instructional Programs Committee Meeting (December 15, 2026)
   - PAST WEEK: Mosinee School Board, Regular School Board Meeting (December 15, 2026)
   - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
+- Elections & Open Government: 3 in the past week
+  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
+  - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
+  - PAST WEEK: Town of Stettin, Town Board Meeting (December 14, 2026)
+- Parks & Recreation: 1 ahead, 2 in the past week
+  - AHEAD: Tuesday, Dec 22: City of Wausau, Finance Committee Meeting
+  - PAST WEEK: Village of Rib Mountain, Park Commission Regular Meeting (December 14, 2026)
+  - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
 - Public Building Projects: 3 in the past week
   - PAST WEEK: Mosinee School Board, Finance & Building Committee Meeting (December 15, 2026)
   - PAST WEEK: Mosinee School Board, Regular School Board Meeting (December 15, 2026)
@@ -152,9 +154,8 @@ No failed, tabled or split votes in the past week's summaries.
 - Environment & Energy: 2 in the past week
   - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
   - PAST WEEK: Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
-- Parks & Recreation: 2 in the past week
-  - PAST WEEK: Village of Rib Mountain, Park Commission Regular Meeting (December 14, 2026)
-  - PAST WEEK: Village of Rothschild, Village Board (December 14, 2026)
+- Health & Human Services: 1 ahead
+  - AHEAD: Monday, Dec 21: City of Wausau, Public Health & Safety Committee Meeting
 
 ## Crowded public comment, past week
 

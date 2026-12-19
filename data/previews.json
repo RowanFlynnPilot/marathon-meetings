@@ -295,17 +295,18 @@
     "source": "school_board"
   },
   "cb56c5fb94efc69a5763": {
-    "checked": "2026-12-18T20:37:18+00:00",
+    "checked": "2026-12-19T14:18:48+00:00",
     "date": "2026-12-22",
-    "generations": 1,
-    "hash": "579f2ae3e337711e83362bca9dc2ff54b9a3c4fd",
+    "generations": 2,
+    "hash": "e2a730d7afd7199097de3dfd32867f9c95059536",
     "name": "Finance Committee Meeting",
     "preview": {
       "closedSession": true,
-      "generated": "2026-12-17T15:11:52+00:00",
+      "generated": "2026-12-19T14:18:48+00:00",
       "hearings": [],
       "issues": [
-        "budgets_spending"
+        "budgets_spending",
+        "parks_recreation"
       ],
       "items": [
         {
@@ -315,73 +316,68 @@
         },
         {
           "action": "vote",
-          "item": "January 1, 2027 Insurance Proposals",
-          "why": "The committee is asked to approve insurance proposals effective January 1, 2027."
-        },
-        {
-          "action": "vote",
-          "item": "NeoGov Software Sole Source Purchase Request",
-          "why": "The committee is asked to approve a sole source request to purchase NeoGov Software."
+          "item": "January 1, 2027 insurance proposals and NeoGov Software purchase",
+          "why": "The committee is asked to approve insurance proposals and possibly approve a sole source software purchase with a budget change if needed."
         },
         {
           "action": "report",
           "item": "October 2026 General Fund Financial Report",
-          "why": "The committee will discuss the city's general fund finances for October 2026."
+          "why": "The committee will discuss the city's financial performance for October."
         }
       ],
-      "overview": "The Finance Committee will consider a grant for River Edge Parkway and weigh insurance proposals for 2027. The committee will also meet in closed session to discuss insurance litigation strategy with legal counsel.",
+      "overview": "The Finance Committee is scheduled to consider a grant for River Edge Parkway and approve insurance proposals for 2027. The committee will also meet in closed session to discuss litigation strategy related to insurance coverage.",
       "publicComment": true
     },
     "prompt": "5",
     "source": "wausau"
   },
   "d06cb3e10c8da8d689b8": {
-    "checked": "2026-12-18T12:04:49+00:00",
+    "checked": "2026-12-19T14:18:48+00:00",
     "date": "2026-12-21",
-    "generations": 1,
-    "hash": "e07fd997a75aa488fcbda1b07ea7cca003696d63",
+    "generations": 2,
+    "hash": "8cabdc4711984a0fce150cc709dc374262209fb1",
     "name": "Public Health & Safety Committee Meeting",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-16T17:06:03+00:00",
+      "generated": "2026-12-19T14:18:48+00:00",
       "hearings": [],
       "issues": [
         "public_safety",
-        "government_elections"
+        "health_human_services"
       ],
       "items": [
         {
           "action": "vote",
           "item": "Sex Offender Residency Regulations",
-          "why": "The committee is scheduled to vote on creating new Wausau Municipal Code § 9.33, which establishes rules about where sex offenders can live in the city."
+          "why": "The committee is scheduled to vote on creating a new city rule about where sex offenders can live in Wausau."
         },
         {
           "action": "vote",
-          "item": "Vehicle Impoundment Rules",
-          "why": "The committee is scheduled to vote on creating new Wausau Municipal Code § 10.01.070, which sets rules for impounding vehicles."
+          "item": "Vehicle Impoundment Rule",
+          "why": "The committee is scheduled to vote on creating a new city rule for impounding vehicles."
         },
         {
           "action": "vote",
-          "item": "Alcohol License Transfer for M&R Station",
-          "why": "The committee is scheduled to vote on approving or denying the transfer of a Class B beer and liquor license from 818 S. 3rd Avenue to 740 Washington Street for M&R Station LLC."
+          "item": "M&R Station Alcohol License Transfer",
+          "why": "The committee is scheduled to vote on whether to approve moving the beer and liquor license from 818 S. 3rd Avenue to 740 Washington Street."
+        },
+        {
+          "action": "vote",
+          "item": "Rules of the Road for Vehicles",
+          "why": "The committee is scheduled to vote on amending city rules about vehicle operations and removing rules about prohibited devices."
+        },
+        {
+          "action": "report",
+          "item": "Marathon County Homelessness Response Plan",
+          "why": "City staff will present and get feedback on a five-year plan by Marathon County and the City of Wausau to address homelessness."
         },
         {
           "action": "vote",
           "item": "Various License Applications",
-          "why": "The committee is scheduled to vote on approving or denying various license applications."
-        },
-        {
-          "action": "vote",
-          "item": "Rules of the Road and Vehicle Operations",
-          "why": "The committee is scheduled to vote on amending Wausau Municipal Code § 10.40.020(c) and § 10.40.040 and repealing § 10.40.100 regarding definitions and rules for areas of operation and prohibited devices."
-        },
-        {
-          "action": "report",
-          "item": "5-Year Homelessness Response Plan",
-          "why": "City staff will present a draft Marathon County and City of Wausau 5-year Strategic Plan on Homelessness Response for committee feedback."
+          "why": "The committee is scheduled to vote on approval or denial of various license applications."
         }
       ],
-      "overview": "The Public Health & Safety Committee is scheduled to vote on new city rules about sex offender residency and vehicle impoundment. The committee will also consider moving an alcohol license to a new location.",
+      "overview": "The Public Health & Safety Committee is scheduled to vote on new rules about sex offender residency and vehicle impoundment. The committee will also consider moving an alcohol license for M&R Station to a new address on Washington Street.",
       "publicComment": true
     },
     "prompt": "5",
