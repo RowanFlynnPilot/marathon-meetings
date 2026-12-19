@@ -1,4 +1,4 @@
-# Reporter tip sheet: week of Friday, Dec 18
+# Reporter tip sheet: week of Saturday, Dec 19
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
@@ -20,10 +20,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Various License Applications. The committee is scheduled to vote on approving or denying various license applications.
   - VOTE: Rules of the Road and Vehicle Operations. The committee is scheduled to vote on amending Wausau Municipal Code § 10.40.020(c) and § 10.40.040 and repealing § 10.40.100 regarding definitions and rules for areas of operation and prohibited devices.
 - [Monday, Dec 21, 5:30 PM: Village of Weston, Finance & Human Resources Committee (residents can speak)](https://www.westonwi.gov/AgendaCenter/ViewFile/Agenda/_12212026-2002)
-  - VOTE: Sanitary sewer rates for 2027. The committee will vote on what residents pay for sewer service next year after a failed vote in November left the question unresolved.
-  - VOTE: 2027 Fee Schedule. The committee will vote on a list of fees residents and businesses pay for village services and permits in the coming year.
-  - VOTE: 2027 Budget adjustments. The committee will vote on changes to the village's spending plan for 2027 before it goes to the full board.
-  - VOTE: Accounts Receivable Policy. The committee will vote on rules for how the village writes off unpaid bills and collects past-due money.
+  - VOTE: Sanitary sewer rates for 2027. The committee will vote on what residents will pay for sewer service next year. This was discussed at the last meeting but no agreement was reached.
+  - VOTE: 2027 Fee Schedule. The committee will vote on fees residents and businesses pay to the village for permits, licenses, and services in 2027.
+  - VOTE: 2027 Budget adjustments. The committee will vote on changes to the village's 2027 spending plan after reviewing departmental reports.
 - [Monday, Dec 21, 5:30 PM: Wausau School Board, Special Meeting (closed session)](https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358)
   - VOTE: Annual School Safety Reports. The board will act on annual safety assessments, violence prevention drills, and safety plans presented by Andy Grimm.
 - [Monday, Dec 21, 6:00 PM: Village of Kronenwetter, Revised Plan Commission Meeting (residents can speak)](https://kronenwetter-wi.municodemeetings.com/bc-pc/page/revised-plan-commission-meeting-1)
@@ -93,14 +92,14 @@ No failed, tabled or split votes in the past week's summaries.
   - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
   - PAST WEEK: DC Everest School Board, Regular School Board Meeting (December 16, 2026)
   - PAST WEEK: City of Wausau, Community Development Authority Board Meeting (December 15, 2026)
-- Government Staffing & Pay: 8 in the past week
+- Government Staffing & Pay: 1 ahead, 8 in the past week
+  - AHEAD: Monday, Dec 21: Village of Weston, Finance & Human Resources Committee
   - PAST WEEK: Marathon County, Executive Committee Meeting (December 17, 2026)
   - PAST WEEK: DC Everest School Board, Regular School Board Meeting (December 16, 2026)
   - PAST WEEK: Mosinee School Board, Personnel Committee Meeting (December 15, 2026)
   - PAST WEEK: Wausau School Board, Regular Meeting (December 14, 2026)
-- Water & Utilities: 2 ahead, 6 in the past week
+- Water & Utilities: 1 ahead, 6 in the past week
   - AHEAD: Monday, Dec 21: Village of Weston, Village Board of Trustees
-  - AHEAD: Monday, Dec 21: Village of Weston, Finance & Human Resources Committee
   - PAST WEEK: City of Wausau, Board of Public Works Meeting (December 15, 2026)
   - PAST WEEK: Village of Weston, Public Works Committee (December 14, 2026)
   - PAST WEEK: Village of Kronenwetter, Village Board Meeting (December 14, 2026)
@@ -197,7 +196,7 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 17 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
+- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 18 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
 
 ## Next week's meetings without a preview
 

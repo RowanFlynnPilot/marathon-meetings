@@ -1,6 +1,6 @@
 {
   "08b73d10d80563db4eee": {
-    "checked": "2026-12-18T12:04:49+00:00",
+    "checked": "2026-12-19T03:04:48+00:00",
     "date": "2026-12-21",
     "generations": 1,
     "hash": "f06abc80cd8ed4bf8d5a082f439a9303c83ae511",
@@ -122,53 +122,48 @@
     "source": "weston"
   },
   "486c847d5c6620406795": {
-    "checked": "2026-12-18T12:04:49+00:00",
+    "checked": "2026-12-19T03:04:48+00:00",
     "date": "2026-12-21",
-    "generations": 1,
-    "hash": "ab4a08bbc4ab3d341b92b8973ac20b00c6860f80",
+    "generations": 2,
+    "hash": "2cafe6e61f65665199d0446801d0eb1dbf1b87e1",
     "name": "Finance & Human Resources Committee",
     "preview": {
       "closedSession": false,
-      "generated": "2026-12-17T06:01:35+00:00",
+      "generated": "2026-12-19T03:04:48+00:00",
       "hearings": [],
       "issues": [
         "taxes_fees",
         "budgets_spending",
-        "water_utilities"
+        "staffing_pay"
       ],
       "items": [
         {
           "action": "vote",
           "item": "Sanitary sewer rates for 2027",
-          "why": "The committee will vote on what residents pay for sewer service next year after a failed vote in November left the question unresolved."
+          "why": "The committee will vote on what residents will pay for sewer service next year. This was discussed at the last meeting but no agreement was reached."
         },
         {
           "action": "vote",
           "item": "2027 Fee Schedule",
-          "why": "The committee will vote on a list of fees residents and businesses pay for village services and permits in the coming year."
+          "why": "The committee will vote on fees residents and businesses pay to the village for permits, licenses, and services in 2027."
         },
         {
           "action": "vote",
           "item": "2027 Budget adjustments",
-          "why": "The committee will vote on changes to the village's spending plan for 2027 before it goes to the full board."
+          "why": "The committee will vote on changes to the village's 2027 spending plan after reviewing departmental reports."
         },
         {
           "action": "report",
-          "item": "Staff pay adjustments for 2027",
-          "why": "Finance staff will present a report on proposed pay changes for village employees, which the committee may discuss."
-        },
-        {
-          "action": "vote",
-          "item": "Accounts Receivable Policy",
-          "why": "The committee will vote on rules for how the village writes off unpaid bills and collects past-due money."
+          "item": "Staff compensation adjustments for 2027",
+          "why": "The committee will hear a report on proposed pay changes for village employees in the new year."
         },
         {
           "action": "discussion",
-          "item": "Ethics rules for boards and staff",
-          "why": "The committee will discuss how to handle ethics and conflicts of interest among village officials and employees."
+          "item": "Ethics function for committees and staff",
+          "why": "The committee will discuss how ethics rules should work for village committees, commissions, and staff members."
         }
       ],
-      "overview": "The Finance Committee will decide on sewer rates, fees, a budget adjustment, and an ethics policy that affects how the village handles conflicts of interest among board members and staff.",
+      "overview": "The Finance & Human Resources Committee will decide on 2027 sanitary sewer rates, a new fee schedule, and the 2027 budget. The committee will also discuss village ethics rules.",
       "publicComment": true
     },
     "prompt": "5",
@@ -215,61 +210,8 @@
     "prompt": "5",
     "source": "school_board"
   },
-  "8ace6d8325e2e48f838b": {
-    "checked": "2026-12-16T22:03:50+00:00",
-    "date": "2026-12-16",
-    "generations": 2,
-    "hash": "235bbab82112980096a1edc6084bd9bacc950acc",
-    "name": "Regular School Board Meeting",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-12-15T19:38:07+00:00",
-      "hearings": [],
-      "issues": [
-        "borrowing_debt",
-        "budgets_spending",
-        "staffing_pay"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "General Obligation Bonds for $94.1 million",
-          "why": "The board will vote on resolutions to authorize bonds and schedule a referendum election so voters can approve borrowing for facility projects."
-        },
-        {
-          "action": "vote",
-          "item": "Second reading of four district policies",
-          "why": "The board will vote on updated rules covering disability discrimination, school clubs, public records access, and wellness programs."
-        },
-        {
-          "action": "report",
-          "item": "Teacher compensation study results",
-          "why": "The superintendent will present findings from a pay study to inform decisions about teacher wages."
-        },
-        {
-          "action": "discussion",
-          "item": "School calendar and start date waiver",
-          "why": "The board will hear a request to start school before the state's standard date and discuss the upcoming school calendar."
-        },
-        {
-          "action": "report",
-          "item": "Facility study update",
-          "why": "The superintendent will report on a study of district buildings and infrastructure needs."
-        },
-        {
-          "action": "vote",
-          "item": "Senior high boys' basketball trip to Florida",
-          "why": "The board will consider approving a student athletics trip."
-        }
-      ],
-      "overview": "The DC Everest School Board is scheduled to vote on a $94.1 million bond to fund facility improvements and set a referendum election date. The board will also hear about teacher pay and the school calendar.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "dc_everest"
-  },
   "942e11c7b1d176648eaf": {
-    "checked": "2026-12-18T12:04:49+00:00",
+    "checked": "2026-12-19T03:04:48+00:00",
     "date": "2026-12-21",
     "generations": 1,
     "hash": "14fa5bcd1b01eb61b75310de1f7b8c3f252d69bf",
