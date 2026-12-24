@@ -3801,17 +3801,6 @@
       "processed_at": "2026-12-04T14:12:35.666846+00:00",
       "summary_file": "summaries/marathon-marathon-county-infrastructure-committee-meeting-y9actbkctx0.md"
     },
-    "dg_502": {
-      "title": "School Board Director's Attendance - 2026-12-07",
-      "source": "mosinee_schools",
-      "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=502",
-      "upload_date": "20261207",
-      "meeting_date": "20261207",
-      "duration": null,
-      "video_url": null,
-      "processed_at": "2026-12-07T08:22:48.347595+00:00",
-      "summary_file": "summaries/mosinee-schools-school-board-directors-attendance-2026-12-07-dg-502.md"
-    },
     "4Eox-kyTYJ4": {
       "title": "Community Life & Public Safety",
       "source": "weston",
@@ -5146,5 +5135,8 @@
       "processed_at": "2026-12-24T03:26:47.953979+00:00",
       "summary_file": "summaries/stettin-planning-commission-2026-09-01-hg-2161361604435376915696576174464549452.md"
     }
-  }
+  },
+  "retired": [
+    "dg_502"
+  ]
 }

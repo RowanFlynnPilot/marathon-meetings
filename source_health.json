@@ -1,6 +1,6 @@
 {
   "weston:upcoming": {
-    "checks": 16,
+    "checks": 17,
     "failing_since": "2026-12-24T02:45:38+00:00",
     "last_error": "https://www.westonwi.gov/agendacenter: the site put a browser check (a bot challenge) in front of the page; the tracker does not work around these"
   }
