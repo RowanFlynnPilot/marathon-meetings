@@ -1,81 +1,174 @@
 {
-  "overview": "Based on the published agenda, the Wausau School District's Committee of the Whole was scheduled to address compliance and planning matters for the 2026–27 school year. The board was expected to designate open enrollment seat availability, approve annual school safety reports, and hear updates on professional development and the Wausau East hockey program.",
-  "committee": "Committee of the Whole",
+  "overview": "The Wausau School Board's Committee of the Whole met on Monday, December 21, 2026, and took action on three items before adjourning. The board recommended approving open enrollment seat availability for the 2027-28 school year, with no limits for regular education grades K-12 and no spaces available for special education programs. The board also recommended approving state-required school safety reporting documents. The longest discussion focused on the Wausau East boys hockey program, where Principal Luke Barth updated the board on repeated failed co-op votes at the Wisconsin Valley Conference and outlined a plan to propose a two-year East-West co-op at an emergency conference meeting in January. Board members spoke forcefully against the conference's repeated rejections, with several arguing it harms student-athletes and unfairly benefits rival schools.",
+  "committee": "Wausau School Board Committee of the Whole",
+  "presiding": "James Bouché, President",
   "agenda": [
     {
-      "time": "N/A",
-      "item": "Call to Order"
+      "time": "0:00",
+      "item": "Approve minutes of November 23, 2026 meeting"
     },
     {
-      "time": "N/A",
-      "item": "Approve the Minutes"
+      "time": "0:00",
+      "item": "Audit of the bills"
     },
     {
-      "time": "N/A",
-      "item": "Public and Student Comment"
+      "time": "0:00",
+      "item": "Open enrollment seat availability for 2027-28 school year"
     },
     {
-      "time": "N/A",
-      "item": "Audit of the Bills"
+      "time": "0:00",
+      "item": "School safety reporting compliance — approval of state-required safety documents"
     },
     {
-      "time": "N/A",
-      "item": "Open Enrollment Seat Availability (Action Requested)"
+      "time": "5:03",
+      "item": "Professional development update — elementary and secondary teachers and administrators"
     },
     {
-      "time": "N/A",
-      "item": "Annual School Safety Reports (Action Requested)"
+      "time": "30:00",
+      "item": "Wausau East boys hockey program status update"
     },
     {
-      "time": "N/A",
-      "item": "Educational Update"
+      "time": "0:00",
+      "item": "Adjournment of Committee of the Whole and convening of Special Meeting"
     },
     {
-      "time": "N/A",
-      "item": "Wausau East Hockey Update"
+      "time": "0:00",
+      "item": "Special Meeting — approve safety assessments, violence prevention drills, and safety plans"
     },
     {
-      "time": "N/A",
-      "item": "Adjourn"
+      "time": "0:00",
+      "item": "Motion to enter closed session under Wisconsin Statute 19.85(g) — potential litigation"
     }
   ],
   "discussions": [
     {
-      "item": "Open Enrollment Seat Availability",
-      "body": "The board was scheduled to designate the number of open enrollment spaces for regular education by grade and special education by program for the 2027–28 school year. Wisconsin state law requires school boards to make this decision at a January meeting. The district must consider various factors to determine how many seats are available for students from outside the district."
+      "item": "Open enrollment seat availability for 2027-28 school year",
+      "body": "A district administrator presented recommendations for how many non-resident students the district will accept under Wisconsin's open enrollment law for the 2027-28 school year. The recommendation was no limits for regular education grades K-12. Red Granite and Montessori programs would hold lotteries in February per state law. For special education, all programs and services K-12 were found to be at capacity, so no open enrollment spaces were recommended. The committee voted to forward the recommendation to the full board with no questions asked."
     },
     {
-      "item": "Annual School Safety Reports",
-      "body": "School safety coordinator Andy Grimm was expected to request board approval of compliance with state-mandated safety reporting. The approval was scheduled to cover board-approved safety assessments, violence prevention drills, and safety plans across the district."
+      "item": "School safety reporting compliance",
+      "body": "District safety coordinator Mr. Grimm asked the committee to approve four state-required forms to be uploaded to the Wisconsin Department of Justice Office of School Safety. The forms covered safety training, safety assessments, violence prevention drills, and review and approval of the district safety plan. No questions were raised. The committee voted to recommend approval to the full board."
     },
     {
-      "item": "Educational Update",
-      "body": "Dr. Katie Colwell, Julie Schell, and Dr. Jon Tomski were scheduled to present an update on upcoming professional development opportunities across the district. The presentation was estimated to take 10 minutes."
+      "item": "Professional development update",
+      "body": "Dr. Katie Colwell and Julie Shell presented a broad update on professional development happening across the district for administrators and teachers. Topics included a rapid-cycle feedback coaching model for principals in partnership with CESA 9, literacy alignment work at elementary grade levels, and secondary priorities including artificial intelligence integration, Canvas learning management software, and college and career readiness. Board member Pat McKee asked whether teachers receive professional development to identify high-potential or gifted students who may not show up well on standardized tests. Staff acknowledged no formal PD specifically targets gifted identification but noted tools like the CogAT assessment and efforts to allow students to show learning through multiple formats. Board member Sarah Brock noted that underfunding of required special education services — funded at roughly 35 percent — limits resources available for other student populations."
     },
     {
-      "item": "Wausau East Hockey Update",
-      "body": "Principal Luke Barth was scheduled to provide an update on the status of Wausau East High School's hockey program."
+      "item": "Wausau East boys hockey program status update",
+      "body": "Principal Luke Barth of Wausau East reported that the Wisconsin Valley Conference (WVC) has now voted down a proposed East-West varsity hockey co-op three times, most recently at a December 9 meeting. He said six student-athletes chose not to skate this season and two have transferred to Wausau West. Only three East students currently play, at the JV level within the West program. Barth said he plans to bring a two-year co-op proposal with an agreed non-renewal to a WVC emergency meeting in January, before the WIAA's February 1 deadline. Board members spoke at length about their frustration, with one member arguing the rejections were driven by Stevens Point's fear that West would become a stronger competitor, not by any legitimate concern about team numbers. Superintendent Bushman said he had never seen a co-op voted down in his career and called the outcome surprising and disappointing. Brock asked how community members could support the students; Barth suggested letters of support and a unified community voice."
     }
   ],
-  "publicComment": "A public and student comment period was included on this agenda.",
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "Board was expected to vote on designating open enrollment seat availability by grade and special education program for the 2027–28 school year.",
-    "Board was expected to approve the district's annual school safety reports for state compliance."
+    "Recommend to the full board approval of open enrollment seat availability for 2027-28: no limits for regular education K-12, no spaces for special education programs",
+    "Recommend to the full board approval of state-required school safety reporting forms",
+    "Principal Barth to present a two-year East-West varsity hockey co-op proposal at a WVC emergency meeting in January before the WIAA February 1 deadline",
+    "Board suggested the WVC adopt a rule requiring at least three months' notice before dissolving a co-op agreement",
+    "Special Meeting convened and approved the safety assessments, violence prevention drills, and safety plans",
+    "Board voted to enter closed session under Wisconsin Statute 19.85(g) for potential litigation"
   ],
   "issues": [
-    "schools_learning"
+    "schools_learning",
+    "public_safety"
   ],
   "topics": [
     "Open Enrollment",
-    "School Safety",
+    "School Safety Reporting",
     "Professional Development",
-    "Wausau East High School",
-    "Athletics"
+    "Wausau East Hockey Co-op",
+    "Wisconsin Valley Conference"
   ],
-  "_source": "boardbook_agenda",
+  "attendance": {
+    "present": [
+      "James Bouché",
+      "Lance Trollop",
+      "Sarah Brock",
+      "Cory Sillars",
+      "Charles Burger",
+      "Jon Creisher",
+      "Pat McKee"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approve minutes of November 23, 2026 meeting",
+      "motion": null,
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Audit of the bills",
+      "motion": null,
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Recommend to full board: open enrollment seat availability for 2027-28 school year",
+      "motion": "Motion to recommend to the full board approval of regular and special education non-resident spaces available under open enrollment for the 2027-28 school year as presented",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Recommend to full board: school safety assessments, violence prevention drills, and safety plans",
+      "motion": "Motion to recommend to the full board approval of the safety assessments, violence prevention drills, and safety plans",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjourn Committee of the Whole",
+      "motion": null,
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Special Meeting: approve safety assessments, violence prevention drills, and safety plans",
+      "motion": "Motion to approve the safety assessments, violence prevention drills, and safety plans as presented",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Enter closed session under Wisconsin Statute 19.85(g) — potential litigation",
+      "motion": "Motion to go into closed session under the statutes of 19.85(g) potential litigation",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": "7-0",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 49924,
+  "_transcript_hash": "3016a777ac830109",
   "title": "Committee of the Whole Meeting - 2026-12-21",
-  "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779233",
+  "url": "https://www.youtube.com/watch?v=wP5M1gu6BC0",
   "source": "school_board",
   "doc_url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779233",
-  "processed_at": "2026-12-24T02:44:05.363974+00:00"
+  "processed_at": "2026-12-24T03:28:18.766222+00:00"
 }

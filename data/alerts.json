@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "id": "r_bb_779233",
+      "kind": "result",
+      "source": "school_board",
+      "board": "Wausau School Board",
+      "meeting": "Committee of the Whole Meeting",
+      "date": "2026-12-21",
+      "time": "",
+      "issues": [
+        "schools_learning",
+        "public_safety"
+      ],
+      "text": "The Wausau School Board's Committee of the Whole met on Monday, December 21, 2026, and took action on three items before adjourning. The board recommended approving open enrollment seat availability for the 2027-28 school year, with no limits for regular education grades K-12 and no spaces available for special education programs. The board also recommended approving state-required school safety reporting documents.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_779233/",
+      "first_seen": "2026-12-24T03:28:45+00:00"
+    },
+    {
       "id": "a_ca9daefbfa0c76e3b2fc",
       "kind": "agenda",
       "source": "wausau",
@@ -3999,6 +4016,7 @@
     "r_bb_778459": "2026-12-10T02:59:26+00:00",
     "r_bb_778498": "2026-12-10T02:59:26+00:00",
     "r_bb_779222": "2026-12-15T22:06:29+00:00",
+    "r_bb_779233": "2026-12-24T03:28:45+00:00",
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
     "r_cc_2505": "2026-12-12T21:02:50+00:00",
     "r_cc_3652": "2026-12-14T05:28:57+00:00",

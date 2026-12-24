@@ -1,0 +1,44 @@
+{
+  "overview": "Based on the published agenda, the Town of Stettin will hold a public hearing on its proposed 2027 budget on November 16, 2026, followed by a special town meeting where electors are scheduled to vote on the 2026 tax levy to be collected in 2027. This is the formal process by which the town budget and tax rate are set for the coming year.",
+  "committee": "Town of Stettin Board",
+  "presiding": "",
+  "agenda": [
+    {
+      "time": "7:00 PM",
+      "item": "Public Hearing on Proposed 2027 Budget"
+    },
+    {
+      "time": "Immediately following public hearing",
+      "item": "Special Town Meeting of Electors - Vote on 2026 Town Tax Levy to be Collected in 2027"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Public Hearing on Proposed 2027 Budget",
+      "body": "The town was set to hold a public hearing on its proposed 2027 budget. Residents were expected to have the opportunity to review and comment on the town's spending plan for the coming year. The detailed budget was available for inspection by appointment with the town clerk."
+    },
+    {
+      "item": "Vote on 2026 Town Tax Levy to be Collected in 2027",
+      "body": "Town electors were scheduled to vote on the 2026 tax levy, which will be collected from residents in 2027. This vote determines the total amount of property tax revenue the town will raise in the coming year."
+    }
+  ],
+  "publicComment": "Public comment was indicated on the agenda through the public hearing format.",
+  "actionItems": [
+    "Town electors scheduled to vote on approval of the 2026 town tax levy to be collected in 2027"
+  ],
+  "issues": [
+    "taxes_fees",
+    "budgets_spending"
+  ],
+  "topics": [
+    "Budget",
+    "Tax Levy",
+    "2027 Budget Hearing"
+  ],
+  "_source": "agenda",
+  "title": "Town Board: Special 2027 Budget Hearing and Levy Meeting - 2026-11-16",
+  "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m694wm4eryewnw3ejtmfnv72",
+  "source": "stettin",
+  "doc_url": "https://app.heygov.com/townofstettin.org/meetings/me_01m694wm4eryewnw3ejtmfnv72",
+  "processed_at": "2026-12-24T03:23:41.083877+00:00"
+}

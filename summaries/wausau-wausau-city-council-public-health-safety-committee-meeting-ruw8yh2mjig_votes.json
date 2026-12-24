@@ -1,0 +1,288 @@
+{
+  "event_id": 2472,
+  "agenda_id": 2783,
+  "items": [
+    {
+      "number": "1",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve",
+          "passed": true,
+          "initiator": "Carol Lukens",
+          "seconder": "Sarah Watson",
+          "yes": [
+            "Lou Larson",
+            "Carol Lukens",
+            "Kristin Slonski",
+            "Bruce Trueblood",
+            "Sarah Watson"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Regular Public Health & Safety Committee Minutes",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "PublicHealth&Safety_Regular_116162026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13851)",
+              "type": "application/pdf",
+              "size": 226799
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Approval or denial of various license applications.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve as presented",
+              "passed": true,
+              "initiator": "Kristin Slonski",
+              "seconder": "Bruce Trueblood",
+              "yes": [
+                "Lou Larson",
+                "Carol Lukens",
+                "Kristin Slonski",
+                "Bruce Trueblood",
+                "Sarah Watson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "License List",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13847)",
+              "type": "application/pdf",
+              "size": 188995
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Consider approval or denial of Alcohol Beverage License Transfer of the \"Class B\" Beer & Liqour License for M&R Station currently located at 818 S. 3rd Avenue to new location at 740 Washington Street, Richard Gordon DBA M&R Station LLC, owners Rick Gordon.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve",
+              "passed": false,
+              "initiator": "Bruce Trueblood",
+              "seconder": "Kristin Slonski",
+              "yes": [
+                "Bruce Trueblood"
+              ],
+              "no": [
+                "Lou Larson",
+                "Carol Lukens",
+                "Kristin Slonski",
+                "Sarah Watson"
+              ],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Creating Wausau Municipal Code \u00a7 10.01.070 Impoundment.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "postpone consideration of this item to the next meeting",
+              "passed": true,
+              "initiator": "Carol Lukens",
+              "seconder": "Sarah Watson",
+              "yes": [
+                "Lou Larson",
+                "Carol Lukens",
+                "Kristin Slonski",
+                "Bruce Trueblood",
+                "Sarah Watson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Staff Memo for impoundment Ordinance",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13859)",
+              "type": "application/pdf",
+              "size": 99058
+            },
+            {
+              "name": "Ordinance Creating 10.01.170 Impoundment",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12820)",
+              "type": "application/pdf",
+              "size": 108112
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "d",
+          "name": "Creating Wausau Municipal Code \u00a7 9.33 Sex Offender Residency Regulations.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Ordinance Creating Sexual Offender Residency Restrictions",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13860)",
+              "type": "application/pdf",
+              "size": 209553
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "e",
+          "name": "Amending Wausau Municipal Code \u00a7 10.40.020(c) Definitions and \u00a7 10.40.040 Rules of the Road and Areas of Operations, and Repealing \u00a7 10.40.100 Prohibited Devices.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve",
+              "passed": true,
+              "initiator": "Kristin Slonski",
+              "seconder": "Sarah Watson",
+              "yes": [
+                "Lou Larson",
+                "Carol Lukens",
+                "Kristin Slonski",
+                "Bruce Trueblood",
+                "Sarah Watson"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Staff Memo for Amendment to E-bike Ordinance",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13856)",
+              "type": "application/pdf",
+              "size": 107357
+            },
+            {
+              "name": "Ordinance Amending E-Bike Regulation Dec 2026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13857)",
+              "type": "application/pdf",
+              "size": 211964
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "f",
+          "name": "Presentation and feedback on the draft Marathon County and City of Wausau 5-year Strategic Plan on Homelessness Response.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve recommending the plan to the Common Council",
+              "passed": true,
+              "initiator": "Sarah Watson",
+              "seconder": "Carol Lukens",
+              "yes": [
+                "Lou Larson",
+                "Carol Lukens",
+                "Kristin Slonski",
+                "Sarah Watson"
+              ],
+              "no": [
+                "Bruce Trueblood"
+              ],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Final Draft Strategic Plan",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13849)",
+              "type": "application/pdf",
+              "size": 986847
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Tavern Activities Report from November 2026.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "November 2026 Tavern Report",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13850)",
+              "type": "application/pdf",
+              "size": 455385
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "adjourn",
+          "passed": true,
+          "initiator": "Sarah Watson",
+          "seconder": "Carol Lukens",
+          "yes": [
+            "Lou Larson",
+            "Carol Lukens",
+            "Kristin Slonski",
+            "Bruce Trueblood",
+            "Sarah Watson"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "event_id": 2434,
+  "agenda_id": 2701,
+  "items": [
+    {
+      "number": "1",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "approve",
+          "passed": true,
+          "initiator": "Sarah Watson",
+          "seconder": "Vicki Tierney",
+          "yes": [
+            "Sarah Watson",
+            "Tom Neal",
+            "Michael  Martens",
+            "Vicki Tierney",
+            "Matt Hoenecke"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Regular Finance Committee Minutes",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Finance_Regular_12082026_Minutes",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12829)",
+              "type": "application/pdf",
+              "size": 252797
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "October 2026 General Fund Financial Report.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "October 2026 General Fund Financial Report",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13862)",
+              "type": "application/pdf",
+              "size": 87801
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Authorizing River Edge Parkway Grant from the B.A. & Esther Greenheck Foundation.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve the grant",
+              "passed": true,
+              "initiator": "Sarah Watson",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Sarah Watson",
+                "Tom Neal",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Matt Hoenecke"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [
+            {
+              "name": "Staff Memo",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13852)",
+              "type": "application/pdf",
+              "size": 111076
+            },
+            {
+              "name": "River Edge Parkway Extensions",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13853)",
+              "type": "application/pdf",
+              "size": 71086
+            },
+            {
+              "name": "City of Wausau Grant Acceptance & Management Policy",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13854)",
+              "type": "application/pdf",
+              "size": 211017
+            },
+            {
+              "name": "Resolution",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13863)",
+              "type": "application/pdf",
+              "size": 115475
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Authorizing the January 1, 2027 Insurance Proposals, possible approval of Sole Source Request for the purchase of NeoGov Software, and related budget modification if necessary.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "Sole Source Request",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13890)",
+              "type": "application/pdf",
+              "size": 853867
+            },
+            {
+              "name": "Gander Consulting Group  RE: 2027 Property & Casualty RFP Results",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13895)",
+              "type": "application/pdf",
+              "size": 533657
+            },
+            {
+              "name": "Gander Consulting Group Results",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13896)",
+              "type": "application/pdf",
+              "size": 2976337
+            },
+            {
+              "name": "City of Wausau Fleet List",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=13893)",
+              "type": "application/pdf",
+              "size": 83938
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Closed Session.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Adjourn to Closed Session pursuant to Wisconsin State Statute \u00a7 19.85 (1)(g) for conferring with legal counsel for the governmental body who is rendering oral or written advice concerning strategy to be adopted by the body with respect to litigation in which it is or is likely to become involved, regarding proposals received for January 1, 2027 insurance coverage.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "to [AGENDA_ITEM_NAME]",
+              "passed": true,
+              "initiator": "Sarah Watson",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Sarah Watson",
+                "Tom Neal",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Matt Hoenecke"
+              ],
+              "no": [],
+              "abstain": []
+            },
+            {
+              "motion": "Reconvene into Open Session",
+              "passed": true,
+              "initiator": "Sarah Watson",
+              "seconder": "Tom Neal",
+              "yes": [
+                "Sarah Watson",
+                "Tom Neal",
+                "Michael  Martens",
+                "Vicki Tierney",
+                "Matt Hoenecke"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Reconvene into Open Session, if necessary, to take action on Closed Session items.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "renew coverage with Cities & Villages Mutual Insurance for a period of 1 year",
+          "passed": true,
+          "initiator": "Tom Neal",
+          "seconder": "Matt Hoenecke",
+          "yes": [
+            "Sarah Watson",
+            "Tom Neal",
+            "Michael  Martens",
+            "Vicki Tierney",
+            "Matt Hoenecke"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "7",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "adjourn",
+          "passed": true,
+          "initiator": "Vicki Tierney",
+          "seconder": "Sarah Watson",
+          "yes": [],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

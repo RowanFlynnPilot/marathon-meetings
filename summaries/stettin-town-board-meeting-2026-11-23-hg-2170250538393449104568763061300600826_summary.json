@@ -1,0 +1,192 @@
+{
+  "overview": "The Stettin Town Board approved the 2027 budget and a 2027 Humane Society contract at its November 23, 2026 meeting. The budget passed unanimously. The Humane Society contract passed 2-1, with Supervisor Thunder voting no. The board also confirmed that a letter from the town attorney should be sent about a chicken-keeping issue at a local property.",
+  "committee": "Town of Stettin Town Board",
+  "presiding": "Tim Buttke, Town Chairman",
+  "agenda": [
+    {
+      "time": "7:00 pm",
+      "item": "Call to order and pledge of allegiance"
+    },
+    {
+      "time": "N/A",
+      "item": "Approval of October 12, 2026 board meeting minutes"
+    },
+    {
+      "time": "N/A",
+      "item": "Treasurer's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Zoning Administrator's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Clerk's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Public comment period"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and possible action on 2027 Budget"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and possible action on 2027 Humane Society Contract"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and possible action on county rezone forms"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion and possible action on tax newsletter"
+    },
+    {
+      "time": "N/A",
+      "item": "Chairman's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Supervisor Skrzypchak's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "Supervisor Thunder's Report"
+    },
+    {
+      "time": "N/A",
+      "item": "New business: next meeting agenda and town attorney fees"
+    },
+    {
+      "time": "N/A",
+      "item": "Review and approval of accounts payable"
+    },
+    {
+      "time": "8:25 pm",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "2027 Budget",
+      "body": "The board voted to approve the 2027 budget. Skrzypchak moved and Thunder seconded. The motion carried."
+    },
+    {
+      "item": "2027 Humane Society Contract",
+      "body": "The board voted on a contract with the Humane Society for 2027. Skrzypchak moved to approve and Buttke seconded. Thunder voted no. The motion passed 2-1."
+    },
+    {
+      "item": "County Rezone Forms",
+      "body": "The board discussed county rezone forms. No action was taken."
+    },
+    {
+      "item": "Tax Newsletter",
+      "body": "The board discussed the tax newsletter. No action was taken. Earlier in the meeting, the board had decided to include information about a county POWTS (private on-site wastewater treatment system) fee in the newsletter."
+    },
+    {
+      "item": "Chicken-keeping complaint at 800 Green Leaf Circle",
+      "body": "The town attorney sent a draft letter about a chicken-keeping issue at a local property. The board confirmed that the letter should be sent."
+    },
+    {
+      "item": "Public flag replacement at town hall",
+      "body": "A resident asked that the flags on the town hall flagpole be replaced because wind had damaged them. The clerk will have the road crew replace the flags."
+    }
+  ],
+  "publicComment": "One resident spoke during the public comment period. The resident asked that the damaged flags on the town hall flagpole be replaced.",
+  "publicCommentSpeakers": "1",
+  "actionItems": [
+    "2027 budget approved",
+    "2027 Humane Society contract approved (2-1)",
+    "Town attorney letter about chicken-keeping at 800 Green Leaf Circle confirmed to be sent",
+    "Clerk will have road crew replace damaged flags on town hall flagpole",
+    "Board to schedule road crew employee reviews",
+    "Zoning Administrator to place Trent Rebeck's special exception application at 143344 County Road U on the January Plan Commission agenda",
+    "Planning Commission to meet December 1 for Shelly Special Exception Hearing at 142957 Stettin Drive",
+    "Town attorney fee increase to be placed on next meeting agenda",
+    "Accounts payable vouchers approved; Treasurer to send checks",
+    "Next regular board meeting set for December 14, 2026"
+  ],
+  "issues": [
+    "budgets_spending",
+    "health_human_services"
+  ],
+  "topics": [
+    "Budget",
+    "Humane Society Contract",
+    "Zoning Permits",
+    "Roads",
+    "Tax Newsletter"
+  ],
+  "attendance": {
+    "present": [
+      "Tim Buttke",
+      "Dale Skrzypchak",
+      "Dave Thunder",
+      "Faye Zernicke",
+      "Marlo Turner"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approval of October 12, 2026 board meeting minutes",
+      "motion": "Approve the minutes of the October 12, 2026 board meeting",
+      "mover": "Dave Thunder",
+      "second": "Dale Skrzypchak",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "2027 Budget",
+      "motion": "Approve the 2027 budget",
+      "mover": "Dale Skrzypchak",
+      "second": "Dave Thunder",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "2027 Humane Society Contract",
+      "motion": "Approve the 2027 Humane Society contract",
+      "mover": "Dale Skrzypchak",
+      "second": "Tim Buttke",
+      "outcome": "Approved",
+      "tally": "2-1",
+      "no": [
+        "Dave Thunder"
+      ],
+      "abstain": []
+    },
+    {
+      "item": "Accounts payable vouchers",
+      "motion": "Approve the vouchers and have the Treasurer send out the checks",
+      "mover": "Dale Skrzypchak",
+      "second": "Dave Thunder",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjournment",
+      "motion": "Adjourn at 8:25 pm",
+      "mover": "Dave Thunder",
+      "second": "Dale Skrzypchak",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "minutes",
+  "title": "Town Board Meeting - 2026-11-23",
+  "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m7wssqjdtk977f6aaxb6z7zt",
+  "source": "stettin",
+  "doc_url": "https://app.heygov.com/townofstettin.org/meetings/me_01m7wssqjdtk977f6aaxb6z7zt",
+  "processed_at": "2026-12-24T03:23:35.886866+00:00"
+}
