@@ -1,6 +1,7 @@
 {
-  "overview": "Based on the published agenda, the Wausau School District Board of Education was scheduled to hold a special meeting to consider annual school safety reports and to enter a closed session to discuss potential litigation. The meeting was expected to be brief, with safety reports presented and a legal matter to be addressed in private.",
-  "committee": "Special Meeting",
+  "overview": "The Wausau School Board held a brief special meeting on Monday, December 21, 2026. The board approved safety assessments, violence prevention drills, and safety plans. The board then voted unanimously to enter closed session to discuss potential litigation.",
+  "committee": "Wausau School Board",
+  "presiding": "James Bouché, President",
   "agenda": [
     {
       "time": "N/A",
@@ -8,49 +9,80 @@
     },
     {
       "time": "N/A",
-      "item": "Annual School Safety Reports (Action Requested)"
+      "item": "Approval of Safety Assessments, Violence Prevention Drills, and Safety Plans"
     },
     {
       "time": "N/A",
-      "item": "Request for Closed Session Pursuant to State Statutes"
-    },
-    {
-      "time": "N/A",
-      "item": "Discussion Regarding Potential Litigation 19.85 (g)"
-    },
-    {
-      "time": "N/A",
-      "item": "Adjourn"
+      "item": "Motion to Enter Closed Session – Potential Litigation (Wis. Stat. 19.85)"
     }
   ],
   "discussions": [
     {
-      "item": "Annual School Safety Reports",
-      "body": "Andy Grimm was scheduled to present annual safety assessments, violence prevention drills, and safety plans. The presentation was estimated to take one minute. The board was expected to request action on these safety reports."
+      "item": "Approval of Safety Assessments, Violence Prevention Drills, and Safety Plans",
+      "body": "Bouché called for a motion to approve the safety assessments, violence prevention drills, and safety plans as presented. A board member moved and another seconded. The board approved the item with no noted opposition."
     },
     {
-      "item": "Discussion Regarding Potential Litigation",
-      "body": "The board was scheduled to enter a closed session under state law to discuss potential litigation. Closed sessions allow boards to meet privately for legal matters that could expose the district to liability if discussed publicly."
+      "item": "Closed Session – Potential Litigation",
+      "body": "Bouché called for a motion to enter closed session under Wisconsin Statute 19.85, which allows school boards to meet privately to discuss potential legal action. The board took a roll call vote. All seven members present voted yes. Bouché wished everyone a Merry Christmas before the session began."
     }
   ],
-  "publicComment": "No public comment period was included on this agenda.",
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "Board was expected to take action on annual school safety reports."
+    "Safety assessments, violence prevention drills, and safety plans approved as presented.",
+    "Board entered closed session to discuss potential litigation under Wis. Stat. 19.85."
   ],
   "issues": [
     "public_safety",
-    "government_elections"
+    "schools_learning"
   ],
   "topics": [
     "School Safety",
-    "Safety Plans",
-    "Violence Prevention",
-    "Legal Matters"
+    "Safety Assessments",
+    "Violence Prevention Drills",
+    "Closed Session",
+    "Potential Litigation"
   ],
-  "_source": "boardbook_agenda",
+  "attendance": {
+    "present": [
+      "Sarah Brock",
+      "Charles Burger",
+      "Jon Creisher",
+      "Pat McKee",
+      "Cory Sillars",
+      "Lance Trollop",
+      "James Bouché"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approve safety assessments, violence prevention drills, and safety plans",
+      "motion": "Motion to approve the safety assessments, violence prevention drills, and safety plans as presented",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Enter closed session for potential litigation under Wis. Stat. 19.85",
+      "motion": "Motion to go into closed session under the statutes of 19.85 for potential litigation",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": "7-0",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 1022,
+  "_transcript_hash": "997f11a413dd6825",
   "title": "Special Meeting - 2026-12-21",
-  "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358",
+  "url": "https://www.youtube.com/watch?v=wP5M1gu6BC0",
   "source": "school_board",
   "doc_url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358",
-  "processed_at": "2026-12-24T02:43:57.290131+00:00"
+  "processed_at": "2026-12-24T07:03:13.772697+00:00"
 }

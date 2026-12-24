@@ -1,24 +1,25 @@
 # Special Meeting - 2026-12-21
 
 **Organization:** Wausau School Board  
-**Source:** https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358  
+**Source:** https://www.youtube.com/watch?v=wP5M1gu6BC0  
 **Documents:** https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358  
-**Summarized:** 2026-12-24 02:43 UTC
+**Summarized:** 2026-12-24 07:03 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Wausau School District Board of Education was scheduled to hold a special meeting to consider annual school safety reports and to enter a closed session to discuss potential litigation. The meeting was expected to be brief, with safety reports presented and a legal matter to be addressed in private.
+The Wausau School Board held a brief special meeting on Monday, December 21, 2026. The board approved safety assessments, violence prevention drills, and safety plans. The board then voted unanimously to enter closed session to discuss potential litigation.
 
 ## Key Discussions
-### Annual School Safety Reports
-Andy Grimm was scheduled to present annual safety assessments, violence prevention drills, and safety plans. The presentation was estimated to take one minute. The board was expected to request action on these safety reports.
+### Approval of Safety Assessments, Violence Prevention Drills, and Safety Plans
+Bouché called for a motion to approve the safety assessments, violence prevention drills, and safety plans as presented. A board member moved and another seconded. The board approved the item with no noted opposition.
 
-### Discussion Regarding Potential Litigation
-The board was scheduled to enter a closed session under state law to discuss potential litigation. Closed sessions allow boards to meet privately for legal matters that could expose the district to liability if discussed publicly.
+### Closed Session – Potential Litigation
+Bouché called for a motion to enter closed session under Wisconsin Statute 19.85, which allows school boards to meet privately to discuss potential legal action. The board took a roll call vote. All seven members present voted yes. Bouché wished everyone a Merry Christmas before the session began.
 
 ## Public Comment
-No public comment period was included on this agenda.
+No public comment was offered.
 
 ## Action Items
-- Board was expected to take action on annual school safety reports.
+- Safety assessments, violence prevention drills, and safety plans approved as presented.
+- Board entered closed session to discuss potential litigation under Wis. Stat. 19.85.

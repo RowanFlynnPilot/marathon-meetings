@@ -1,6 +1,41 @@
 {
   "entries": [
     {
+      "id": "r_kw_9c05dd153c9b415b948ce8f328bb8d0e",
+      "kind": "result",
+      "source": "kronenwetter",
+      "board": "Village of Kronenwetter",
+      "meeting": "Revised Plan Commission Meeting",
+      "date": "2026-12-21",
+      "time": "",
+      "issues": [
+        "zoning_land_use",
+        "growth_development",
+        "roads_transportation"
+      ],
+      "text": "The Village of Kronenwetter Plan Commission held a lengthy December 21, 2026 meeting focused on two rezoning requests and a proposed subdivision. Commissioners unanimously approved sending a rezoning request for a private property on West Nelson Road to the full village board.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_9c05dd153c9b415b948ce8f328bb8d0e/",
+      "first_seen": "2026-12-24T07:04:47+00:00"
+    },
+    {
+      "id": "r_bb_782358",
+      "kind": "result",
+      "source": "school_board",
+      "board": "Wausau School Board",
+      "meeting": "Special Meeting",
+      "date": "2026-12-21",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "schools_learning"
+      ],
+      "text": "The Wausau School Board held a brief special meeting on Monday, December 21, 2026. The board approved safety assessments, violence prevention drills, and safety plans. The board then voted unanimously to enter closed session to discuss potential litigation.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_782358/",
+      "first_seen": "2026-12-24T07:04:47+00:00"
+    },
+    {
       "id": "r_bb_779233",
       "kind": "result",
       "source": "school_board",
@@ -4017,6 +4052,7 @@
     "r_bb_778498": "2026-12-10T02:59:26+00:00",
     "r_bb_779222": "2026-12-15T22:06:29+00:00",
     "r_bb_779233": "2026-12-24T03:28:45+00:00",
+    "r_bb_782358": "2026-12-24T07:04:47+00:00",
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
     "r_cc_2505": "2026-12-12T21:02:50+00:00",
     "r_cc_3652": "2026-12-14T05:28:57+00:00",
@@ -4037,6 +4073,7 @@
     "r_kw_590ae932796b451bb27e6e444f98e22a": "2026-11-24T01:39:19+00:00",
     "r_kw_72cd279271474fd5bb5d5a83fb451c72": "2026-12-09T06:48:21+00:00",
     "r_kw_781b3450287040eaac31f72144fa1b7d": "2026-11-24T01:39:19+00:00",
+    "r_kw_9c05dd153c9b415b948ce8f328bb8d0e": "2026-12-24T07:04:47+00:00",
     "r_kw_a15686fcffb44d87ab5e33514c946665": "2026-12-14T16:38:20+00:00",
     "r_kw_bc64bc1cee794958999a4d624864a28e": "2026-11-24T01:39:19+00:00",
     "r_kw_bdf4cc06c02749e6864bd0e30592f00b": "2026-11-24T01:39:19+00:00",
