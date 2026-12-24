@@ -1,6 +1,6 @@
 {
   "agenda": {},
-  "fetched_at": "2026-12-23T03:00:56+00:00",
+  "fetched_at": "2026-12-24T03:32:56+00:00",
   "minutes": {},
   "recent": [
     {
@@ -46,5 +46,20 @@
       "url": "https://villageofmaine.org/?post_type=twd_repository&p=1899"
     }
   ],
-  "upcoming": []
+  "upcoming": [
+    {
+      "date": "2027-01-11",
+      "name": "Board of Trustees Meeting",
+      "source": "maine",
+      "time": "",
+      "url": "https://villageofmaine.org/agendas-minutes/"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Board of Trustees Meeting",
+      "source": "maine",
+      "time": "",
+      "url": "https://villageofmaine.org/agendas-minutes/"
+    }
+  ]
 }
