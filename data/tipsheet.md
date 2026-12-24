@@ -149,8 +149,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Still waiting on a recording or minutes
 
-- [Town of Stettin, Town Board: Special Town Meeting (October 5, 2026): agenda only, 80 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/hg_2163476563724462406467218402048343785/)
-- [Town of Stettin, Town Board: Special Town Meeting (October 12, 2026): agenda only, 73 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/hg_2163476622278154526542137959926992611/)
 - [Village of Rothschild, Tourism Commission (October 15, 2026): agenda only, 70 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_220992/)
 - [Village of Rothschild, Planning and Zoning Commission (October 26, 2026): agenda only, 59 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_220993/)
 - [Village of Rothschild, Riverside Fire Board (October 29, 2026): agenda only, 56 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_220996/)

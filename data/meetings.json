@@ -11665,20 +11665,25 @@
     "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m87gm0vn14bwtnspy64ghq1v",
     "docUrl": "https://app.heygov.com/townofstettin.org/meetings/me_01m87gm0vn14bwtnspy64ghq1v",
     "isAgendaOnly": true,
-    "badge": null,
-    "overview": "Based on the published agenda, the Town of Stettin Board scheduled a special meeting with the town road crew on December 3, 2026. The agenda does not specify discussion topics, stating only that the board would meet with road staff. No substantive items for action or debate are listed.",
+    "badge": "new",
+    "overview": "Based on the published agenda, the Town of Stettin Board scheduled a special meeting on December 3, 2026, at 7:00 a.m. to meet with the town road crew at the town garage. No other agenda items were listed in the published notice.",
     "agenda": [
       {
-        "time": "7:00 AM",
-        "item": "Special Town Board meeting with Town Road Crew"
+        "time": "7:00 a.m.",
+        "item": "Special meeting with Town Road Crew"
       }
     ],
-    "discussions": [],
+    "discussions": [
+      {
+        "item": "Special meeting with Town Road Crew",
+        "body": "The board was scheduled to meet with the town road crew. The agenda does not describe the purpose or topics for discussion."
+      }
+    ],
     "publicComment": "Not indicated on agenda.",
     "actionItems": [],
     "topics": [
       "Roads",
-      "Staff Meeting"
+      "Staff"
     ],
     "votes": []
   },
@@ -25792,26 +25797,25 @@
     "docUrl": "https://app.heygov.com/townofstettin.org/meetings/me_01m2nt41pw6bxf1p5gv656r3q3",
     "isAgendaOnly": true,
     "badge": "new",
-    "overview": "Based on the published agenda, the Town of Stettin Board scheduled a special meeting to work on the 2027 budget. The meeting gave the board dedicated time to develop spending plans and financial priorities for the coming year.",
+    "overview": "Based on the published agenda, the Town of Stettin Board scheduled a special meeting to work on the 2027 budget.",
     "agenda": [
       {
-        "time": "6:00 PM",
-        "item": "2027 Budget Work Session"
+        "time": "6:00pm",
+        "item": "2027 Budget work session"
       }
     ],
     "discussions": [
       {
-        "item": "2027 Budget Work Session",
-        "body": "The board was scheduled to work on developing the Town of Stettin's 2027 budget. The special meeting provided dedicated time for budget planning and review. No specific agenda items or departmental details were listed in the notice."
+        "item": "2027 Budget",
+        "body": "The board was scheduled to meet and work on the town's 2027 budget. The agenda provides no further detail on specific budget items or proposals to be considered."
       }
     ],
     "publicComment": "Not indicated on agenda.",
     "actionItems": [
-      "Expected to work on and develop the 2027 budget"
+      "Expected to work on 2027 budget"
     ],
     "topics": [
-      "Budget",
-      "2027 Fiscal Year"
+      "Budget"
     ],
     "votes": [],
     "issues": [
@@ -26680,26 +26684,25 @@
     "docUrl": "https://app.heygov.com/townofstettin.org/meetings/me_01m2nt2jd9q1gc4pbbpw7zbzq9",
     "isAgendaOnly": true,
     "badge": "new",
-    "overview": "Based on the published agenda, the Town of Stettin Board scheduled a special meeting to work on the 2027 budget. The meeting gives residents a chance to see how the town plans to spend money in the coming year.",
+    "overview": "Based on the published agenda, the Town of Stettin Board scheduled a special meeting to work on the 2027 budget.",
     "agenda": [
       {
         "time": "6:00 PM",
-        "item": "2027 Budget work session"
+        "item": "2027 Budget"
       }
     ],
     "discussions": [
       {
         "item": "2027 Budget",
-        "body": "The board was scheduled to work on the town's budget for 2027. The agenda does not specify which parts of the budget would be reviewed or what changes might be considered."
+        "body": "The board was scheduled to work on the town's 2027 budget. The agenda provides no additional details about specific items or proposals to be addressed."
       }
     ],
     "publicComment": "Not indicated on agenda.",
     "actionItems": [
-      "Board was scheduled to work on 2027 budget"
+      "scheduled to work on 2027 budget"
     ],
     "topics": [
-      "Budget",
-      "2027 Fiscal Planning"
+      "Budget"
     ],
     "votes": [],
     "issues": [

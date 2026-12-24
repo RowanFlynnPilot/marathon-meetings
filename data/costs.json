@@ -11508,5 +11508,35 @@
     "input_tokens": 36615,
     "output_tokens": 2866,
     "usd": 0.152835
+  },
+  {
+    "ts": "2026-12-24T23:28:10.195643+00:00",
+    "meeting_id": "hg_2170685116363180157154244463327501371",
+    "jurisdiction": "stettin",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1946,
+    "output_tokens": 245,
+    "usd": 0.003171
+  },
+  {
+    "ts": "2026-12-24T23:28:13.000466+00:00",
+    "meeting_id": "hg_2163476622278154526542137959926992611",
+    "jurisdiction": "stettin",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1935,
+    "output_tokens": 238,
+    "usd": 0.003125
+  },
+  {
+    "ts": "2026-12-24T23:28:15.965170+00:00",
+    "meeting_id": "hg_2163476563724462406467218402048343785",
+    "jurisdiction": "stettin",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1936,
+    "output_tokens": 234,
+    "usd": 0.003106
   }
 ]

@@ -5101,6 +5101,39 @@
       "video_url": null,
       "processed_at": "2026-12-24T03:26:47.953979+00:00",
       "summary_file": "summaries/stettin-planning-commission-2026-09-01-hg-2161361604435376915696576174464549452.md"
+    },
+    "hg_2170685116363180157154244463327501371": {
+      "title": "Town Board: Special Town Meeting - 2026-12-03",
+      "source": "stettin",
+      "doc_url": "https://app.heygov.com/townofstettin.org/meetings/me_01m87gm0vn14bwtnspy64ghq1v",
+      "upload_date": "20261203",
+      "meeting_date": "20261203",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-24T23:28:10.201982+00:00",
+      "summary_file": "summaries/stettin-town-board-special-town-meeting-2026-12-03-hg-2170685116363180157154244463327501371.md"
+    },
+    "hg_2163476622278154526542137959926992611": {
+      "title": "Town Board: Special Town Meeting - 2026-10-12",
+      "source": "stettin",
+      "doc_url": "https://app.heygov.com/townofstettin.org/meetings/me_01m2nt41pw6bxf1p5gv656r3q3",
+      "upload_date": "20261012",
+      "meeting_date": "20261012",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-24T23:28:13.006646+00:00",
+      "summary_file": "summaries/stettin-town-board-special-town-meeting-2026-10-12-hg-2163476622278154526542137959926992611.md"
+    },
+    "hg_2163476563724462406467218402048343785": {
+      "title": "Town Board: Special Town Meeting - 2026-10-05",
+      "source": "stettin",
+      "doc_url": "https://app.heygov.com/townofstettin.org/meetings/me_01m2nt2jd9q1gc4pbbpw7zbzq9",
+      "upload_date": "20261005",
+      "meeting_date": "20261005",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-24T23:28:15.971322+00:00",
+      "summary_file": "summaries/stettin-town-board-special-town-meeting-2026-10-05-hg-2163476563724462406467218402048343785.md"
     }
   },
   "retired": [

@@ -1,0 +1,33 @@
+{
+  "overview": "Based on the published agenda, the Town of Stettin Board scheduled a special meeting to work on the 2027 budget.",
+  "committee": "Town of Stettin Town Board",
+  "presiding": "",
+  "agenda": [
+    {
+      "time": "6:00pm",
+      "item": "2027 Budget work session"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "2027 Budget",
+      "body": "The board was scheduled to meet and work on the town's 2027 budget. The agenda provides no further detail on specific budget items or proposals to be considered."
+    }
+  ],
+  "publicComment": "Not indicated on agenda.",
+  "actionItems": [
+    "Expected to work on 2027 budget"
+  ],
+  "issues": [
+    "budgets_spending"
+  ],
+  "topics": [
+    "Budget"
+  ],
+  "_source": "agenda",
+  "title": "Town Board: Special Town Meeting - 2026-10-12",
+  "url": "https://app.heygov.com/townofstettin.org/meetings/me_01m2nt41pw6bxf1p5gv656r3q3",
+  "source": "stettin",
+  "doc_url": "https://app.heygov.com/townofstettin.org/meetings/me_01m2nt41pw6bxf1p5gv656r3q3",
+  "processed_at": "2026-12-24T23:28:13.006569+00:00"
+}
