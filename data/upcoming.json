@@ -584,7 +584,22 @@
       "source": "rothschild"
     }
   ],
-  "maine": [],
+  "maine": [
+    {
+      "date": "2027-01-11",
+      "name": "Board of Trustees Meeting",
+      "source": "maine",
+      "time": "",
+      "url": "https://villageofmaine.org/agendas-minutes/"
+    },
+    {
+      "date": "2027-02-08",
+      "name": "Board of Trustees Meeting",
+      "source": "maine",
+      "time": "",
+      "url": "https://villageofmaine.org/agendas-minutes/"
+    }
+  ],
   "rib_mountain": [
     {
       "date": "2027-01-05",
