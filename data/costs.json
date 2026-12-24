@@ -11148,5 +11148,125 @@
     "input_tokens": 30358,
     "output_tokens": 3642,
     "usd": 0.145704
+  },
+  {
+    "ts": "2026-12-24T02:43:57.280266+00:00",
+    "meeting_id": "bb_782358",
+    "jurisdiction": "school_board",
+    "purpose": "boardbook_agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2009,
+    "output_tokens": 491,
+    "usd": 0.004464
+  },
+  {
+    "ts": "2026-12-24T02:44:05.355887+00:00",
+    "meeting_id": "bb_779233",
+    "jurisdiction": "school_board",
+    "purpose": "boardbook_agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2811,
+    "output_tokens": 797,
+    "usd": 0.006796
+  },
+  {
+    "ts": "2026-12-24T02:44:16.455148+00:00",
+    "meeting_id": "kw_9c05dd153c9b415b948ce8f328bb8d0e",
+    "jurisdiction": "kronenwetter",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2796,
+    "output_tokens": 1203,
+    "usd": 0.008811
+  },
+  {
+    "ts": "2026-12-24T02:44:29.573071+00:00",
+    "meeting_id": "rv_2201012",
+    "jurisdiction": "rothschild",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2192,
+    "output_tokens": 844,
+    "usd": 0.006412
+  },
+  {
+    "ts": "2026-12-24T02:44:42.537578+00:00",
+    "meeting_id": "cc_4769",
+    "jurisdiction": "wausau",
+    "purpose": "agenda_with_votes_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2459,
+    "output_tokens": 477,
+    "usd": 0.004844
+  },
+  {
+    "ts": "2026-12-24T02:44:57.210628+00:00",
+    "meeting_id": "cc_2036",
+    "jurisdiction": "wausau",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2536,
+    "output_tokens": 1034,
+    "usd": 0.007706
+  },
+  {
+    "ts": "2026-12-24T02:45:43.168617+00:00",
+    "meeting_id": "ca9daefbfa0c76e3b2fc",
+    "jurisdiction": "wausau",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2577,
+    "output_tokens": 278,
+    "usd": 0.003967
+  },
+  {
+    "ts": "2026-12-24T02:46:19.901090+00:00",
+    "meeting_id": "75jMTQkFY3c",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 7361,
+    "output_tokens": 1636,
+    "usd": 0.046623
+  },
+  {
+    "ts": "2026-12-24T02:47:07.980235+00:00",
+    "meeting_id": "kw_1d35bb269cc34540bdb8864a9c5b4775",
+    "jurisdiction": "kronenwetter",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 13797,
+    "output_tokens": 2116,
+    "usd": 0.073131
+  },
+  {
+    "ts": "2026-12-24T02:48:16.742566+00:00",
+    "meeting_id": "rUW8Yh2mjIg",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 18803,
+    "output_tokens": 3028,
+    "usd": 0.101829
+  },
+  {
+    "ts": "2026-12-24T02:48:27.027477+00:00",
+    "meeting_id": "xjMxI-TxQsI",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2815,
+    "output_tokens": 594,
+    "usd": 0.017355
+  },
+  {
+    "ts": "2026-12-24T02:49:27.121553+00:00",
+    "meeting_id": "xq3auwlE650",
+    "jurisdiction": "weston",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 20989,
+    "output_tokens": 2737,
+    "usd": 0.104022
   }
 ]

@@ -1,6 +1,146 @@
 {
   "entries": [
     {
+      "id": "a_ca9daefbfa0c76e3b2fc",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Police & Fire Commission Meeting",
+      "date": "2026-12-28",
+      "time": "7:30 AM",
+      "issues": [
+        "public_safety",
+        "staffing_pay"
+      ],
+      "text": "The Police & Fire Commission will hear updates on police and fire operations, then meet in closed session to interview two candidates for police lieutenant promotion.",
+      "items": [
+        {
+          "item": "Police Department K9 program overview and general updates",
+          "action": "report"
+        },
+        {
+          "item": "Fire Department EMS Division update and general operations",
+          "action": "report"
+        },
+        {
+          "item": "Interview two candidates for police lieutenant promotion",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/2489/overview",
+      "first_seen": "2026-12-24T02:49:54+00:00"
+    },
+    {
+      "id": "r_xjMxI-TxQsI",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "City Council Finance Committee Meeting",
+      "date": "2026-12-22",
+      "time": "",
+      "issues": [],
+      "text": "The Wausau City Council Finance Committee met on Tuesday, December 22, 2026 and reconvened in open session after a closed session. The only substantive action taken was a vote to renew the city's coverage with Civmec for one year. The meeting was brief and adjourned quickly after the vote.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/xjMxI-TxQsI/",
+      "first_seen": "2026-12-24T02:49:54+00:00"
+    },
+    {
+      "id": "r_75jMTQkFY3c",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "City Council Finance Committee Meeting",
+      "date": "2026-12-22",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "public_safety",
+        "parks_recreation"
+      ],
+      "text": "The Wausau City Council Finance Committee met on Tuesday, December 22, 2026 and heard pitches from two insurance companies competing for the city's coverage starting January 1, 2027. The committee accepted a $150,000 grant from the Ba and Esther Greenheck Foundation to extend the River Edge Trail north to Gilbert Park.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/75jMTQkFY3c/",
+      "first_seen": "2026-12-24T02:49:54+00:00"
+    },
+    {
+      "id": "r_xq3auwlE650",
+      "kind": "result",
+      "source": "weston",
+      "board": "Village of Weston",
+      "meeting": "Finance and HR Committee",
+      "date": "2026-12-21",
+      "time": "",
+      "issues": [
+        "water_utilities",
+        "budgets_spending",
+        "government_elections"
+      ],
+      "text": "The Village of Weston Finance and HR Committee met December 21, 2026 and acted on several financial and policy matters. The committee recommended sanitary sewer rate Option E to the full village board, a moderate increase over the break-even rate. It approved 2026 budget amendments totaling $58,924 in net-zero TIFF-related adjustments and a $300,000 transfer to the capital fund to reduce future borrowing costs.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/xq3auwlE650/",
+      "first_seen": "2026-12-24T02:49:54+00:00"
+    },
+    {
+      "id": "r_rUW8Yh2mjIg",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "City Council Public Health & Safety Committee Meeting",
+      "date": "2026-12-21",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "health_human_services"
+      ],
+      "text": "The Wausau Public Health & Safety Committee met on Monday, December 21, 2026 and rejected a liquor license transfer that would have moved M&R Station from South Third Avenue to 740 Washington Street, home of the Domino Bar. The committee voted 1-4 against the transfer, with members citing repeated failures to report crimes to police, including a November 2026 incident.",
+      "contested": [
+        {
+          "item": "Approve liquor license transfer from M&R Station (815 S. Third Ave.) to 740 Washington Street — Richard Gordon DBA M&R Station LLC",
+          "why": "failed 1-4"
+        },
+        {
+          "item": "Recommend the draft Marathon County and City of Wausau five-year strategic plan on homelessness response to city council",
+          "why": "split 4-1"
+        }
+      ],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/rUW8Yh2mjIg/",
+      "first_seen": "2026-12-24T02:49:54+00:00"
+    },
+    {
+      "id": "r_cc_4769",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Liquor License Review Subcommittee Meeting",
+      "date": "2026-12-21",
+      "time": "",
+      "issues": [],
+      "text": "The Liquor License Review Subcommittee approved a Class B Beer & Liquor Reserve License application for Parker John's BBQ & Pizza at 2510 Stewart Avenue. The subcommittee voted to approve the license and require the applicant to present their business plan to the Public Health & Safety Committee at a later date.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/cc_4769/",
+      "first_seen": "2026-12-24T02:49:54+00:00"
+    },
+    {
+      "id": "r_kw_1d35bb269cc34540bdb8864a9c5b4775",
+      "kind": "result",
+      "source": "kronenwetter",
+      "board": "Village of Kronenwetter",
+      "meeting": "Village Board Meeting",
+      "date": "2026-12-14",
+      "time": "",
+      "issues": [
+        "staffing_pay",
+        "budgets_spending",
+        "public_safety"
+      ],
+      "text": "The Village of Kronenwetter board met on Monday, December 14, 2026 and took several significant actions. The board approved union contracts for both the Teamsters (one year, 3.5% raise) and the police union WPPA (three years: 3.5%, 3%, 3%). The board authorized the fire chief to develop specs and place an order for a replacement rescue truck, which has a build time of three to four years.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_1d35bb269cc34540bdb8864a9c5b4775/",
+      "first_seen": "2026-12-24T02:49:54+00:00"
+    },
+    {
       "id": "r_qtkbim_2S8E",
       "kind": "result",
       "source": "marathon",
@@ -3776,6 +3916,7 @@
     "a_bea649015d1da1855081": "2026-12-17T17:05:40+00:00",
     "a_c0025436f0c30c706fd8": "2026-11-24T01:39:19+00:00",
     "a_c2d7d5f70a51023c78b9": "2026-12-04T14:13:10+00:00",
+    "a_ca9daefbfa0c76e3b2fc": "2026-12-24T02:49:54+00:00",
     "a_cb56c5fb94efc69a5763": "2026-12-17T15:14:15+00:00",
     "a_cfffc878ec13aac024ff": "2026-12-04T14:13:10+00:00",
     "a_d06cb3e10c8da8d689b8": "2026-12-16T17:06:39+00:00",
@@ -3795,6 +3936,7 @@
     "r_5iujFRVxBrA": "2026-11-24T01:39:19+00:00",
     "r_68FOdDdxyIg": "2026-11-24T01:39:19+00:00",
     "r_6EGr6wbw5Do": "2026-11-24T01:39:19+00:00",
+    "r_75jMTQkFY3c": "2026-12-24T02:49:54+00:00",
     "r_7OLPXH8UYC8": "2026-11-24T01:39:19+00:00",
     "r_7kJ3sOwI3Po": "2026-12-18T03:08:49+00:00",
     "r_7uG0YZACZUY": "2026-11-24T01:39:19+00:00",
@@ -3860,6 +4002,7 @@
     "r_cIEivHaKRZI": "2026-11-26T14:05:40+00:00",
     "r_cc_2505": "2026-12-12T21:02:50+00:00",
     "r_cc_3652": "2026-12-14T05:28:57+00:00",
+    "r_cc_4769": "2026-12-24T02:49:54+00:00",
     "r_cw6DqUF_9vk": "2026-11-24T01:39:19+00:00",
     "r_d4d1DWUqlLs": "2026-11-24T01:39:19+00:00",
     "r_dMCrmhwkPkY": "2026-12-09T00:31:32+00:00",
@@ -3871,6 +4014,7 @@
     "r_kGlsOrxl_5A": "2026-12-10T02:59:26+00:00",
     "r_kPvpA6dRbYM": "2026-11-24T01:39:19+00:00",
     "r_kw_0649d76bc4ba4c3da152038af6e9845c": "2026-11-24T01:39:19+00:00",
+    "r_kw_1d35bb269cc34540bdb8864a9c5b4775": "2026-12-24T02:49:54+00:00",
     "r_kw_2d83bda595c54a729ff8a4b941648a6e": "2026-11-24T01:39:19+00:00",
     "r_kw_590ae932796b451bb27e6e444f98e22a": "2026-11-24T01:39:19+00:00",
     "r_kw_72cd279271474fd5bb5d5a83fb451c72": "2026-12-09T06:48:21+00:00",
@@ -3889,6 +4033,7 @@
     "r_pz6Pskhse8g": "2026-12-04T14:13:10+00:00",
     "r_qtkbim_2S8E": "2026-12-19T17:07:49+00:00",
     "r_r5YzEfUbJg8": "2026-12-04T14:13:10+00:00",
+    "r_rUW8Yh2mjIg": "2026-12-24T02:49:54+00:00",
     "r_raxHejkF0U0": "2026-11-24T01:39:19+00:00",
     "r_rr4xY0W5ETo": "2026-11-24T01:39:19+00:00",
     "r_sMlUgUewkq4": "2026-11-24T01:39:19+00:00",
@@ -3901,6 +4046,8 @@
     "r_wJzPxkwVCJA": "2026-11-25T00:57:43+00:00",
     "r_x5ndfhfruMg": "2026-11-24T01:39:19+00:00",
     "r_xjMF82SnLmQ": "2026-12-09T00:58:08+00:00",
+    "r_xjMxI-TxQsI": "2026-12-24T02:49:54+00:00",
+    "r_xq3auwlE650": "2026-12-24T02:49:54+00:00",
     "r_y9ActBkcTx0": "2026-12-04T14:13:10+00:00",
     "r_zSR5au-Lnys": "2026-12-18T17:05:41+00:00"
   }

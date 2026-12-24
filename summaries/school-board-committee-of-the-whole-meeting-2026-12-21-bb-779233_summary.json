@@ -1,0 +1,81 @@
+{
+  "overview": "Based on the published agenda, the Wausau School District's Committee of the Whole was scheduled to address compliance and planning matters for the 2026–27 school year. The board was expected to designate open enrollment seat availability, approve annual school safety reports, and hear updates on professional development and the Wausau East hockey program.",
+  "committee": "Committee of the Whole",
+  "agenda": [
+    {
+      "time": "N/A",
+      "item": "Call to Order"
+    },
+    {
+      "time": "N/A",
+      "item": "Approve the Minutes"
+    },
+    {
+      "time": "N/A",
+      "item": "Public and Student Comment"
+    },
+    {
+      "time": "N/A",
+      "item": "Audit of the Bills"
+    },
+    {
+      "time": "N/A",
+      "item": "Open Enrollment Seat Availability (Action Requested)"
+    },
+    {
+      "time": "N/A",
+      "item": "Annual School Safety Reports (Action Requested)"
+    },
+    {
+      "time": "N/A",
+      "item": "Educational Update"
+    },
+    {
+      "time": "N/A",
+      "item": "Wausau East Hockey Update"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjourn"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Open Enrollment Seat Availability",
+      "body": "The board was scheduled to designate the number of open enrollment spaces for regular education by grade and special education by program for the 2027–28 school year. Wisconsin state law requires school boards to make this decision at a January meeting. The district must consider various factors to determine how many seats are available for students from outside the district."
+    },
+    {
+      "item": "Annual School Safety Reports",
+      "body": "School safety coordinator Andy Grimm was expected to request board approval of compliance with state-mandated safety reporting. The approval was scheduled to cover board-approved safety assessments, violence prevention drills, and safety plans across the district."
+    },
+    {
+      "item": "Educational Update",
+      "body": "Dr. Katie Colwell, Julie Schell, and Dr. Jon Tomski were scheduled to present an update on upcoming professional development opportunities across the district. The presentation was estimated to take 10 minutes."
+    },
+    {
+      "item": "Wausau East Hockey Update",
+      "body": "Principal Luke Barth was scheduled to provide an update on the status of Wausau East High School's hockey program."
+    }
+  ],
+  "publicComment": "A public and student comment period was included on this agenda.",
+  "actionItems": [
+    "Board was expected to vote on designating open enrollment seat availability by grade and special education program for the 2027–28 school year.",
+    "Board was expected to approve the district's annual school safety reports for state compliance."
+  ],
+  "issues": [
+    "schools_learning"
+  ],
+  "topics": [
+    "Open Enrollment",
+    "School Safety",
+    "Professional Development",
+    "Wausau East High School",
+    "Athletics"
+  ],
+  "_source": "boardbook_agenda",
+  "title": "Committee of the Whole Meeting - 2026-12-21",
+  "url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779233",
+  "source": "school_board",
+  "doc_url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779233",
+  "processed_at": "2026-12-24T02:44:05.363974+00:00"
+}

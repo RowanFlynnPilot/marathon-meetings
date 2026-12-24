@@ -1,0 +1,115 @@
+{
+  "overview": "The Wausau City Council Finance Committee met on Tuesday, December 22, 2026 and heard pitches from two insurance companies competing for the city's coverage starting January 1, 2027. The committee accepted a $150,000 grant from the Ba and Esther Greenheck Foundation to extend the River Edge Trail north to Gilbert Park. After brief open discussion on the insurance proposals, the committee voted to move into closed session to confer with legal counsel before taking action on the insurance contract. The October 2026 general fund financial report was presented with no major concerns noted.",
+  "committee": "City of Wausau Finance Committee",
+  "presiding": "Terry Kilian, Council President",
+  "agenda": [
+    {
+      "time": "3:15",
+      "item": "Public comment on agenda items and reading of city public comment statement"
+    },
+    {
+      "time": "13:00",
+      "item": "Consideration of minutes of preceding meetings — December 8, 2026"
+    },
+    {
+      "time": "13:00",
+      "item": "Discussion: October 2026 general fund financial report"
+    },
+    {
+      "time": "15:00",
+      "item": "Discussion and possible action: Authorizing River Edge Parkway grant from the Ba and Esther Greenheck Foundation"
+    },
+    {
+      "time": "17:00",
+      "item": "Authorizing January 1, 2027 insurance proposals; possible approval of sole-source request for NEOGV software and related budget modification; possible closed session"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Public comment — Insurance proposals",
+      "body": "Two insurance representatives spoke during public comment. Jesse Fer of Spectrum Insurance Group presented the League Mutual proposal, saying it would save the city at least $55,000 and up to $105,000 annually. He listed complimentary extras including training platforms, a $4,500 safety grant, police accreditation reimbursement, and access to Milo active shooter simulators. Andrew Taylor of Cities and Villages Mutual Insurance Company (CIMC), the city's current insurer of more than 20 years, highlighted on-site staff support, stable pricing history, and benefits already in use by the city."
+    },
+    {
+      "item": "October 2026 general fund financial report",
+      "body": "Finance staff member Maryanne presented the report, saying nothing major had changed from the previous month. She noted a year-end payroll accrual, motor pool charges, and outstanding parks and utility bills still to be captured. She said she may propose a couple of small budget tweaks at the January finance meeting. She also said an ARPA (federal pandemic relief funds) budget-to-actual report and any unspent ARPA investment income will come to the January meeting. The committee asked no questions and placed the report on file."
+    },
+    {
+      "item": "River Edge Parkway grant from the Ba and Esther Greenheck Foundation",
+      "body": "The committee considered a $150,000 grant to extend the River Edge Trail north along the east side of the river to Gilbert Park. The grant pays $50,000 per year over three years. Staff noted planning department staff could not attend but flagged a typo in the resolution referencing public health and safety, which will be corrected before it goes to the full council. Alderperson Watson moved to approve; Alderperson Neal seconded. The motion passed without dissent."
+    },
+    {
+      "item": "January 1, 2027 insurance proposals and possible closed session",
+      "body": "The committee discussed the competing insurance proposals in open session. Alderperson Neal asked the League Mutual representative to clarify vehicle replacement coverage; the rep explained replacement cost applies to vehicles five years old or newer, extending to 10 years for vehicles valued over $100,000. The police chief spoke at length in favor of CIMC, citing on-site staff support, leadership training, and the K9 coverage fix as examples of value difficult to price. The committee then voted to adjourn into closed session — a private meeting allowed by state law to confer with legal counsel about potential litigation — before returning to open session to take any action on the insurance contract."
+    }
+  ],
+  "publicComment": "Two representatives from competing insurance companies spoke during public comment. Jesse Fer of Spectrum Insurance Group pitched the League Mutual proposal and detailed cost savings and complimentary services. Andrew Taylor of Cities and Villages Mutual Insurance Company spoke about the city's 20-year relationship with CIMC and highlighted on-site staff, stable pricing, and existing benefits.",
+  "publicCommentSpeakers": 2,
+  "actionItems": [
+    "Accept the $150,000 River Edge Parkway grant from the Ba and Esther Greenheck Foundation; item goes to full city council",
+    "Planning department to fix typo in the River Edge grant resolution before it goes to council",
+    "Committee to return to open session after closed session to take action on January 1, 2027 insurance contract",
+    "Finance staff to bring ARPA budget-to-actual report and unspent ARPA investment income to January finance meeting",
+    "Finance staff to review possible small budget tweaks to 2026 budget for January finance meeting"
+  ],
+  "issues": [
+    "budgets_spending",
+    "public_safety",
+    "parks_recreation"
+  ],
+  "topics": [
+    "Insurance Contract",
+    "River Edge Trail",
+    "Grants",
+    "Budget",
+    "Public Safety"
+  ],
+  "attendance": {
+    "present": [
+      "Terry Kilian",
+      "Sarah Watson",
+      "Tom Neal",
+      "Vicki Tierney"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approve December 8, 2026 finance committee minutes",
+      "motion": "Move to approve the minutes",
+      "mover": "Sarah Watson",
+      "second": "Vicki Tierney",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Accept $150,000 River Edge Parkway grant from the Ba and Esther Greenheck Foundation",
+      "motion": "Move to approve accepting the grant",
+      "mover": "Sarah Watson",
+      "second": "Tom Neal",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjourn to closed session under Wisconsin Statute 19.85(1)(g) to confer with legal counsel about insurance proposal litigation",
+      "motion": "Move to adjourn to closed session pursuant to Wisconsin state statute 19.85(1)(g) for conferring with legal counsel rendering advice concerning strategy with respect to litigation regarding proposals received for January 1, 2027 insurance coverage",
+      "mover": "Tom Neal",
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 20773,
+  "_transcript_hash": "06cf4e917c3f4663",
+  "title": "Wausau City Council Finance Committee Meeting",
+  "url": "https://www.youtube.com/watch?v=75jMTQkFY3c",
+  "source": "wausau",
+  "doc_url": null,
+  "processed_at": "2026-12-24T02:46:19.910406+00:00"
+}

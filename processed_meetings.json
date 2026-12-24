@@ -3628,7 +3628,7 @@
       "video_url": null,
       "processed_at": "2026-11-25T14:32:20.456288+00:00",
       "summary_file": "summaries/wausau-wausau-city-council-meeting-pt2-wvgz3j7gbog.md",
-      "portal_votes_checked": "2026-12-19"
+      "portal_votes_checked": "2026-12-24"
     },
     "920E2RFqjPA": {
       "title": "Wausau City Council Finance Committee Meeting",
@@ -3754,7 +3754,7 @@
       "video_url": null,
       "processed_at": "2026-12-04T14:07:08.416492+00:00",
       "summary_file": "summaries/wausau-wausau-economic-development-meeting-dqoyjdfhwai.md",
-      "portal_votes_checked": "2026-12-19"
+      "portal_votes_checked": "2026-12-24"
     },
     "eTAz1r0DbJI": {
       "title": "Wausau Youth Workshop Meeting",
@@ -4709,7 +4709,7 @@
       "video_url": null,
       "processed_at": "2026-12-16T03:04:13.880014+00:00",
       "summary_file": "summaries/wausau-wausau-plan-commission-meeting-cpzbcnyw6gc.md",
-      "portal_votes_checked": "2026-12-19"
+      "portal_votes_checked": "2026-12-24"
     },
     "GL9RraPPTRo": {
       "title": "Wausau Plan Commission Meeting",
@@ -4721,7 +4721,7 @@
       "video_url": null,
       "processed_at": "2026-12-16T03:04:31.496759+00:00",
       "summary_file": "summaries/wausau-wausau-plan-commission-meeting-gl9rrapptro.md",
-      "portal_votes_checked": "2026-12-19"
+      "portal_votes_checked": "2026-12-24"
     },
     "A_7nCvMnfFw": {
       "title": "Wausau Board of Public Works Meeting",
@@ -4789,7 +4789,7 @@
       "video_url": null,
       "processed_at": "2026-12-18T17:04:23.644652+00:00",
       "summary_file": "summaries/wausau-wausau-transit-commission-meeting-zsr5au-lnys.md",
-      "portal_votes_checked": "2026-12-19"
+      "portal_votes_checked": "2026-12-24"
     },
     "qtkbim_2S8E": {
       "title": "Marathon County Board Regular Meeting",
@@ -4801,6 +4801,116 @@
       "video_url": null,
       "processed_at": "2026-12-19T17:05:59.509645+00:00",
       "summary_file": "summaries/marathon-marathon-county-board-regular-meeting-qtkbim-2s8e.md"
+    },
+    "bb_782358": {
+      "title": "Special Meeting - 2026-12-21",
+      "source": "school_board",
+      "doc_url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=782358",
+      "upload_date": "20261221",
+      "meeting_date": "20261221",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-24T02:43:57.290316+00:00",
+      "summary_file": "summaries/school-board-special-meeting-2026-12-21-bb-782358.md"
+    },
+    "bb_779233": {
+      "title": "Committee of the Whole Meeting - 2026-12-21",
+      "source": "school_board",
+      "doc_url": "https://meetings.boardbook.org/Public/Agenda/1360?meeting=779233",
+      "upload_date": "20261221",
+      "meeting_date": "20261221",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-24T02:44:05.364194+00:00",
+      "summary_file": "summaries/school-board-committee-of-the-whole-meeting-2026-12-21-bb-779233.md"
+    },
+    "kw_9c05dd153c9b415b948ce8f328bb8d0e": {
+      "title": "Revised Plan Commission Meeting - 2026-12-21",
+      "source": "kronenwetter",
+      "doc_url": "https://mccmeetings.blob.core.usgovcloudapi.net/krnwtrwi-pubu/MEET-Agenda-9c05dd153c9b415b948ce8f328bb8d0e.pdf",
+      "upload_date": "20261221",
+      "meeting_date": "20261221",
+      "duration": null,
+      "video_url": "https://kronenwetter-wi.municodemeetings.com/bc-pc/page/revised-plan-commission-meeting-1",
+      "processed_at": "2026-12-24T02:44:16.464358+00:00",
+      "summary_file": "summaries/kronenwetter-revised-plan-commission-meeting-2026-12-21-kw-9c05dd153c9b415b948ce8f328bb8d0e.md"
+    },
+    "rv_2201012": {
+      "title": "Tourism Commission - 2026-12-22",
+      "source": "rothschild",
+      "doc_url": "https://www.rothschildwi.com/12-22-2026%20Tourism%20Commission%20Agenda.pdf#rz1012",
+      "upload_date": "20261222",
+      "meeting_date": "20261222",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-24T02:44:29.582197+00:00",
+      "summary_file": "summaries/rothschild-tourism-commission-2026-12-22-rv-2201012.md"
+    },
+    "cc_4769": {
+      "title": "Liquor License Review Subcommittee Meeting - 2026-12-21",
+      "source": "wausau",
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/4769/files",
+      "upload_date": "20261221",
+      "meeting_date": "20261221",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-24T02:44:42.546362+00:00",
+      "summary_file": "summaries/wausau-liquor-license-review-subcommittee-meeting-2026-12-21-cc-4769.md"
+    },
+    "cc_2036": {
+      "title": "Human Resources Committee Meeting - 2026-12-14",
+      "source": "wausau",
+      "doc_url": "https://wausauwi.portal.civicclerk.com/event/2036/files",
+      "upload_date": "20261214",
+      "meeting_date": "20261214",
+      "duration": null,
+      "video_url": null,
+      "processed_at": "2026-12-24T02:44:57.219454+00:00",
+      "summary_file": "summaries/wausau-human-resources-committee-meeting-2026-12-14-cc-2036.md"
+    },
+    "75jMTQkFY3c": {
+      "title": "Wausau City Council Finance Committee Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261222",
+      "meeting_date": "20261222",
+      "duration": 1549,
+      "video_url": null,
+      "processed_at": "2026-12-24T02:46:19.911493+00:00",
+      "summary_file": "summaries/wausau-wausau-city-council-finance-committee-meeting-75jmtqkfy3c.md"
+    },
+    "rUW8Yh2mjIg": {
+      "title": "Wausau City Council Public Health & Safety Committee Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261221",
+      "meeting_date": "20261221",
+      "duration": 5017,
+      "video_url": null,
+      "processed_at": "2026-12-24T02:48:16.753183+00:00",
+      "summary_file": "summaries/wausau-wausau-city-council-public-health-safety-committee-meeting-ruw8yh2mjig.md"
+    },
+    "xjMxI-TxQsI": {
+      "title": "Wausau City Council Finance Committee Meeting",
+      "source": "wausau",
+      "doc_url": null,
+      "upload_date": "20261222",
+      "meeting_date": "20261222",
+      "duration": 143,
+      "video_url": null,
+      "processed_at": "2026-12-24T02:48:27.037655+00:00",
+      "summary_file": "summaries/wausau-wausau-city-council-finance-committee-meeting-xjmxi-txqsi.md"
+    },
+    "xq3auwlE650": {
+      "title": "Finance and HR Committee",
+      "source": "weston",
+      "doc_url": null,
+      "upload_date": "20261221",
+      "meeting_date": "20261221",
+      "duration": 5335,
+      "video_url": null,
+      "processed_at": "2026-12-24T02:49:27.132452+00:00",
+      "summary_file": "summaries/weston-finance-and-hr-committee-xq3auwle650.md"
     }
   }
 }

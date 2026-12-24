@@ -1,0 +1,86 @@
+{
+  "overview": "Based on the published agenda, the Human Resources Committee was scheduled to elect new leadership, consider creating a City Administrator position through new city rules, and approve a software purchase. The committee was also set to hold a closed session to discuss findings from an internal investigation involving city employees.",
+  "committee": "Human Resources Committee",
+  "presiding": "Vicki Tierney, Chairperson",
+  "agenda": [
+    {
+      "time": "4:45 PM",
+      "item": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement"
+    },
+    {
+      "time": "N/A",
+      "item": "Consideration of the minutes of the October 12, 2026 Regular Human Resources Committee meeting"
+    },
+    {
+      "time": "N/A",
+      "item": "Elect Chairperson and Vice Chairperson for the remainder of the 2026-2028 term"
+    },
+    {
+      "time": "N/A",
+      "item": "Consider draft ordinances establishing a City Administrator position"
+    },
+    {
+      "time": "N/A",
+      "item": "Approve sole source purchase for Neogov Insight and Learn products if CVMIC is not selected as the City's insurance company"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjourn to Closed Session to review and discuss findings of an internal investigation involving specific employees and related personnel matters"
+    },
+    {
+      "time": "N/A",
+      "item": "Reconvene into Open Session, if necessary, to take action on Closed Session item"
+    },
+    {
+      "time": "N/A",
+      "item": "Discussion"
+    },
+    {
+      "time": "N/A",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Elect Chairperson and Vice Chairperson for the remainder of the 2026-2028 term",
+      "body": "The committee was scheduled to elect a new chairperson and vice chairperson to serve through the end of their current term. Committee members are Vicki Tierney, Michael Martens, Lou Larson, Terry Kilian, and Andrew Wiskowski."
+    },
+    {
+      "item": "Consider draft ordinances establishing a City Administrator position",
+      "body": "The committee was set to review and consider draft city rules that would create a City Administrator position. The agenda does not specify what responsibilities or qualifications this position would have."
+    },
+    {
+      "item": "Approve sole source purchase for Neogov Insight and Learn products if CVMIC is not selected as the City's insurance company",
+      "body": "The committee was scheduled to vote on buying Neogov Insight and Learn software products, but only if CVMIC is not chosen as the city's insurance provider. A sole source purchase means the city would buy from one vendor without seeking competing bids."
+    },
+    {
+      "item": "Adjourn to Closed Session to review and discuss findings of an internal investigation involving specific employees and related personnel matters",
+      "body": "The committee was set to hold a closed session, which is a private meeting closed to the public, to discuss findings from an internal investigation involving city employees. Wisconsin state law allows closed sessions when discussing personnel matters that could harm someone's reputation if made public."
+    }
+  ],
+  "publicComment": "Public comment on agenda items was indicated on the agenda.",
+  "actionItems": [
+    "Expected to elect Chairperson and Vice Chairperson for the 2026-2028 term",
+    "Scheduled to consider draft ordinances establishing a City Administrator position",
+    "Expected to vote on sole source purchase for Neogov Insight and Learn products contingent on CVMIC insurance selection",
+    "Scheduled to adjourn to closed session to discuss internal investigation findings",
+    "Expected to reconvene in open session if necessary to take action on closed session items"
+  ],
+  "issues": [
+    "staffing_pay",
+    "government_elections"
+  ],
+  "topics": [
+    "Committee Leadership",
+    "City Administrator Position",
+    "Software Purchase",
+    "Personnel Matters",
+    "Internal Investigation"
+  ],
+  "_source": "agenda",
+  "title": "Human Resources Committee Meeting - 2026-12-14",
+  "url": "https://wausauwi.portal.civicclerk.com/event/2036/files",
+  "source": "wausau",
+  "doc_url": "https://wausauwi.portal.civicclerk.com/event/2036/files",
+  "processed_at": "2026-12-24T02:44:57.219111+00:00"
+}

@@ -1,0 +1,63 @@
+{
+  "event_id": 4769,
+  "agenda_id": 3796,
+  "items": [
+    {
+      "number": "1",
+      "name": "Review of application for Class B Beer & Liquor Reserve License (New Establishment).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Parker John's BBQ & Pizza, 2510 Stewart Avenue, Suite 1, license applicant Viand Hospitality, agent Jason Schroeder.",
+          "desc": "",
+          "votes": [
+            {
+              "motion": "approve and request the applicant's attendance at the next Public Health & Safety Committee to present a business plan",
+              "passed": true,
+              "initiator": "Lou Larson",
+              "seconder": "Carol Lukens",
+              "yes": [
+                "Melinda Pauls",
+                "Jeremy Kopp",
+                "Vincent Bonino",
+                "Lou Larson",
+                "Carol Lukens"
+              ],
+              "no": [],
+              "abstain": []
+            }
+          ],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "2",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [
+        {
+          "motion": "adjourn",
+          "passed": true,
+          "initiator": "Carol Lukens",
+          "seconder": "Vincent Bonino",
+          "yes": [
+            "Melinda Pauls",
+            "Jeremy Kopp",
+            "Vincent Bonino",
+            "Lou Larson",
+            "Carol Lukens"
+          ],
+          "no": [],
+          "abstain": []
+        }
+      ],
+      "docs": [],
+      "children": []
+    }
+  ]
+}

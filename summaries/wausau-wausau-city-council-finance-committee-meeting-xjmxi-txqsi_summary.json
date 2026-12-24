@@ -1,0 +1,69 @@
+{
+  "overview": "The Wausau City Council Finance Committee met on Tuesday, December 22, 2026 and reconvened in open session after a closed session. The only substantive action taken was a vote to renew the city's coverage with Civmec for one year. The meeting was brief and adjourned quickly after the vote.",
+  "committee": "Wausau City Council Finance Committee",
+  "presiding": "Terry Kilian, Council President (referred to as 'Mr. Chair')",
+  "agenda": [
+    {
+      "time": "0:34",
+      "item": "Reconvene in open session and report from closed session"
+    },
+    {
+      "time": "0:34",
+      "item": "Motion to renew Civmec coverage for one year"
+    },
+    {
+      "time": "0:34",
+      "item": "Adjournment"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Renewal of Civmec coverage",
+      "body": "The committee reconvened in open session following a closed session. Alder Neal moved to renew the city's coverage with Civmec for one year. A second came from Alder Hoenecke. No discussion was held before the vote. The motion carried on a voice vote with no opposition stated."
+    }
+  ],
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
+  "actionItems": [
+    "Renew city coverage with Civmec for a period of one year"
+  ],
+  "issues": [],
+  "topics": [
+    "Civmec Coverage Renewal",
+    "Closed Session Report"
+  ],
+  "attendance": {
+    "present": [],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Renew Civmec coverage for one year",
+      "motion": "Motion to renew coverage with Civmec for a period of one year",
+      "mover": "Tom Neal",
+      "second": "Matt Hoenecke",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjournment",
+      "motion": "Motion to adjourn",
+      "mover": "Vicki Tierney",
+      "second": "Sarah Watson",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 792,
+  "_transcript_hash": "f6279d0d7bb52f0c",
+  "title": "Wausau City Council Finance Committee Meeting",
+  "url": "https://www.youtube.com/watch?v=xjMxI-TxQsI",
+  "source": "wausau",
+  "doc_url": null,
+  "processed_at": "2026-12-24T02:48:27.036614+00:00"
+}

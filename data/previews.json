@@ -1,298 +1,40 @@
 {
-  "08b73d10d80563db4eee": {
-    "checked": "2026-12-19T17:04:15+00:00",
-    "date": "2026-12-21",
+  "ca9daefbfa0c76e3b2fc": {
+    "checked": "2026-12-24T02:45:39+00:00",
+    "date": "2026-12-28",
     "generations": 1,
-    "hash": "f06abc80cd8ed4bf8d5a082f439a9303c83ae511",
-    "name": "Liquor License Review Subcommittee Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-16T17:06:03+00:00",
-      "hearings": [],
-      "issues": [],
-      "items": [
-        {
-          "action": "discussion",
-          "item": "New Class B Beer & Liquor license for Parker John's BBQ & Pizza",
-          "why": "The subcommittee will review the application from Viand Hospitality to operate a beer and liquor establishment at 2510 Stewart Avenue, Suite 1."
-        }
-      ],
-      "overview": "The Liquor License Review Subcommittee is scheduled to review a new beer and liquor license application for Parker John's BBQ & Pizza on Stewart Avenue.",
-      "publicComment": false
-    },
-    "prompt": "5",
-    "source": "wausau"
-  },
-  "2d62a66a9c43b6e93ebe": {
-    "checked": "2026-12-17T15:11:52+00:00",
-    "date": "2026-12-21",
-    "generations": 1,
-    "hash": "3c543c160303ddbf4f0aec8f3496b14858f4314a",
-    "name": "Plan Commission Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-17T15:11:52+00:00",
-      "hearings": [
-        "Zoning change for approximately 94 acres at 2235 Pleasant Dr. from institutional to residential use",
-        "Zoning change for approximately 10 acres near 866 W. Nelson Rd. from rural residential to agriculture and residential"
-      ],
-      "issues": [
-        "zoning_land_use",
-        "growth_development"
-      ],
-      "items": [
-        {
-          "action": "hearing",
-          "item": "Zoning change: 94 acres at 2235 Pleasant Dr. to residential",
-          "why": "East Wausau LLC is asking the Plan Commission to rezone approximately 23 acres to two-family residential and up to 69 acres to single-family residential as part of a subdivision proposal on property currently zoned institutional."
-        },
-        {
-          "action": "discussion",
-          "item": "Subdivision preliminary plat for Pleasant Haven",
-          "why": "The Plan Commission will review and discuss the subdivision preliminary plat that accompanies the zoning change request for the 94-acre property."
-        },
-        {
-          "action": "hearing",
-          "item": "Zoning change: 10 acres near 866 W. Nelson Rd. to agriculture and residential",
-          "why": "Kurt Cieslek is requesting to rezone approximately 10 acres east of his property from rural residential to agriculture and residential zoning."
-        },
-        {
-          "action": "discussion",
-          "item": "Subdivision and Zoning Code review",
-          "why": "The Plan Commission will discuss a broader review of the village's subdivision and zoning rules."
-        }
-      ],
-      "overview": "The Plan Commission will hold public hearings on two major zoning change requests that would reshape land use in Kronenwetter. One proposal would convert 94 acres near Pleasant Drive from institutional zoning into residential neighborhoods.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "kronenwetter"
-  },
-  "3ff9e1037d637b50d6b3": {
-    "checked": "2026-12-19T19:55:03+00:00",
-    "date": "2026-12-21",
-    "generations": 2,
-    "hash": "cac311bc1358f8ec22d9703ea2e0a96ba0e74663",
-    "name": "Village Board of Trustees",
+    "hash": "4849562bcfdf282c5364bf5cfa0a55c189c516aa",
+    "name": "Police & Fire Commission Meeting",
     "preview": {
       "closedSession": true,
-      "generated": "2026-12-19T05:22:58+00:00",
+      "generated": "2026-12-24T02:45:39+00:00",
       "hearings": [],
       "issues": [
-        "water_utilities",
-        "taxes_fees",
-        "growth_development"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Sanitary sewer rate increase",
-          "why": "The board will discuss and vote on raising sewer rates charged to residents."
-        },
-        {
-          "action": "vote",
-          "item": "2027 fee schedule",
-          "why": "Resolution No. 2026-035 would set fees residents and businesses pay to the village for various services."
-        },
-        {
-          "action": "discussion",
-          "item": "Accept stormwater land and approve tax reimbursement",
-          "why": "The board will discuss accepting Outlot 1 in the Hinner Springs Plat for public stormwater management and deciding whether to reimburse Denyon Homes, Inc. for property tax expenses."
-        },
-        {
-          "action": "vote",
-          "item": "Mountain Bay Metro Police Department site plan approval",
-          "why": "The board will vote on a site plan for the police department at 3600 Community Center Drive, including an amendment for a gas easement and a new cold storage building."
-        },
-        {
-          "action": "vote",
-          "item": "2026 budget amendments",
-          "why": "The board will discuss and vote on changes to this year's budget."
-        },
-        {
-          "action": "discussion",
-          "item": "Street construction change orders and parking regulations",
-          "why": "The board will discuss and vote on change orders for Bloedel Avenue and Concord Avenue projects, and new no-parking rules for the south end of Richflex Street."
-        }
-      ],
-      "overview": "The Village Board will vote on a sewer rate increase and consider several infrastructure projects, including stormwater management and police building improvements. Residents concerned about rising costs or development should attend.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "weston"
-  },
-  "486c847d5c6620406795": {
-    "checked": "2026-12-19T17:04:15+00:00",
-    "date": "2026-12-21",
-    "generations": 2,
-    "hash": "2cafe6e61f65665199d0446801d0eb1dbf1b87e1",
-    "name": "Finance & Human Resources Committee",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-19T03:04:48+00:00",
-      "hearings": [],
-      "issues": [
-        "taxes_fees",
-        "budgets_spending",
+        "public_safety",
         "staffing_pay"
       ],
       "items": [
         {
-          "action": "vote",
-          "item": "Sanitary sewer rates for 2027",
-          "why": "The committee will vote on what residents will pay for sewer service next year. This was discussed at the last meeting but no agreement was reached."
-        },
-        {
-          "action": "vote",
-          "item": "2027 Fee Schedule",
-          "why": "The committee will vote on fees residents and businesses pay to the village for permits, licenses, and services in 2027."
-        },
-        {
-          "action": "vote",
-          "item": "2027 Budget adjustments",
-          "why": "The committee will vote on changes to the village's 2027 spending plan after reviewing departmental reports."
+          "action": "report",
+          "item": "Police Department K9 program overview and general updates",
+          "why": "Lt. Lopes-Serrao will present an overview of the Wausau Police Department's K9 program and provide general operational updates."
         },
         {
           "action": "report",
-          "item": "Staff compensation adjustments for 2027",
-          "why": "The committee will hear a report on proposed pay changes for village employees in the new year."
+          "item": "Fire Department EMS Division update and general operations",
+          "why": "The EMS Division Chief will update the commission on fire department operations."
         },
         {
           "action": "discussion",
-          "item": "Ethics function for committees and staff",
-          "why": "The committee will discuss how ethics rules should work for village committees, commissions, and staff members."
+          "item": "Interview two candidates for police lieutenant promotion",
+          "why": "The commission will meet in closed session to interview two candidates for promotion to lieutenant with the Wausau Police Department."
         }
       ],
-      "overview": "The Finance & Human Resources Committee will decide on 2027 sanitary sewer rates, a new fee schedule, and the 2027 budget. The committee will also discuss village ethics rules.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "weston"
-  },
-  "76acaca8f7742c197c36": {
-    "checked": "2026-12-19T12:03:59+00:00",
-    "date": "2026-12-21",
-    "generations": 1,
-    "hash": "54780f3b60013829826060154b5eb30e019ec5a0",
-    "name": "Committee of the Whole Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-17T17:04:11+00:00",
-      "hearings": [],
-      "issues": [
-        "schools_learning"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Open enrollment seat availability for 2026-2027 school year",
-          "why": "State law requires the board to decide how many regular education and special education seats the district will open to nonresident students for next school year."
-        },
-        {
-          "action": "vote",
-          "item": "Annual school safety reports and compliance approval",
-          "why": "The school safety coordinator is asking the board to approve the district's safety assessments, violence prevention drills, and safety plans as required by state law."
-        },
-        {
-          "action": "report",
-          "item": "Educational update on professional development opportunities",
-          "why": "District administrators will present information about upcoming professional development for staff across the district."
-        },
-        {
-          "action": "report",
-          "item": "Wausau East Hockey program status update",
-          "why": "The principal will update the board on the status of Wausau East's hockey program."
-        }
-      ],
-      "overview": "The school board is scheduled to decide how many seats to open for nonresident students in the 2026-2027 school year. The board will also approve the district's annual school safety reports.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "school_board"
-  },
-  "942e11c7b1d176648eaf": {
-    "checked": "2026-12-19T17:04:15+00:00",
-    "date": "2026-12-21",
-    "generations": 1,
-    "hash": "14fa5bcd1b01eb61b75310de1f7b8c3f252d69bf",
-    "name": "Revised Plan Commission Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-17T20:39:40+00:00",
-      "hearings": [
-        "Zoning change request for approximately 10 acres on Nelson Road from RR5-Rural Residential 5 to AR-Agriculture and Residential",
-        "Subdivision preliminary plat and zoning changes for approximately 94 acres on Pleasant Drive from Institutional to two-family and single-family residential"
-      ],
-      "issues": [
-        "zoning_land_use",
-        "growth_development"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Zoning change for 10 acres on Nelson Road from rural to agriculture-residential",
-          "why": "Kurt Cieslek is requesting to rezone property at 866 W. Nelson Rd. from RR5-Rural Residential 5 to AR-Agriculture and Residential. The commission will vote on whether to approve the change."
-        },
-        {
-          "action": "vote",
-          "item": "Subdivision and zoning changes for 94 acres on Pleasant Drive",
-          "why": "East Wausau LLC proposes dividing approximately 94 acres at 2235 Pleasant Dr. into two-family and single-family homes. The commission will vote on the subdivision preliminary plat and rezoning from Institutional to residential zones."
-        },
-        {
-          "action": "discussion",
-          "item": "Subdivision and Zoning Code Review",
-          "why": "The commission will discuss a review of the village's subdivision and zoning codes. The scope of potential changes is not specified in the agenda."
-        }
-      ],
-      "overview": "The Plan Commission will hold public hearings on two zoning change requests and a subdivision proposal that could bring significant residential development to Kronenwetter. Residents can comment on these projects before the commission votes.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "kronenwetter"
-  },
-  "bde0eea9448c0311b6b8": {
-    "checked": "2026-12-17T12:04:52+00:00",
-    "date": "2026-12-17",
-    "generations": 1,
-    "hash": "746cbc126b6a100be218010a44aa3da8afba3edf",
-    "name": "Transit Commission Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-11T17:02:27+00:00",
-      "hearings": [],
-      "issues": [],
-      "items": [],
-      "overview": "This Transit Commission meeting has only routine business on the agenda. There are no votes, hearings, or major decisions scheduled.",
+      "overview": "The Police & Fire Commission will hear updates on police and fire operations, then meet in closed session to interview two candidates for police lieutenant promotion.",
       "publicComment": true
     },
     "prompt": "5",
     "source": "wausau"
-  },
-  "bea649015d1da1855081": {
-    "checked": "2026-12-19T12:03:59+00:00",
-    "date": "2026-12-21",
-    "generations": 1,
-    "hash": "3659c35a455a6fc9b6b7f1e70f1797e6544e0bb1",
-    "name": "Special Meeting",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-12-17T17:04:11+00:00",
-      "hearings": [],
-      "issues": [
-        "public_safety"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Annual School Safety Reports",
-          "why": "The board will act on annual safety assessments, violence prevention drills, and safety plans presented by Andy Grimm."
-        }
-      ],
-      "overview": "The school board will review annual safety reports and may hold a closed session to discuss potential litigation.",
-      "publicComment": false
-    },
-    "prompt": "5",
-    "source": "school_board"
   },
   "cb56c5fb94efc69a5763": {
     "checked": "2026-12-19T14:18:48+00:00",
@@ -326,58 +68,6 @@
         }
       ],
       "overview": "The Finance Committee is scheduled to consider a grant for River Edge Parkway and approve insurance proposals for 2027. The committee will also meet in closed session to discuss litigation strategy related to insurance coverage.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "wausau"
-  },
-  "d06cb3e10c8da8d689b8": {
-    "checked": "2026-12-19T14:18:48+00:00",
-    "date": "2026-12-21",
-    "generations": 2,
-    "hash": "8cabdc4711984a0fce150cc709dc374262209fb1",
-    "name": "Public Health & Safety Committee Meeting",
-    "preview": {
-      "closedSession": false,
-      "generated": "2026-12-19T14:18:48+00:00",
-      "hearings": [],
-      "issues": [
-        "public_safety",
-        "health_human_services"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "Sex Offender Residency Regulations",
-          "why": "The committee is scheduled to vote on creating a new city rule about where sex offenders can live in Wausau."
-        },
-        {
-          "action": "vote",
-          "item": "Vehicle Impoundment Rule",
-          "why": "The committee is scheduled to vote on creating a new city rule for impounding vehicles."
-        },
-        {
-          "action": "vote",
-          "item": "M&R Station Alcohol License Transfer",
-          "why": "The committee is scheduled to vote on whether to approve moving the beer and liquor license from 818 S. 3rd Avenue to 740 Washington Street."
-        },
-        {
-          "action": "vote",
-          "item": "Rules of the Road for Vehicles",
-          "why": "The committee is scheduled to vote on amending city rules about vehicle operations and removing rules about prohibited devices."
-        },
-        {
-          "action": "report",
-          "item": "Marathon County Homelessness Response Plan",
-          "why": "City staff will present and get feedback on a five-year plan by Marathon County and the City of Wausau to address homelessness."
-        },
-        {
-          "action": "vote",
-          "item": "Various License Applications",
-          "why": "The committee is scheduled to vote on approval or denial of various license applications."
-        }
-      ],
-      "overview": "The Public Health & Safety Committee is scheduled to vote on new rules about sex offender residency and vehicle impoundment. The committee will also consider moving an alcohol license for M&R Station to a new address on Washington Street.",
       "publicComment": true
     },
     "prompt": "5",

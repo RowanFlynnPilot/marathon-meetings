@@ -1,0 +1,159 @@
+{
+  "event_id": 2036,
+  "agenda_id": 2611,
+  "items": [
+    {
+      "number": "1",
+      "name": "Public comment on agenda items and reading of the City of Wausau Public Comment Statement.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "2",
+      "name": "Consideration of the minutes of the preceding meeting(s).",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Regular Human Resources Committee Minutes",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "HumanResources_Regular_Minutes_10122026",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=10450)",
+              "type": "application/pdf",
+              "size": 203192
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "name": "Discussion and possible action.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Elect Chairperson and Vice Chairperson for the remainder of the 2026-2028 term of the Human Resources Committee",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        },
+        {
+          "number": "b",
+          "name": "Consider draft ordinances establishing a City Administrator position.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "20261207 Executive Summary for HR Comm",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12824)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 240625
+            },
+            {
+              "name": "Wausau_Draft_Simple_Ordinance_City_Administrator",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12825)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 21355
+            },
+            {
+              "name": "Wausau_Draft_Charter_Ordinance_City_Administrator",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12826)",
+              "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+              "size": 21959
+            }
+          ],
+          "children": []
+        },
+        {
+          "number": "c",
+          "name": "Approve sole source purchase for Neogov Insight and Learn products if CVMIC is not selected as the City's insurance company.",
+          "desc": "",
+          "votes": [],
+          "docs": [
+            {
+              "name": "CVMIC_Training_Loss_Comparison_Updated",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12836)",
+              "type": "application/pdf",
+              "size": 200074
+            },
+            {
+              "name": "Training DPW",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12837)",
+              "type": "application/pdf",
+              "size": 402965
+            },
+            {
+              "name": "Sole Source",
+              "url": "https://wausauwi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=12838)",
+              "type": "application/pdf",
+              "size": 853867
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "name": "Closed Session",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Adjourn to Closed Session pursuant to Wisconsin State Statue 19.85(1)(f), to review and discuss the findings of an internal investigation involving specific employees and related personnel matters, the discussion of which in open session would likely have a substantial adverse effect upon the reputation of the individuals involved.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "name": "Open Session",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": [
+        {
+          "number": "a",
+          "name": "Reconvene into Open Session, if necessary, to take action on Closed Session item.",
+          "desc": "",
+          "votes": [],
+          "docs": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "name": "Discussion.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    },
+    {
+      "number": "7",
+      "name": "Adjournment.",
+      "desc": "",
+      "votes": [],
+      "docs": [],
+      "children": []
+    }
+  ]
+}
