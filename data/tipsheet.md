@@ -86,14 +86,13 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Recurring specifics, past 30 days
 
-- Closed Session: 3 meetings (Marathon County, Mosinee School Board, Wausau School Board)
-  - Wausau School Board, Special Meeting (December 21, 2026)
-  - Marathon County, Board Regular Meeting (December 17, 2026)
-  - Mosinee School Board, Student Expulsion Hearing (December 1, 2026)
 - Water Quality: 3 meetings (City of Mosinee, Village of Kronenwetter, Village of Rothschild)
   - Village of Rothschild, Water Utility Commission (December 14, 2026)
   - City of Mosinee, Common Council - Regular Meeting (December 14, 2026)
   - Village of Kronenwetter, Utility Committee Meeting (December 1, 2026)
+- Closed Session: 2 meetings (Marathon County, Wausau School Board)
+  - Wausau School Board, Special Meeting (December 21, 2026)
+  - Marathon County, Board Regular Meeting (December 17, 2026)
 - Budget Review: 2 meetings (Village of Weston)
   - Village of Weston, Mountain Bay Metropolitan Police Oversight Board (December 10, 2026)
   - Village of Weston, S.A.F.E.R. Board of Directors (December 8, 2026)
