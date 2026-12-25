@@ -123,9 +123,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Still waiting on a recording or minutes
 
-- [Village of Rothschild, Tourism Commission (October 15, 2026): agenda only, 71 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_220992/)
-- [Village of Rothschild, Planning and Zoning Commission (October 26, 2026): agenda only, 60 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_220993/)
-- [Village of Rothschild, Riverside Fire Board (October 29, 2026): agenda only, 57 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_220996/)
 - [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 24 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
 - [DC Everest School Board, Regular School Board Meeting (December 16, 2026): agenda only, 9 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_778801/)
 

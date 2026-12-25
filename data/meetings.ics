@@ -57,6 +57,27 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:37e7bdae6f24f05db614@marathon-meetings
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/Chicago:20261228T183000
+DTEND;TZID=America/Chicago:20261228T200000
+SUMMARY:Village of Rothschild: Village Board
+URL:https://www.rothschildwi.com/government/village_agendas_recordings___mi
+ nute_meetings/index.php
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:b6be5c7d87a2aaabb844@marathon-meetings
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/Chicago:20261228T190000
+DTEND;TZID=America/Chicago:20261228T203000
+SUMMARY:Town of Stettin: Town Board Meeting
+URL:https://townofstettin.org/agendas-minutes
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:f2885a96cb45ff4deacd@marathon-meetings
 DTSTAMP:20270104T000000Z
 DTSTART;TZID=America/Chicago:20270104T180000
@@ -118,6 +139,17 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:97379d6769b625130117@marathon-meetings
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/Chicago:20270105T180000
+DTEND;TZID=America/Chicago:20270105T193000
+SUMMARY:Village of Rib Mountain: Village Board Regular Meeting
+URL:https://www.ribmountainwi.gov/government/meetings/town_board.php#agenda
+ s_minutes_rz984
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:e04874e1324cb5749797@marathon-meetings
 DTSTAMP:20270106T000000Z
 DTSTART;TZID=America/Chicago:20270106T110000
@@ -134,6 +166,16 @@ DTSTART;TZID=America/Chicago:20270106T150000
 DTEND;TZID=America/Chicago:20270106T163000
 SUMMARY:Marathon County: Health and Human Services Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:7ef7c1af4c7f359d47a5@marathon-meetings
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=America/Chicago:20270106T183000
+DTEND;TZID=America/Chicago:20270106T200000
+SUMMARY:City of Mosinee: Plan Commission - Regular Meeting
+URL:https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3527
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -170,6 +212,15 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:3d44a466c9d4d2467925@marathon-meetings
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Village of Maine: Board of Trustees Meeting
+URL:https://villageofmaine.org/agendas-minutes/
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:3f3fb44aaf538ff07e2c@marathon-meetings
 DTSTAMP:20270111T000000Z
 DTSTART;TZID=America/Chicago:20270111T164500
@@ -190,6 +241,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:031c37765f37c3baf114@marathon-meetings
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/Chicago:20270111T170000
+DTEND;TZID=America/Chicago:20270111T183000
+SUMMARY:Village of Rib Mountain: Park Commission Regular Meeting
+URL:https://www.ribmountainwi.gov/government/meetings/park_commission.php
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:e49f78b9a2fc2de29f4c@marathon-meetings
 DTSTAMP:20270111T000000Z
 DTSTART;TZID=America/Chicago:20270111T180000
@@ -206,6 +267,37 @@ DTSTART;TZID=America/Chicago:20270111T180000
 DTEND;TZID=America/Chicago:20270111T193000
 SUMMARY:Village of Weston: Public Works Committee
 URL:https://www.westonwi.gov/agendacenter
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:877773f86aafe5a404f0@marathon-meetings
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/Chicago:20270111T183000
+DTEND;TZID=America/Chicago:20270111T200000
+SUMMARY:Village of Rothschild: Village Board
+URL:https://www.rothschildwi.com/government/village_agendas_recordings___mi
+ nute_meetings/index.php
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:f017605a327a98a75ce7@marathon-meetings
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/Chicago:20270111T190000
+DTEND;TZID=America/Chicago:20270111T203000
+SUMMARY:Town of Stettin: Town Board Meeting
+URL:https://townofstettin.org/agendas-minutes
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:68d0fb57c74940cb77be@marathon-meetings
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/Chicago:20270111T193000
+DTEND;TZID=America/Chicago:20270111T210000
+SUMMARY:City of Mosinee: Common Council - Regular Meeting
+URL:https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3529
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -256,6 +348,16 @@ DTSTART;TZID=America/Chicago:20270113T150000
 DTEND;TZID=America/Chicago:20270113T163000
 SUMMARY:Marathon County: Human Resources\, Finance\, and Property Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:04170fa3546e95fefed5@marathon-meetings
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=America/Chicago:20270113T170000
+DTEND;TZID=America/Chicago:20270113T183000
+SUMMARY:Village of Rib Mountain: Plan Commission Regular Meeting
+URL:https://www.ribmountainwi.gov/government/meetings/plan_commission.php
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -326,6 +428,27 @@ DTSTART;TZID=America/Chicago:20270119T170000
 DTEND;TZID=America/Chicago:20270119T183000
 SUMMARY:City of Wausau: Plan Commission Meeting
 URL:https://wausauwi.portal.civicclerk.com/event/3713/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:77603092cbd7a51ede11@marathon-meetings
+DTSTAMP:20270119T000000Z
+DTSTART;TZID=America/Chicago:20270119T180000
+DTEND;TZID=America/Chicago:20270119T193000
+SUMMARY:Mosinee School Board: Regular School Board Meeting
+URL:https://mosineeschools.community.highbond.com/Portal/MeetingTypeList.as
+ px
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:0d30d64e1b787e759d60@marathon-meetings
+DTSTAMP:20270119T000000Z
+DTSTART;TZID=America/Chicago:20270119T180000
+DTEND;TZID=America/Chicago:20270119T193000
+SUMMARY:Village of Rib Mountain: Village Board Regular Meeting
+URL:https://www.ribmountainwi.gov/government/meetings/town_board.php
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -416,6 +539,27 @@ DTSTART;TZID=America/Chicago:20270125T180000
 DTEND;TZID=America/Chicago:20270125T193000
 SUMMARY:Village of Weston: Parks & Recreation Committee
 URL:https://www.westonwi.gov/agendacenter
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f8eebf66c713107bc6b@marathon-meetings
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=America/Chicago:20270125T183000
+DTEND;TZID=America/Chicago:20270125T200000
+SUMMARY:Village of Rothschild: Village Board
+URL:https://www.rothschildwi.com/government/village_agendas_recordings___mi
+ nute_meetings/index.php
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9cbf060908fb126e0c6@marathon-meetings
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=America/Chicago:20270125T190000
+DTEND;TZID=America/Chicago:20270125T203000
+SUMMARY:Town of Stettin: Town Board Meeting
+URL:https://townofstettin.org/agendas-minutes
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -550,6 +694,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:3f6c1e593c1bf7006257@marathon-meetings
+DTSTAMP:20270202T000000Z
+DTSTART;TZID=America/Chicago:20270202T180000
+DTEND;TZID=America/Chicago:20270202T193000
+SUMMARY:Village of Rib Mountain: Village Board Regular Meeting
+URL:https://www.ribmountainwi.gov/government/meetings/town_board.php
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:134b45495fd3bf626dc2@marathon-meetings
 DTSTAMP:20270203T000000Z
 DTSTART;TZID=America/Chicago:20270203T150000
@@ -592,12 +746,31 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:157af63aea084cfb207e@marathon-meetings
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:Village of Maine: Board of Trustees Meeting
+URL:https://villageofmaine.org/agendas-minutes/
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:e5a7cf8890d7993e41eb@marathon-meetings
 DTSTAMP:20270208T000000Z
 DTSTART;TZID=America/Chicago:20270208T170000
 DTEND;TZID=America/Chicago:20270208T183000
 SUMMARY:Wausau School Board: Regular Board Meeting
 URL:https://meetings.boardbook.org/Public/Organization/1360
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c934923aeb702644b3a@marathon-meetings
+DTSTAMP:20270208T000000Z
+DTSTART;TZID=America/Chicago:20270208T170000
+DTEND;TZID=America/Chicago:20270208T183000
+SUMMARY:Village of Rib Mountain: Park Commission Regular Meeting
+URL:https://www.ribmountainwi.gov/government/meetings/park_commission.php
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -618,6 +791,37 @@ DTSTART;TZID=America/Chicago:20270208T180000
 DTEND;TZID=America/Chicago:20270208T193000
 SUMMARY:Village of Weston: Public Works Committee
 URL:https://www.westonwi.gov/agendacenter
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:56fef546279010600145@marathon-meetings
+DTSTAMP:20270208T000000Z
+DTSTART;TZID=America/Chicago:20270208T183000
+DTEND;TZID=America/Chicago:20270208T200000
+SUMMARY:Village of Rothschild: Village Board
+URL:https://www.rothschildwi.com/government/village_agendas_recordings___mi
+ nute_meetings/index.php
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:703a06acf0295971b410@marathon-meetings
+DTSTAMP:20270208T000000Z
+DTSTART;TZID=America/Chicago:20270208T190000
+DTEND;TZID=America/Chicago:20270208T203000
+SUMMARY:Town of Stettin: Town Board Meeting
+URL:https://townofstettin.org/agendas-minutes
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:dddaebc7230ff18435b6@marathon-meetings
+DTSTAMP:20270208T000000Z
+DTSTART;TZID=America/Chicago:20270208T193000
+DTEND;TZID=America/Chicago:20270208T210000
+SUMMARY:City of Mosinee: Common Council - Regular Meeting
+URL:https://mosineecitywi.iqm2.com/Citizens/Default.aspx
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -682,6 +886,17 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:6a81bca14a84e131d73b@marathon-meetings
+DTSTAMP:20270216T000000Z
+DTSTART;TZID=America/Chicago:20270216T180000
+DTEND;TZID=America/Chicago:20270216T193000
+SUMMARY:Mosinee School Board: Regular School Board Meeting
+URL:https://mosineeschools.community.highbond.com/Portal/MeetingTypeList.as
+ px
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:3cf711c8be744a0e5000@marathon-meetings
 DTSTAMP:20270217T000000Z
 DTSTART;TZID=America/Chicago:20270217T183000
@@ -718,6 +933,16 @@ DTSTART;TZID=America/Chicago:20270222T180000
 DTEND;TZID=America/Chicago:20270222T193000
 SUMMARY:Village of Weston: Parks & Recreation Committee
 URL:https://www.westonwi.gov/agendacenter
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:c65c4fcf4f015fe5edc9@marathon-meetings
+DTSTAMP:20270222T000000Z
+DTSTART;TZID=America/Chicago:20270222T190000
+DTEND;TZID=America/Chicago:20270222T203000
+SUMMARY:Town of Stettin: Town Board Meeting
+URL:https://townofstettin.org/agendas-minutes
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT

@@ -11538,5 +11538,15 @@
     "input_tokens": 1936,
     "output_tokens": 234,
     "usd": 0.003106
+  },
+  {
+    "ts": "2026-12-25T00:59:47.308277+00:00",
+    "meeting_id": "dg_501",
+    "jurisdiction": "mosinee_schools",
+    "purpose": "agenda_summary",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1957,
+    "output_tokens": 536,
+    "usd": 0.004637
   }
 ]

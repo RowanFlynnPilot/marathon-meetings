@@ -1,6 +1,236 @@
 {
   "entries": [
     {
+      "id": "r_dg_498",
+      "kind": "result",
+      "source": "mosinee_schools",
+      "board": "Mosinee School Board",
+      "meeting": "Personnel Committee Meeting",
+      "date": "2026-12-15",
+      "time": "",
+      "issues": [
+        "staffing_pay"
+      ],
+      "text": "The Mosinee School Board Personnel Committee met on Tuesday, December 15, 2026 and approved a consent agenda covering routine personnel items. The committee also approved 2027 spring coaches. Superintendent Greg Doverspike presented an analysis of Schedule G, a compensation schedule reviewed under board policy. The meeting lasted about 11 minutes and all motions carried.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/dg_498/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_rv_936970",
+      "kind": "result",
+      "source": "rib_mountain",
+      "board": "Village of Rib Mountain",
+      "meeting": "Village Board Regular Meeting",
+      "date": "2026-12-01",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "roads_transportation",
+        "parks_recreation"
+      ],
+      "text": "The Rib Mountain Village Board approved a new law enforcement services agreement with the Marathon County Sheriff's Department at its December 1, 2026 meeting, carried 4-0 after closed session. The board also passed a stop-sign rule for two intersections on South Mountain Road and Bellflower Street in response to residents' speed concerns, though Trustee Klein warned the signs alone would not slow traffic.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_936970/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_tw_1933",
+      "kind": "result",
+      "source": "maine",
+      "board": "Village of Maine",
+      "meeting": "Board of Trustees Meeting",
+      "date": "2026-11-30",
+      "time": "",
+      "issues": [
+        "staffing_pay"
+      ],
+      "text": "The Village of Maine Board of Trustees met in special session on Monday, November 30, 2026 to interview and act on staffing matters. The board approved Gina Paoli Roemke for the part-time Treasurer/Deputy Clerk position. It set her pay at $30 per hour. The board also set pay for a part-time snowplow driver at $27 per hour. All three actions passed 5-0.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/tw_1933/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_iq_3526",
+      "kind": "result",
+      "source": "mosinee",
+      "board": "City of Mosinee",
+      "meeting": "Common Council - Budget Meeting",
+      "date": "2026-11-23",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "taxes_fees",
+        "staffing_pay"
+      ],
+      "text": "The Mosinee Common Council approved the city's 2027 budget and authorized a tax levy on Monday, November 23, 2026. The budget passed 5-0, with Alderperson Robert Stephens excused. The council also approved a new labor agreement with the Mosinee Professional Police Association, covering officers through 2026. Both votes carried unanimously among members present.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/iq_3526/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_hg_2170250538393449104568763061300600826",
+      "kind": "result",
+      "source": "stettin",
+      "board": "Town of Stettin",
+      "meeting": "Town Board Meeting",
+      "date": "2026-11-23",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "health_human_services"
+      ],
+      "text": "The Stettin Town Board approved the 2027 budget and a 2027 Humane Society contract at its November 23, 2026 meeting. The budget passed unanimously. The Humane Society contract passed 2-1, with Supervisor Thunder voting no. The board also confirmed that a letter from the town attorney should be sent about a chicken-keeping issue at a local property.",
+      "contested": [
+        {
+          "item": "2027 Humane Society Contract",
+          "why": "split 2-1"
+        }
+      ],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/hg_2170250538393449104568763061300600826/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_tw_1913",
+      "kind": "result",
+      "source": "maine",
+      "board": "Village of Maine",
+      "meeting": "Municipal Projects & Public Property",
+      "date": "2026-11-18",
+      "time": "",
+      "issues": [
+        "buildings_facilities",
+        "roads_transportation",
+        "water_utilities"
+      ],
+      "text": "The Village of Maine Municipal Projects & Public Property Committee met on Wednesday, November 18, 2026 and reviewed the status of several public building and infrastructure projects. The HVAC system at the municipal center is complete. The committee discussed a needed upgrade to the wastewater treatment lab and a possible roof inspection to determine if repairs can wait another year.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/tw_1913/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_rv_936967",
+      "kind": "result",
+      "source": "rib_mountain",
+      "board": "Village of Rib Mountain",
+      "meeting": "Village Board Regular Meeting",
+      "date": "2026-11-17",
+      "time": "",
+      "issues": [
+        "taxes_fees",
+        "budgets_spending",
+        "roads_transportation"
+      ],
+      "text": "The Rib Mountain Village Board set the 2026 tax levy at $4,031,357, payable in 2027, and approved the fiscal year 2027 budget and five-year capital plan. The budget passed 3-1, with Trustee Sillars opposed. The board also approved a new general liability insurance carrier after Rural Mutual dropped the Village, and held off on a permanent alcohol and tobacco license while state agencies investigate possible illegal…",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_936967/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_rv_936966",
+      "kind": "result",
+      "source": "rib_mountain",
+      "board": "Village of Rib Mountain",
+      "meeting": "Village Board Special Budget Hearing",
+      "date": "2026-11-17",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "taxes_fees",
+        "water_utilities"
+      ],
+      "text": "The Village of Rib Mountain Board of Trustees held a special budget hearing on November 17, 2026 to present the proposed FY 2027 budget and five-year Capital Improvement Plan. The proposed village property tax rate rises from $2.67 to $2.92 per $1,000 of assessed value. That means about $75 more per year for a $300,000 home and about $100 more for a $400,000 home.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_936966/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_dg_494",
+      "kind": "result",
+      "source": "mosinee_schools",
+      "board": "Mosinee School Board",
+      "meeting": "Regular School Board Meeting",
+      "date": "2026-11-17",
+      "time": "",
+      "issues": [
+        "schools_learning",
+        "staffing_pay",
+        "government_elections"
+      ],
+      "text": "The Mosinee School Board approved a resolution requesting an early start date for the 2027-2028 school year and accepted the resignation of the Director of Finance at its November 17, 2026 meeting. The board also approved the district's Technology Usage Guide and scheduled a special meeting for December 1, 2026, to address policy matters including classroom displays. All substantive votes carried 9-0.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/dg_494/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_dg_493",
+      "kind": "result",
+      "source": "mosinee_schools",
+      "board": "Mosinee School Board",
+      "meeting": "Personnel Committee Meeting",
+      "date": "2026-11-17",
+      "time": "",
+      "issues": [
+        "staffing_pay",
+        "schools_learning"
+      ],
+      "text": "The Mosinee School Board Personnel Committee met on Tuesday, November 17, 2026 and approved a consent agenda along with a review of the October in-service schedule and a preview of the November in-service schedule. All motions carried, though vote tallies were not recorded in the minutes. The meeting concluded in six minutes, with future agenda items flagged including a Schedule G analysis and 2027 spring coaches.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/dg_493/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_dg_492",
+      "kind": "result",
+      "source": "mosinee_schools",
+      "board": "Mosinee School Board",
+      "meeting": "Instructional Programs Committee Meeting",
+      "date": "2026-11-17",
+      "time": "",
+      "issues": [
+        "schools_learning"
+      ],
+      "text": "The Mosinee School Board's Instructional Programs Committee met on Tuesday, November 17, 2026 and took up three curriculum-related topics. Members heard a presentation on a high school crew program and received updates on English Language Arts and math materials reviews. All procedural votes passed 3-0. No formal recommendations or final decisions on the curriculum items were recorded in the minutes.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/dg_492/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_dg_491",
+      "kind": "result",
+      "source": "mosinee_schools",
+      "board": "Mosinee School Board",
+      "meeting": "Finance & Building Committee Meeting",
+      "date": "2026-11-17",
+      "time": "",
+      "issues": [
+        "buildings_facilities",
+        "parks_recreation"
+      ],
+      "text": "The Mosinee School Board Finance and Building Committee met on Tuesday, November 17, 2026 and approved the November 17, 2026 voucher list and accepted the October 2026 Treasurer's Report, both unanimously. The two-member quorum, consisting of Diane Gorman and Derek Nest, also reviewed an SRO invoice but took no action on it.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/dg_491/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
+      "id": "r_tw_1909",
+      "kind": "result",
+      "source": "maine",
+      "board": "Village of Maine",
+      "meeting": "Board of Trustees Meeting",
+      "date": "2026-11-16",
+      "time": "",
+      "issues": [
+        "budgets_spending",
+        "taxes_fees",
+        "staffing_pay"
+      ],
+      "text": "The Village of Maine Board of Trustees approved the 2027 budget and set the 2026 tax levy payable in 2027 at its special meeting on Monday, November 16, 2026. Both votes carried 4-0. The board also accepted fire department officer election results and approved a new emergency medical responder. Residents asked questions during a public budget hearing that ran from 6:07 to 6:47 p.m.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/tw_1909/",
+      "first_seen": "2026-12-25T01:01:16+00:00"
+    },
+    {
       "id": "r_kw_9c05dd153c9b415b948ce8f328bb8d0e",
       "kind": "result",
       "source": "kronenwetter",
@@ -4061,9 +4291,16 @@
     "r_d4d1DWUqlLs": "2026-11-24T01:39:19+00:00",
     "r_dMCrmhwkPkY": "2026-12-09T00:31:32+00:00",
     "r_dfCbFPJr8DU": "2026-12-09T00:31:32+00:00",
+    "r_dg_491": "2026-12-25T01:01:16+00:00",
+    "r_dg_492": "2026-12-25T01:01:16+00:00",
+    "r_dg_493": "2026-12-25T01:01:16+00:00",
+    "r_dg_494": "2026-12-25T01:01:16+00:00",
+    "r_dg_498": "2026-12-25T01:01:16+00:00",
     "r_dqoYjDFHwAI": "2026-12-04T14:13:10+00:00",
     "r_eTAz1r0DbJI": "2026-12-04T14:13:10+00:00",
     "r_hI5UCND9p2Y": "2026-12-15T17:07:08+00:00",
+    "r_hg_2170250538393449104568763061300600826": "2026-12-25T01:01:16+00:00",
+    "r_iq_3526": "2026-12-25T01:01:16+00:00",
     "r_jJSODjKNYEM": "2026-11-24T01:39:19+00:00",
     "r_kGlsOrxl_5A": "2026-12-10T02:59:26+00:00",
     "r_kPvpA6dRbYM": "2026-11-24T01:39:19+00:00",
@@ -4091,9 +4328,15 @@
     "r_rUW8Yh2mjIg": "2026-12-24T02:49:54+00:00",
     "r_raxHejkF0U0": "2026-11-24T01:39:19+00:00",
     "r_rr4xY0W5ETo": "2026-11-24T01:39:19+00:00",
+    "r_rv_936966": "2026-12-25T01:01:16+00:00",
+    "r_rv_936967": "2026-12-25T01:01:16+00:00",
+    "r_rv_936970": "2026-12-25T01:01:16+00:00",
     "r_sMlUgUewkq4": "2026-11-24T01:39:19+00:00",
     "r_skwNJ-0g-Wk": "2026-12-18T12:09:16+00:00",
     "r_svZQYS81_uI": "2026-11-24T01:39:19+00:00",
+    "r_tw_1909": "2026-12-25T01:01:16+00:00",
+    "r_tw_1913": "2026-12-25T01:01:16+00:00",
+    "r_tw_1933": "2026-12-25T01:01:16+00:00",
     "r_ubLxX0CnB20": "2026-11-24T01:39:19+00:00",
     "r_vqL23xM50t8": "2026-11-24T01:39:19+00:00",
     "r_vsipbXHhWLg": "2026-11-24T01:39:19+00:00",
