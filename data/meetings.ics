@@ -4,9 +4,10 @@ PRODID:-//Wausau Pilot & Review//Central Wisconsin Meeting Tracker//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Central Wisconsin Government Meetings
-X-WR-CALDESC:Upcoming public meetings for Marathon County\, Wausau\, Weston
- \, Kronenwetter\, and area school boards - from the Wausau Pilot & Review 
- Meeting Tracker.
+X-WR-CALDESC:Upcoming public meetings of Marathon County\, Wausau\, Weston\
+ , Kronenwetter\, Mosinee\, Rothschild\, Rib Mountain\, Maine\, the Town of
+  Stettin and area school boards - from the Wausau Pilot & Review Meeting T
+ racker.
 X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VTIMEZONE
