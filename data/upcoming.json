@@ -125,6 +125,13 @@
       "name": "County Board",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
+    },
+    {
+      "date": "2027-02-23",
+      "time": "3:00 PM",
+      "name": "Human Resources, Finance, and Property Committee",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
     }
   ],
   "wausau": [
@@ -582,6 +589,13 @@
       "name": "Village Board",
       "url": "https://www.rothschildwi.com/government/village_agendas_recordings___minute_meetings/index.php",
       "source": "rothschild"
+    },
+    {
+      "date": "2027-02-08",
+      "time": "6:30 PM",
+      "name": "Village Board",
+      "url": "https://www.rothschildwi.com/government/village_agendas_recordings___minute_meetings/index.php",
+      "source": "rothschild"
     }
   ],
   "maine": [
@@ -634,6 +648,13 @@
       "time": "6:00 PM",
       "name": "Village Board Regular Meeting",
       "url": "https://www.ribmountainwi.gov/government/meetings/town_board.php",
+      "source": "rib_mountain"
+    },
+    {
+      "date": "2027-02-08",
+      "time": "5:00 PM",
+      "name": "Park Commission Regular Meeting",
+      "url": "https://www.ribmountainwi.gov/government/meetings/park_commission.php",
       "source": "rib_mountain"
     }
   ],

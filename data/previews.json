@@ -35,42 +35,5 @@
     },
     "prompt": "5",
     "source": "wausau"
-  },
-  "cb56c5fb94efc69a5763": {
-    "checked": "2026-12-19T14:18:48+00:00",
-    "date": "2026-12-22",
-    "generations": 2,
-    "hash": "e2a730d7afd7199097de3dfd32867f9c95059536",
-    "name": "Finance Committee Meeting",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-12-19T14:18:48+00:00",
-      "hearings": [],
-      "issues": [
-        "budgets_spending",
-        "parks_recreation"
-      ],
-      "items": [
-        {
-          "action": "vote",
-          "item": "River Edge Parkway Grant from B.A. & Esther Greenheck Foundation",
-          "why": "The committee is asked to authorize acceptance of a grant for River Edge Parkway."
-        },
-        {
-          "action": "vote",
-          "item": "January 1, 2027 insurance proposals and NeoGov Software purchase",
-          "why": "The committee is asked to approve insurance proposals and possibly approve a sole source software purchase with a budget change if needed."
-        },
-        {
-          "action": "report",
-          "item": "October 2026 General Fund Financial Report",
-          "why": "The committee will discuss the city's financial performance for October."
-        }
-      ],
-      "overview": "The Finance Committee is scheduled to consider a grant for River Edge Parkway and approve insurance proposals for 2027. The committee will also meet in closed session to discuss litigation strategy related to insurance coverage.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "wausau"
   }
 }

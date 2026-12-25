@@ -721,4 +721,14 @@ URL:https://www.westonwi.gov/agendacenter
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
+BEGIN:VEVENT
+UID:0e1cefa6239bfc920a6a@marathon-meetings
+DTSTAMP:20270223T000000Z
+DTSTART;TZID=America/Chicago:20270223T150000
+DTEND;TZID=America/Chicago:20270223T163000
+SUMMARY:Marathon County: Human Resources\, Finance\, and Property Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
 END:VCALENDAR
