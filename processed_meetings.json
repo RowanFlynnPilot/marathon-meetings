@@ -3654,17 +3654,6 @@
       "summary_file": "summaries/wausau-wausau-city-council-meeting-cieivhakrzi.md",
       "portal_votes_checked": "2026-11-27"
     },
-    "dg_501": {
-      "title": "Student Expulsion Hearing - 2026-12-01",
-      "source": "mosinee_schools",
-      "doc_url": "https://mosineeschools.community.highbond.com/Portal/MeetingInformation.aspx?Id=501",
-      "upload_date": "20261201",
-      "meeting_date": "20261201",
-      "duration": null,
-      "video_url": null,
-      "processed_at": "2026-12-01T02:19:08.471445+00:00",
-      "summary_file": "summaries/mosinee-schools-student-expulsion-hearing-2026-12-01-dg-501.md"
-    },
     "dg_500": {
       "title": "Special School Board Meeting - 2026-12-01",
       "source": "mosinee_schools",
@@ -5137,6 +5126,7 @@
     }
   },
   "retired": [
-    "dg_502"
+    "dg_502",
+    "dg_501"
   ]
 }
