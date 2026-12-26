@@ -69,16 +69,6 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:b6be5c7d87a2aaabb844@marathon-meetings
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=America/Chicago:20261228T190000
-DTEND;TZID=America/Chicago:20261228T203000
-SUMMARY:Town of Stettin: Town Board Meeting
-URL:https://townofstettin.org/agendas-minutes
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:f2885a96cb45ff4deacd@marathon-meetings
 DTSTAMP:20270104T000000Z
 DTSTART;TZID=America/Chicago:20270104T180000

@@ -127,7 +127,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Next week's meetings without a preview
 
-- Town of Stettin: 1 meeting with no agenda read yet
 - Village of Rothschild: 1 meeting with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet
 - Wausau School Board: 1 meeting with no agenda read yet
