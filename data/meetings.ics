@@ -847,6 +847,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:d33f873f319f84874609@marathon-meetings
+DTSTAMP:20270210T000000Z
+DTSTART;TZID=America/Chicago:20270210T170000
+DTEND;TZID=America/Chicago:20270210T183000
+SUMMARY:Village of Rib Mountain: Plan Commission Regular Meeting
+URL:https://www.ribmountainwi.gov/government/meetings/plan_commission.php
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:b60e8d16f0b7bda65eb0@marathon-meetings
 DTSTAMP:20270211T000000Z
 DTSTART;TZID=America/Chicago:20270211T150000
