@@ -1,4 +1,4 @@
-# Reporter tip sheet: week of Sunday, Dec 27
+# Reporter tip sheet: week of Monday, Dec 28
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
@@ -122,11 +122,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Still waiting on a recording or minutes
 
-- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 26 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
-- [DC Everest School Board, Regular School Board Meeting (December 16, 2026): agenda only, 11 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_778801/)
+- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 27 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
+- [DC Everest School Board, Regular School Board Meeting (December 16, 2026): agenda only, 12 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_778801/)
 
 ## Next week's meetings without a preview
 
 - Village of Rothschild: 1 meeting with no agenda read yet
-- Village of Weston: 1 meeting with no agenda read yet
+- Village of Weston: 2 meetings with no agenda read yet
 - Wausau School Board: 1 meeting with no agenda read yet
