@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "id": "r_GDlYiOgc9NM",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Police & Fire Commission Meeting",
+      "date": "2026-12-28",
+      "time": "",
+      "issues": [
+        "staffing_pay",
+        "public_safety"
+      ],
+      "text": "The Wausau Police & Fire Commission met on Monday, December 28, 2026 for a brief session. The board approved minutes from two prior meetings. It then voted to move planned police department presentations to after a closed session. The board entered closed session to interview two candidates for promotion to lieutenant within the Wausau Police Department. No public comment was offered.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/GDlYiOgc9NM/",
+      "first_seen": "2026-12-28T17:03:37+00:00"
+    },
+    {
       "id": "r_dg_498",
       "kind": "result",
       "source": "mosinee_schools",
@@ -4231,6 +4248,7 @@
     "r_EwyT8MJXctI": "2026-11-24T01:39:19+00:00",
     "r_EyftyU37JDQ": "2026-11-24T01:39:19+00:00",
     "r_FbHVlv1qUyI": "2026-11-24T01:39:19+00:00",
+    "r_GDlYiOgc9NM": "2026-12-28T17:03:37+00:00",
     "r_GL9RraPPTRo": "2026-12-16T03:04:55+00:00",
     "r_H2L9MztpQeQ": "2026-12-11T22:10:45+00:00",
     "r_IF_YvRGk-64": "2026-11-24T01:39:19+00:00",

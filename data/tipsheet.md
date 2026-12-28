@@ -48,16 +48,19 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
-- Public Safety: 1 ahead, 4 in the past week
+- Public Safety: 1 ahead, 5 in the past week
   - AHEAD: Monday, Dec 28: City of Wausau, Police & Fire Commission Meeting
+  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
   - PAST WEEK: Wausau School Board, Special Meeting (December 21, 2026)
   - PAST WEEK: Wausau School Board, Committee of the Whole Meeting (December 21, 2026)
-  - PAST WEEK: City of Wausau, City Council Public Health & Safety Committee Meeting (December 21, 2026)
 - Budgets & Spending: 3 in the past week
   - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
   - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
   - PAST WEEK: Village of Weston, Finance and HR Committee (December 21, 2026)
+- Government Staffing & Pay: 1 ahead, 1 in the past week
+  - AHEAD: Monday, Dec 28: City of Wausau, Police & Fire Commission Meeting
+  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
 - Growth & Development: 2 in the past week
   - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
   - PAST WEEK: Village of Kronenwetter, Revised Plan Commission Meeting (December 21, 2026)
@@ -66,8 +69,6 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - PAST WEEK: Wausau School Board, Committee of the Whole Meeting (December 21, 2026)
 - Elections & Open Government: 1 in the past week
   - PAST WEEK: Village of Weston, Finance and HR Committee (December 21, 2026)
-- Government Staffing & Pay: 1 ahead
-  - AHEAD: Monday, Dec 28: City of Wausau, Police & Fire Commission Meeting
 - Health & Human Services: 1 in the past week
   - PAST WEEK: City of Wausau, City Council Public Health & Safety Committee Meeting (December 21, 2026)
 - Parks & Recreation: 1 in the past week
@@ -86,13 +87,14 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Recurring specifics, past 30 days
 
+- Closed Session: 3 meetings (City of Wausau, Marathon County, Wausau School Board)
+  - City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+  - Wausau School Board, Special Meeting (December 21, 2026)
+  - Marathon County, Board Regular Meeting (December 17, 2026)
 - Water Quality: 3 meetings (City of Mosinee, Village of Kronenwetter, Village of Rothschild)
   - Village of Rothschild, Water Utility Commission (December 14, 2026)
   - City of Mosinee, Common Council - Regular Meeting (December 14, 2026)
   - Village of Kronenwetter, Utility Committee Meeting (December 1, 2026)
-- Closed Session: 2 meetings (Marathon County, Wausau School Board)
-  - Wausau School Board, Special Meeting (December 21, 2026)
-  - Marathon County, Board Regular Meeting (December 17, 2026)
 - Budget Review: 2 meetings (Village of Weston)
   - Village of Weston, Mountain Bay Metropolitan Police Oversight Board (December 10, 2026)
   - Village of Weston, S.A.F.E.R. Board of Directors (December 8, 2026)

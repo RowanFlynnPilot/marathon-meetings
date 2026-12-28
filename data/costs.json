@@ -11558,5 +11558,15 @@
     "input_tokens": 2260,
     "output_tokens": 481,
     "usd": 0.013995
+  },
+  {
+    "ts": "2026-12-28T17:03:11.161747+00:00",
+    "meeting_id": "GDlYiOgc9NM",
+    "jurisdiction": "wausau",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2976,
+    "output_tokens": 936,
+    "usd": 0.022968
   }
 ]

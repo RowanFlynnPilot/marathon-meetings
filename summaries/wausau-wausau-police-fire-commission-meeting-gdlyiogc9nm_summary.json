@@ -1,0 +1,107 @@
+{
+  "overview": "The Wausau Police & Fire Commission met on Monday, December 28, 2026 for a brief session. The board approved minutes from two prior meetings. It then voted to move planned police department presentations to after a closed session. The board entered closed session to interview two candidates for promotion to lieutenant within the Wausau Police Department. No public comment was offered.",
+  "committee": "Wausau Police & Fire Commission",
+  "presiding": "Unknown — the chair is not identified by name in the transcript",
+  "agenda": [
+    {
+      "time": "0:00",
+      "item": "Call to order and roll call"
+    },
+    {
+      "time": "0:00",
+      "item": "Public comment"
+    },
+    {
+      "time": "0:00",
+      "item": "Approve minutes from November 23rd and December 2nd meetings"
+    },
+    {
+      "time": "0:00",
+      "item": "Motion to amend agenda — move police department presentations to after closed session"
+    },
+    {
+      "time": "0:00",
+      "item": "Closed session — interview two candidates for promotion to lieutenant, Wausau Police Department"
+    }
+  ],
+  "discussions": [
+    {
+      "item": "Approve minutes from November 23rd and December 2nd meetings",
+      "body": "A commissioner moved to accept the minutes. A second was offered. The board approved the minutes with no corrections noted."
+    },
+    {
+      "item": "Motion to amend agenda — move police department presentations",
+      "body": "A commissioner moved to shift the K9 program and other police department presentations to after the closed session. The motion was seconded and approved without debate."
+    },
+    {
+      "item": "Closed session — lieutenant promotion interviews",
+      "body": "The board entered closed session under Wisconsin state statute 19.85(1)(c), which allows a government body to meet privately about employment matters. The purpose was to interview two candidates for promotion to lieutenant in the Wausau Police Department. A roll call vote was required to enter closed session. All five members voted yes."
+    }
+  ],
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
+  "actionItems": [
+    "Board entered closed session to interview two candidates for promotion to lieutenant with the Wausau Police Department",
+    "Police department presentations, including the K9 program, were moved to after the closed session"
+  ],
+  "issues": [
+    "staffing_pay",
+    "public_safety"
+  ],
+  "topics": [
+    "Police Department",
+    "Lieutenant Promotion",
+    "Closed Session",
+    "K9 Program"
+  ],
+  "attendance": {
+    "present": [
+      "Strawer",
+      "Leis",
+      "No",
+      "Rosenberg",
+      "Perkins"
+    ],
+    "absent": []
+  },
+  "votes": [
+    {
+      "item": "Approve minutes from November 23rd and December 2nd meetings",
+      "motion": "Motion to accept the minutes",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Amend agenda to move police department presentations to after closed session",
+      "motion": "Motion to amend the agenda to move the presentations to after closed session",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Enter closed session to interview two candidates for lieutenant promotion",
+      "motion": "Motion to enter closed session pursuant to Wisconsin statute 19.85(1)(c) to interview two candidates for promotion to lieutenant",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": "5-0",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 1591,
+  "_transcript_hash": "c35871251cb62c33",
+  "title": "Wausau Police & Fire Commission Meeting",
+  "url": "https://www.youtube.com/watch?v=GDlYiOgc9NM",
+  "source": "wausau",
+  "doc_url": null,
+  "processed_at": "2026-12-28T17:03:11.170142+00:00"
+}
