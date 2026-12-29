@@ -46,13 +46,15 @@ No failed, tabled or split votes in the past week's summaries.
 
 ## By issue, next week and past week
 
+- Public Safety: 3 in the past week
+  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
 - Budgets & Spending: 2 in the past week
   - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
   - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
-- Public Safety: 2 in the past week
+- Government Staffing & Pay: 2 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
-  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
-- Government Staffing & Pay: 1 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
 - Growth & Development: 1 in the past week
   - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)

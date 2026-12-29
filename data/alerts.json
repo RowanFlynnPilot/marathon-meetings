@@ -1,6 +1,23 @@
 {
   "entries": [
     {
+      "id": "r_BADwb1p7peI",
+      "kind": "result",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Police & Fire Commission Meeting",
+      "date": "2026-12-28",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "staffing_pay"
+      ],
+      "text": "The Wausau Police and Fire Commission met on Monday, December 28, 2026 and promoted two detectives to lieutenant within the Wausau Police Department. The commission heard a detailed update on the city's K9 program, including plans to replace two retiring patrol dogs and the growing therapy dog program in schools.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/BADwb1p7peI/",
+      "first_seen": "2026-12-29T07:04:35+00:00"
+    },
+    {
       "id": "r_rv_2201000",
       "kind": "result",
       "source": "rothschild",
@@ -4260,6 +4277,7 @@
     "r_920E2RFqjPA": "2026-11-26T00:32:28+00:00",
     "r_A_7nCvMnfFw": "2026-12-16T12:04:45+00:00",
     "r_An7A45Ez0_U": "2026-11-24T01:39:19+00:00",
+    "r_BADwb1p7peI": "2026-12-29T07:04:35+00:00",
     "r_CpZBcnyw6gc": "2026-12-16T03:04:55+00:00",
     "r_EwyT8MJXctI": "2026-11-24T01:39:19+00:00",
     "r_EyftyU37JDQ": "2026-11-24T01:39:19+00:00",

@@ -1,5 +1,137 @@
 [
   {
+    "id": "BADwb1p7peI",
+    "source": "wausau",
+    "title": "Police & Fire Commission Meeting",
+    "date": "December 28, 2026",
+    "shortDate": "DEC 28",
+    "committee": "Wausau Police & Fire Commission",
+    "duration": "44m",
+    "url": "https://www.youtube.com/watch?v=BADwb1p7peI",
+    "docUrl": null,
+    "isAgendaOnly": false,
+    "badge": "new",
+    "overview": "The Wausau Police and Fire Commission met on Monday, December 28, 2026 and promoted two detectives to lieutenant within the Wausau Police Department. The commission heard a detailed update on the city's K9 program, including plans to replace two retiring patrol dogs and the growing therapy dog program in schools. The fire department reported it remains nine firefighters short and is interviewing three internal candidates to fill the vacant EMS division chief position. Deputy Police Chief Todd Baten's January 15th retirement was recognized at the meeting.",
+    "agenda": [
+      {
+        "time": "0:24",
+        "item": "Return from closed session to open session"
+      },
+      {
+        "time": "0:24",
+        "item": "Motion to promote Dennis Peterson to lieutenant, Wausau Police Department"
+      },
+      {
+        "time": "0:24",
+        "item": "Motion to promote Jim Martin to lieutenant, Wausau Police Department"
+      },
+      {
+        "time": "0:24",
+        "item": "Recognition of Deputy Chief Todd Baten's upcoming retirement"
+      },
+      {
+        "time": "2:00",
+        "item": "Police Department staffing update"
+      },
+      {
+        "time": "5:00",
+        "item": "K9 program presentation by Patrol Lieutenant Luige Lopes-Charao"
+      },
+      {
+        "time": "30:02",
+        "item": "K9 Max demonstration with Officer Dennis Peterson"
+      },
+      {
+        "time": "38:00",
+        "item": "Fire Department update including EMS division chief search and staffing"
+      },
+      {
+        "time": "42:00",
+        "item": "Adjournment and announcement of next meeting"
+      }
+    ],
+    "discussions": [
+      {
+        "item": "Promotion of Dennis Peterson to lieutenant",
+        "body": "The commission voted unanimously to promote Dennis Peterson to lieutenant within the Wausau Police Department. No debate preceded the vote. Peterson had been a K9 handler; his promotion also triggers retirement of his patrol dog, K9 Max, whose last day is January 14th."
+      },
+      {
+        "item": "Promotion of Jim Martin to lieutenant",
+        "body": "The commission voted to promote Jim Martin to lieutenant. One commissioner named Katie abstained, stating that Detective Martin is her cousin. She said her abstention was not due to any lack of enthusiasm for the candidate. The motion carried."
+      },
+      {
+        "item": "Police Department staffing update",
+        "body": "Police leadership reported the department could not fill two or three open officer positions after recent interviews, as candidates did not meet requirements. A new retirement notice was received over the weekend, adding to staffing gaps. Captain Pauls was identified as the next deputy chief upon Todd Baten's January 15th retirement. Officials said the full picture of who fills which role may not be clear until the end of January."
+      },
+      {
+        "item": "K9 program presentation",
+        "body": "Patrol Lieutenant Luige Lopes-Charao presented a full overview of the program, which has seven dogs: four patrol dogs and three therapy dogs at Wausau high schools and Horace Mann Middle School. He said the program faces replacing two patrol dogs this year at a cost that has jumped from $15,000 in 2024 to over $20,000 now, partly due to tariffs on European-imported dogs. The department's annual K9 operating budget is $8,500, and roughly half of all program costs come from community donations. One commissioner asked what happens if donations fall short; leadership said the department would look at its budget and prioritize funding from within. The therapy dog program was credited with dramatically reducing the number of students removed from school for mental health crises."
+      },
+      {
+        "item": "Fire Department staffing and EMS division update",
+        "body": "Fire leadership reported the department is nine firefighters short, with three new recruits starting a 10-day training period and expected on the line by early March. The EMS division chief who served one year is departing but will return part-time two or three times a month. Three internal candidates applied for that position and went through an assessment center; interviews are ongoing. The fire chief said building up the EMS division with multiple layers of leadership is a top priority for the coming year. The community care paramedic position, whose three-year trial ends in 2027, was flagged as vital and expected to be folded into the EMS division structure."
+      }
+    ],
+    "publicComment": "No public comment was offered.",
+    "actionItems": [
+      "Dennis Peterson promoted to lieutenant, Wausau Police Department",
+      "Jim Martin promoted to lieutenant, Wausau Police Department",
+      "Captain Pauls designated as next deputy chief effective upon Todd Baten's January 15th retirement",
+      "Department to continue search to fill two to three open police officer positions",
+      "Process underway to fill patrol captain position vacated by Captain Pauls's promotion",
+      "K9 program to seek donations and funding to replace two retiring patrol dogs",
+      "Fire department to continue interviewing three internal candidates for EMS division chief",
+      "Fire chief to focus on EMS division structure and community care paramedic position in the coming year",
+      "Next commission meeting scheduled for Monday, January 25th at City Hall"
+    ],
+    "topics": [
+      "Public Safety",
+      "Staffing",
+      "K9 Program",
+      "EMS Division",
+      "Police Promotions"
+    ],
+    "votes": [
+      {
+        "item": "Promote Dennis Peterson to lieutenant, Wausau Police Department",
+        "motion": "Motion to promote Dennis Peterson to lieutenant within the Wausau Police Department",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      },
+      {
+        "item": "Promote Jim Martin to lieutenant, Wausau Police Department",
+        "motion": "Motion to promote Jim Martin to lieutenant within the Wausau Police Department",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": [
+          "Katie"
+        ]
+      },
+      {
+        "item": "Adjourn",
+        "motion": "Motion to adjourn",
+        "mover": null,
+        "second": null,
+        "outcome": "Approved",
+        "tally": null,
+        "no": [],
+        "abstain": []
+      }
+    ],
+    "publicCommentSpeakers": 0,
+    "issues": [
+      "public_safety",
+      "staffing_pay"
+    ]
+  },
+  {
     "id": "GDlYiOgc9NM",
     "source": "wausau",
     "title": "Police & Fire Commission Meeting",
@@ -23405,113 +23537,6 @@
       "absent": [
         "Ben Seidler"
       ]
-    }
-  },
-  {
-    "id": "rv_2201000",
-    "source": "rothschild",
-    "title": "Administrative Committee",
-    "date": "November 13, 2026",
-    "shortDate": "NOV 13",
-    "committee": "Administrative",
-    "duration": null,
-    "url": "https://www.rothschildwi.com/11-13-2026%20Administrative%20Agenda.pdf#rz1000",
-    "docUrl": "https://www.rothschildwi.com/11-13-2026%20Administrative%20Agenda.pdf#rz1000",
-    "isAgendaOnly": false,
-    "badge": null,
-    "overview": "The Rothschild Administrative Committee met on Friday, November 13, 2026 and spent most of its time in closed session to discuss employee performance evaluations. After returning to open session, the committee voted 3-0 to bring the closed-session items to the full Village Board for final approval. The nature of the employment matter was not disclosed in open session. Residents will learn the outcome when the Village Board acts.",
-    "agenda": [
-      {
-        "time": "8:30 a.m.",
-        "item": "Call to Order"
-      },
-      {
-        "time": "8:31 a.m.",
-        "item": "Motion to adjourn to closed session to discuss employee performance evaluation"
-      },
-      {
-        "time": "10:18 a.m.",
-        "item": "Motion to reconvene into open session and take action on closed-session items"
-      },
-      {
-        "time": "10:19 a.m.",
-        "item": "Adjourn"
-      }
-    ],
-    "discussions": [
-      {
-        "item": "Closed Session — Employee Performance Evaluation",
-        "body": "The committee voted 3-0 to enter closed session under Wisconsin Statutes Section 19.85(1)(c), which allows closed meetings to discuss employee performance. Paul Kennedy moved and Sam Stroik seconded. The closed session ran from 8:31 a.m. to 10:18 a.m. No details of the discussion were disclosed in open session."
-      },
-      {
-        "item": "Action on Closed-Session Items",
-        "body": "After returning to open session, Kennedy moved and Stroik seconded to bring the closed-session items to the full Village Board for final approval. The committee approved that motion 3-0. The specific employment matter will be decided by the full Village Board."
-      }
-    ],
-    "publicComment": "No public comment was recorded.",
-    "actionItems": [
-      "Bring closed-session employment matter to the full Village Board for final approval."
-    ],
-    "topics": [
-      "Employee Performance Evaluation",
-      "Closed Session",
-      "Staffing"
-    ],
-    "votes": [
-      {
-        "item": "Adjourn to closed session to discuss employee performance evaluation",
-        "motion": "Motion to adjourn to closed session pursuant to Wisconsin Statutes Section 19.85(1)(c) to discuss employee performance evaluation",
-        "mover": "Paul Kennedy",
-        "second": "Sam Stroik",
-        "outcome": "Approved",
-        "tally": "3-0",
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Reconvene into open session",
-        "motion": "Motion to reconvene into open session",
-        "mover": "Paul Kennedy",
-        "second": "Sam Stroik",
-        "outcome": "Approved",
-        "tally": "3-0",
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Bring closed-session items to Village Board for final approval",
-        "motion": "Motion to move forward with items discussed in closed session and bring forward to the Village Board for final approval",
-        "mover": "Paul Kennedy",
-        "second": "Sam Stroik",
-        "outcome": "Approved",
-        "tally": "3-0",
-        "no": [],
-        "abstain": []
-      },
-      {
-        "item": "Adjourn",
-        "motion": "Motion to adjourn",
-        "mover": "Paul Kennedy",
-        "second": "Sam Stroik",
-        "outcome": "Approved",
-        "tally": "3-0",
-        "no": [],
-        "abstain": []
-      }
-    ],
-    "scanned": true,
-    "draftMinutes": true,
-    "publicCommentSpeakers": 0,
-    "issues": [
-      "staffing_pay"
-    ],
-    "attendance": {
-      "present": [
-        "Bill Schremp",
-        "Sam Stroik",
-        "Paul Kennedy"
-      ],
-      "absent": []
     }
   }
 ]
