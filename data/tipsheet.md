@@ -4,10 +4,17 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Decisions coming up
 
+- [Tuesday, Jan 5, 10:00 AM: Village of Maine, Municipal Projects & Public Property](https://villageofmaine.org/?post_type=twd_repository&p=1971)
+  - VOTE: Project Priority List and Brokaw Roof Maintenance. The committee will discuss and vote on which projects to prioritize, including roof maintenance work at Brokaw.
+  - VOTE: Village Hall Roof color selection. The committee will discuss and decide on the color for the Village Hall roof.
 - [Tuesday, Jan 5, 11:30 AM: City of Wausau, Water Works Commission Meeting](https://wausauwi.portal.civicclerk.com/event/2199/overview)
   - VOTE: Approve purchase of six vessels of activated carbon regeneration. The commission will vote on whether to approve another purchase of activated carbon regeneration services from Carbon Activated Corporation.
   - VOTE: Approve sewage treatment contract with City of Schofield. The commission will vote on whether to approve a contract with the City of Schofield to treat raw sewage.
   - VOTE: Approve engineering amendment for Airport Lift Station redesign. The commission will vote on whether to approve an amendment to the engineering design services contract for the Airport Lift Station redesign.
+- [Tuesday, Jan 5, 6:00 PM: Village of Maine, Plan Commission (residents can speak)](https://villageofmaine.org/?post_type=twd_repository&p=1967)
+  - HEARING: Rib Mountain Bowmen Club 60-foot clubhouse addition. The Commission is scheduled to hear public comment on a conditional use permit petition that would allow the club to expand its building.
+  - VOTE: Vote on Rib Mountain Bowmen Club conditional use permit. The Commission is scheduled to vote on whether to approve the club's request for a conditional use permit for the addition.
+  - HEARING: Conditional use permit for Rib Mountain Bowmen Club 60-foot clubhouse addition
 
 ## Contested votes, past week
 
@@ -64,8 +71,14 @@ No failed, tabled or split votes in the past week's summaries.
   - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
 - Parks & Recreation: 1 in the past week
   - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
+- Public Building Projects: 1 ahead
+  - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
+- Roads & Transportation: 1 ahead
+  - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
 - Water & Utilities: 1 ahead
   - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
+- Zoning & Land Use: 1 ahead
+  - AHEAD: Tuesday, Jan 5: Village of Maine, Plan Commission
 
 ## Crowded public comment, past week
 

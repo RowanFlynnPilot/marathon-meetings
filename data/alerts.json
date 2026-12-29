@@ -1,6 +1,67 @@
 {
   "entries": [
     {
+      "id": "a_a0c51c6b6a78f7773bb3",
+      "kind": "agenda",
+      "source": "maine",
+      "board": "Village of Maine",
+      "meeting": "Municipal Projects & Public Property",
+      "date": "2027-01-05",
+      "time": "10:00 AM",
+      "issues": [
+        "buildings_facilities",
+        "roads_transportation"
+      ],
+      "text": "The Village of Maine's Municipal Projects & Public Property Committee is scheduled to review and prioritize village maintenance projects. The committee will decide on roof maintenance work and select a color for the Village Hall roof.",
+      "items": [
+        {
+          "item": "Project Priority List and Brokaw Roof Maintenance",
+          "action": "vote"
+        },
+        {
+          "item": "Village Hall Roof color selection",
+          "action": "vote"
+        },
+        {
+          "item": "Roads Spreadsheet review",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": false,
+      "url": "https://villageofmaine.org/?post_type=twd_repository&p=1971",
+      "first_seen": "2026-12-29T22:03:46+00:00"
+    },
+    {
+      "id": "a_2f10ebd215ae5726d0f3",
+      "kind": "agenda",
+      "source": "maine",
+      "board": "Village of Maine",
+      "meeting": "Plan Commission",
+      "date": "2027-01-05",
+      "time": "6:00 PM",
+      "issues": [
+        "zoning_land_use"
+      ],
+      "text": "The Plan Commission is scheduled to hold a public hearing on a conditional use permit request from Rib Mountain Bowmen Club. The club wants to build a 60-foot addition to its clubhouse.",
+      "items": [
+        {
+          "item": "Rib Mountain Bowmen Club 60-foot clubhouse addition",
+          "action": "hearing"
+        },
+        {
+          "item": "Vote on Rib Mountain Bowmen Club conditional use permit",
+          "action": "vote"
+        }
+      ],
+      "hearings": [
+        "Conditional use permit for Rib Mountain Bowmen Club 60-foot clubhouse addition"
+      ],
+      "publicComment": true,
+      "url": "https://villageofmaine.org/?post_type=twd_repository&p=1967",
+      "first_seen": "2026-12-29T22:03:46+00:00"
+    },
+    {
       "id": "a_795fde605f01a41921b1",
       "kind": "agenda",
       "source": "wausau",
@@ -4280,6 +4341,7 @@
     "a_1840f1f9e200f1ed5335": "2026-11-24T01:39:19+00:00",
     "a_1f2b5a6ff7bea0f5b8a4": "2026-12-09T18:05:54+00:00",
     "a_2d62a66a9c43b6e93ebe": "2026-12-17T15:14:15+00:00",
+    "a_2f10ebd215ae5726d0f3": "2026-12-29T22:03:46+00:00",
     "a_341aea124c711e682460": "2026-12-12T02:39:43+00:00",
     "a_368ad7b822f141b8279e": "2026-12-10T02:59:26+00:00",
     "a_3a44246273eee2e25e4c": "2026-11-26T14:05:40+00:00",
@@ -4302,6 +4364,7 @@
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
     "a_8ace6d8325e2e48f838b": "2026-12-14T03:05:37+00:00",
     "a_942e11c7b1d176648eaf": "2026-12-17T20:42:20+00:00",
+    "a_a0c51c6b6a78f7773bb3": "2026-12-29T22:03:46+00:00",
     "a_a18807bf8e79f3d42c92": "2026-12-11T17:09:46+00:00",
     "a_bde0eea9448c0311b6b8": "2026-12-11T17:09:46+00:00",
     "a_bea649015d1da1855081": "2026-12-17T17:05:40+00:00",

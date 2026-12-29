@@ -596,6 +596,72 @@
   ],
   "maine": [
     {
+      "date": "2027-01-05",
+      "name": "Municipal Projects & Public Property",
+      "source": "maine",
+      "time": "10:00 AM",
+      "url": "https://villageofmaine.org/?post_type=twd_repository&p=1971",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-29T22:03:12+00:00",
+        "hearings": [],
+        "issues": [
+          "buildings_facilities",
+          "roads_transportation"
+        ],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Project Priority List and Brokaw Roof Maintenance",
+            "why": "The committee will discuss and vote on which projects to prioritize, including roof maintenance work at Brokaw."
+          },
+          {
+            "action": "vote",
+            "item": "Village Hall Roof color selection",
+            "why": "The committee will discuss and decide on the color for the Village Hall roof."
+          },
+          {
+            "action": "report",
+            "item": "Roads Spreadsheet review",
+            "why": "The committee will review a spreadsheet of village roads, likely to inform future maintenance decisions."
+          }
+        ],
+        "overview": "The Village of Maine's Municipal Projects & Public Property Committee is scheduled to review and prioritize village maintenance projects. The committee will decide on roof maintenance work and select a color for the Village Hall roof.",
+        "publicComment": false
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "name": "Plan Commission",
+      "source": "maine",
+      "time": "6:00 PM",
+      "url": "https://villageofmaine.org/?post_type=twd_repository&p=1967",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-29T22:03:12+00:00",
+        "hearings": [
+          "Conditional use permit for Rib Mountain Bowmen Club 60-foot clubhouse addition"
+        ],
+        "issues": [
+          "zoning_land_use"
+        ],
+        "items": [
+          {
+            "action": "hearing",
+            "item": "Rib Mountain Bowmen Club 60-foot clubhouse addition",
+            "why": "The Commission is scheduled to hear public comment on a conditional use permit petition that would allow the club to expand its building."
+          },
+          {
+            "action": "vote",
+            "item": "Vote on Rib Mountain Bowmen Club conditional use permit",
+            "why": "The Commission is scheduled to vote on whether to approve the club's request for a conditional use permit for the addition."
+          }
+        ],
+        "overview": "The Plan Commission is scheduled to hold a public hearing on a conditional use permit request from Rib Mountain Bowmen Club. The club wants to build a 60-foot addition to its clubhouse.",
+        "publicComment": true
+      }
+    },
+    {
       "date": "2027-01-11",
       "name": "Board of Trustees Meeting",
       "source": "maine",

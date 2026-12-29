@@ -38,6 +38,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:a0c51c6b6a78f7773bb3@marathon-meetings
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/Chicago:20270105T100000
+DTEND;TZID=America/Chicago:20270105T113000
+SUMMARY:Village of Maine: Municipal Projects & Public Property
+URL:https://villageofmaine.org/?post_type=twd_repository&p=1971
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:795fde605f01a41921b1@marathon-meetings
 DTSTAMP:20270105T000000Z
 DTSTART;TZID=America/Chicago:20270105T113000
@@ -85,6 +95,16 @@ DTEND;TZID=America/Chicago:20270105T191500
 SUMMARY:Village of Kronenwetter: Utility Committee Meeting
 URL:https://kronenwetter-wi.municodemeetings.com/bc-uc/page/utility-committ
  ee-meeting-32
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:2f10ebd215ae5726d0f3@marathon-meetings
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/Chicago:20270105T180000
+DTEND;TZID=America/Chicago:20270105T193000
+SUMMARY:Village of Maine: Plan Commission
+URL:https://villageofmaine.org/?post_type=twd_repository&p=1967
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT

@@ -1,4 +1,37 @@
 {
+  "2f10ebd215ae5726d0f3": {
+    "checked": "2026-12-29T22:03:12+00:00",
+    "date": "2027-01-05",
+    "generations": 1,
+    "hash": "5b997468b03c8a6c8dddf6cc4d095232fa190db6",
+    "name": "Plan Commission",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-29T22:03:12+00:00",
+      "hearings": [
+        "Conditional use permit for Rib Mountain Bowmen Club 60-foot clubhouse addition"
+      ],
+      "issues": [
+        "zoning_land_use"
+      ],
+      "items": [
+        {
+          "action": "hearing",
+          "item": "Rib Mountain Bowmen Club 60-foot clubhouse addition",
+          "why": "The Commission is scheduled to hear public comment on a conditional use permit petition that would allow the club to expand its building."
+        },
+        {
+          "action": "vote",
+          "item": "Vote on Rib Mountain Bowmen Club conditional use permit",
+          "why": "The Commission is scheduled to vote on whether to approve the club's request for a conditional use permit for the addition."
+        }
+      ],
+      "overview": "The Plan Commission is scheduled to hold a public hearing on a conditional use permit request from Rib Mountain Bowmen Club. The club wants to build a 60-foot addition to its clubhouse.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "maine"
+  },
   "795fde605f01a41921b1": {
     "checked": "2026-12-29T17:03:17+00:00",
     "date": "2027-01-05",
@@ -45,6 +78,43 @@
     },
     "prompt": "5",
     "source": "wausau"
+  },
+  "a0c51c6b6a78f7773bb3": {
+    "checked": "2026-12-29T22:03:12+00:00",
+    "date": "2027-01-05",
+    "generations": 1,
+    "hash": "0fa8dfe2a32f4ee70b9e7cadc09b6b9d949777b2",
+    "name": "Municipal Projects & Public Property",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-29T22:03:12+00:00",
+      "hearings": [],
+      "issues": [
+        "buildings_facilities",
+        "roads_transportation"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Project Priority List and Brokaw Roof Maintenance",
+          "why": "The committee will discuss and vote on which projects to prioritize, including roof maintenance work at Brokaw."
+        },
+        {
+          "action": "vote",
+          "item": "Village Hall Roof color selection",
+          "why": "The committee will discuss and decide on the color for the Village Hall roof."
+        },
+        {
+          "action": "report",
+          "item": "Roads Spreadsheet review",
+          "why": "The committee will review a spreadsheet of village roads, likely to inform future maintenance decisions."
+        }
+      ],
+      "overview": "The Village of Maine's Municipal Projects & Public Property Committee is scheduled to review and prioritize village maintenance projects. The committee will decide on roof maintenance work and select a color for the Village Hall roof.",
+      "publicComment": false
+    },
+    "prompt": "5",
+    "source": "maine"
   },
   "ca9daefbfa0c76e3b2fc": {
     "checked": "2026-12-28T19:10:23+00:00",
