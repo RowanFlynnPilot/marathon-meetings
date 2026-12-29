@@ -3,23 +3,23 @@
 **Organization:** Village of Rothschild  
 **Source:** https://www.rothschildwi.com/10-26-2026%20Planning%20and%20Zoning%20Agenda.pdf#rz993  
 **Documents:** https://www.rothschildwi.com/10-26-2026%20Planning%20and%20Zoning%20Agenda.pdf#rz993  
-**Summarized:** 2026-12-24 03:19 UTC
+**Summarized:** 2026-12-29 01:48 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Planning and Zoning Commission was scheduled to hold public hearings and vote on a replat of Cedar Creek Haven and multiple rezoning requests across Rothschild. The rezoning proposals would change land use designations for about a dozen parcels from residential, commercial and industrial zones to general industrial, parks, or other uses.
+The Rothschild Planning and Zoning Commission approved two major land-use actions at its October 26, 2026 meeting. It approved a replat — a revision to recorded property boundaries — of the Cedar Creek Haven Subdivision to fix a trail that was built outside its designated public land area. It also approved rezoning 18 village-owned parcels to better match how the village actually uses them, including future water tower land. Both votes were unanimous, 7-0.
 
 ## Key Discussions
 ### Proposed Replat of Cedar Creek Haven
-The commission was scheduled to open and close a public hearing on a replat of Cedar Creek Haven. A replat is a redivision of land into new parcels. The property is generally located along Cedar Haven Trail and Eagle Nest Boulevard. After the hearing, the commission was expected to discuss and vote on whether to approve the replat.
+Administrator Ryan VanDeWalle explained that a walking trail in Cedar Creek Haven Subdivision was built partly outside its designated public land area. That happened because DNR rules about building near water pushed the trail onto lots meant for single-family homes. If those lots were sold before the boundary was fixed, parts of the public trail would end up on private property. The developer submitted a replat — a corrected map of property lines — to bring all public-use areas inside the proper public outlot. Zoning Coordinator Rebekka Borchardt recommended approval. Paul Kennedy moved and Bill Schremp seconded; the commission approved 7-0.
 
-### Rezone of Proposed Properties
-The commission was scheduled to hold a public hearing on rezoning multiple parcels throughout Rothschild. The proposed changes include converting commercial and residential zones to general industrial and parks zones. Specific parcels include locations on Alexander Avenue, Kelly Avenue, Sandhill Drive, and near Business Highway 51. After the hearing, the commission was expected to discuss and vote on the rezoning requests.
+### Rezone of Proposed Village-Owned Properties
+Zoning Coordinator Rebekka Borchardt proposed rezoning 18 village-owned parcels to match how they are actually used. Twelve parcels used for municipal facilities, stormwater management, or utilities would be rezoned to Government/Institutional (G/I). Six parcels used for parks, trails, or future recreation would be rezoned to Parkland and Conservancy (P-1). One parcel near Lili Lane, recently acquired from the state DOT, is planned for a future water tower. A resident who lives nearby asked whether a water tower would be built soon. Bill Schremp moved and Jim Visintainer seconded; the commission approved all 18 rezonings 7-0.
 
 ## Public Comment
-Public hearings were on the agenda for both the replat and rezoning items, which allow public comment.
+One resident spoke during the public hearing on the rezonings. The resident asked about a village-owned parcel next to their property and whether a water tower would be built there in the near future.
 
 ## Action Items
-- scheduled to vote on the proposed replat of Cedar Creek Haven
-- scheduled to vote on rezoning multiple parcels from various current zones to general industrial and parks zones
+- Approved replat of Cedar Creek Haven Subdivision to correct walking trail boundary along Cedar Haven Trail and Eagle Nest Boulevard
+- Approved rezoning of 18 village-owned parcels: 12 to Government/Institutional (G/I) and 6 to Parkland and Conservancy (P-1)

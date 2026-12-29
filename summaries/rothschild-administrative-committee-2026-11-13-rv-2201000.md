@@ -3,20 +3,22 @@
 **Organization:** Village of Rothschild  
 **Source:** https://www.rothschildwi.com/11-13-2026%20Administrative%20Agenda.pdf#rz1000  
 **Documents:** https://www.rothschildwi.com/11-13-2026%20Administrative%20Agenda.pdf#rz1000  
-**Summarized:** 2026-11-21 07:33 UTC
+**Summarized:** 2026-12-29 01:45 UTC
 
 ---
 
 ## Meeting Overview
-Based on the published agenda, the Village of Rothschild Administrative Committee was scheduled to meet on November 13, 2026, to consider a motion to adjourn to closed session for discussion of employee performance evaluations under Wisconsin Statutes Section 19.85(1)(c), followed by potential action upon reconvening in open session.
+The Rothschild Administrative Committee met on Friday, November 13, 2026 and spent most of its time in closed session to discuss employee performance evaluations. After returning to open session, the committee voted 3-0 to bring the closed-session items to the full Village Board for final approval. The nature of the employment matter was not disclosed in open session. Residents will learn the outcome when the Village Board acts.
 
 ## Key Discussions
-### Closed Session - Employee Performance Evaluation
-The committee was scheduled to consider a motion to adjourn into closed session pursuant to Wisconsin Statutes Section 19.85(1)(c) to discuss employee performance evaluation matters. This closed session was set to address employment-related personnel matters over which the Village of Rothschild exercises jurisdiction and responsibility.
+### Closed Session — Employee Performance Evaluation
+The committee voted 3-0 to enter closed session under Wisconsin Statutes Section 19.85(1)(c), which allows closed meetings to discuss employee performance. Paul Kennedy moved and Sam Stroik seconded. The closed session ran from 8:31 a.m. to 10:18 a.m. No details of the discussion were disclosed in open session.
+
+### Action on Closed-Session Items
+After returning to open session, Kennedy moved and Stroik seconded to bring the closed-session items to the full Village Board for final approval. The committee approved that motion 3-0. The specific employment matter will be decided by the full Village Board.
 
 ## Public Comment
-Not indicated on agenda.
+No public comment was recorded.
 
 ## Action Items
-- scheduled to vote on motion to adjourn to closed session
-- expected to reconvene in open session and take action on matters discussed in closed session
+- Bring closed-session employment matter to the full Village Board for final approval.

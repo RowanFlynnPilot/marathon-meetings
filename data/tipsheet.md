@@ -1,16 +1,14 @@
-# Reporter tip sheet: week of Monday, Dec 28
+# Reporter tip sheet: week of Tuesday, Dec 29
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
 ## Decisions coming up
 
-- [Monday, Dec 28, 7:30 AM: City of Wausau, Police & Fire Commission Meeting (residents can speak; closed session)](https://wausauwi.portal.civicclerk.com/event/2489/overview)
+No votes or hearings on the agendas read for the next week.
 
 ## Contested votes, past week
 
-- [City of Wausau, City Council Public Health & Safety Committee Meeting (December 21, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/rUW8Yh2mjIg/)
-  - FAILED 1-4: Consider approval or denial of Alcohol Beverage License Transfer of the "Class B" Beer & Liqour License for M&R Station currently located at 818 S. 3rd Avenue to new location at 740 Washington Street, Richard Gordon DBA M&R Station LLC, owners Rick Gordon. [approve] (yes: Bruce Trueblood; no: Lou Larson, Carol Lukens, Kristin Slonski, Sarah Watson)
-  - SPLIT 4-1: Presentation and feedback on the draft Marathon County and City of Wausau 5-year Strategic Plan on Homelessness Response. [approve recommending the plan to the Common Council] (no: Bruce Trueblood)
+No failed, tabled or split votes in the past week's summaries.
 
 ## Who voted no most, past 30 days
 
@@ -48,42 +46,22 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## By issue, next week and past week
 
-- Public Safety: 1 ahead, 5 in the past week
-  - AHEAD: Monday, Dec 28: City of Wausau, Police & Fire Commission Meeting
-  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
-  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
-  - PAST WEEK: Wausau School Board, Special Meeting (December 21, 2026)
-  - PAST WEEK: Wausau School Board, Committee of the Whole Meeting (December 21, 2026)
-- Budgets & Spending: 3 in the past week
+- Budgets & Spending: 2 in the past week
   - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
   - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
-  - PAST WEEK: Village of Weston, Finance and HR Committee (December 21, 2026)
-- Government Staffing & Pay: 1 ahead, 1 in the past week
-  - AHEAD: Monday, Dec 28: City of Wausau, Police & Fire Commission Meeting
+- Public Safety: 2 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
-- Growth & Development: 2 in the past week
+  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
+- Government Staffing & Pay: 1 in the past week
+  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+- Growth & Development: 1 in the past week
   - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
-  - PAST WEEK: Village of Kronenwetter, Revised Plan Commission Meeting (December 21, 2026)
-- Schools & Learning: 2 in the past week
-  - PAST WEEK: Wausau School Board, Special Meeting (December 21, 2026)
-  - PAST WEEK: Wausau School Board, Committee of the Whole Meeting (December 21, 2026)
-- Elections & Open Government: 1 in the past week
-  - PAST WEEK: Village of Weston, Finance and HR Committee (December 21, 2026)
-- Health & Human Services: 1 in the past week
-  - PAST WEEK: City of Wausau, City Council Public Health & Safety Committee Meeting (December 21, 2026)
 - Parks & Recreation: 1 in the past week
   - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
-- Roads & Transportation: 1 in the past week
-  - PAST WEEK: Village of Kronenwetter, Revised Plan Commission Meeting (December 21, 2026)
-- Water & Utilities: 1 in the past week
-  - PAST WEEK: Village of Weston, Finance and HR Committee (December 21, 2026)
-- Zoning & Land Use: 1 in the past week
-  - PAST WEEK: Village of Kronenwetter, Revised Plan Commission Meeting (December 21, 2026)
 
 ## Crowded public comment, past week
 
-- [21 residents spoke: Village of Kronenwetter, Revised Plan Commission Meeting (December 21, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_9c05dd153c9b415b948ce8f328bb8d0e/)
-- [11 residents spoke: City of Wausau, City Council Public Health & Safety Committee Meeting (December 21, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/rUW8Yh2mjIg/)
+No meeting in the past week had 3 or more residents speak.
 
 ## Recurring specifics, past 30 days
 
@@ -116,19 +94,17 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Check before quoting, past week
 
-- [Village of Kronenwetter, Revised Plan Commission Meeting (December 21, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_9c05dd153c9b415b948ce8f328bb8d0e/)
-  - NO VOTE LISTED FOR: Commissioners unanimously approved sending a rezoning request for a private property on West Nelson Road to the full village board.
-- [City of Wausau, Liquor License Review Subcommittee Meeting (December 21, 2026)](https://rowanflynnpilot.github.io/marathon-meetings/meetings/cc_4769/)
-  - NO VOTE LISTED FOR: The Liquor License Review Subcommittee approved a Class B Beer & Liquor Reserve License application for Parker John's BBQ & Pizza at 2510 Stewart Avenue.
-  - NO VOTE LISTED FOR: The subcommittee voted to approve the license and require the applicant to present their business plan to the Public Health & Safety Committee at a later date.
+Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 27 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
-- [DC Everest School Board, Regular School Board Meeting (December 16, 2026): agenda only, 12 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_778801/)
+- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 28 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
+- [DC Everest School Board, Regular School Board Meeting (December 16, 2026): agenda only, 13 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_778801/)
 
 ## Next week's meetings without a preview
 
-- Village of Rothschild: 1 meeting with no agenda read yet
-- Village of Weston: 2 meetings with no agenda read yet
-- Wausau School Board: 1 meeting with no agenda read yet
+- City of Wausau: 3 meetings with no agenda read yet
+- Marathon County: 1 meeting with no agenda read yet
+- Village of Kronenwetter: 1 meeting with no agenda read yet
+- Village of Rib Mountain: 1 meeting with no agenda read yet
+- Village of Weston: 1 meeting with no agenda read yet

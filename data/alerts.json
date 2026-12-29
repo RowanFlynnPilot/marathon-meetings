@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "r_rv_2201000",
+      "kind": "result",
+      "source": "rothschild",
+      "board": "Village of Rothschild",
+      "meeting": "Administrative Committee",
+      "date": "2026-11-13",
+      "time": "",
+      "issues": [
+        "staffing_pay"
+      ],
+      "text": "The Rothschild Administrative Committee met on Friday, November 13, 2026 and spent most of its time in closed session to discuss employee performance evaluations. After returning to open session, the committee voted 3-0 to bring the closed-session items to the full Village Board for final approval. The nature of the employment matter was not disclosed in open session.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_2201000/",
+      "first_seen": "2026-12-29T01:49:58+00:00"
+    },
+    {
       "id": "r_GDlYiOgc9NM",
       "kind": "result",
       "source": "wausau",
@@ -4346,6 +4362,7 @@
     "r_rUW8Yh2mjIg": "2026-12-24T02:49:54+00:00",
     "r_raxHejkF0U0": "2026-11-24T01:39:19+00:00",
     "r_rr4xY0W5ETo": "2026-11-24T01:39:19+00:00",
+    "r_rv_2201000": "2026-12-29T01:49:58+00:00",
     "r_rv_936966": "2026-12-25T01:01:16+00:00",
     "r_rv_936967": "2026-12-25T01:01:16+00:00",
     "r_rv_936970": "2026-12-25T01:01:16+00:00",

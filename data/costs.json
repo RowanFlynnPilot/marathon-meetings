@@ -11568,5 +11568,35 @@
     "input_tokens": 2976,
     "output_tokens": 936,
     "usd": 0.022968
+  },
+  {
+    "ts": "2026-12-29T01:45:53.119590+00:00",
+    "meeting_id": "rv_2201000",
+    "jurisdiction": "rothschild",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 2814,
+    "output_tokens": 973,
+    "usd": 0.023037
+  },
+  {
+    "ts": "2026-12-29T01:46:35.417893+00:00",
+    "meeting_id": "rv_220999",
+    "jurisdiction": "rothschild",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 4229,
+    "output_tokens": 2936,
+    "usd": 0.056727
+  },
+  {
+    "ts": "2026-12-29T01:48:43.983325+00:00",
+    "meeting_id": "rv_220993",
+    "jurisdiction": "rothschild",
+    "purpose": "minutes_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 5364,
+    "output_tokens": 1661,
+    "usd": 0.041007
   }
 ]

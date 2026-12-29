@@ -136,41 +136,6 @@
   ],
   "wausau": [
     {
-      "date": "2026-12-28",
-      "time": "7:30 AM",
-      "name": "Police & Fire Commission Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/2489/overview",
-      "source": "wausau",
-      "preview": {
-        "closedSession": true,
-        "generated": "2026-12-24T02:45:39+00:00",
-        "hearings": [],
-        "issues": [
-          "public_safety",
-          "staffing_pay"
-        ],
-        "items": [
-          {
-            "action": "report",
-            "item": "Police Department K9 program overview and general updates",
-            "why": "Lt. Lopes-Serrao will present an overview of the Wausau Police Department's K9 program and provide general operational updates."
-          },
-          {
-            "action": "report",
-            "item": "Fire Department EMS Division update and general operations",
-            "why": "The EMS Division Chief will update the commission on fire department operations."
-          },
-          {
-            "action": "discussion",
-            "item": "Interview two candidates for police lieutenant promotion",
-            "why": "The commission will meet in closed session to interview two candidates for promotion to lieutenant with the Wausau Police Department."
-          }
-        ],
-        "overview": "The Police & Fire Commission will hear updates on police and fire operations, then meet in closed session to interview two candidates for police lieutenant promotion.",
-        "publicComment": true
-      }
-    },
-    {
       "date": "2027-01-05",
       "time": "11:30 AM",
       "name": "Water Works Commission Meeting",
@@ -358,16 +323,23 @@
       "name": "Sustainability, Energy & Environment Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/3701/overview",
       "source": "wausau"
+    },
+    {
+      "date": "2027-02-08",
+      "time": "4:45 PM",
+      "name": "Human Resources Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2038/overview",
+      "source": "wausau"
+    },
+    {
+      "date": "2027-02-09",
+      "time": "5:15 PM",
+      "name": "Finance Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/2422/overview",
+      "source": "wausau"
     }
   ],
   "weston": [
-    {
-      "date": "2026-12-28",
-      "time": "6:00 PM",
-      "name": "Parks & Recreation Committee",
-      "url": "https://www.westonwi.gov/agendacenter",
-      "source": "weston"
-    },
     {
       "date": "2027-01-04",
       "time": "6:00 PM",
@@ -469,13 +441,6 @@
   ],
   "school_board": [
     {
-      "date": "2026-12-28",
-      "time": "5:00 PM",
-      "name": "Education & Operations Committee",
-      "url": "https://meetings.boardbook.org/Public/Organization/1360",
-      "source": "school_board"
-    },
-    {
       "date": "2027-01-11",
       "time": "5:00 PM",
       "name": "Regular Board Meeting",
@@ -569,13 +534,6 @@
     }
   ],
   "rothschild": [
-    {
-      "date": "2026-12-28",
-      "time": "6:30 PM",
-      "name": "Village Board",
-      "url": "https://www.rothschildwi.com/government/village_agendas_recordings___minute_meetings/index.php",
-      "source": "rothschild"
-    },
     {
       "date": "2027-01-11",
       "time": "6:30 PM",
