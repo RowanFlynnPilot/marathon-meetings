@@ -1,6 +1,64 @@
 {
   "entries": [
     {
+      "id": "a_795fde605f01a41921b1",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Water Works Commission Meeting",
+      "date": "2027-01-05",
+      "time": "11:30 AM",
+      "issues": [
+        "water_utilities",
+        "budgets_spending"
+      ],
+      "text": "The Water Works Commission is scheduled to vote on three contracts for water and sewer services. These include a purchase of activated carbon, a sewage treatment agreement with Schofield, and engineering work on an airport lift station.",
+      "items": [
+        {
+          "item": "Approve purchase of six vessels of activated carbon regeneration",
+          "action": "vote"
+        },
+        {
+          "item": "Approve sewage treatment contract with City of Schofield",
+          "action": "vote"
+        },
+        {
+          "item": "Approve engineering amendment for Airport Lift Station redesign",
+          "action": "vote"
+        },
+        {
+          "item": "Drinking water compliance report requirements",
+          "action": "report"
+        },
+        {
+          "item": "Wastewater division project updates",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": false,
+      "url": "https://wausauwi.portal.civicclerk.com/event/2199/overview",
+      "first_seen": "2026-12-29T17:04:51+00:00"
+    },
+    {
+      "id": "r_bb_778801",
+      "kind": "result",
+      "source": "dc_everest",
+      "board": "DC Everest School Board",
+      "meeting": "Regular School Board Meeting",
+      "date": "2026-12-16",
+      "time": "",
+      "issues": [
+        "borrowing_debt",
+        "staffing_pay",
+        "schools_learning"
+      ],
+      "text": "The DC Everest School Board on Wednesday, December 16, 2026 voted unanimously to authorize up to $94.1 million in general obligation bonds for school building improvements. The board also voted unanimously to put that bond question to voters at an April 6, 2027 referendum election.",
+      "contested": [],
+      "url": "https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_778801/",
+      "first_seen": "2026-12-29T17:04:51+00:00"
+    },
+    {
       "id": "r_BADwb1p7peI",
       "kind": "result",
       "source": "wausau",
@@ -4238,6 +4296,7 @@
     "a_6de66db983eb14bf5ba3": "2026-11-25T14:35:42+00:00",
     "a_71d8c2e923b3642681bb": "2026-11-26T14:05:40+00:00",
     "a_76acaca8f7742c197c36": "2026-12-17T17:05:40+00:00",
+    "a_795fde605f01a41921b1": "2026-12-29T17:04:51+00:00",
     "a_79b501d8ef793513b2cf": "2026-12-11T17:09:46+00:00",
     "a_7fc4b240625bbaece3a4": "2026-12-10T22:10:19+00:00",
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
@@ -4332,6 +4391,7 @@
     "r_bb_774423": "2026-12-07T08:32:20+00:00",
     "r_bb_778459": "2026-12-10T02:59:26+00:00",
     "r_bb_778498": "2026-12-10T02:59:26+00:00",
+    "r_bb_778801": "2026-12-29T17:04:51+00:00",
     "r_bb_779222": "2026-12-15T22:06:29+00:00",
     "r_bb_779233": "2026-12-24T03:28:45+00:00",
     "r_bb_782358": "2026-12-24T07:04:47+00:00",

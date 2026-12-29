@@ -4,7 +4,10 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Decisions coming up
 
-No votes or hearings on the agendas read for the next week.
+- [Tuesday, Jan 5, 11:30 AM: City of Wausau, Water Works Commission Meeting](https://wausauwi.portal.civicclerk.com/event/2199/overview)
+  - VOTE: Approve purchase of six vessels of activated carbon regeneration. The commission will vote on whether to approve another purchase of activated carbon regeneration services from Carbon Activated Corporation.
+  - VOTE: Approve sewage treatment contract with City of Schofield. The commission will vote on whether to approve a contract with the City of Schofield to treat raw sewage.
+  - VOTE: Approve engineering amendment for Airport Lift Station redesign. The commission will vote on whether to approve an amendment to the engineering design services contract for the Airport Lift Station redesign.
 
 ## Contested votes, past week
 
@@ -46,13 +49,14 @@ No failed, tabled or split votes in the past week's summaries.
 
 ## By issue, next week and past week
 
+- Budgets & Spending: 1 ahead, 2 in the past week
+  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
+  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
+  - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
 - Public Safety: 3 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
-- Budgets & Spending: 2 in the past week
-  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
-  - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
 - Government Staffing & Pay: 2 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
@@ -60,6 +64,8 @@ No failed, tabled or split votes in the past week's summaries.
   - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
 - Parks & Recreation: 1 in the past week
   - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
+- Water & Utilities: 1 ahead
+  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
 
 ## Crowded public comment, past week
 
@@ -101,11 +107,10 @@ Every decision the past week's summaries state has a vote listed for it.
 ## Still waiting on a recording or minutes
 
 - [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 28 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
-- [DC Everest School Board, Regular School Board Meeting (December 16, 2026): agenda only, 13 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/bb_778801/)
 
 ## Next week's meetings without a preview
 
-- City of Wausau: 3 meetings with no agenda read yet
+- City of Wausau: 2 meetings with no agenda read yet
 - Marathon County: 1 meeting with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet
 - Village of Rib Mountain: 1 meeting with no agenda read yet

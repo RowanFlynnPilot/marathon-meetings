@@ -11608,5 +11608,25 @@
     "input_tokens": 12167,
     "output_tokens": 1580,
     "usd": 0.060201
+  },
+  {
+    "ts": "2026-12-29T17:03:24.855948+00:00",
+    "meeting_id": "795fde605f01a41921b1",
+    "jurisdiction": "wausau",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2526,
+    "output_tokens": 418,
+    "usd": 0.004616
+  },
+  {
+    "ts": "2026-12-29T17:04:24.826882+00:00",
+    "meeting_id": "bb_778801",
+    "jurisdiction": "dc_everest",
+    "purpose": "transcript_summary",
+    "model": "claude-sonnet-4-6",
+    "input_tokens": 21403,
+    "output_tokens": 2992,
+    "usd": 0.109089
   }
 ]

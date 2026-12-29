@@ -1,248 +1,243 @@
 {
-  "overview": "Based on the published agenda, the D.C. Everest Area School District Board of Education was scheduled to consider a $94.1 million referendum for general obligation bonds, approve teacher compensation changes following a wage study, and vote on school calendar and calendar start date requests. The meeting also addressed facility planning, budget transfers, policy updates, and a Challenge Program presentation.",
-  "committee": "Regular School Board Meeting",
+  "overview": "The DC Everest School Board on Wednesday, December 16, 2026 voted unanimously to authorize up to $94.1 million in general obligation bonds for school building improvements. The board also voted unanimously to put that bond question to voters at an April 6, 2027 referendum election. The board approved a revised certified staff compensation plan designed to raise starting teacher pay to $50,000 and simplify the salary schedule. The board also approved a waiver request to allow the 2027-2028 school year to start as early as August 24, 2027. These decisions set the stage for a major community vote on school facilities and represent a significant shift in how teachers are paid.",
+  "committee": "DC Everest School Board",
+  "presiding": "Shannon Grabko, President",
   "agenda": [
     {
-      "time": "N/A",
-      "item": "Call to Order"
+      "time": "0:08",
+      "item": "Call to Order and Roll Call"
     },
     {
-      "time": "N/A",
-      "item": "Roll Call"
-    },
-    {
-      "time": "N/A",
+      "time": "0:08",
       "item": "Pledge of Allegiance"
     },
     {
-      "time": "N/A",
-      "item": "Approval of Agenda"
+      "time": "0:08",
+      "item": "Approve Agenda"
     },
     {
-      "time": "N/A",
+      "time": "0:08",
       "item": "Public Comment"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Approval of Minutes"
+      "time": "0:08",
+      "item": "Consent Agenda"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Certified Staff Recommended Employment/Resignations/Contract Adjustments"
+      "time": "0:08",
+      "item": "WASB Resolutions - Delegate Assembly Direction"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Treasurer's Report - General/Other Fund Bills"
+      "time": "5:00",
+      "item": "Student Representative Report"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Balance Sheet"
+      "time": "6:00",
+      "item": "Superintendent's Report"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Budget Transfers"
+      "time": "17:00",
+      "item": "Recognition: National Social Studies Teacher of the Year"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Budget Revisions"
+      "time": "18:00",
+      "item": "Unfinished Business: Challenge Program Presentation"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Grant Application(s)/Budget(s) Approval"
+      "time": "38:00",
+      "item": "New Business: Initial Resolution Authorizing General Obligation Bonds up to $94.1 Million"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Fundraising Requests - Post Graduation Party Solicitations"
+      "time": "41:00",
+      "item": "Resolution for Referendum Election on Bond Question - April 6, 2027"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Fundraising Requests - Hatley PTO Fundraiser"
+      "time": "43:00",
+      "item": "Teacher Compensation Study Results"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Fundraising Requests - Junior High Foundations of Leadership"
+      "time": "1:05:03",
+      "item": "Calendar Start Date Waiver Request"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Gift/Bequests"
+      "time": "1:08:00",
+      "item": "Great Place to Learn - State Report Card Presentation"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Bus Accident Report"
+      "time": "1:25:00",
+      "item": "Senior High Boys Basketball Trip to Florida"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Second Reading of Policies - po2260.01 Section 504/ADA Prohibition Against Discrimination Based on Disability"
+      "time": "1:26:00",
+      "item": "Upcoming School Board Election Information"
     },
     {
-      "time": "N/A",
-      "item": "Consent Agenda: Second Reading of Policies - po2430 District-Sponsored Clubs and Activities"
-    },
-    {
-      "time": "N/A",
-      "item": "Consent Agenda: Second Reading of Policies - po8310 Public Records"
-    },
-    {
-      "time": "N/A",
-      "item": "Consent Agenda: Second Reading of Policies - po8510 Wellness"
-    },
-    {
-      "time": "N/A",
-      "item": "Non-Certified Staff Employment Changes (Informational Only)"
-    },
-    {
-      "time": "N/A",
-      "item": "Reports/Considerations: WASB Legislative Network Member"
-    },
-    {
-      "time": "N/A",
-      "item": "Reports/Considerations: Student Representative"
-    },
-    {
-      "time": "N/A",
-      "item": "Reports/Considerations: Superintendent - District Updates"
-    },
-    {
-      "time": "N/A",
-      "item": "Reports/Considerations: Superintendent - Facility Study"
-    },
-    {
-      "time": "N/A",
-      "item": "Reports/Considerations: Superintendent - Budget Preparations"
-    },
-    {
-      "time": "N/A",
-      "item": "Reports/Considerations: Superintendent - Early Learning"
-    },
-    {
-      "time": "N/A",
-      "item": "Reports/Considerations: Superintendent - Certified Staff Compensation Refresh"
-    },
-    {
-      "time": "N/A",
-      "item": "Reports/Considerations: Superintendent - Calendar Development"
-    },
-    {
-      "time": "N/A",
-      "item": "Unfinished Business: Challenge Program"
-    },
-    {
-      "time": "N/A",
-      "item": "New Business: Initial Resolution Authorizing General Obligation Bonds in an Amount Not to Exceed $94,100,000"
-    },
-    {
-      "time": "N/A",
-      "item": "New Business: Resolution Providing for a Referendum Election on the Question of the Approval of an Initial Resolution Authorizing the Issuance of General Obligation Bonds in an Amount Not to Exceed $94,100,000"
-    },
-    {
-      "time": "N/A",
-      "item": "New Business: Teacher Compensation Study Results"
-    },
-    {
-      "time": "N/A",
-      "item": "New Business: Calendar Start Date Waiver Request"
-    },
-    {
-      "time": "N/A",
-      "item": "New Business: Great Place to Learn"
-    },
-    {
-      "time": "N/A",
-      "item": "New Business: Senior High Boys' Basketball Trip to Florida"
-    },
-    {
-      "time": "N/A",
-      "item": "New Business: Ballot Drawing Date Announcement"
-    },
-    {
-      "time": "N/A",
-      "item": "Petitions and Communications: Thank You for Memorial Tribute from K. Ziegelbauer"
-    },
-    {
-      "time": "N/A",
-      "item": "Petitions and Communications: Thank You for Memorial Tribute from A. Geier"
-    },
-    {
-      "time": "N/A",
-      "item": "Future Meeting Dates"
-    },
-    {
-      "time": "N/A",
-      "item": "Closed Session"
+      "time": "1:26:00",
+      "item": "Motion to Adjourn to Closed Session"
     }
   ],
   "discussions": [
     {
-      "item": "WASB Legislative Network Member",
-      "body": "Shannon Grabko was scheduled to present information about the Wisconsin Association of School Boards Legislative Network. The presentation included the 2027 WASB Delegate Packet."
+      "item": "WASB Resolutions - Delegate Assembly Direction",
+      "body": "The board discussed how their delegate, Yee Leng Xiong, should vote at the upcoming Wisconsin Association of School Boards delegate assembly. Grabko recommended allowing the delegate to vote at his own discretion on most resolutions based on floor discussion. The board agreed to withhold a position on Resolution 14, directing the delegate to abstain from that one. No formal vote was taken; the board gave direction by consensus."
     },
     {
-      "item": "Student Representative",
-      "body": "Brynn Kampmann was scheduled to present as the student representative to the board."
+      "item": "Initial Resolution Authorizing General Obligation Bonds up to $94.1 Million",
+      "body": "Superintendent Dr. Nye described the bond resolution as the culmination of years of community surveys and internal planning focused on the district's declining enrollment and aging junior high facility. The resolution authorizes up to $94.1 million in general obligation bonds — a type of borrowing backed by the district — to fund additions and renovations at the middle school and senior high, demolition of part of the junior high, and district-wide infrastructure improvements. The board voted 6-0 to approve the initial resolution, with Yee Leng Xiong absent."
     },
     {
-      "item": "Superintendent Reports",
-      "body": "Dr. Casey Nye was scheduled to present district updates, facility study findings, budget preparations, early learning initiatives, and certified staff compensation refresh information. Dr. Nye was also expected to discuss calendar development based on survey responses from both staff and families."
-    },
-    {
-      "item": "Challenge Program",
-      "body": "Kevin Kampmann was scheduled to present on the Challenge Program as unfinished business."
-    },
-    {
-      "item": "Initial Resolution Authorizing General Obligation Bonds",
-      "body": "The board was expected to consider an initial resolution authorizing general obligation bonds in an amount not to exceed $94.1 million for the district."
-    },
-    {
-      "item": "Referendum Election Resolution",
-      "body": "The board was scheduled to consider a resolution providing for a referendum election to ask voters to approve the $94.1 million general obligation bond issuance. A ballot drawing was scheduled for January 8 at 8 a.m. in the D.C. Everest Administration Building Lobby."
+      "item": "Resolution for Referendum Election on Bond Question - April 6, 2027",
+      "body": "The board voted to send the $94.1 million bond question to voters at the regularly scheduled April 6, 2027 election. Grabko read a summary version of the resolution into the record, noting the full text is available online and in the administration office. The vote was 6-0. Yee Leng Xiong was not present for either bond vote."
     },
     {
       "item": "Teacher Compensation Study Results",
-      "body": "The board was expected to review teacher compensation study results and consider a 2027-2028 compensation plan. The agenda included information on wage increases based on the compensation study."
+      "body": "The board approved a revised certified staff salary schedule, raising the starting pay for brand-new teachers to $50,000. The new schedule is shorter and simpler, with ongoing additional investment estimated at about $150,000 per year. Professional development hours required to advance on the salary schedule were reduced from 30 hours per year to 8 hours per year. A one-time payout was included for teachers who had banked large numbers of PD hours under the old system. Board member Larry Schaefer questioned why PD hour tracking goes to building principals rather than the district's talent and culture office; administrators said principals are best positioned to tie those hours to classroom improvement, while district-level exceptions will still be handled centrally. The board approved the plan on a voice vote."
     },
     {
       "item": "Calendar Start Date Waiver Request",
-      "body": "Dr. Nye was scheduled to present a request for a waiver on the school calendar start date, with supporting documentation including a memo and resolution."
+      "body": "The board approved a resolution asking the Wisconsin Department of Public Instruction to allow the 2027-2028 school year to begin as early as August 24, 2027. The stated reason is financial: an earlier start reduces the number of days the district pays for private school busing that would otherwise not overlap with the public school calendar. Dr. Nye noted the district successfully pursued the same waiver last year and that nearby Wausau School District has already published a calendar starting August 24. The board voted 6-0 to approve the waiver request."
     },
     {
-      "item": "Great Place to Learn",
-      "body": "Dr. Lindell was scheduled to present the district's Great Place to Learn 2025-26 district report card."
+      "item": "Challenge Program Presentation",
+      "body": "Staff from Riverside Elementary presented the district's gifted and talented Challenge Program, which serves students in grades 2 through 5 from across the district. Teachers described using curriculum compacting — identifying already-mastered standards and replacing repetitive work with deeper learning — and noted students work a grade level above in math and reading. Schaefer asked how the transition to middle school is managed for students leaving the program after fifth grade; Dr. Nye acknowledged parent frustration and said a district-wide advanced learner committee formed this year is working on K-12 consistency. Board member Jennifer Douck praised the program and echoed the concern about continuity into middle school."
     },
     {
-      "item": "Senior High Boys' Basketball Trip to Florida",
-      "body": "The board was expected to consider approval for a Senior High boys' basketball trip to Florida."
+      "item": "Great Place to Learn - State Report Card",
+      "body": "Dr. Lindell presented DC Everest's state accountability report card score of 73.4, placing the district in the four-star 'exceeds expectations' range and at about the 72nd percentile statewide. Six schools landed in 'exceeds expectations' and five in 'meets expectations.' Rothschild Elementary's score rose 7.1 points, moving it out of 'meets few expectations.' A board member raised a concern about the district's post-secondary preparation data appearing grossly underrepresented in the report; Dr. Lindell said data disappeared from the state portal days before the snapshot was taken and the district has been working with the state to fix the error."
+    },
+    {
+      "item": "Senior High Boys Basketball Trip to Florida",
+      "body": "The board approved an out-of-state trip for the senior high boys basketball team to Florida. Dr. Nye acknowledged the trip was a late addition to the agenda and said coaches and boosters provided a comprehensive travel plan. Two board members abstained. The motion carried."
     }
   ],
-  "publicComment": "A public comment period was included on this agenda.",
+  "publicComment": "No public comment was offered.",
+  "publicCommentSpeakers": 0,
   "actionItems": [
-    "Board was expected to approve minutes from the November 16, 2026 meeting",
-    "Board was expected to approve certified staff recommended employment, resignations, and contract adjustments",
-    "Board was expected to approve budget transfers numbered 26-00031 through 26-00073",
-    "Board was expected to approve budget revisions numbered 26-00008 through 26-00019",
-    "Board was expected to approve fundraising requests for post graduation party solicitations, Hatley PTO fundraiser, and Junior High Foundations of Leadership class",
-    "Board was expected to approve four policies on second reading: Section 504/ADA prohibition against discrimination, district-sponsored clubs and activities, public records, and wellness",
-    "Board was expected to vote on the initial resolution authorizing general obligation bonds not to exceed $94.1 million",
-    "Board was expected to vote on the resolution providing for a referendum election on the $94.1 million general obligation bond issuance",
-    "Board was expected to consider teacher compensation study results and approve the 2027-2028 compensation plan",
-    "Board was expected to vote on the calendar start date waiver request",
-    "Board was expected to approve the Senior High boys' basketball trip to Florida"
+    "Board authorized up to $94.1 million in general obligation bonds for school building improvements",
+    "Bond question placed on the April 6, 2027 referendum election ballot for voter approval",
+    "Revised certified staff compensation plan approved, raising starting teacher pay to $50,000 and reducing required PD hours from 30 to 8 per year",
+    "One-time payout approved for teachers with banked PD hours under the old system",
+    "Waiver request approved to allow the 2027-2028 school year to start as early as August 24, 2027",
+    "Senior high boys basketball team trip to Florida approved",
+    "Delegate Yee Leng Xiong directed to vote at his discretion on most WASB resolutions and to abstain on Resolution 14",
+    "Board to receive more detail on 4K partnership contracts in January",
+    "Final school calendar to be brought to board for approval in January",
+    "Ballot drawing for upcoming school board election set for January 8 at 8:00 a.m. in administration building lobby",
+    "Board adjourned to closed session for expulsion hearings and superintendent annual review"
   ],
   "issues": [
     "borrowing_debt",
-    "budgets_spending",
-    "staffing_pay"
+    "staffing_pay",
+    "schools_learning"
   ],
   "topics": [
-    "Bonds and Referendum",
+    "School Referendum",
+    "Bond Authorization",
     "Teacher Compensation",
-    "School Calendar",
-    "Budget",
-    "Facilities"
+    "Gifted and Talented Program",
+    "School Calendar"
   ],
-  "_source": "boardbook_agenda",
+  "attendance": {
+    "present": [
+      "Shannon Grabko",
+      "Katie Felch",
+      "Ben Bliven",
+      "Jennifer Douck",
+      "Lindsey Lewitzke",
+      "Larry Schaefer"
+    ],
+    "absent": [
+      "Yee Leng Xiong"
+    ]
+  },
+  "votes": [
+    {
+      "item": "Approve agenda",
+      "motion": null,
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve consent agenda",
+      "motion": null,
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Initial resolution authorizing general obligation bonds not to exceed $94,100,000",
+      "motion": "To approve an initial resolution authorizing general obligation bonds in an amount not to exceed $94,100,000",
+      "mover": "Shannon Grabko",
+      "second": null,
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Resolution for referendum election on the $94,100,000 bond question - April 6, 2027",
+      "motion": "To approve a resolution providing for a referendum election on the question of the approval of an initial resolution authorizing the issuance of general obligation bonds in an amount not to exceed $94,100,000",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Approve proposed revisions to the certified staff compensation plan and one-time PD hour payouts",
+      "motion": "To approve the proposed revisions to the certified staff compensation plan and one-time PD hour payouts",
+      "mover": null,
+      "second": "Lindsey Lewitzke",
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Resolution for modification of school start date (waiver to start as early as August 24, 2027)",
+      "motion": "To approve a resolution for modification of the school start date",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Senior high boys basketball trip to Florida",
+      "motion": "To approve the senior high boys basketball trip to Florida",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": null,
+      "no": [],
+      "abstain": []
+    },
+    {
+      "item": "Adjourn to closed session for expulsion hearings and superintendent annual review",
+      "motion": "To adjourn to closed session",
+      "mover": null,
+      "second": null,
+      "outcome": "Approved",
+      "tally": "6-0",
+      "no": [],
+      "abstain": []
+    }
+  ],
+  "_source": "transcript",
+  "_transcript_chars": 83907,
+  "_transcript_hash": "762e65ecb851e205",
   "title": "Regular School Board Meeting - 2026-12-16",
-  "url": "https://meetings.boardbook.org/Public/Agenda/1315?meeting=778801",
+  "url": "https://www.youtube.com/watch?v=AGngcwUxNHg",
   "source": "dc_everest",
   "doc_url": "https://meetings.boardbook.org/Public/Agenda/1315?meeting=778801",
-  "processed_at": "2026-12-16T03:02:44.616917+00:00"
+  "processed_at": "2026-12-29T17:04:24.835650+00:00"
 }
