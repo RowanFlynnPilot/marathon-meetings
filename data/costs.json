@@ -11658,5 +11658,15 @@
     "input_tokens": 2422,
     "output_tokens": 317,
     "usd": 0.004007
+  },
+  {
+    "ts": "2026-12-30T16:15:30.747721+00:00",
+    "meeting_id": "ba49bbc7fcc602082775",
+    "jurisdiction": "kronenwetter",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2310,
+    "output_tokens": 299,
+    "usd": 0.003805
   }
 ]

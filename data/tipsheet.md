@@ -62,14 +62,17 @@ No failed, tabled or split votes in the past week's summaries.
 - Public Safety: 2 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+- Water & Utilities: 2 ahead
+  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
+  - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
 - Budgets & Spending: 1 ahead
   - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
+- Environment & Energy: 1 ahead
+  - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
 - Public Building Projects: 1 ahead
   - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
 - Roads & Transportation: 1 ahead
   - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
-- Water & Utilities: 1 ahead
-  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
 - Zoning & Land Use: 1 ahead
   - AHEAD: Tuesday, Jan 5: Village of Maine, Plan Commission
 
@@ -119,6 +122,5 @@ Every decision the past week's summaries state has a vote listed for it.
 - City of Mosinee: 1 meeting with no agenda read yet
 - City of Wausau: 3 meetings with no agenda read yet
 - Marathon County: 2 meetings with no agenda read yet
-- Village of Kronenwetter: 1 meeting with no agenda read yet
 - Village of Rib Mountain: 1 meeting with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet

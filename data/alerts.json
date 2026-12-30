@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "id": "a_ba49bbc7fcc602082775",
+      "kind": "agenda",
+      "source": "kronenwetter",
+      "board": "Village of Kronenwetter",
+      "meeting": "Utility Committee Meeting",
+      "date": "2027-01-05",
+      "time": "5:45 PM",
+      "issues": [
+        "environment_energy",
+        "water_utilities"
+      ],
+      "text": "The Utility Committee will discuss a data center ordinance and review a holding tank application for Northland Lutheran High School. Residents can comment on any agenda item during a public comment period.",
+      "items": [
+        {
+          "item": "Data Center Ordinance Discussion",
+          "action": "discussion"
+        },
+        {
+          "item": "Metering Station Update",
+          "action": "report"
+        },
+        {
+          "item": "Holding Tank at Northland Lutheran High School Application",
+          "action": "discussion"
+        },
+        {
+          "item": "Director of Public Works and Utilities Report",
+          "action": "report"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://kronenwetter-wi.municodemeetings.com/bc-uc/page/utility-committee-meeting-32",
+      "first_seen": "2026-12-30T16:16:04+00:00"
+    },
+    {
       "id": "a_8531523f7d4a2e0f4990",
       "kind": "agenda",
       "source": "wausau",
@@ -4403,6 +4439,7 @@
     "a_942e11c7b1d176648eaf": "2026-12-17T20:42:20+00:00",
     "a_a0c51c6b6a78f7773bb3": "2026-12-29T22:03:46+00:00",
     "a_a18807bf8e79f3d42c92": "2026-12-11T17:09:46+00:00",
+    "a_ba49bbc7fcc602082775": "2026-12-30T16:16:04+00:00",
     "a_bde0eea9448c0311b6b8": "2026-12-11T17:09:46+00:00",
     "a_bea649015d1da1855081": "2026-12-17T17:05:40+00:00",
     "a_c0025436f0c30c706fd8": "2026-11-24T01:39:19+00:00",

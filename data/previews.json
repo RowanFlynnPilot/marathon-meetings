@@ -80,7 +80,7 @@
     "source": "wausau"
   },
   "8531523f7d4a2e0f4990": {
-    "checked": "2026-12-30T03:03:28+00:00",
+    "checked": "2026-12-30T16:15:18+00:00",
     "date": "2027-01-07",
     "generations": 1,
     "hash": "63b0f6747191ef6e7f6cf10c364a453a1ccc5be2",
@@ -157,6 +157,48 @@
     },
     "prompt": "5",
     "source": "maine"
+  },
+  "ba49bbc7fcc602082775": {
+    "checked": "2026-12-30T16:15:18+00:00",
+    "date": "2027-01-05",
+    "generations": 1,
+    "hash": "fc9749d381733035454993b7f098df8ebae84aee",
+    "name": "Utility Committee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-30T16:15:18+00:00",
+      "hearings": [],
+      "issues": [
+        "environment_energy",
+        "water_utilities"
+      ],
+      "items": [
+        {
+          "action": "discussion",
+          "item": "Data Center Ordinance Discussion",
+          "why": "The committee will discuss rules governing data centers, which are large power and water users in the village."
+        },
+        {
+          "action": "report",
+          "item": "Metering Station Update",
+          "why": "The committee will receive an update on the metering station project."
+        },
+        {
+          "action": "discussion",
+          "item": "Holding Tank at Northland Lutheran High School Application",
+          "why": "The committee will review an application for a holding tank at the school."
+        },
+        {
+          "action": "report",
+          "item": "Director of Public Works and Utilities Report",
+          "why": "The director will report on public works and utilities matters."
+        }
+      ],
+      "overview": "The Utility Committee will discuss a data center ordinance and review a holding tank application for Northland Lutheran High School. Residents can comment on any agenda item during a public comment period.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "kronenwetter"
   },
   "ca9daefbfa0c76e3b2fc": {
     "checked": "2026-12-28T19:10:23+00:00",
