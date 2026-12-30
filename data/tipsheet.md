@@ -1,4 +1,4 @@
-# Reporter tip sheet: week of Tuesday, Dec 29
+# Reporter tip sheet: week of Wednesday, Dec 30
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
@@ -56,21 +56,14 @@ No failed, tabled or split votes in the past week's summaries.
 
 ## By issue, next week and past week
 
-- Budgets & Spending: 1 ahead, 2 in the past week
-  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
-  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
-  - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
-- Public Safety: 3 in the past week
-  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
-  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
-  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
 - Government Staffing & Pay: 2 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
-- Growth & Development: 1 in the past week
-  - PAST WEEK: Village of Rothschild, Tourism Commission (December 22, 2026)
-- Parks & Recreation: 1 in the past week
-  - PAST WEEK: City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
+- Public Safety: 2 in the past week
+  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+- Budgets & Spending: 1 ahead
+  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
 - Public Building Projects: 1 ahead
   - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
 - Roads & Transportation: 1 ahead
@@ -119,12 +112,13 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 28 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
+- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 29 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
 
 ## Next week's meetings without a preview
 
-- City of Wausau: 2 meetings with no agenda read yet
-- Marathon County: 1 meeting with no agenda read yet
+- City of Mosinee: 1 meeting with no agenda read yet
+- City of Wausau: 3 meetings with no agenda read yet
+- Marathon County: 2 meetings with no agenda read yet
 - Village of Kronenwetter: 1 meeting with no agenda read yet
 - Village of Rib Mountain: 1 meeting with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet

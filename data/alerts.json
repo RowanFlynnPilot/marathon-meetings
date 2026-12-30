@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "id": "a_8531523f7d4a2e0f4990",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Sustainability, Energy & Environment Committee Meeting",
+      "date": "2027-01-07",
+      "time": "5:00 PM",
+      "issues": [
+        "environment_energy",
+        "parks_recreation"
+      ],
+      "text": "The Sustainability, Energy & Environment Committee will discuss its own purpose and structure. It is also scheduled to decide on city leaf collection and a five-year work plan.",
+      "items": [
+        {
+          "item": "City leaf collection recommendation",
+          "action": "vote"
+        },
+        {
+          "item": "Five-Year Work Plan Strategy",
+          "action": "vote"
+        },
+        {
+          "item": "Spring Wausau Works for You content",
+          "action": "vote"
+        },
+        {
+          "item": "Committee purpose, structure, and authority",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/3700/overview",
+      "first_seen": "2026-12-30T03:03:58+00:00"
+    },
+    {
       "id": "a_a0c51c6b6a78f7773bb3",
       "kind": "agenda",
       "source": "maine",
@@ -4362,6 +4398,7 @@
     "a_79b501d8ef793513b2cf": "2026-12-11T17:09:46+00:00",
     "a_7fc4b240625bbaece3a4": "2026-12-10T22:10:19+00:00",
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
+    "a_8531523f7d4a2e0f4990": "2026-12-30T03:03:58+00:00",
     "a_8ace6d8325e2e48f838b": "2026-12-14T03:05:37+00:00",
     "a_942e11c7b1d176648eaf": "2026-12-17T20:42:20+00:00",
     "a_a0c51c6b6a78f7773bb3": "2026-12-29T22:03:46+00:00",

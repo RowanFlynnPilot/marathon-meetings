@@ -79,6 +79,48 @@
     "prompt": "5",
     "source": "wausau"
   },
+  "8531523f7d4a2e0f4990": {
+    "checked": "2026-12-30T03:03:28+00:00",
+    "date": "2027-01-07",
+    "generations": 1,
+    "hash": "63b0f6747191ef6e7f6cf10c364a453a1ccc5be2",
+    "name": "Sustainability, Energy & Environment Committee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-30T03:03:28+00:00",
+      "hearings": [],
+      "issues": [
+        "environment_energy",
+        "parks_recreation"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "City leaf collection recommendation",
+          "why": "The committee will discuss and vote on a recommendation for how the city should handle leaf collection."
+        },
+        {
+          "action": "vote",
+          "item": "Five-Year Work Plan Strategy",
+          "why": "The committee will discuss and vote on a five-year work plan strategy for sustainability and environment efforts."
+        },
+        {
+          "action": "vote",
+          "item": "Spring Wausau Works for You content",
+          "why": "The committee will choose a topic and assign it for Spring Wausau Works for You content."
+        },
+        {
+          "action": "discussion",
+          "item": "Committee purpose, structure, and authority",
+          "why": "The committee will discuss its own purpose, structure, composition, and what authority it should have."
+        }
+      ],
+      "overview": "The Sustainability, Energy & Environment Committee will discuss its own purpose and structure. It is also scheduled to decide on city leaf collection and a five-year work plan.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
+  },
   "a0c51c6b6a78f7773bb3": {
     "checked": "2026-12-29T22:03:12+00:00",
     "date": "2027-01-05",
