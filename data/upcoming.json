@@ -136,6 +136,13 @@
   ],
   "wausau": [
     {
+      "date": "2027-01-04",
+      "time": "5:30 PM",
+      "name": "Executive Committee Meeting",
+      "url": "https://wausauwi.portal.civicclerk.com/event/4771/overview",
+      "source": "wausau"
+    },
+    {
       "date": "2027-01-05",
       "time": "11:30 AM",
       "name": "Water Works Commission Meeting",
@@ -185,13 +192,6 @@
       "time": "5:15 PM",
       "name": "Economic Development Committee Meeting",
       "url": "https://wausauwi.portal.civicclerk.com/event/3590/overview",
-      "source": "wausau"
-    },
-    {
-      "date": "2027-01-05",
-      "time": "5:15 PM",
-      "name": "Economic Development Committee Meeting",
-      "url": "https://wausauwi.portal.civicclerk.com/event/3618/overview",
       "source": "wausau"
     },
     {
@@ -752,10 +752,75 @@
   "rib_mountain": [
     {
       "date": "2027-01-05",
+      "time": "",
+      "name": "Public Safety Committee Regular",
+      "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Public%20Safety%20Committee/2027/Agenda/01%20270105%20PS%20Agenda.pdf#rz985",
+      "source": "rib_mountain",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-30T22:03:36+00:00",
+        "hearings": [],
+        "issues": [
+          "public_safety",
+          "roads_transportation"
+        ],
+        "items": [
+          {
+            "action": "discussion",
+            "item": "Ordinance prohibiting pedestrian activities in street right-of-way",
+            "why": "The committee will discuss and recommend whether to approve an ordinance that would ban pedestrians from street rights-of-way."
+          },
+          {
+            "action": "discussion",
+            "item": "Alcohol license for SEHWI-22 LLC",
+            "why": "The committee will discuss and recommend whether to approve an alcohol license for this business."
+          },
+          {
+            "action": "discussion",
+            "item": "Stop sign installation at South Mountain Drive and Zinnia Drive",
+            "why": "The committee will discuss and recommend whether to install a stop sign at this intersection."
+          }
+        ],
+        "overview": "The Public Safety Committee is scheduled to consider a new rule banning pedestrians from street rights-of-way and to recommend approval of an alcohol license for a business. The committee will also discuss a stop sign installation.",
+        "publicComment": true
+      }
+    },
+    {
+      "date": "2027-01-05",
       "time": "6:00 PM",
       "name": "Village Board Regular Meeting",
-      "url": "https://www.ribmountainwi.gov/government/meetings/town_board.php#agendas_minutes_rz984",
-      "source": "rib_mountain"
+      "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2027/Agenda/01%20270105%20VB%20Agenda.pdf#rz984",
+      "source": "rib_mountain",
+      "preview": {
+        "closedSession": false,
+        "generated": "2026-12-30T22:03:36+00:00",
+        "hearings": [],
+        "issues": [],
+        "items": [
+          {
+            "action": "vote",
+            "item": "Ordinance #27-01 prohibiting pedestrian activities in street right-of-way",
+            "why": "The board is scheduled to discuss and vote on a new rule that would prohibit pedestrian activities in street right-of-way."
+          },
+          {
+            "action": "vote",
+            "item": "Sale of public works truck #12",
+            "why": "The board is scheduled to discuss and vote on selling a piece of equipment called Truck #12."
+          },
+          {
+            "action": "vote",
+            "item": "Alcohol and tobacco license",
+            "why": "The board is scheduled to discuss and vote on an alcohol and tobacco license."
+          },
+          {
+            "action": "vote",
+            "item": "Operator licenses",
+            "why": "The board is scheduled to discuss and vote on operator licenses."
+          }
+        ],
+        "overview": "The Rib Mountain Village Board is scheduled to vote on a new rule prohibiting pedestrian activities in street right-of-way and to sell a public works truck. Residents can comment on agenda items.",
+        "publicComment": true
+      }
     },
     {
       "date": "2027-01-11",

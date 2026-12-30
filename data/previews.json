@@ -1,4 +1,41 @@
 {
+  "2957d239632f781f96cc": {
+    "checked": "2026-12-30T22:03:36+00:00",
+    "date": "2027-01-05",
+    "generations": 1,
+    "hash": "58f02f90312dde217ad9f6885be12faf1e00f55b",
+    "name": "Public Safety Committee Regular",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-30T22:03:36+00:00",
+      "hearings": [],
+      "issues": [
+        "public_safety",
+        "roads_transportation"
+      ],
+      "items": [
+        {
+          "action": "discussion",
+          "item": "Ordinance prohibiting pedestrian activities in street right-of-way",
+          "why": "The committee will discuss and recommend whether to approve an ordinance that would ban pedestrians from street rights-of-way."
+        },
+        {
+          "action": "discussion",
+          "item": "Alcohol license for SEHWI-22 LLC",
+          "why": "The committee will discuss and recommend whether to approve an alcohol license for this business."
+        },
+        {
+          "action": "discussion",
+          "item": "Stop sign installation at South Mountain Drive and Zinnia Drive",
+          "why": "The committee will discuss and recommend whether to install a stop sign at this intersection."
+        }
+      ],
+      "overview": "The Public Safety Committee is scheduled to consider a new rule banning pedestrians from street rights-of-way and to recommend approval of an alcohol license for a business. The committee will also discuss a stop sign installation.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "rib_mountain"
+  },
   "2f10ebd215ae5726d0f3": {
     "checked": "2026-12-30T12:03:27+00:00",
     "date": "2027-01-05",
@@ -33,7 +70,7 @@
     "source": "maine"
   },
   "795fde605f01a41921b1": {
-    "checked": "2026-12-30T06:40:11+00:00",
+    "checked": "2026-12-30T22:03:36+00:00",
     "date": "2027-01-05",
     "generations": 1,
     "hash": "99f31318bf5913417c3a76146585d32686cbcc6f",
@@ -120,6 +157,45 @@
     },
     "prompt": "5",
     "source": "wausau"
+  },
+  "97379d6769b625130117": {
+    "checked": "2026-12-30T22:03:36+00:00",
+    "date": "2027-01-05",
+    "generations": 1,
+    "hash": "e4b919c3cefbe2ea1c7ec1a2b8d0c321323ae9dd",
+    "name": "Village Board Regular Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-30T22:03:36+00:00",
+      "hearings": [],
+      "issues": [],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Ordinance #27-01 prohibiting pedestrian activities in street right-of-way",
+          "why": "The board is scheduled to discuss and vote on a new rule that would prohibit pedestrian activities in street right-of-way."
+        },
+        {
+          "action": "vote",
+          "item": "Sale of public works truck #12",
+          "why": "The board is scheduled to discuss and vote on selling a piece of equipment called Truck #12."
+        },
+        {
+          "action": "vote",
+          "item": "Alcohol and tobacco license",
+          "why": "The board is scheduled to discuss and vote on an alcohol and tobacco license."
+        },
+        {
+          "action": "vote",
+          "item": "Operator licenses",
+          "why": "The board is scheduled to discuss and vote on operator licenses."
+        }
+      ],
+      "overview": "The Rib Mountain Village Board is scheduled to vote on a new rule prohibiting pedestrian activities in street right-of-way and to sell a public works truck. Residents can comment on agenda items.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "rib_mountain"
   },
   "a0c51c6b6a78f7773bb3": {
     "checked": "2026-12-30T12:03:27+00:00",

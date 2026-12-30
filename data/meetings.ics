@@ -28,12 +28,32 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:020f4e21e61b9de4c748@marathon-meetings
+DTSTAMP:20270104T000000Z
+DTSTART;TZID=America/Chicago:20270104T173000
+DTEND;TZID=America/Chicago:20270104T190000
+SUMMARY:City of Wausau: Executive Committee Meeting
+URL:https://wausauwi.portal.civicclerk.com/event/4771/overview
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:f2885a96cb45ff4deacd@marathon-meetings
 DTSTAMP:20270104T000000Z
 DTSTART;TZID=America/Chicago:20270104T180000
 DTEND;TZID=America/Chicago:20270104T193000
 SUMMARY:Village of Weston: Community Life & Public Safety Committee
 URL:https://www.westonwi.gov/agendacenter
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:2957d239632f781f96cc@marathon-meetings
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Village of Rib Mountain: Public Safety Committee Regular
+URL:https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Publ
+ ic%20Safety%20Committee/2027/Agenda/01%20270105%20PS%20Agenda.pdf#rz985
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
@@ -78,16 +98,6 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:3e35989685e990d09b1f@marathon-meetings
-DTSTAMP:20270105T000000Z
-DTSTART;TZID=America/Chicago:20270105T171500
-DTEND;TZID=America/Chicago:20270105T184500
-SUMMARY:City of Wausau: Economic Development Committee Meeting
-URL:https://wausauwi.portal.civicclerk.com/event/3618/overview
-DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
- ndreview.com/central-wisconsin-meeting-tracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:ba49bbc7fcc602082775@marathon-meetings
 DTSTAMP:20270105T000000Z
 DTSTART;TZID=America/Chicago:20270105T174500
@@ -114,8 +124,8 @@ DTSTAMP:20270105T000000Z
 DTSTART;TZID=America/Chicago:20270105T180000
 DTEND;TZID=America/Chicago:20270105T193000
 SUMMARY:Village of Rib Mountain: Village Board Regular Meeting
-URL:https://www.ribmountainwi.gov/government/meetings/town_board.php#agenda
- s_minutes_rz984
+URL:https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town
+ %20Board/2027/Agenda/01%20270105%20VB%20Agenda.pdf#rz984
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT

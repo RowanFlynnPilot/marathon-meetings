@@ -1,6 +1,71 @@
 {
   "entries": [
     {
+      "id": "a_97379d6769b625130117",
+      "kind": "agenda",
+      "source": "rib_mountain",
+      "board": "Village of Rib Mountain",
+      "meeting": "Village Board Regular Meeting",
+      "date": "2027-01-05",
+      "time": "6:00 PM",
+      "issues": [],
+      "text": "The Rib Mountain Village Board is scheduled to vote on a new rule prohibiting pedestrian activities in street right-of-way and to sell a public works truck. Residents can comment on agenda items.",
+      "items": [
+        {
+          "item": "Ordinance #27-01 prohibiting pedestrian activities in street right-of-way",
+          "action": "vote"
+        },
+        {
+          "item": "Sale of public works truck #12",
+          "action": "vote"
+        },
+        {
+          "item": "Alcohol and tobacco license",
+          "action": "vote"
+        },
+        {
+          "item": "Operator licenses",
+          "action": "vote"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2027/Agenda/01%20270105%20VB%20Agenda.pdf#rz984",
+      "first_seen": "2026-12-30T22:04:17+00:00"
+    },
+    {
+      "id": "a_2957d239632f781f96cc",
+      "kind": "agenda",
+      "source": "rib_mountain",
+      "board": "Village of Rib Mountain",
+      "meeting": "Public Safety Committee Regular",
+      "date": "2027-01-05",
+      "time": "",
+      "issues": [
+        "public_safety",
+        "roads_transportation"
+      ],
+      "text": "The Public Safety Committee is scheduled to consider a new rule banning pedestrians from street rights-of-way and to recommend approval of an alcohol license for a business. The committee will also discuss a stop sign installation.",
+      "items": [
+        {
+          "item": "Ordinance prohibiting pedestrian activities in street right-of-way",
+          "action": "discussion"
+        },
+        {
+          "item": "Alcohol license for SEHWI-22 LLC",
+          "action": "discussion"
+        },
+        {
+          "item": "Stop sign installation at South Mountain Drive and Zinnia Drive",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Public%20Safety%20Committee/2027/Agenda/01%20270105%20PS%20Agenda.pdf#rz985",
+      "first_seen": "2026-12-30T22:04:17+00:00"
+    },
+    {
       "id": "a_ba49bbc7fcc602082775",
       "kind": "agenda",
       "source": "kronenwetter",
@@ -4412,6 +4477,7 @@
     "a_158b12686fb1c1ad040a": "2026-12-04T14:13:10+00:00",
     "a_1840f1f9e200f1ed5335": "2026-11-24T01:39:19+00:00",
     "a_1f2b5a6ff7bea0f5b8a4": "2026-12-09T18:05:54+00:00",
+    "a_2957d239632f781f96cc": "2026-12-30T22:04:17+00:00",
     "a_2d62a66a9c43b6e93ebe": "2026-12-17T15:14:15+00:00",
     "a_2f10ebd215ae5726d0f3": "2026-12-29T22:03:46+00:00",
     "a_341aea124c711e682460": "2026-12-12T02:39:43+00:00",
@@ -4437,6 +4503,7 @@
     "a_8531523f7d4a2e0f4990": "2026-12-30T03:03:58+00:00",
     "a_8ace6d8325e2e48f838b": "2026-12-14T03:05:37+00:00",
     "a_942e11c7b1d176648eaf": "2026-12-17T20:42:20+00:00",
+    "a_97379d6769b625130117": "2026-12-30T22:04:17+00:00",
     "a_a0c51c6b6a78f7773bb3": "2026-12-29T22:03:46+00:00",
     "a_a18807bf8e79f3d42c92": "2026-12-11T17:09:46+00:00",
     "a_ba49bbc7fcc602082775": "2026-12-30T16:16:04+00:00",

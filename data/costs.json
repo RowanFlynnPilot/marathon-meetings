@@ -11668,5 +11668,25 @@
     "input_tokens": 2310,
     "output_tokens": 299,
     "usd": 0.003805
+  },
+  {
+    "ts": "2026-12-30T22:03:47.283562+00:00",
+    "meeting_id": "2957d239632f781f96cc",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2250,
+    "output_tokens": 286,
+    "usd": 0.00368
+  },
+  {
+    "ts": "2026-12-30T22:03:50.579714+00:00",
+    "meeting_id": "97379d6769b625130117",
+    "jurisdiction": "rib_mountain",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 2287,
+    "output_tokens": 315,
+    "usd": 0.003862
   }
 ]

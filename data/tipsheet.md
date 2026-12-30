@@ -15,6 +15,11 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - HEARING: Rib Mountain Bowmen Club 60-foot clubhouse addition. The Commission is scheduled to hear public comment on a conditional use permit petition that would allow the club to expand its building.
   - VOTE: Vote on Rib Mountain Bowmen Club conditional use permit. The Commission is scheduled to vote on whether to approve the club's request for a conditional use permit for the addition.
   - HEARING: Conditional use permit for Rib Mountain Bowmen Club 60-foot clubhouse addition
+- [Tuesday, Jan 5, 6:00 PM: Village of Rib Mountain, Village Board Regular Meeting (residents can speak)](https://www.ribmountainwi.gov/Document_Center/Agenda%20&%20Minutes/Town%20Board/2027/Agenda/01%20270105%20VB%20Agenda.pdf#rz984)
+  - VOTE: Ordinance #27-01 prohibiting pedestrian activities in street right-of-way. The board is scheduled to discuss and vote on a new rule that would prohibit pedestrian activities in street right-of-way.
+  - VOTE: Sale of public works truck #12. The board is scheduled to discuss and vote on selling a piece of equipment called Truck #12.
+  - VOTE: Alcohol and tobacco license. The board is scheduled to discuss and vote on an alcohol and tobacco license.
+  - VOTE: Operator licenses. The board is scheduled to discuss and vote on operator licenses.
 
 ## Contested votes, past week
 
@@ -56,12 +61,16 @@ No failed, tabled or split votes in the past week's summaries.
 
 ## By issue, next week and past week
 
+- Public Safety: 1 ahead, 2 in the past week
+  - AHEAD: Tuesday, Jan 5: Village of Rib Mountain, Public Safety Committee Regular
+  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
 - Government Staffing & Pay: 2 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
-- Public Safety: 2 in the past week
-  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
-  - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+- Roads & Transportation: 2 ahead
+  - AHEAD: Tuesday, Jan 5: Village of Rib Mountain, Public Safety Committee Regular
+  - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
 - Water & Utilities: 2 ahead
   - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
   - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
@@ -70,8 +79,6 @@ No failed, tabled or split votes in the past week's summaries.
 - Environment & Energy: 1 ahead
   - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
 - Public Building Projects: 1 ahead
-  - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
-- Roads & Transportation: 1 ahead
   - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
 - Zoning & Land Use: 1 ahead
   - AHEAD: Tuesday, Jan 5: Village of Maine, Plan Commission
@@ -122,5 +129,4 @@ Every decision the past week's summaries state has a vote listed for it.
 - City of Mosinee: 1 meeting with no agenda read yet
 - City of Wausau: 3 meetings with no agenda read yet
 - Marathon County: 2 meetings with no agenda read yet
-- Village of Rib Mountain: 1 meeting with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet
