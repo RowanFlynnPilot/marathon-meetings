@@ -188,8 +188,34 @@
     "prompt": "5",
     "source": "wausau"
   },
+  "7ef7c1af4c7f359d47a5": {
+    "checked": "2026-12-31T22:03:20+00:00",
+    "date": "2027-01-06",
+    "generations": 1,
+    "hash": "9ac2c1ec0d092be90c294a45cd4d507ed2c789ab",
+    "name": "Plan Commission - Regular Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-31T22:03:20+00:00",
+      "hearings": [],
+      "issues": [
+        "zoning_land_use"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Minor subdivision at 1219 Main Street",
+          "why": "The commission will review and vote on a land use application for a minor subdivision (certified survey map) at this address."
+        }
+      ],
+      "overview": "The Mosinee Plan Commission will consider a minor subdivision at 1219 Main Street. This is a routine land use review with no major changes expected for residents.",
+      "publicComment": false
+    },
+    "prompt": "5",
+    "source": "mosinee"
+  },
   "8531523f7d4a2e0f4990": {
-    "checked": "2026-12-31T06:35:13+00:00",
+    "checked": "2026-12-31T22:03:20+00:00",
     "date": "2027-01-07",
     "generations": 1,
     "hash": "63b0f6747191ef6e7f6cf10c364a453a1ccc5be2",
@@ -307,7 +333,7 @@
     "source": "maine"
   },
   "ba49bbc7fcc602082775": {
-    "checked": "2026-12-31T06:35:13+00:00",
+    "checked": "2026-12-31T22:03:20+00:00",
     "date": "2027-01-05",
     "generations": 1,
     "hash": "fc9749d381733035454993b7f098df8ebae84aee",

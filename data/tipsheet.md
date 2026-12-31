@@ -29,6 +29,8 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: 2026 Concrete Pavement Repair project extension and damages consideration. The board will extend the contract with C.P.R. Inc. and consider whether to impose liquidated damages for project delays.
   - VOTE: Landfill services agreement amendment for 2027. The board will amend the Master Services Agreement with GHD Services Inc. for continued operational support of the Holtz Krause Landfill.
   - VOTE: Portland Cement Concrete License approval for Chippewa Concrete Services. The board will approve a license for Chippewa Concrete Services, Inc. to operate.
+- [Wednesday, Jan 6, 6:30 PM: City of Mosinee, Plan Commission - Regular Meeting](https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3527)
+  - VOTE: Minor subdivision at 1219 Main Street. The commission will review and vote on a land use application for a minor subdivision (certified survey map) at this address.
 - [Thursday, Jan 7, 5:00 PM: City of Wausau, Sustainability, Energy & Environment Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3700/overview)
   - VOTE: City leaf collection recommendation. The committee will discuss and vote on a recommendation for how the city should handle leaf collection.
   - VOTE: Five-Year Work Plan Strategy. The committee will discuss and vote on a five-year work plan strategy for sustainability and environment efforts.
@@ -98,12 +100,13 @@ No failed, tabled or split votes in the past week's summaries.
 - Growth & Development: 2 ahead
   - AHEAD: Tuesday, Jan 5: City of Wausau, Economic Development Committee Meeting
   - AHEAD: Wednesday, Jan 6: City of Wausau, Board of Public Works Meeting
+- Zoning & Land Use: 2 ahead
+  - AHEAD: Tuesday, Jan 5: Village of Maine, Plan Commission
+  - AHEAD: Wednesday, Jan 6: City of Mosinee, Plan Commission - Regular Meeting
 - Parks & Recreation: 1 ahead
   - AHEAD: Thursday, Jan 7: City of Wausau, Sustainability, Energy & Environment Committee Meeting
 - Public Building Projects: 1 ahead
   - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
-- Zoning & Land Use: 1 ahead
-  - AHEAD: Tuesday, Jan 5: Village of Maine, Plan Commission
 
 ## Crowded public comment, past week
 
@@ -148,6 +151,5 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Next week's meetings without a preview
 
-- City of Mosinee: 1 meeting with no agenda read yet
 - Marathon County: 4 meetings with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet

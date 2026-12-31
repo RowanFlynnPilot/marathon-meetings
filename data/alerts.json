@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "a_7ef7c1af4c7f359d47a5",
+      "kind": "agenda",
+      "source": "mosinee",
+      "board": "City of Mosinee",
+      "meeting": "Plan Commission - Regular Meeting",
+      "date": "2027-01-06",
+      "time": "6:30 PM",
+      "issues": [
+        "zoning_land_use"
+      ],
+      "text": "The Mosinee Plan Commission will consider a minor subdivision at 1219 Main Street. This is a routine land use review with no major changes expected for residents.",
+      "items": [
+        {
+          "item": "Minor subdivision at 1219 Main Street",
+          "action": "vote"
+        }
+      ],
+      "hearings": [],
+      "publicComment": false,
+      "url": "https://mosineecitywi.iqm2.com/Citizens/Detail_Meeting.aspx?ID=3527",
+      "first_seen": "2026-12-31T22:03:57+00:00"
+    },
+    {
       "id": "a_e04874e1324cb5749797",
       "kind": "agenda",
       "source": "wausau",
@@ -4603,6 +4626,7 @@
     "a_76acaca8f7742c197c36": "2026-12-17T17:05:40+00:00",
     "a_795fde605f01a41921b1": "2026-12-29T17:04:51+00:00",
     "a_79b501d8ef793513b2cf": "2026-12-11T17:09:46+00:00",
+    "a_7ef7c1af4c7f359d47a5": "2026-12-31T22:03:57+00:00",
     "a_7fc4b240625bbaece3a4": "2026-12-10T22:10:19+00:00",
     "a_80136b5bc1300db5c8be": "2026-11-24T01:39:19+00:00",
     "a_8531523f7d4a2e0f4990": "2026-12-30T03:03:58+00:00",

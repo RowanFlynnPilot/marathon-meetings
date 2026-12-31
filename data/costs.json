@@ -11718,5 +11718,15 @@
     "input_tokens": 2871,
     "output_tokens": 478,
     "usd": 0.005261
+  },
+  {
+    "ts": "2026-12-31T22:03:26.349513+00:00",
+    "meeting_id": "7ef7c1af4c7f359d47a5",
+    "jurisdiction": "mosinee",
+    "purpose": "agenda_preview",
+    "model": "claude-haiku-4-5-20251001",
+    "input_tokens": 1979,
+    "output_tokens": 163,
+    "usd": 0.002794
   }
 ]
