@@ -1,4 +1,4 @@
-# Reporter tip sheet: week of Wednesday, Dec 30
+# Reporter tip sheet: week of Thursday, Dec 31
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
@@ -20,6 +20,10 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Sale of public works truck #12. The board is scheduled to discuss and vote on selling a piece of equipment called Truck #12.
   - VOTE: Alcohol and tobacco license. The board is scheduled to discuss and vote on an alcohol and tobacco license.
   - VOTE: Operator licenses. The board is scheduled to discuss and vote on operator licenses.
+- [Thursday, Jan 7, 5:00 PM: City of Wausau, Sustainability, Energy & Environment Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3700/overview)
+  - VOTE: City leaf collection recommendation. The committee will discuss and vote on a recommendation for how the city should handle leaf collection.
+  - VOTE: Five-Year Work Plan Strategy. The committee will discuss and vote on a five-year work plan strategy for sustainability and environment efforts.
+  - VOTE: Spring Wausau Works for You content. The committee will choose a topic and assign it for Spring Wausau Works for You content.
 
 ## Contested votes, past week
 
@@ -65,6 +69,9 @@ No failed, tabled or split votes in the past week's summaries.
   - AHEAD: Tuesday, Jan 5: Village of Rib Mountain, Public Safety Committee Regular
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+- Environment & Energy: 2 ahead
+  - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
+  - AHEAD: Thursday, Jan 7: City of Wausau, Sustainability, Energy & Environment Committee Meeting
 - Government Staffing & Pay: 2 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
@@ -76,8 +83,8 @@ No failed, tabled or split votes in the past week's summaries.
   - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
 - Budgets & Spending: 1 ahead
   - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
-- Environment & Energy: 1 ahead
-  - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
+- Parks & Recreation: 1 ahead
+  - AHEAD: Thursday, Jan 7: City of Wausau, Sustainability, Energy & Environment Committee Meeting
 - Public Building Projects: 1 ahead
   - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
 - Zoning & Land Use: 1 ahead
@@ -109,12 +116,12 @@ No meeting in the past week had 3 or more residents speak.
 - Floodplain Zoning: 2 meetings (Village of Rib Mountain)
   - Village of Rib Mountain, Village Board Regular Meeting (December 15, 2026)
   - Village of Rib Mountain, Plan Commission Regular Meeting (December 9, 2026)
-- Hub City Wind Project: 2 meetings (Marathon County)
-  - Marathon County, Executive Committee Meeting (December 17, 2026)
-  - Marathon County, Board Executive Committee Special Meeting (November 30, 2026)
 - Insurance Contract: 2 meetings (City of Wausau)
   - City of Wausau, City Council Finance Committee Meeting (December 22, 2026)
   - City of Wausau, City Council Meeting (December 8, 2026)
+- K9 Program: 2 meetings (City of Wausau)
+  - City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+  - City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
 
 ## Check before quoting, past week
 
@@ -122,11 +129,11 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 29 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
+- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 30 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
 
 ## Next week's meetings without a preview
 
 - City of Mosinee: 1 meeting with no agenda read yet
 - City of Wausau: 3 meetings with no agenda read yet
-- Marathon County: 2 meetings with no agenda read yet
+- Marathon County: 4 meetings with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet

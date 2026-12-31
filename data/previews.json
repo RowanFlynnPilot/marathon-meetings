@@ -37,7 +37,7 @@
     "source": "rib_mountain"
   },
   "2f10ebd215ae5726d0f3": {
-    "checked": "2026-12-30T12:03:27+00:00",
+    "checked": "2026-12-31T03:03:32+00:00",
     "date": "2027-01-05",
     "generations": 1,
     "hash": "5b997468b03c8a6c8dddf6cc4d095232fa190db6",
@@ -198,7 +198,7 @@
     "source": "rib_mountain"
   },
   "a0c51c6b6a78f7773bb3": {
-    "checked": "2026-12-30T12:03:27+00:00",
+    "checked": "2026-12-31T03:03:32+00:00",
     "date": "2027-01-05",
     "generations": 1,
     "hash": "0fa8dfe2a32f4ee70b9e7cadc09b6b9d949777b2",
@@ -275,42 +275,5 @@
     },
     "prompt": "5",
     "source": "kronenwetter"
-  },
-  "ca9daefbfa0c76e3b2fc": {
-    "checked": "2026-12-28T19:10:23+00:00",
-    "date": "2026-12-28",
-    "generations": 1,
-    "hash": "4849562bcfdf282c5364bf5cfa0a55c189c516aa",
-    "name": "Police & Fire Commission Meeting",
-    "preview": {
-      "closedSession": true,
-      "generated": "2026-12-24T02:45:39+00:00",
-      "hearings": [],
-      "issues": [
-        "public_safety",
-        "staffing_pay"
-      ],
-      "items": [
-        {
-          "action": "report",
-          "item": "Police Department K9 program overview and general updates",
-          "why": "Lt. Lopes-Serrao will present an overview of the Wausau Police Department's K9 program and provide general operational updates."
-        },
-        {
-          "action": "report",
-          "item": "Fire Department EMS Division update and general operations",
-          "why": "The EMS Division Chief will update the commission on fire department operations."
-        },
-        {
-          "action": "discussion",
-          "item": "Interview two candidates for police lieutenant promotion",
-          "why": "The commission will meet in closed session to interview two candidates for promotion to lieutenant with the Wausau Police Department."
-        }
-      ],
-      "overview": "The Police & Fire Commission will hear updates on police and fire operations, then meet in closed session to interview two candidates for police lieutenant promotion.",
-      "publicComment": true
-    },
-    "prompt": "5",
-    "source": "wausau"
   }
 }
