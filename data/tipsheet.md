@@ -11,6 +11,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Approve purchase of six vessels of activated carbon regeneration. The commission will vote on whether to approve another purchase of activated carbon regeneration services from Carbon Activated Corporation.
   - VOTE: Approve sewage treatment contract with City of Schofield. The commission will vote on whether to approve a contract with the City of Schofield to treat raw sewage.
   - VOTE: Approve engineering amendment for Airport Lift Station redesign. The commission will vote on whether to approve an amendment to the engineering design services contract for the Airport Lift Station redesign.
+- [Tuesday, Jan 5, 5:15 PM: City of Wausau, Economic Development Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3590/overview)
+  - VOTE: Deed restrictions and transfer approval at 840 S. 62nd Avenue. The committee will vote to approve changes to deed restrictions, waive a right of first refusal, and allow transfer of the property.
+  - VOTE: Deed restrictions approval at 7333 Stewart Avenue. The committee will vote to approve termination of current deed restrictions and approve new ones for this property.
 - [Tuesday, Jan 5, 6:00 PM: Village of Maine, Plan Commission (residents can speak)](https://villageofmaine.org/?post_type=twd_repository&p=1967)
   - HEARING: Rib Mountain Bowmen Club 60-foot clubhouse addition. The Commission is scheduled to hear public comment on a conditional use permit petition that would allow the club to expand its building.
   - VOTE: Vote on Rib Mountain Bowmen Club conditional use permit. The Commission is scheduled to vote on whether to approve the club's request for a conditional use permit for the addition.
@@ -20,6 +23,12 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
   - VOTE: Sale of public works truck #12. The board is scheduled to discuss and vote on selling a piece of equipment called Truck #12.
   - VOTE: Alcohol and tobacco license. The board is scheduled to discuss and vote on an alcohol and tobacco license.
   - VOTE: Operator licenses. The board is scheduled to discuss and vote on operator licenses.
+- [Wednesday, Jan 6, 11:00 AM: City of Wausau, Board of Public Works Meeting (closed session)](https://wausauwi.portal.civicclerk.com/event/4768/overview)
+  - VOTE: Moving permit for house relocation on South 16th and 14th Avenues. The board will decide whether to approve Schuette Movers' permit to move a house from 1010 South 16th Avenue to 1104 South 14th Avenue.
+  - VOTE: Pay estimate approvals for multiple city construction and repair projects. The board will approve payment requests for wastewater treatment improvements, downtown redevelopment, concrete pavement repair, riverfront parking, lead pipe replacement, and the Business Campus Trail connector.
+  - VOTE: 2026 Concrete Pavement Repair project extension and damages consideration. The board will extend the contract with C.P.R. Inc. and consider whether to impose liquidated damages for project delays.
+  - VOTE: Landfill services agreement amendment for 2027. The board will amend the Master Services Agreement with GHD Services Inc. for continued operational support of the Holtz Krause Landfill.
+  - VOTE: Portland Cement Concrete License approval for Chippewa Concrete Services. The board will approve a license for Chippewa Concrete Services, Inc. to operate.
 - [Thursday, Jan 7, 5:00 PM: City of Wausau, Sustainability, Energy & Environment Committee Meeting (residents can speak)](https://wausauwi.portal.civicclerk.com/event/3700/overview)
   - VOTE: City leaf collection recommendation. The committee will discuss and vote on a recommendation for how the city should handle leaf collection.
   - VOTE: Five-Year Work Plan Strategy. The committee will discuss and vote on a five-year work plan strategy for sustainability and environment efforts.
@@ -69,20 +78,26 @@ No failed, tabled or split votes in the past week's summaries.
   - AHEAD: Tuesday, Jan 5: Village of Rib Mountain, Public Safety Committee Regular
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
+- Roads & Transportation: 3 ahead
+  - AHEAD: Tuesday, Jan 5: Village of Rib Mountain, Public Safety Committee Regular
+  - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
+  - AHEAD: Wednesday, Jan 6: City of Wausau, Board of Public Works Meeting
+- Water & Utilities: 3 ahead
+  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
+  - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
+  - AHEAD: Wednesday, Jan 6: City of Wausau, Board of Public Works Meeting
+- Budgets & Spending: 2 ahead
+  - AHEAD: Monday, Jan 4: City of Wausau, Executive Committee Meeting
+  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
 - Environment & Energy: 2 ahead
   - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
   - AHEAD: Thursday, Jan 7: City of Wausau, Sustainability, Energy & Environment Committee Meeting
 - Government Staffing & Pay: 2 in the past week
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - PAST WEEK: City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
-- Roads & Transportation: 2 ahead
-  - AHEAD: Tuesday, Jan 5: Village of Rib Mountain, Public Safety Committee Regular
-  - AHEAD: Tuesday, Jan 5: Village of Maine, Municipal Projects & Public Property
-- Water & Utilities: 2 ahead
-  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
-  - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
-- Budgets & Spending: 1 ahead
-  - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
+- Growth & Development: 2 ahead
+  - AHEAD: Tuesday, Jan 5: City of Wausau, Economic Development Committee Meeting
+  - AHEAD: Wednesday, Jan 6: City of Wausau, Board of Public Works Meeting
 - Parks & Recreation: 1 ahead
   - AHEAD: Thursday, Jan 7: City of Wausau, Sustainability, Energy & Environment Committee Meeting
 - Public Building Projects: 1 ahead
@@ -134,6 +149,5 @@ Every decision the past week's summaries state has a vote listed for it.
 ## Next week's meetings without a preview
 
 - City of Mosinee: 1 meeting with no agenda read yet
-- City of Wausau: 3 meetings with no agenda read yet
 - Marathon County: 4 meetings with no agenda read yet
 - Village of Weston: 1 meeting with no agenda read yet

@@ -1,4 +1,40 @@
 {
+  "020f4e21e61b9de4c748": {
+    "checked": "2026-12-31T16:30:25+00:00",
+    "date": "2027-01-04",
+    "generations": 1,
+    "hash": "ca5e037d6b388b6a981ed23d559b4e143bcd5492",
+    "name": "Executive Committee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-31T16:30:25+00:00",
+      "hearings": [],
+      "issues": [
+        "budgets_spending"
+      ],
+      "items": [
+        {
+          "action": "discussion",
+          "item": "Establish criteria for comprehensive audit request for proposal",
+          "why": "The committee will decide what qualifications and requirements an auditing firm must meet to bid on the city's comprehensive audit contract."
+        },
+        {
+          "action": "discussion",
+          "item": "Establish scoring matrix for audit proposal evaluation",
+          "why": "The committee will create a scoring system to fairly evaluate and compare responses from auditing firms bidding on the city's comprehensive audit."
+        },
+        {
+          "action": "discussion",
+          "item": "Draft request for proposal for comprehensive audit",
+          "why": "The committee will finalize the official document that the city will send to auditing firms inviting them to bid on conducting a comprehensive audit."
+        }
+      ],
+      "overview": "The Executive Committee is scheduled to set up rules and a scoring system for hiring an auditing firm to conduct a comprehensive audit of the city. The committee will also draft the formal request for proposal to send to potential auditors.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
+  },
   "2957d239632f781f96cc": {
     "checked": "2026-12-31T12:03:27+00:00",
     "date": "2027-01-05",
@@ -37,7 +73,7 @@
     "source": "rib_mountain"
   },
   "2f10ebd215ae5726d0f3": {
-    "checked": "2026-12-31T03:03:32+00:00",
+    "checked": "2026-12-31T16:30:25+00:00",
     "date": "2027-01-05",
     "generations": 1,
     "hash": "5b997468b03c8a6c8dddf6cc4d095232fa190db6",
@@ -68,6 +104,42 @@
     },
     "prompt": "5",
     "source": "maine"
+  },
+  "3e35989685e990d09b1f": {
+    "checked": "2026-12-31T16:30:25+00:00",
+    "date": "2027-01-05",
+    "generations": 1,
+    "hash": "72f02a9f0146cc3c4f06e96a16525e9c0ac6c3e5",
+    "name": "Economic Development Committee Meeting",
+    "preview": {
+      "closedSession": false,
+      "generated": "2026-12-31T16:30:25+00:00",
+      "hearings": [],
+      "issues": [
+        "growth_development"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Deed restrictions and transfer approval at 840 S. 62nd Avenue",
+          "why": "The committee will vote to approve changes to deed restrictions, waive a right of first refusal, and allow transfer of the property."
+        },
+        {
+          "action": "vote",
+          "item": "Deed restrictions approval at 7333 Stewart Avenue",
+          "why": "The committee will vote to approve termination of current deed restrictions and approve new ones for this property."
+        },
+        {
+          "action": "discussion",
+          "item": "Purchase offer for portion of Site 18, 250 S. 80th Avenue",
+          "why": "The committee will consider an offer from CAG Industrial to purchase part of this city site."
+        }
+      ],
+      "overview": "The Economic Development Committee will decide on deed restriction changes at two properties and consider a land purchase offer. These decisions affect future development and use of city-owned economic development sites.",
+      "publicComment": true
+    },
+    "prompt": "5",
+    "source": "wausau"
   },
   "795fde605f01a41921b1": {
     "checked": "2026-12-31T12:03:27+00:00",
@@ -198,7 +270,7 @@
     "source": "rib_mountain"
   },
   "a0c51c6b6a78f7773bb3": {
-    "checked": "2026-12-31T03:03:32+00:00",
+    "checked": "2026-12-31T16:30:25+00:00",
     "date": "2027-01-05",
     "generations": 1,
     "hash": "0fa8dfe2a32f4ee70b9e7cadc09b6b9d949777b2",
@@ -275,5 +347,53 @@
     },
     "prompt": "5",
     "source": "kronenwetter"
+  },
+  "e04874e1324cb5749797": {
+    "checked": "2026-12-31T16:30:25+00:00",
+    "date": "2027-01-06",
+    "generations": 1,
+    "hash": "a1a94aa222380e7284a6ef69e45704f1d52e7112",
+    "name": "Board of Public Works Meeting",
+    "preview": {
+      "closedSession": true,
+      "generated": "2026-12-31T16:30:25+00:00",
+      "hearings": [],
+      "issues": [
+        "water_utilities",
+        "roads_transportation",
+        "growth_development"
+      ],
+      "items": [
+        {
+          "action": "vote",
+          "item": "Moving permit for house relocation on South 16th and 14th Avenues",
+          "why": "The board will decide whether to approve Schuette Movers' permit to move a house from 1010 South 16th Avenue to 1104 South 14th Avenue."
+        },
+        {
+          "action": "vote",
+          "item": "Pay estimate approvals for multiple city construction and repair projects",
+          "why": "The board will approve payment requests for wastewater treatment improvements, downtown redevelopment, concrete pavement repair, riverfront parking, lead pipe replacement, and the Business Campus Trail connector."
+        },
+        {
+          "action": "vote",
+          "item": "2026 Concrete Pavement Repair project extension and damages consideration",
+          "why": "The board will extend the contract with C.P.R. Inc. and consider whether to impose liquidated damages for project delays."
+        },
+        {
+          "action": "vote",
+          "item": "Landfill services agreement amendment for 2027",
+          "why": "The board will amend the Master Services Agreement with GHD Services Inc. for continued operational support of the Holtz Krause Landfill."
+        },
+        {
+          "action": "vote",
+          "item": "Portland Cement Concrete License approval for Chippewa Concrete Services",
+          "why": "The board will approve a license for Chippewa Concrete Services, Inc. to operate."
+        }
+      ],
+      "overview": "The Board of Public Works is scheduled to approve multiple construction and infrastructure project payments. The board will also discuss a house moving permit and potential penalties for a delayed concrete repair project.",
+      "publicComment": false
+    },
+    "prompt": "5",
+    "source": "wausau"
   }
 }

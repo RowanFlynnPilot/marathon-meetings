@@ -1,6 +1,109 @@
 {
   "entries": [
     {
+      "id": "a_e04874e1324cb5749797",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Board of Public Works Meeting",
+      "date": "2027-01-06",
+      "time": "11:00 AM",
+      "issues": [
+        "water_utilities",
+        "roads_transportation",
+        "growth_development"
+      ],
+      "text": "The Board of Public Works is scheduled to approve multiple construction and infrastructure project payments. The board will also discuss a house moving permit and potential penalties for a delayed concrete repair project.",
+      "items": [
+        {
+          "item": "Moving permit for house relocation on South 16th and 14th Avenues",
+          "action": "vote"
+        },
+        {
+          "item": "Pay estimate approvals for multiple city construction and repair projects",
+          "action": "vote"
+        },
+        {
+          "item": "2026 Concrete Pavement Repair project extension and damages consideration",
+          "action": "vote"
+        },
+        {
+          "item": "Landfill services agreement amendment for 2027",
+          "action": "vote"
+        },
+        {
+          "item": "Portland Cement Concrete License approval for Chippewa Concrete Services",
+          "action": "vote"
+        }
+      ],
+      "hearings": [],
+      "publicComment": false,
+      "url": "https://wausauwi.portal.civicclerk.com/event/4768/overview",
+      "first_seen": "2026-12-31T16:31:09+00:00"
+    },
+    {
+      "id": "a_3e35989685e990d09b1f",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Economic Development Committee Meeting",
+      "date": "2027-01-05",
+      "time": "5:15 PM",
+      "issues": [
+        "growth_development"
+      ],
+      "text": "The Economic Development Committee will decide on deed restriction changes at two properties and consider a land purchase offer. These decisions affect future development and use of city-owned economic development sites.",
+      "items": [
+        {
+          "item": "Deed restrictions and transfer approval at 840 S. 62nd Avenue",
+          "action": "vote"
+        },
+        {
+          "item": "Deed restrictions approval at 7333 Stewart Avenue",
+          "action": "vote"
+        },
+        {
+          "item": "Purchase offer for portion of Site 18, 250 S. 80th Avenue",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/3590/overview",
+      "first_seen": "2026-12-31T16:31:09+00:00"
+    },
+    {
+      "id": "a_020f4e21e61b9de4c748",
+      "kind": "agenda",
+      "source": "wausau",
+      "board": "City of Wausau",
+      "meeting": "Executive Committee Meeting",
+      "date": "2027-01-04",
+      "time": "5:30 PM",
+      "issues": [
+        "budgets_spending"
+      ],
+      "text": "The Executive Committee is scheduled to set up rules and a scoring system for hiring an auditing firm to conduct a comprehensive audit of the city. The committee will also draft the formal request for proposal to send to potential auditors.",
+      "items": [
+        {
+          "item": "Establish criteria for comprehensive audit request for proposal",
+          "action": "discussion"
+        },
+        {
+          "item": "Establish scoring matrix for audit proposal evaluation",
+          "action": "discussion"
+        },
+        {
+          "item": "Draft request for proposal for comprehensive audit",
+          "action": "discussion"
+        }
+      ],
+      "hearings": [],
+      "publicComment": true,
+      "url": "https://wausauwi.portal.civicclerk.com/event/4771/overview",
+      "first_seen": "2026-12-31T16:31:09+00:00"
+    },
+    {
       "id": "a_97379d6769b625130117",
       "kind": "agenda",
       "source": "rib_mountain",
@@ -4472,6 +4575,7 @@
     }
   ],
   "seen": {
+    "a_020f4e21e61b9de4c748": "2026-12-31T16:31:09+00:00",
     "a_08b73d10d80563db4eee": "2026-12-16T17:06:39+00:00",
     "a_0c89150ef3ccc6c635df": "2026-11-26T14:05:40+00:00",
     "a_158b12686fb1c1ad040a": "2026-12-04T14:13:10+00:00",
@@ -4484,6 +4588,7 @@
     "a_368ad7b822f141b8279e": "2026-12-10T02:59:26+00:00",
     "a_3a44246273eee2e25e4c": "2026-11-26T14:05:40+00:00",
     "a_3aead98e105c3d8b0c7a": "2026-12-04T14:13:10+00:00",
+    "a_3e35989685e990d09b1f": "2026-12-31T16:31:09+00:00",
     "a_3f17973f8a3c3ed07eca": "2026-12-04T23:26:04+00:00",
     "a_3ff9e1037d637b50d6b3": "2026-12-16T22:05:36+00:00",
     "a_41ba41c0390d57fce9ca": "2026-12-10T17:07:27+00:00",
@@ -4517,6 +4622,7 @@
     "a_d06cb3e10c8da8d689b8": "2026-12-16T17:06:39+00:00",
     "a_d78892cece5e0fb3dad8": "2026-12-04T14:13:10+00:00",
     "a_d817efe7bb4f36cfd03c": "2026-12-04T14:13:10+00:00",
+    "a_e04874e1324cb5749797": "2026-12-31T16:31:09+00:00",
     "a_ecfc3480ee8066504ea3": "2026-11-26T14:05:40+00:00",
     "a_fa742bb390d4608a3685": "2026-12-05T15:24:39+00:00",
     "a_fcf581f151d40f6d7e78": "2026-12-04T14:13:10+00:00",
