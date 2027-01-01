@@ -58,6 +58,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:ccc8047a708e7407fa71@marathon-meetings
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:Town of Stettin: Planning Commission
+URL:https://app.heygov.com/townofstettin.org/meetings/me_01mb97n8q6m6f93gcn
+ 1ghjqtxw
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:a0c51c6b6a78f7773bb3@marathon-meetings
 DTSTAMP:20270105T000000Z
 DTSTART;TZID=America/Chicago:20270105T100000

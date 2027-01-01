@@ -4,6 +4,9 @@ Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agend
 
 ## Decisions coming up
 
+- [Tuesday, Jan 5: Town of Stettin, Planning Commission (residents can speak)](https://app.heygov.com/townofstettin.org/meetings/me_01mb97n8q6m6f93gcn1ghjqtxw)
+  - HEARING: Special exception for nonmetallic mining at 143344 County Road U. The applicant is requesting permission to operate a nonmetallic mining operation and exceed the allowed number and size of accessory buildings in an A-1 zoning district.
+  - HEARING: Special exception for nonmetallic mining and accessory buildings at 143344 County Road U
 - [Tuesday, Jan 5, 10:00 AM: Village of Maine, Municipal Projects & Public Property](https://villageofmaine.org/?post_type=twd_repository&p=1971)
   - VOTE: Project Priority List and Brokaw Roof Maintenance. The committee will discuss and vote on which projects to prioritize, including roof maintenance work at Brokaw.
   - VOTE: Village Hall Roof color selection. The committee will discuss and decide on the color for the Village Hall roof.
@@ -88,6 +91,10 @@ No failed, tabled or split votes in the past week's summaries.
   - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
   - AHEAD: Tuesday, Jan 5: Village of Kronenwetter, Utility Committee Meeting
   - AHEAD: Wednesday, Jan 6: City of Wausau, Board of Public Works Meeting
+- Zoning & Land Use: 3 ahead
+  - AHEAD: Tuesday, Jan 5: Town of Stettin, Planning Commission
+  - AHEAD: Tuesday, Jan 5: Village of Maine, Plan Commission
+  - AHEAD: Wednesday, Jan 6: City of Mosinee, Plan Commission - Regular Meeting
 - Budgets & Spending: 2 ahead
   - AHEAD: Monday, Jan 4: City of Wausau, Executive Committee Meeting
   - AHEAD: Tuesday, Jan 5: City of Wausau, Water Works Commission Meeting
@@ -100,9 +107,6 @@ No failed, tabled or split votes in the past week's summaries.
 - Growth & Development: 2 ahead
   - AHEAD: Tuesday, Jan 5: City of Wausau, Economic Development Committee Meeting
   - AHEAD: Wednesday, Jan 6: City of Wausau, Board of Public Works Meeting
-- Zoning & Land Use: 2 ahead
-  - AHEAD: Tuesday, Jan 5: Village of Maine, Plan Commission
-  - AHEAD: Wednesday, Jan 6: City of Mosinee, Plan Commission - Regular Meeting
 - Parks & Recreation: 1 ahead
   - AHEAD: Thursday, Jan 7: City of Wausau, Sustainability, Energy & Environment Committee Meeting
 - Public Building Projects: 1 ahead

@@ -991,6 +991,42 @@
   ],
   "stettin": [
     {
+      "date": "2027-01-05",
+      "time": "",
+      "name": "Planning Commission",
+      "url": "https://app.heygov.com/townofstettin.org/meetings/me_01mb97n8q6m6f93gcn1ghjqtxw",
+      "source": "stettin",
+      "preview": {
+        "closedSession": false,
+        "generated": "2027-01-01T22:03:34+00:00",
+        "hearings": [
+          "Special exception for nonmetallic mining and accessory buildings at 143344 County Road U"
+        ],
+        "issues": [
+          "zoning_land_use"
+        ],
+        "items": [
+          {
+            "action": "hearing",
+            "item": "Special exception for nonmetallic mining at 143344 County Road U",
+            "why": "The applicant is requesting permission to operate a nonmetallic mining operation and exceed the allowed number and size of accessory buildings in an A-1 zoning district."
+          },
+          {
+            "action": "discussion",
+            "item": "Review standards for the nonmetallic mining special exception request",
+            "why": "The commission will evaluate whether the mining operation meets the legal standards required for a special exception in the A-1 district."
+          },
+          {
+            "action": "discussion",
+            "item": "Zoning code update discussion: shipping containers",
+            "why": "The commission will discuss potential changes to town zoning rules governing shipping containers."
+          }
+        ],
+        "overview": "The Planning Commission will hold a public hearing on a request for a special exception to allow nonmetallic mining and additional accessory buildings on County Road U. The commission will also discuss updates to the town's zoning code regarding shipping containers.",
+        "publicComment": true
+      }
+    },
+    {
       "date": "2027-01-11",
       "time": "7:00 PM",
       "name": "Town Board Meeting",
