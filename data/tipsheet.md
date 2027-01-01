@@ -1,4 +1,4 @@
-# Reporter tip sheet: week of Thursday, Dec 31
+# Reporter tip sheet: week of Friday, Jan 1
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
@@ -118,10 +118,9 @@ No meeting in the past week had 3 or more residents speak.
   - City of Wausau, Police & Fire Commission Meeting (December 28, 2026)
   - Wausau School Board, Special Meeting (December 21, 2026)
   - Marathon County, Board Regular Meeting (December 17, 2026)
-- Water Quality: 3 meetings (City of Mosinee, Village of Kronenwetter, Village of Rothschild)
+- Water Quality: 2 meetings (City of Mosinee, Village of Rothschild)
   - Village of Rothschild, Water Utility Commission (December 14, 2026)
   - City of Mosinee, Common Council - Regular Meeting (December 14, 2026)
-  - Village of Kronenwetter, Utility Committee Meeting (December 1, 2026)
 - Budget Review: 2 meetings (Village of Weston)
   - Village of Weston, Mountain Bay Metropolitan Police Oversight Board (December 10, 2026)
   - Village of Weston, S.A.F.E.R. Board of Directors (December 8, 2026)
@@ -147,7 +146,8 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 30 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
+- [Town of Stettin, Town Board: Special 2027 Budget Hearing and Levy Meeting (November 16, 2026): agenda only, 46 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/hg_2168155226539243291382548620419722466/)
+- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 31 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
 
 ## Next week's meetings without a preview
 
