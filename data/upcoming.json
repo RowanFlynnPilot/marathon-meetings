@@ -139,6 +139,13 @@
       "name": "Environmental Resources Committee",
       "url": "https://www.marathoncounty.gov/about-us/county-calendar",
       "source": "marathon"
+    },
+    {
+      "date": "2027-03-03",
+      "time": "3:00 PM",
+      "name": "Health and Human Services Committee",
+      "url": "https://www.marathoncounty.gov/about-us/county-calendar",
+      "source": "marathon"
     }
   ],
   "wausau": [
@@ -986,6 +993,13 @@
       "time": "5:00 PM",
       "name": "Plan Commission Regular Meeting",
       "url": "https://www.ribmountainwi.gov/government/meetings/plan_commission.php",
+      "source": "rib_mountain"
+    },
+    {
+      "date": "2027-02-16",
+      "time": "6:00 PM",
+      "name": "Village Board Regular Meeting",
+      "url": "https://www.ribmountainwi.gov/government/meetings/town_board.php",
       "source": "rib_mountain"
     }
   ],

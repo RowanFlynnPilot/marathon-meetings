@@ -1,4 +1,4 @@
-# Reporter tip sheet: week of Friday, Jan 1
+# Reporter tip sheet: week of Saturday, Jan 2
 
 Central Wisconsin Meeting Tracker. Sorted from the tracker's summaries and agenda previews; software wrote those, so confirm with the record before reporting.
 
@@ -150,8 +150,9 @@ Every decision the past week's summaries state has a vote listed for it.
 
 ## Still waiting on a recording or minutes
 
-- [Town of Stettin, Town Board: Special 2027 Budget Hearing and Levy Meeting (November 16, 2026): agenda only, 46 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/hg_2168155226539243291382548620419722466/)
-- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 31 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
+- [Town of Stettin, Town Board: Special 2027 Budget Hearing and Levy Meeting (November 16, 2026): agenda only, 47 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/hg_2168155226539243291382548620419722466/)
+- [Village of Rib Mountain, Public Safety Committee Regular Meeting (November 17, 2026): agenda only, 46 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/rv_936965/)
+- [Village of Kronenwetter, Utility Committee Meeting (December 1, 2026): agenda only, 32 days on](https://rowanflynnpilot.github.io/marathon-meetings/meetings/kw_ada45dacadaa4727aedb616731dedd98/)
 
 ## Next week's meetings without a preview
 

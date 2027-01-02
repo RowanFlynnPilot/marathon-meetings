@@ -927,6 +927,16 @@ DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:e19e1d8cd368e4483bf6@marathon-meetings
+DTSTAMP:20270216T000000Z
+DTSTART;TZID=America/Chicago:20270216T180000
+DTEND;TZID=America/Chicago:20270216T193000
+SUMMARY:Village of Rib Mountain: Village Board Regular Meeting
+URL:https://www.ribmountainwi.gov/government/meetings/town_board.php
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
 UID:3cf711c8be744a0e5000@marathon-meetings
 DTSTAMP:20270217T000000Z
 DTSTART;TZID=America/Chicago:20270217T183000
@@ -1002,6 +1012,16 @@ DTSTAMP:20270302T000000Z
 DTSTART;TZID=America/Chicago:20270302T150000
 DTEND;TZID=America/Chicago:20270302T163000
 SUMMARY:Marathon County: Environmental Resources Committee
+URL:https://www.marathoncounty.gov/about-us/county-calendar
+DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
+ ndreview.com/central-wisconsin-meeting-tracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:00bd1d5f33997c1744d1@marathon-meetings
+DTSTAMP:20270303T000000Z
+DTSTART;TZID=America/Chicago:20270303T150000
+DTEND;TZID=America/Chicago:20270303T163000
+SUMMARY:Marathon County: Health and Human Services Committee
 URL:https://www.marathoncounty.gov/about-us/county-calendar
 DESCRIPTION:Agendas\, documents and meeting summaries: https://wausaupilota
  ndreview.com/central-wisconsin-meeting-tracker/
